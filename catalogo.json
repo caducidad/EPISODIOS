@@ -9,7 +9,7 @@
       "sh",
       "fi"
     ],
-    "ultima": "sh",
+    "ultima": "fi",
     "nota": "Un episodio de cada serie por turno. El siguiente es el primer pendiente de la serie que va detrás de 'ultima' en 'orden'. Al publicar, 'ultima' pasa a ser la serie de ese episodio."
   },
   "series": [
@@ -1586,10 +1586,77 @@
             {
               "id": "fi0-4",
               "titulo": "La caja de herramientas del filósofo",
-              "descripcion": "Argumentos, lógica básica, falacias, experimentos mentales y distinciones clave.",
-              "estado": "pendiente",
+              "descripcion": "Las herramientas con las que trabajan los filósofos: el gallo desplumado de Diógenes y el poder del contraejemplo; argumentos válidos y sólidos, el pollo de Russell, el silogismo de Aristóteles y el perro de Crisipo; la tarea de Wason; las trece falacias de Aristóteles, las treinta y ocho estratagemas de Schopenhauer y la prueba LoFa de 2026 con modelos de lenguaje; Giges, Galileo, el tranvía, la Máquina Moral, la habitación china y el efecto Knobe; Frege, Kant, la guillotina de Hume, la navaja de Ockham y las reglas de Rapoport.",
+              "estado": "publicado",
               "formato": "video",
-              "estilo": "ilustrado"
+              "estilo": "ilustrado",
+              "archivo": "media/fi0-4-caja-de-herramientas.mp4",
+              "audio": "media/fi0-4-caja-de-herramientas.m4a",
+              "guion": "guiones/fi0-4-caja-de-herramientas.txt",
+              "duracion": "33 min",
+              "fecha": "2026-11-22",
+              "fuentes": [
+                {
+                  "titulo": "Diógenes de Sinope: el gallo desplumado (Internet Encyclopedia of Philosophy)",
+                  "url": "https://iep.utm.edu/diogsino"
+                },
+                {
+                  "titulo": "Aristóteles, Refutaciones sofísticas (trad. Pickard-Cambridge, MIT Classics)",
+                  "url": "https://classics.mit.edu/Aristotle/sophist_refut.1.1.html"
+                },
+                {
+                  "titulo": "Las trece falacias de Aristóteles (Dictionnaire de l'argumentation, ICAR-CNRS)",
+                  "url": "https://icar.cnrs.fr/dicoplantin/fallacies-ii-aristotles-foundational-lis/"
+                },
+                {
+                  "titulo": "Lógica estoica y los cinco indemostrables de Crisipo (Universidad de Vermont)",
+                  "url": "https://www.uvm.edu/~jbailly/courses/196Stoicism/notes/StoicLogic.html"
+                },
+                {
+                  "titulo": "Wason selection task (Wikipedia)",
+                  "url": "https://en.wikipedia.org/wiki/Wason_selection_task"
+                },
+                {
+                  "titulo": "The Art of Being Right: la Dialéctica erística de Schopenhauer (Wikipedia)",
+                  "url": "https://en.wikipedia.org/wiki/The_Art_of_Being_Right"
+                },
+                {
+                  "titulo": "Truth or Sophistry? LoFa: A Benchmark for LLM Robustness Against Logical Fallacies (ACL 2026)",
+                  "url": "https://aclanthology.org/2026.acl-long.1112/"
+                },
+                {
+                  "titulo": "Galileo's Leaning Tower of Pisa experiment (Wikipedia)",
+                  "url": "https://en.wikipedia.org/wiki/Galileo%27s_Leaning_Tower_of_Pisa_experiment"
+                },
+                {
+                  "titulo": "Where did the trolley problem originate? (Britannica)",
+                  "url": "https://britannica.com/question/Where-did-the-trolley-problem-originate"
+                },
+                {
+                  "titulo": "David Edmonds, Thought experiment #10: the trolley problem (New Statesman, 2025)",
+                  "url": "https://www.newstatesman.com/ideas/2025/04/thought-experiment-10-the-trolley-problem"
+                },
+                {
+                  "titulo": "How should autonomous vehicles be programmed? La Máquina Moral (MIT News, 2018)",
+                  "url": "https://news.mit.edu/2018/how-autonomous-vehicles-programmed-1024"
+                },
+                {
+                  "titulo": "The Moral Machine experiment (Nature, 2018)",
+                  "url": "https://www.media.mit.edu/publications/the-moral-machine-experiment"
+                },
+                {
+                  "titulo": "Sense and reference: Frege, 1892 (Wikipedia)",
+                  "url": "https://en.wikipedia.org/wiki/Sense_and_reference"
+                },
+                {
+                  "titulo": "John Punch y la fórmula de la navaja de Ockham (Wikipedia)",
+                  "url": "https://en.wikipedia.org/wiki/John_Punch_(theologian)"
+                },
+                {
+                  "titulo": "Daniel Dennett y las reglas de Rapoport (The Marginalian)",
+                  "url": "https://www.themarginalian.org/2014/03/28/daniel-dennett-rapoport-rules-criticism/"
+                }
+              ]
             },
             {
               "id": "fi0-5",

@@ -10,7 +10,8 @@ Tipo nuevo:
 Las figuras se dibujan en un lienzo de 1160x440 (se coloca entre la cabecera y el pie). Cada función recibe el
 tema T (colores de la serie) y devuelve el contenido SVG. Para un episodio nuevo, añade sus figuras a FIGURAS.
 Figuras actuales: episodios ia01 (Qué es una red neuronal, desde cero), sc02 (Los lobos de Yellowstone),
-fi0-2 (El mapa de las grandes preguntas), ia02 (El juego de la vida), fi0-3 (Los debates que nunca se cierran) y sc04 (Fallos en cascada).
+fi0-2 (El mapa de las grandes preguntas), ia02 (El juego de la vida), fi0-3 (Los debates que nunca se cierran), sc04 (Fallos en cascada)
+y fi0-4 (La caja de herramientas del filósofo).
 """
 import math, os, random, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -1950,6 +1951,417 @@ def f_islas(T):
 FIGURAS.update({"redistribucion": f_redistribucion, "arena": f_arena, "perrow": f_perrow, "interdependientes": f_interdependientes,
                 "ems": f_ems, "oscilaciones": f_oscilaciones, "sobretension": f_sobretension, "caida_fv": f_caida_fv,
                 "bucle": f_bucle, "patata": f_patata, "islas": f_islas})
+
+# ---------------------------------------------------------------- figuras del episodio fi0-4 (La caja de herramientas del filósofo)
+LN = "style='font-variant-numeric:lining-nums'"
+
+def gallo(x, y, T, k=1.0, plumas=False):
+    """Gallo esquemático mirando a la derecha, de pie en (x, y)."""
+    piel = "#f0c9a8" if not plumas else "#c9774a"
+    s = (f"<g transform='translate({x},{y}) scale({k})'>"
+         f"<line x1='-18' y1='-70' x2='-26' y2='0' stroke='#e7a43a' stroke-width='7' stroke-linecap='round'/>"
+         f"<line x1='14' y1='-70' x2='20' y2='0' stroke='#e7a43a' stroke-width='7' stroke-linecap='round'/>"
+         f"<path d='M-26 0 l-18 4 M-26 0 l4 -2 M-26 0 l10 6 M20 0 l18 4 M20 0 l-6 -2 M20 0 l-2 8' stroke='#e7a43a' stroke-width='5' stroke-linecap='round'/>"
+         f"<ellipse cx='0' cy='-110' rx='70' ry='52' fill='{piel}' stroke='#b98a6a' stroke-width='3'/>"
+         f"<path d='M50 -130 Q70 -175 60 -205' stroke='{piel}' stroke-width='26' fill='none' stroke-linecap='round'/>"
+         f"<circle cx='62' cy='-212' r='26' fill='{piel}' stroke='#b98a6a' stroke-width='3'/>"
+         f"<path d='M48 -236 q6 -22 14 -4 q6 -22 14 -2 q8 -18 12 4' fill='#d8402f'/>"
+         f"<path d='M86 -214 l22 6 l-22 6 Z' fill='#e7a43a'/>"
+         f"<path d='M78 -196 q6 22 -6 26 q-10 -4 -2 -24' fill='#d8402f'/>"
+         f"<circle cx='68' cy='-218' r='4.5' fill='#1a1a1a'/>")
+    if plumas:
+        s += f"<path d='M-60 -120 Q-120 -190 -100 -100 Q-130 -150 -80 -80 Z' fill='#2f6b4f'/>"
+    else:
+        for (a, b) in [(-30, -120), (-10, -95), (12, -125), (-40, -95), (20, -100)]:
+            s += f"<circle cx='{a}' cy='{b}' r='2.5' fill='#b98a6a'/>"
+        s += f"<path d='M-66 -118 l-14 -10 M-66 -108 l-16 -2' stroke='#b98a6a' stroke-width='3' stroke-linecap='round'/>"
+    return s + "</g>"
+
+def f_bipedo(T):
+    s = caja(40, 60, 470, 300, T, borde=T["linea"])
+    s += tx(275, 130, "Platón:", T, 34, T["suave"])
+    s += tx(275, 200, "«animal bípedo", T, 50, T["tinta"], fam="Corm", peso=700)
+    s += tx(275, 258, "sin plumas»", T, 50, T["tinta"], fam="Corm", peso=700)
+    s += tx(275, 320, "Academia, Atenas", T, 26, T["suave"])
+    s += flecha(530, 210, 640, 210, CORAL, 5)
+    s += gallo(860, 380, T, 1.25)
+    s += tx(860, 435, "Diógenes: un contraejemplo", T, 28, CORAL, peso=600)
+    return s
+
+def f_caja(T):
+    s = (f"<path d='M330 120 Q330 40 410 40 L750 40 Q830 40 830 120' fill='none' stroke='{T['acento']}' stroke-width='14' stroke-linecap='round'/>")
+    s += f"<rect x='60' y='120' width='1040' height='300' rx='22' fill='#3a2f22' stroke='{T['acento']}' stroke-width='5'/>"
+    s += f"<rect x='60' y='120' width='1040' height='46' rx='14' fill='#5c4a33'/>"
+    items = [("Argumento", "razones"), ("Lógica", "la forma"), ("Falacias", "lo que engaña"),
+             ("Experimentos", "mentales"), ("Distinciones", "no confundir")]
+    w = 1040 / 5
+    for i, (a, b) in enumerate(items):
+        x = 60 + i * w
+        if i: s += linea(x, 175, x, 410, T["acento"], 3, .6)
+        s += tx(x + w / 2, 270, a, T, 34, T["tinta"], fam="Corm", peso=700)
+        s += tx(x + w / 2, 318, b, T, 23, T["suave"])
+        s += f"<circle cx='{x + w / 2:.0f}' cy='210' r='14' fill='{T['acento']}'/>"
+        s += tx(x + w / 2, 218, str(i + 1), T, 20, "#2a2017", peso=700, extra=LN)
+    return s
+
+def f_argumento(T):
+    s = caja(120, 30, 600, 90, T, borde=T["linea"]) + tx(420, 88, "Todos los hombres son mortales", T, 34)
+    s += caja(120, 140, 600, 90, T, borde=T["linea"]) + tx(420, 198, "Sócrates es un hombre", T, 34)
+    s += tx(70, 100, "P1", T, 30, T["suave"], peso=600, extra=LN) + tx(70, 210, "P2", T, 30, T["suave"], peso=600, extra=LN)
+    s += linea(140, 262, 700, 262, T["acento"], 4)
+    s += tx(760, 272, "por tanto", T, 30, T["acento"], anc="start", fam="Corm", peso=700)
+    s += caja(120, 295, 600, 100, T, borde=T["acento"], sw=4) + tx(420, 360, "Sócrates es mortal", T, 40, T["acento"], peso=600)
+    s += tx(70, 360, "C", T, 30, T["acento"], peso=600)
+    s += tx(950, 120, "premisas", T, 36, T["suave"], fam="Corm", peso=700) + flecha(870, 115, 740, 115, T["suave"], 3, .8)
+    s += tx(960, 352, "conclusión", T, 36, T["acento"], fam="Corm", peso=700)
+    return s
+
+def f_valido(T):
+    s = ""
+    cols = [("Válido", T["acento"]), ("Inválido", CORAL)]
+    filas = [("Premisas verdaderas", ), ("Premisas falsas", )]
+    x0, y0, cw, ch = 330, 70, 400, 170
+    for j, (t, c) in enumerate(cols):
+        s += tx(x0 + j * cw + cw / 2, 50, t, T, 40, c, fam="Corm", peso=700)
+    textos = [[("SÓLIDO", "la conclusión es verdadera", T["acento"]), ("Ana es madrileña", "puede ser falsa", T["suave"])],
+              [("Los gatos vuelan", "forma correcta, material malo", T["suave"]), ("De todo", "no garantiza nada", T["suave"])]]
+    for i, (f,) in enumerate(filas):
+        s += tx(x0 - 20, y0 + i * ch + ch / 2 + 10, f, T, 28, T["tinta"], anc="end", peso=600)
+        for j in range(2):
+            x, y = x0 + j * cw, y0 + i * ch
+            a, b, c = textos[i][j]
+            s += caja(x + 8, y + 8, cw - 16, ch - 16, T, borde=(T["acento"] if (i, j) == (0, 0) else T["linea"]), sw=(5 if (i, j) == (0, 0) else 2))
+            s += tx(x + cw / 2, y + 80, a, T, 36 if (i, j) == (0, 0) else 32, c, fam="Corm", peso=700)
+            s += tx(x + cw / 2, y + 122, b, T, 22, T["suave"])
+    return s
+
+def f_pollo(T):
+    s = ""
+    x0, x1, yb = 60, 1100, 330
+    s += linea(x0, yb, x1, yb, T["suave"], 3, .7)
+    n = 13
+    for i in range(n):
+        x = x0 + 30 + i * (x1 - x0 - 140) / (n - 1)
+        s += f"<circle cx='{x:.0f}' cy='{yb}' r='9' fill='{T['acento']}'/>"
+        s += f"<path d='M{x - 14:.0f} {yb - 40} q14 -20 28 0 z' fill='#e9d3a0' opacity='.9'/>"
+    s += tx(380, yb + 50, "día 1, día 2, día 3… siempre hay comida", T, 26, T["suave"])
+    xf = x1 - 40
+    s += f"<circle cx='{xf}' cy='{yb}' r='14' fill='{CORAL}'/>"
+    s += tx(xf, yb + 50, "el último día", T, 26, CORAL, peso=600)
+    s += tx(xf - 10, yb - 60, "?", T, 80, CORAL, fam="Corm", peso=700)
+    s += gallo(240, 250, T, .7, plumas=True)
+    s += tx(690, 80, "«Mañana también habrá comida»", T, 36, T["tinta"], fam="Corm", peso=700)
+    s += tx(690, 128, "Una generalización impecable… hasta que deja de serlo", T, 24, T["suave"])
+    return s
+
+def f_forma(T):
+    s = ""
+    izq = ["Todos los hombres son mortales", "Todos los griegos son hombres", "Todos los griegos son mortales"]
+    der = ["Todo B es C", "Todo A es B", "Todo A es C"]
+    for i in range(3):
+        y = 70 + i * 120
+        s += caja(20, y - 46, 520, 80, T, borde=(T["acento"] if i == 2 else T["linea"]), sw=2)
+        s += tx(280, y + 6, izq[i], T, 28, T["tinta"])
+        s += caja(720, y - 46, 380, 80, T, borde=(T["acento"] if i == 2 else T["linea"]), sw=2)
+        s += tx(910, y + 12, der[i], T, 44, T["acento"], fam="Corm", peso=700)
+        s += flecha(560, y - 6, 700, y - 6, T["suave"], 3, .8)
+    s += tx(630, 425, "A = griegos · B = hombres · C = mortales", T, 26, T["suave"])
+    return s
+
+def f_modus(T):
+    s = ""
+    bloques = [("Modus ponens", ["Si es de día, hay luz", "Es de día", "Luego hay luz"], T["acento"], 30),
+               ("Modus tollens", ["Si es de día, hay luz", "No hay luz", "Luego no es de día"], AZUL, 610)]
+    for t, ls, c, x in bloques:
+        s += caja(x, 20, 520, 380, T, borde=c, sw=3)
+        s += tx(x + 260, 85, t, T, 46, c, fam="Corm", peso=700)
+        for i, l in enumerate(ls):
+            y = 170 + i * 76
+            if i == 2: s += linea(x + 60, y - 50, x + 460, y - 50, c, 3)
+            s += tx(x + 260, y, l, T, 32, T["tinta"] if i < 2 else c, peso=500 if i < 2 else 600)
+    s += tx(580, 432, "Primer y segundo indemostrables de Crisipo", T, 24, T["suave"])
+    return s
+
+def f_perro(T):
+    s = ""
+    cx, cy = 340, 300
+    caminos = [(1080, 60, "1", "sin rastro", CORAL), (1100, 220, "2", "sin rastro", CORAL), (1080, 390, "3", "¡por aquí!", T["acento"])]
+    for x, y, n, t, c in caminos:
+        s += f"<path d='M{cx} {cy} Q{(cx + x) / 2} {(cy + y) / 2 + 20} {x - 240} {y}' stroke='{T['tierra']}' stroke-width='46' fill='none' stroke-linecap='round'/>"
+    for x, y, n, t, c in caminos:
+        s += pildora(x - 150, y, f"{n}: {t}", T, 26, c, borde=c)
+    s += f"<path d='M40 300 L{cx} {cy}' stroke='{T['tierra']}' stroke-width='46' stroke-linecap='round'/>"
+    # perro
+    d = "<g transform='translate(250,268)'>"
+    d += f"<ellipse cx='0' cy='0' rx='52' ry='24' fill='#c9915a'/>"
+    d += f"<circle cx='58' cy='-16' r='20' fill='#c9915a'/><ellipse cx='78' cy='-10' rx='14' ry='9' fill='#c9915a'/><circle cx='90' cy='-11' r='5' fill='#2a1a12'/>"
+    d += f"<path d='M50 -32 q-6 26 8 30' fill='#8a5a32'/><circle cx='63' cy='-22' r='3.5' fill='#1a1a1a'/>"
+    d += "".join(f"<rect x='{a}' y='14' width='9' height='30' rx='4' fill='#b07c48'/>" for a in (-40, -24, 22, 36))
+    d += f"<path d='M-50 -6 q-26 -18 -30 -36' stroke='#c9915a' stroke-width='8' fill='none' stroke-linecap='round'/></g>"
+    s += d
+    s += tx(250, 400, "O 1, o 2, o 3. Ni 1 ni 2. Luego 3.", T, 28, T["tinta"], peso=600, extra=LN)
+    return s
+
+def carta(x, y, t, T, col, w=150, h=220, marcar=False):
+    s = f"<rect x='{x}' y='{y}' width='{w}' height='{h}' rx='14' fill='#f3ead8' stroke='{T['acento'] if marcar else '#9aa'}' stroke-width='{7 if marcar else 3}'/>"
+    return s + tx(x + w / 2, y + h / 2 + 34, t, T, 96, col, fam="Corm", peso=700, extra=LN)
+
+def f_wason(T):
+    s = ""
+    for i, (t, m) in enumerate([("E", True), ("K", False), ("4", False), ("7", True)]):
+        x = 150 + i * 230
+        s += carta(x, 70, t, T, "#2a2017", marcar=m)
+        if m: s += visto(x + 75, 330, T["acento"], 1.6)
+    s += tx(580, 40, "«Si hay vocal por un lado, hay número par por el otro»", T, 28, T["tinta"], peso=600)
+    s += tx(580, 410, "¿Qué cartas hay que girar? Las correctas: E y 7", T, 28, T["suave"])
+    return s
+
+def f_refutaciones(T):
+    dic = ["Homonimia", "Anfibología", "Composición", "División", "Acento", "Forma de expresión"]
+    ext = ["Accidente", "Secundum quid", "Ignorar la refutación", "Consecuente", "Petición de principio", "Falsa causa", "Muchas preguntas"]
+    s = caja(20, 10, 520, 420, T, borde=AZUL) + caja(620, 10, 520, 420, T, borde=T["acento"])
+    s += tx(280, 60, "Del lenguaje · 6", T, 36, AZUL, fam="Corm", peso=700, extra=LN)
+    s += tx(880, 60, "Fuera del lenguaje · 7", T, 36, T["acento"], fam="Corm", peso=700, extra=LN)
+    for i, t in enumerate(dic): s += tx(280, 120 + i * 50, t, T, 28)
+    for i, t in enumerate(ext): s += tx(880, 115 + i * 46, t, T, 27)
+    return s
+
+def persona_icono(x, y, T, col, k=1.0):
+    return (f"<g transform='translate({x},{y}) scale({k})'><circle cx='0' cy='-120' r='34' fill='{col}'/>"
+            f"<path d='M-55 0 L-55 -50 Q-55 -80 -25 -80 L25 -80 Q55 -80 55 -50 L55 0 Z' fill='{col}'/></g>")
+
+def f_ad_hominem(T):
+    s = persona_icono(200, 330, T, AZUL, 1.3)
+    s += pildora(200, 390, "El economista", T, 28, borde=AZUL)
+    s += caja(470, 40, 640, 120, T, borde=T["linea"])
+    s += tx(790, 92, "Su argumento", T, 30, T["suave"])
+    s += tx(790, 136, "«La inflación bajará porque…»", T, 32, T["tinta"], fam="Corm", peso=700)
+    s += flecha(800, 330, 330, 260, CORAL, 5)
+    s += pildora(820, 330, "«¡Está divorciado tres veces!»", T, 28, CORAL, borde=CORAL)
+    s += tx(790, 210, "intacto", T, 28, T["acento"], peso=600) + visto(880, 202, T["acento"], 1)
+    s += tx(820, 410, "Ataca a la persona, no a lo que dice", T, 26, T["suave"])
+    return s
+
+def f_paja(T):
+    s = caja(30, 30, 500, 140, T, borde=T["acento"])
+    s += tx(280, 82, "Lo que propone", T, 26, T["suave"])
+    s += tx(280, 130, "Menos coches en el centro", T, 34, T["acento"], fam="Corm", peso=700)
+    s += caja(630, 30, 500, 140, T, borde=CORAL)
+    s += tx(880, 82, "Lo que se ataca", T, 26, T["suave"])
+    s += tx(880, 130, "«Prohibir todos los coches»", T, 34, CORAL, fam="Corm", peso=700)
+    s += flecha(540, 100, 620, 100, T["suave"], 4)
+    # muñeco de paja derribado
+    m = "<g transform='translate(880,330) rotate(70)'>"
+    m += f"<line x1='0' y1='-100' x2='0' y2='80' stroke='#8a6a3a' stroke-width='8'/><line x1='-70' y1='-50' x2='70' y2='-50' stroke='#8a6a3a' stroke-width='8'/>"
+    m += f"<circle cx='0' cy='-120' r='30' fill='#e3c06a'/><path d='M-40 -60 L40 -60 L30 40 L-30 40 Z' fill='#d9b45a'/>"
+    m += "".join(f"<line x1='{a}' y1='40' x2='{a * 1.5}' y2='70' stroke='#e3c06a' stroke-width='4'/>" for a in (-24, -12, 0, 12, 24))
+    m += "</g>"
+    s += m + linea(700, 420, 1080, 420, T["suave"], 3, .6)
+    s += persona_icono(280, 410, T, T["acento"], 1.05)
+    s += tx(280, 225, "sigue en pie", T, 26, T["acento"], peso=600)
+    return s
+
+def f_pendiente(T):
+    s = f"<path d='M40 110 L1120 400 L40 400 Z' fill='{T['panel']}' stroke='{T['linea']}' stroke-width='2' opacity='.9'/>"
+    pasos = ["Un primer paso", "…", "…", "…", "¡La catástrofe!"]
+    for i, t in enumerate(pasos):
+        x = 120 + i * 230; y = 110 + (x - 40) * 290 / 1080
+        c = CORAL if i == 4 else T["acento"]
+        s += f"<circle cx='{x}' cy='{y - 26:.0f}' r='22' fill='{c}'/>"
+        s += tx(x, y - 66, t, T, 28, c, peso=600)
+        if 0 < i < 4: s += tx(x, y + 40, "¿por qué?", T, 24, T["suave"])
+    s += tx(380, 380, "Cada eslabón necesita su propia justificación", T, 26, T["tinta"])
+    return s
+
+def f_giges(T):
+    s = f"<circle cx='300' cy='220' r='130' fill='none' stroke='{T['acento']}' stroke-width='34'/>"
+    s += f"<circle cx='300' cy='220' r='130' fill='none' stroke='#fff3c4' stroke-width='4' opacity='.6'/>"
+    s += f"<rect x='255' y='60' width='90' height='60' rx='12' fill='#7fb3d5' stroke='{T['acento']}' stroke-width='6'/>"
+    s += persona_icono(780, 330, T, T["tinta"], 1.4).replace("<g ", "<g opacity='.18' ")
+    s += f"<path d='M700 330 q80 -40 160 0' stroke='{T['suave']}' stroke-width='3' fill='none' stroke-dasharray='6 8'/>"
+    s += tx(780, 400, "Si nadie pudiera verte…", T, 34, T["tinta"], fam="Corm", peso=700)
+    s += tx(780, 80, "¿seguirías siendo justo?", T, 36, T["acento"], fam="Corm", peso=700)
+    return s
+
+def f_galileo(T):
+    s = ""
+    def piedra(x, y, r, c):
+        return f"<circle cx='{x}' cy='{y}' r='{r}' fill='{c}' stroke='#d8d0c0' stroke-width='3'/>"
+    # caso 1 y 2
+    s += piedra(150, 120, 60, "#8b8478") + tx(150, 225, "pesada: rápida", T, 26, T["suave"])
+    s += piedra(370, 140, 32, "#b4ad9f") + tx(370, 225, "ligera: lenta", T, 26, T["suave"])
+    s += linea(480, 30, 480, 400, T["suave"], 2, .5, "8 8")
+    # atadas
+    s += piedra(700, 110, 60, "#8b8478") + linea(700, 170, 700, 230, T["acento"], 4) + piedra(700, 262, 32, "#b4ad9f")
+    s += tx(880, 120, "¿Más despacio?", T, 34, CORAL, anc="start", fam="Corm", peso=700)
+    s += tx(880, 160, "la ligera frena", T, 24, T["suave"], anc="start")
+    s += tx(880, 240, "¿Más deprisa?", T, 34, AZUL, anc="start", fam="Corm", peso=700)
+    s += tx(880, 280, "el conjunto pesa más", T, 24, T["suave"], anc="start")
+    s += flecha(780, 125, 860, 125, CORAL, 3) + flecha(780, 245, 860, 245, AZUL, 3)
+    s += tx(820, 380, "Contradicción → todos caen igual", T, 32, T["acento"], peso=600)
+    return s
+
+def via(T, pts, w=10):
+    d = "M" + " L".join(f"{x} {y}" for x, y in pts)
+    return (f"<path d='{d}' stroke='#6b5a44' stroke-width='{w + 22}' fill='none' stroke-linejoin='round' opacity='.7'/>"
+            f"<path d='{d}' stroke='{T['suave']}' stroke-width='{w}' fill='none' stroke-linejoin='round'/>")
+
+def tranvia_icono(x, y, T, k=1.0):
+    return (f"<g transform='translate({x},{y}) scale({k})'><rect x='-70' y='-60' width='140' height='70' rx='14' fill='{T['acento']}'/>"
+            f"<rect x='-56' y='-50' width='34' height='26' rx='4' fill='#1d2a4a'/><rect x='-14' y='-50' width='34' height='26' rx='4' fill='#1d2a4a'/>"
+            f"<rect x='28' y='-50' width='30' height='26' rx='4' fill='#1d2a4a'/><line x1='0' y1='-60' x2='-20' y2='-90' stroke='{T['acento']}' stroke-width='4'/>"
+            f"<circle cx='-40' cy='14' r='10' fill='#333'/><circle cx='40' cy='14' r='10' fill='#333'/></g>")
+
+def gente(xs, y, col, k=.38):
+    return "".join(f"<g transform='translate({x},{y}) scale({k})'><circle cx='0' cy='-120' r='34' fill='{col}'/>"
+                   f"<path d='M-55 0 L-55 -50 Q-55 -80 -25 -80 L25 -80 Q55 -80 55 -50 L55 0 Z' fill='{col}'/></g>" for x in xs)
+
+def f_tranvia(T):
+    s = via(T, [(20, 300), (520, 300), (1140, 300)]) + via(T, [(520, 300), (700, 160), (1140, 160)])
+    s += tranvia_icono(250, 290, T, 1.1)
+    s += flecha(360, 230, 460, 230, CORAL, 4)
+    s += gente([880, 930, 980, 1030, 1080], 290, CORAL)
+    s += gente([960], 150, AZUL)
+    s += f"<line x1='560' y1='380' x2='600' y2='330' stroke='{T['tinta']}' stroke-width='7' stroke-linecap='round'/><circle cx='600' cy='330' r='10' fill='{T['acento']}'/>"
+    s += tx(580, 420, "palanca", T, 26, T["suave"])
+    s += tx(980, 360, "cinco", T, 30, CORAL, peso=600) + tx(960, 70, "una", T, 30, AZUL, peso=600)
+    return s
+
+def f_pasarela(T):
+    s = via(T, [(20, 380), (1140, 380)])
+    s += f"<rect x='520' y='170' width='300' height='22' fill='#6b5a44'/><rect x='540' y='192' width='16' height='190' fill='#6b5a44'/><rect x='784' y='192' width='16' height='190' fill='#6b5a44'/>"
+    s += tranvia_icono(220, 370, T, 1.1) + flecha(330, 300, 430, 300, CORAL, 4)
+    s += gente([950, 990, 1030, 1070, 1110], 370, CORAL, .32)
+    s += f"<g transform='translate(700,170) scale(.72)'><circle cx='0' cy='-140' r='36' fill='{AZUL}'/><ellipse cx='0' cy='-55' rx='70' ry='62' fill='{AZUL}'/></g>"
+    s += gente([620], 170, T["tinta"], .48)
+    s += tx(250, 120, "¿Empujarías?", T, 44, T["acento"], fam="Corm", peso=700)
+    s += tx(250, 165, "Uno contra cinco, otra vez", T, 26, T["suave"])
+    return s
+
+def f_maquina_moral(T):
+    s = tx(580, 50, "Preferencias casi universales", T, 34, T["acento"], fam="Corm", peso=700)
+    pares = [("personas", "animales"), ("muchos", "pocos"), ("jóvenes", "mayores")]
+    for i, (a, b) in enumerate(pares):
+        x = 200 + i * 380
+        s += caja(x - 160, 90, 320, 200, T, borde=T["linea"])
+        s += tx(x, 160, "salvar a", T, 24, T["suave"])
+        s += tx(x, 212, a, T, 44, T["tinta"], fam="Corm", peso=700)
+        s += tx(x, 262, f"antes que a {b}", T, 24, T["suave"])
+    s += tx(580, 360, "≈ 40 millones de decisiones · 233 países y territorios", T, 30, T["tinta"], peso=600, extra=LN)
+    s += tx(580, 410, "MIT, revista Nature, 2018", T, 24, T["suave"], extra=LN)
+    return s
+
+def f_habitacion(T):
+    s = f"<rect x='380' y='40' width='400' height='340' fill='#3a2f22' stroke='{T['acento']}' stroke-width='5'/>"
+    s += f"<rect x='370' y='160' width='20' height='40' fill='{T['tinta']}'/><rect x='770' y='220' width='20' height='40' fill='{T['tinta']}'/>"
+    s += persona_icono(560, 330, T, T["tinta"], .9)
+    s += f"<rect x='620' y='240' width='120' height='90' rx='6' fill='#e9d3a0'/>" + tx(680, 295, "reglas", T, 24, "#3a2f22", peso=600)
+    s += f"<rect x='120' y='140' width='160' height='80' rx='8' fill='#f3ead8'/>" + tx(200, 196, "你好吗", T, 40, "#2a2017")
+    s += flecha(290, 180, 360, 180, T["suave"], 4)
+    s += flecha(800, 240, 870, 240, T["suave"], 4)
+    s += f"<rect x='880' y='200' width='160' height='80' rx='8' fill='#f3ead8'/>" + tx(960, 256, "我很好", T, 40, "#2a2017")
+    s += tx(200, 270, "entra", T, 26, T["suave"]) + tx(960, 330, "sale", T, 26, T["suave"])
+    s += tx(580, 425, "Sabe manipular los símbolos, pero ¿entiende?", T, 28, T["acento"], peso=600)
+    return s
+
+def f_knobe(T):
+    s = tx(580, 40, "¿Lo hizo intencionadamente?", T, 36, T["acento"], fam="Corm", peso=700)
+    datos = [("Daña el medio ambiente", 82, CORAL), ("Beneficia el medio ambiente", 23, AZUL)]
+    for i, (t, v, c) in enumerate(datos):
+        y = 110 + i * 140
+        s += tx(470, y + 52, t, T, 30, T["tinta"], anc="end", peso=600)
+        s += f"<rect x='500' y='{y}' width='{v * 6}' height='80' rx='10' fill='{c}'/>"
+        s += tx(500 + v * 6 + 18, y + 54, f"{v} %", T, 40, T["tinta"], anc="start", peso=600, extra=LN)
+    s += tx(580, 420, "Mismo directivo, misma indiferencia; solo cambia el efecto", T, 26, T["suave"])
+    return s
+
+def f_condiciones(T):
+    s = caja(30, 30, 520, 380, T, borde=AZUL) + caja(610, 30, 520, 380, T, borde=T["acento"])
+    s += tx(290, 90, "Necesaria", T, 46, AZUL, fam="Corm", peso=700)
+    s += tx(290, 140, "sin ella, no", T, 26, T["suave"])
+    s += tx(290, 230, "Oxígeno → fuego", T, 34, T["tinta"], peso=600)
+    s += tx(290, 280, "imprescindible, pero", T, 26, T["suave"]) + tx(290, 316, "no basta", T, 26, T["suave"])
+    s += tx(870, 90, "Suficiente", T, 46, T["acento"], fam="Corm", peso=700)
+    s += tx(870, 140, "con ella, basta", T, 26, T["suave"])
+    s += tx(870, 230, "Aprobar → pasar de curso", T, 34, T["tinta"], peso=600)
+    s += tx(870, 280, "basta, pero quizá", T, 26, T["suave"]) + tx(870, 316, "no es el único camino", T, 26, T["suave"])
+    return s
+
+def f_cefalo(T):
+    s = caja(30, 40, 500, 160, T, borde=T["linea"])
+    s += tx(280, 92, "Céfalo: la justicia es", T, 26, T["suave"])
+    s += tx(280, 140, "decir la verdad y", T, 34, T["tinta"], fam="Corm", peso=700)
+    s += tx(280, 180, "devolver lo que se debe", T, 34, T["tinta"], fam="Corm", peso=700)
+    s += caja(630, 40, 500, 160, T, borde=CORAL)
+    s += tx(880, 92, "Sócrates: ¿y si…", T, 26, T["suave"])
+    s += tx(880, 140, "el amigo que te dejó", T, 32, CORAL, fam="Corm", peso=700)
+    s += tx(880, 180, "sus armas enloquece?", T, 32, CORAL, fam="Corm", peso=700)
+    s += flecha(540, 120, 620, 120, CORAL, 4)
+    # espada
+    s += f"<g transform='translate(600,300)'><rect x='-150' y='-10' width='240' height='20' rx='4' fill='#cfd6dc'/><path d='M90 -10 L130 0 L90 10 Z' fill='#cfd6dc'/>"
+    s += f"<rect x='-170' y='-34' width='20' height='68' rx='4' fill='{T['acento']}'/><rect x='-230' y='-8' width='60' height='16' rx='6' fill='#7a5a3a'/></g>"
+    s += tx(580, 400, "Un solo caso basta para derribar la definición", T, 26, T["suave"])
+    return s
+
+def f_lucero(T):
+    s = f"<rect x='0' y='300' width='1160' height='140' fill='#0c1430'/>"
+    s += f"<circle cx='200' cy='300' r='70' fill='#f7b267' opacity='.85'/><circle cx='960' cy='300' r='70' fill='#e86f4f' opacity='.75'/>"
+    s += f"<rect x='0' y='300' width='1160' height='140' fill='#0c1430'/>"
+    s += f"<circle cx='330' cy='150' r='16' fill='#fff7d6'/><circle cx='330' cy='150' r='34' fill='#fff7d6' opacity='.18'/>"
+    s += f"<circle cx='830' cy='150' r='16' fill='#fff7d6'/><circle cx='830' cy='150' r='34' fill='#fff7d6' opacity='.18'/>"
+    s += tx(330, 80, "Lucero del alba", T, 36, T["tinta"], fam="Corm", peso=700) + tx(330, 360, "amanecer", T, 26, T["suave"])
+    s += tx(830, 80, "Lucero de la tarde", T, 36, T["tinta"], fam="Corm", peso=700) + tx(830, 360, "anochecer", T, 26, T["suave"])
+    s += flecha(380, 180, 540, 240, T["acento"], 3) + flecha(780, 180, 620, 240, T["acento"], 3)
+    s += pildora(580, 260, "Venus", T, 34, T["acento"], borde=T["acento"])
+    s += tx(580, 420, "Dos sentidos, una misma referencia", T, 28, T["tinta"], peso=600)
+    return s
+
+def f_kant_cruce(T):
+    x0, y0, cw, ch = 330, 70, 400, 165
+    s = tx(x0 + cw / 2, 50, "Analítico", T, 38, AZUL, fam="Corm", peso=700) + tx(x0 + cw * 1.5, 50, "Sintético", T, 38, T["acento"], fam="Corm", peso=700)
+    s += tx(x0 - 20, y0 + ch / 2 + 10, "A priori", T, 34, T["tinta"], anc="end", fam="Corm", peso=700)
+    s += tx(x0 - 20, y0 + ch * 1.5 + 10, "A posteriori", T, 34, T["tinta"], anc="end", fam="Corm", peso=700)
+    cel = [[("Los solteros", "no están casados", T["linea"]), ("¿Existen?", "La pregunta de Kant", T["acento"])],
+           [("Casi nadie", "los admite", T["linea"]), ("El agua hierve", "a 100 °C al nivel del mar", T["linea"])]]
+    for i in range(2):
+        for j in range(2):
+            a, b, c = cel[i][j]
+            x, y = x0 + j * cw, y0 + i * ch
+            hl = (i, j) == (0, 1)
+            s += caja(x + 8, y + 8, cw - 16, ch - 16, T, borde=c, sw=5 if hl else 2)
+            s += tx(x + cw / 2, y + 72, a, T, 34 if hl else 30, T["acento"] if hl else T["tinta"], fam="Corm", peso=700, extra=LN)
+            s += tx(x + cw / 2, y + 112, b, T, 22, T["suave"], extra=LN)
+    return s
+
+def f_guillotina(T):
+    s = caja(40, 120, 420, 200, T, borde=AZUL) + caja(700, 120, 420, 200, T, borde=T["acento"])
+    s += tx(250, 200, "ES", T, 70, AZUL, fam="Corm", peso=700) + tx(250, 260, "cómo son las cosas", T, 26, T["suave"])
+    s += tx(910, 200, "DEBE", T, 70, T["acento"], fam="Corm", peso=700) + tx(910, 260, "cómo deberían ser", T, 26, T["suave"])
+    s += f"<rect x='560' y='20' width='14' height='330' fill='#6b5a44'/><rect x='626' y='20' width='14' height='330' fill='#6b5a44'/>"
+    s += f"<path d='M574 180 L626 150 L626 230 L574 230 Z' fill='#cfd6dc'/>"
+    s += tx(600, 300, "?", T, 70, CORAL, fam="Corm", peso=700)
+    s += tx(580, 415, "«Es natural» no implica «es bueno»", T, 28, T["tinta"], peso=600)
+    return s
+
+def f_rapoport(T):
+    pasos = [("Reformula su postura", "tan bien que diga «ojalá lo hubiera dicho así»"), ("Enumera los acuerdos", "lo que compartís"),
+             ("Di lo que has aprendido", "de tu interlocutor"), ("Solo entonces, critica", "")]
+    s = ""
+    for i, (a, b) in enumerate(pasos):
+        y = 20 + i * 104
+        c = T["acento"] if i < 3 else CORAL
+        s += f"<circle cx='90' cy='{y + 44}' r='34' fill='{c}'/>" + tx(90, y + 56, str(i + 1), T, 34, "#1b1b2a", peso=700, extra=LN)
+        s += tx(150, y + 40, a, T, 38, T["tinta"], anc="start", fam="Corm", peso=700)
+        if b: s += tx(150, y + 78, b, T, 24, T["suave"], anc="start")
+        if i < 3: s += linea(90, y + 80, 90, y + 112, c, 3, .6)
+    return s
+
+FIGURAS.update({"bipedo": f_bipedo, "caja": f_caja, "argumento": f_argumento, "valido": f_valido, "pollo": f_pollo,
+                "forma": f_forma, "modus": f_modus, "perro": f_perro, "wason": f_wason, "refutaciones": f_refutaciones,
+                "ad_hominem": f_ad_hominem, "paja": f_paja, "pendiente": f_pendiente, "giges": f_giges, "galileo": f_galileo,
+                "tranvia": f_tranvia, "pasarela": f_pasarela, "maquina_moral": f_maquina_moral, "habitacion": f_habitacion,
+                "knobe": f_knobe, "condiciones": f_condiciones, "cefalo": f_cefalo, "lucero": f_lucero, "kant_cruce": f_kant_cruce,
+                "guillotina": f_guillotina, "rapoport": f_rapoport})
 
 # ---------------------------------------------------------------- integración con video_ligero
 _plantilla_base = VL.plantilla

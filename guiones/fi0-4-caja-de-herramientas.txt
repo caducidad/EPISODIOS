@@ -1,0 +1,191 @@
+@@ s01 | titulo | {"t": "La caja de herramientas del filósofo", "s": "Temporada 0 · Episodio 4"}
+La caja de herramientas del filósofo. Historia de la filosofía. Temporada cero, episodio cuatro.
+
+@@ s02 | ilus | {"fig": "bipedo", "pie": "«He aquí el hombre de Platón» (Diógenes Laercio, VI, 40)"}
+Cuenta Diógenes Laercio, el biógrafo de los filósofos antiguos, que un día Platón dio en la Academia una definición del ser humano que tuvo mucho éxito entre sus alumnos. El hombre, dijo, es un animal bípedo y sin plumas. Al enterarse, Diógenes de Sinope, el cínico que vivía en una tinaja y se burlaba de todo el mundo, desplumó un gallo, entró con él en la sala y lo soltó delante de todos diciendo: he aquí el hombre de Platón.
+
+@@ s03 | rotulo | {"t": "Un gallo desplumado contra una definición", "s": "Y la Academia añadió: «de uñas anchas»"}
+Según el mismo relato, a la definición se le añadió entonces una precisión, con uñas anchas, que no arreglaba gran cosa. La anécdota es probablemente una caricatura, pero encierra una de las herramientas más poderosas de la filosofía. Para tumbar una definición que pretende valer para todos los casos basta con encontrar un solo caso que la contradiga. Diógenes no necesitó un tratado. Le bastó un contraejemplo con plumas, o mejor dicho, sin ellas.
+
+@@ s04 | ilus | {"fig": "caja", "pie": "Cinco compartimentos para pensar mejor"}
+En los episodios anteriores dibujamos el mapa de las grandes preguntas y recorrimos los debates que nunca se cierran. Hoy, antes de entrar en la historia propiamente dicha, vamos a abrir la caja de herramientas con la que trabajan los filósofos. Tiene cinco compartimentos: el argumento, la lógica que lo examina, las falacias que lo estropean, los experimentos mentales que ponen a prueba nuestras intuiciones y unas cuantas distinciones que conviene tener siempre a mano.
+
+@@ s05 | rotulo | {"t": "Herramientas, no dogmas", "s": "Sirven para cualquier escuela y cualquier época"}
+Lo interesante de estas herramientas es que no pertenecen a ninguna escuela. Las usan por igual los platónicos y los empiristas, los tomistas y los marxistas, los filósofos analíticos de Oxford y los fenomenólogos alemanes. Cambian las respuestas, pero la manera de discutir se parece mucho. Y casi todas se pueden aplicar fuera de la filosofía, en una conversación de sobremesa, en un debate político o leyendo una noticia en el móvil.
+
+@@ s06 | capitulo | {"n": "Primera herramienta", "t": "El argumento"}
+Empecemos por la herramienta básica. En el lenguaje corriente, un argumento es casi lo mismo que una discusión acalorada. En filosofía significa algo mucho más preciso y más tranquilo. Un argumento es un conjunto de afirmaciones, llamadas premisas, que se ofrecen como razones para aceptar otra afirmación, llamada conclusión. No es una pelea, sino un camino que va de unas ideas a otra y que cualquiera puede recorrer para comprobar si lleva a donde promete.
+
+@@ s07 | ilus | {"fig": "argumento", "pie": "Premisas que apoyan una conclusión"}
+El ejemplo de manual es tan viejo que da casi vergüenza repetirlo. Todos los hombres son mortales. Sócrates es un hombre. Por tanto, Sócrates es mortal. Las dos primeras frases son las premisas y la tercera es la conclusión. Lo importante no es el contenido, que nadie discute, sino la estructura. Si aceptas las dos primeras, no te queda más remedio que aceptar la tercera. La conclusión se sigue de las premisas, como suele decirse.
+
+@@ s08 | rotulo | {"t": "Dos preguntas ante cualquier argumento", "s": "¿Son verdaderas las premisas? ¿Se sigue la conclusión?"}
+Ante cualquier argumento, por tanto, hay dos preguntas distintas que conviene no mezclar. La primera es si las premisas son verdaderas. La segunda es si, suponiendo que lo fueran, la conclusión se seguiría de ellas. Son preguntas de naturaleza muy diferente. La primera exige mirar el mundo, consultar datos o pensar en ejemplos. La segunda solo exige mirar la forma del razonamiento, y para responderla no hace falta salir de la habitación.
+
+@@ s09 | ilus | {"fig": "valido", "pie": "Válido no es lo mismo que verdadero"}
+Los lógicos lo expresan con dos palabras. Un argumento es válido cuando es imposible que sus premisas sean verdaderas y su conclusión falsa. Y es sólido, o correcto, cuando además de válido tiene premisas verdaderas. Fijaos en lo que esto permite. Todos los peces vuelan, todos los gatos son peces, luego todos los gatos vuelan. Es un argumento perfectamente válido, con premisas absurdas y conclusión absurda. La forma funciona, aunque el material sea basura.
+
+@@ s10 | rotulo | {"t": "La validez se transmite, no se fabrica", "s": "Basura de entrada, basura de salida"}
+Y al revés, un argumento puede tener premisas verdaderas y conclusión verdadera y ser, sin embargo, inválido. Todos los madrileños son españoles, Ana es española, luego Ana es madrileña. Puede que Ana sea de Madrid, pero el argumento no lo demuestra, porque podría ser perfectamente de Cádiz. La validez es como una tubería bien soldada. Garantiza que, si entra agua limpia, sale agua limpia, pero no limpia el agua que entra.
+
+@@ s11 | lista | {"t": "Tres maneras de razonar", "items": ["Deducción: la conclusión se sigue necesariamente", "Inducción: de muchos casos a una regla", "Abducción: la mejor explicación disponible"]}
+No todos los buenos argumentos son deductivos. En la deducción, si las premisas son verdaderas, la conclusión lo es necesariamente. En la inducción, en cambio, pasamos de muchos casos observados a una regla general, y la conclusión solo es probable. Y hay un tercer tipo, que el filósofo norteamericano Charles Sanders Peirce llamó abducción, que consiste en elegir la mejor explicación disponible para lo que observamos. Es lo que hacen los médicos al diagnosticar y los detectives de novela al señalar al culpable.
+
+@@ s12 | ilus | {"fig": "pollo", "pie": "El pollo inductivista de Bertrand Russell (1912)"}
+La inducción es imprescindible, pero tiene un punto débil que el escocés David Hume señaló en el siglo dieciocho. Por muchas veces que haya salido el sol, eso no demuestra lógicamente que vaya a salir mañana. Bertrand Russell lo ilustró en mil novecientos doce con una imagen inolvidable. El hombre que ha dado de comer al pollo todos los días de su vida acaba un día retorciéndole el cuello. El pollo, que había generalizado con todo rigor, no lo vio venir.
+
+@@ s13 | capitulo | {"n": "Segunda herramienta", "t": "La lógica"}
+Si la validez depende solo de la forma, tiene que ser posible estudiar las formas por sí mismas, como un matemático estudia los triángulos sin preocuparse de si están dibujados con tiza o con carbón. Esa es la idea que dio origen a la lógica. Y la tuvo, antes que nadie en Occidente, Aristóteles, en el siglo cuarto antes de Cristo, en un conjunto de tratados que sus seguidores reunieron más tarde bajo el nombre de Órganon, que en griego significa precisamente instrumento.
+
+@@ s14 | ilus | {"fig": "forma", "pie": "Aristóteles sustituye palabras por letras"}
+El gran hallazgo de Aristóteles fue sustituir las palabras por letras. En lugar de hablar de hombres, mortales y Sócrates, escribió algo así como: si todo A es B, y todo B es C, entonces todo A es C. Con ese gesto, aparentemente modesto, separó la forma del contenido. Ahora se podía comprobar que un esquema funciona para cualquier cosa que pongamos en lugar de las letras, sean hombres, triángulos o unicornios. Había nacido el silogismo.
+
+@@ s15 | dato | {"v": "256", "t": "combinaciones posibles de silogismo", "s": "Solo dos docenas son válidas"}
+Aristóteles y sus sucesores medievales clasificaron todas las combinaciones posibles de premisas de ese tipo. Salen doscientas cincuenta y seis, y de ellas solo alrededor de dos docenas son válidas. Los estudiantes de la Edad Media las aprendían con palabras inventadas que servían de truco para la memoria, como Bárbara, Celarent o Darii, cuyas vocales indicaban el tipo de cada premisa. Durante dos mil años, aprender lógica fue casi lo mismo que aprender esa lista.
+
+@@ s16 | persona | {"n": "Crisipo de Solos", "r": "Tercer director de la escuela estoica", "a": "hacia 279 – 206 a. C."}
+Pero hubo otra lógica antigua, mucho menos conocida y en algunos aspectos más moderna. La desarrollaron los estoicos, y sobre todo Crisipo de Solos, que dirigió la escuela en Atenas en el siglo tercero antes de Cristo. Diógenes Laercio dice que escribió más de setecientos libros, y que su fama era tal que se decía que, si los dioses usaran alguna lógica, sería la de Crisipo. Casi toda su obra se ha perdido, y la conocemos por citas de otros autores.
+
+@@ s17 | ilus | {"fig": "modus", "pie": "Lógica de proposiciones: si P, entonces Q"}
+Aristóteles razonaba con términos, como hombre o mortal. Crisipo razonaba con proposiciones enteras, unidas por palabras como si, y, o. Propuso cinco formas básicas de argumento que no necesitaban demostración, y que él llamaba indemostrables. La primera dice: si es de día, hay luz; es de día; luego hay luz. La segunda: si es de día, hay luz; no hay luz; luego no es de día. Los medievales las bautizaron como modus ponens y modus tollens, y con esos nombres siguen en los manuales.
+
+@@ s18 | ilus | {"fig": "perro", "pie": "El perro de Crisipo, según Sexto Empírico"}
+De Crisipo nos ha llegado también una anécdota deliciosa a través del escéptico Sexto Empírico. Un perro que persigue una presa llega a un cruce de tres caminos. Olfatea el primero y no encuentra rastro. Olfatea el segundo, tampoco. Y entonces se lanza por el tercero sin olfatearlo siquiera. Según Crisipo, el perro estaba razonando: o por aquí, o por aquí, o por allí; ni por aquí ni por aquí; luego por allí. Era el quinto indemostrable, aplicado por un animal.
+
+@@ s19 | rotulo | {"t": "Afirmar el consecuente", "s": "Si llueve, el suelo se moja. El suelo está mojado. ¿Ha llovido?"}
+La lógica no solo describe los razonamientos que funcionan. También identifica los que lo parecen y no lo son. El más común se llama afirmar el consecuente. Si llueve, el suelo se moja; el suelo está mojado; luego ha llovido. Suena convincente, pero no es válido, porque el suelo pudo mojarse por una manguera o por el camión de la limpieza. Es exactamente el error del ejemplo de Ana, la que podía ser de Cádiz.
+
+@@ s20 | ilus | {"fig": "wason", "pie": "La tarea de selección de Wason (1966)"}
+Que este error es natural en nosotros lo demostró en mil novecientos sesenta y seis el psicólogo británico Peter Wason con un juego de cuatro cartas. Cada carta tiene una letra por un lado y un número por el otro. Sobre la mesa se ven una E, una K, un cuatro y un siete. La regla es: si una carta tiene una vocal por un lado, tiene un número par por el otro. La pregunta es qué cartas hay que dar la vuelta, como mínimo, para comprobar si la regla se cumple.
+
+@@ s21 | dato | {"v": "< 10 %", "t": "acierta en la versión abstracta", "s": "La respuesta correcta: la E y el 7"}
+La mayoría de la gente elige la E, o la E y el cuatro. La respuesta correcta es la E y el siete. El cuatro no importa, porque la regla no dice nada de lo que debe haber detrás de un número par. En cambio, si detrás del siete apareciera una vocal, la regla quedaría refutada. En los estudios clásicos acierta menos de una de cada diez personas, incluidos muchos estudiantes universitarios que acababan de aprobar un examen de lógica.
+
+@@ s22 | rotulo | {"t": "Si bebe alcohol, debe tener 18 años", "s": "Con un contenido social, casi todos aciertan"}
+Lo más curioso vino después. Si el mismo problema se presenta con un contenido social, por ejemplo, si alguien bebe cerveza tiene que ser mayor de edad, y las cartas muestran cerveza, refresco, veinticinco años y dieciséis años, la mayoría acierta sin esfuerzo. Comprobamos al que bebe cerveza y al de dieciséis. Algunos psicólogos, como Leda Cosmides, creen que nuestra mente está especialmente afinada para detectar tramposos, y no tanto para la lógica abstracta.
+
+@@ s23 | rotulo | {"t": "La lógica no es natural", "s": "Por eso es una herramienta: hay que aprender a usarla"}
+La lección para nuestro asunto es importante. Razonar con corrección no nos sale de forma espontánea, igual que no nos sale espontáneamente tocar el violín. Por eso tiene sentido hablar de herramientas. La lógica es una prótesis para una mente que evolucionó para sobrevivir en grupos pequeños, no para evaluar silogismos. A partir del siglo diecinueve, con Boole y con Frege, se convirtió en una disciplina matemática, y de esa lógica formal salieron, entre otras cosas, los ordenadores.
+
+@@ s24 | capitulo | {"n": "Tercera herramienta", "t": "Las falacias"}
+Si la lógica estudia los razonamientos que funcionan, el estudio de las falacias se ocupa de los que engañan. Una falacia es un argumento que parece bueno y no lo es. La palabra viene del latín fallere, engañar, y la definición importa, porque un error burdo no es una falacia. La falacia es peligrosa precisamente porque convence. Tiene aspecto de razonamiento, suena bien y a menudo funciona en un debate, aunque no resista un examen cuidadoso.
+
+@@ s25 | ilus | {"fig": "refutaciones", "pie": "Aristóteles, Refutaciones sofísticas: trece trampas"}
+También aquí el pionero fue Aristóteles, en un librito llamado Refutaciones sofísticas, dedicado a desenmascarar los trucos de los sofistas, aquellos maestros de oratoria que enseñaban a ganar discusiones. Aristóteles identificó trece tipos de falacias. Seis dependen del lenguaje, como la ambigüedad de una palabra o de una frase. Las otras siete no dependen de las palabras, como dar por supuesto lo que se quiere demostrar, o hacer una pregunta que esconde otra, del tipo de ¿has dejado ya de pegar a tu perro?
+
+@@ s26 | ilus | {"fig": "ad_hominem", "pie": "Atacar a la persona en lugar del argumento"}
+La lista ha crecido mucho desde entonces, y muchas falacias han conservado nombres latinos. La más conocida es el argumento ad hominem, que consiste en atacar a la persona en lugar de a lo que dice. No hagas caso a ese economista, que está divorciado tres veces. Puede que su vida sentimental sea un desastre, pero eso no dice nada sobre si su análisis de la inflación es correcto. Una variante es el tu quoque, el tú también: cómo me vas a hablar tú de dejar de fumar, si fumas.
+
+@@ s27 | ilus | {"fig": "paja", "pie": "La falacia del hombre de paja"}
+Otra muy frecuente es la del hombre de paja. Consiste en deformar la postura del adversario hasta convertirla en una caricatura fácil de derribar, y luego derribarla con gran aparato. Si alguien propone reducir el número de coches en el centro de la ciudad y le responden que quiere prohibir los coches y obligarnos a todos a ir en bicicleta, se está atacando a un muñeco de paja. El muñeco cae, claro, pero la propuesta original sigue en pie.
+
+@@ s28 | ilus | {"fig": "pendiente", "pie": "La pendiente resbaladiza"}
+Está también la falsa disyuntiva, que presenta solo dos opciones cuando hay más: o estás con nosotros o estás contra nosotros. La pendiente resbaladiza, que anuncia una cadena de catástrofes a partir de un primer paso inocente sin justificar ninguno de los eslabones. Y la confusión entre sucesión y causa, que los manuales llaman post hoc, ergo propter hoc, después de esto, luego a causa de esto. Me tomé la infusión y se me pasó el resfriado, que quizá se habría pasado igual.
+
+@@ s29 | rotulo | {"t": "No toda apelación a la autoridad es falaz", "s": "Ni toda pendiente es resbaladiza"}
+Conviene, sin embargo, no convertir las falacias en un arma arrojadiza. Fiarse de un experto en su campo no es una falacia, sino algo muy razonable, y lo falaz es invocar una autoridad fuera de su terreno o como si su palabra zanjara la cuestión. Algunas pendientes son de verdad resbaladizas, cuando se explica por qué cada paso lleva al siguiente. Y gritar ad hominem cada vez que alguien nos lleva la contraria es, en sí mismo, una forma de no escuchar.
+
+@@ s30 | persona | {"n": "Arthur Schopenhauer", "r": "La dialéctica erística: el arte de tener razón", "a": "1788 – 1860"}
+Quien mejor retrató el lado oscuro de la discusión fue el alemán Arthur Schopenhauer. Hacia mil ochocientos treinta escribió un manuscrito que no llegó a publicar en vida, la Dialéctica erística, más conocida como El arte de tener razón. Schopenhauer partía de una observación poco halagadora. Casi nadie discute para encontrar la verdad, sino para ganar, por pura vanidad, y cuando nos damos cuenta de que el otro tiene razón, seguimos defendiendo nuestra postura igualmente.
+
+@@ s31 | dato | {"v": "38", "t": "estratagemas para ganar una discusión", "s": "La última: ponerse personal, ofensivo y grosero"}
+El libro reúne treinta y ocho estratagemas para salirse con la suya, descritas con una ironía feroz. Exagerar la tesis del contrario, hacer muchas preguntas a la vez para que no se note la que importa, enfadar al adversario para que razone peor o, si todo falla, proclamar la victoria con descaro. La última estratagema, para cuando uno ve que va a perder, consiste en ponerse personal, ofensivo y grosero. Schopenhauer no la recomendaba. La describía para que supiéramos reconocerla.
+
+@@ s32 | dato | {"v": "2026", "t": "LoFa: ¿resisten las máquinas a las falacias?", "s": "Congreso de la ACL, julio de 2026"}
+Las falacias han encontrado un terreno nuevo en la inteligencia artificial. En julio de dos mil veintiséis, un equipo de investigadores presentó en el congreso anual de lingüística computacional una prueba llamada LoFa. Hicieron preguntas con respuesta objetiva a los grandes modelos de lenguaje y luego intentaron convencerlos de una respuesta falsa durante varias rondas, a base de falacias. Usaron casi veinte mil argumentos falaces de diez tipos distintos.
+
+@@ s33 | rotulo | {"t": "Más vulnerables a la distracción", "s": "La apelación a la autoridad, su punto débil"}
+El resultado se parece mucho a lo que le pasa a la gente. Los modelos resistían bastante bien las falacias de razonamiento defectuoso, como las inferencias inválidas, pero caían con más facilidad ante las que distraen o deforman, como el hombre de paja o la ambigüedad de una palabra. Uno de los modelos más conocidos aguantaba la mayoría de los ataques, pero frente a la apelación a una autoridad cedía en más de la mitad de los casos. Los autores lo llamaron deferencia cognitiva.
+
+@@ s34 | capitulo | {"n": "Cuarta herramienta", "t": "Los experimentos mentales"}
+Pasemos a la herramienta más vistosa de la caja. Un experimento mental es una situación imaginaria, a menudo imposible de reproducir en la práctica, que se describe con cuidado para ver qué se sigue de ella o qué pensamos de ella. No se hace en un laboratorio, sino en la cabeza, y sin embargo ha cambiado la historia de la ciencia y de la filosofía. Los físicos los usan para poner a prueba teorías, y los filósofos, sobre todo, para poner a prueba conceptos e intuiciones.
+
+@@ s35 | ilus | {"fig": "giges", "pie": "El anillo de Giges (Platón, República, libro II)"}
+Uno de los primeros está en la República de Platón. Glaucón, el hermano de Platón, cuenta la leyenda de Giges, un pastor de Lidia que encuentra un anillo que lo vuelve invisible al girarlo. Giges lo usa para entrar en palacio, seducir a la reina, matar al rey y quedarse con el trono. Y Glaucón plantea la pregunta: si tuvieras un anillo así y nadie pudiera verte nunca, ¿seguirías siendo justo? ¿O la justicia es solo miedo a que nos pillen?
+
+@@ s36 | ilus | {"fig": "galileo", "pie": "Galileo, Discursos sobre dos nuevas ciencias (1638)"}
+En la ciencia, el ejemplo más célebre es de Galileo. Aristóteles sostenía que los cuerpos pesados caen más deprisa que los ligeros. En sus Discursos sobre dos nuevas ciencias, de mil seiscientos treinta y ocho, Galileo pone en boca de su portavoz, Salviati, un razonamiento demoledor. Atemos una piedra pesada a una ligera. Si Aristóteles tiene razón, la ligera frenará a la pesada, y el conjunto caerá más despacio. Pero el conjunto pesa más que la piedra pesada sola, así que debería caer más deprisa.
+
+@@ s37 | rotulo | {"t": "Una contradicción sin subir a ninguna torre", "s": "Conclusión: todos caen igual (sin contar el aire)"}
+La teoría de Aristóteles predice a la vez que el conjunto caerá más despacio y más deprisa, lo cual es absurdo. La única salida coherente es que todos los cuerpos caen a la misma velocidad, si no contamos la resistencia del aire. Por cierto, la famosa escena de Galileo soltando bolas desde la torre de Pisa la cuenta su discípulo Vincenzo Viviani, y la mayoría de los historiadores duda de que ocurriera. Lo que sí sabemos es que el argumento no necesitaba torre.
+
+@@ s38 | fecha | {"a": "1971", "t": "Un martillo y una pluma en la Luna", "s": "David Scott, misión Apolo 15"}
+La comprobación definitiva llegó tres siglos después, y en un sitio que Galileo no habría imaginado. En mil novecientos setenta y uno, el astronauta David Scott, de la misión Apolo quince, soltó a la vez un martillo y una pluma de halcón sobre la superficie de la Luna, donde no hay aire. Los dos objetos tocaron el suelo al mismo tiempo, ante las cámaras de televisión. Scott comentó que el señor Galileo tenía razón.
+
+@@ s39 | ilus | {"fig": "tranvia", "pie": "El tranvía de Philippa Foot (1967)"}
+En la ética, el experimento mental más famoso del último siglo es el del tranvía. Lo planteó en mil novecientos sesenta y siete la filósofa británica Philippa Foot, en un artículo sobre el aborto y la doctrina del doble efecto. Un tranvía se ha quedado sin frenos y va directo hacia cinco personas que están en la vía. El conductor puede desviarlo a otra vía, donde solo hay una persona. ¿Debe hacerlo? La mayoría de la gente responde que sí, que es mejor que muera uno a que mueran cinco.
+
+@@ s40 | ilus | {"fig": "pasarela", "pie": "La variante de la pasarela (Judith Jarvis Thomson)"}
+La estadounidense Judith Jarvis Thomson, que le dio el nombre de problema del tranvía en mil novecientos setenta y seis, ideó años después una variante inquietante. Ahora estás en una pasarela sobre la vía, junto a un hombre muy corpulento. La única forma de detener el tranvía es empujarlo, y su cuerpo frenará el vagón. Las cuentas son las mismas, uno contra cinco, y sin embargo casi todo el mundo responde que no lo empujaría. ¿Qué diferencia moral hay entre desviar y empujar?
+
+@@ s41 | rotulo | {"t": "Las intuiciones como datos", "s": "Y la pregunta de qué las explica"}
+Ahí está la utilidad del experimento. Nadie cree que vaya a encontrarse nunca en una pasarela con un tranvía desbocado. Lo que se busca es aislar un factor, como hace un científico en su laboratorio. Si dos casos tienen las mismas consecuencias y juzgamos de forma distinta, algo más que las consecuencias está pesando en nuestro juicio. Quizá la diferencia entre causar una muerte y permitirla, o entre usar a alguien como medio y dañarlo como efecto secundario.
+
+@@ s42 | ilus | {"fig": "maquina_moral", "pie": "Moral Machine (Nature, 2018): casi 40 millones de decisiones"}
+En dos mil dieciocho, el tranvía salió de las aulas. Un equipo del Instituto Tecnológico de Massachusetts publicó en la revista Nature los resultados de la Máquina Moral, una web que planteaba dilemas parecidos con coches autónomos. Recogieron casi cuarenta millones de decisiones de personas de doscientos treinta y tres países y territorios. Hubo preferencias casi universales: salvar a personas antes que a animales, a muchos antes que a pocos y a jóvenes antes que a mayores.
+
+@@ s43 | rotulo | {"t": "Tres grandes grupos culturales", "s": "Occidental, oriental y meridional"}
+Pero también aparecieron diferencias. Los países se agrupaban en tres grandes bloques, que los autores llamaron occidental, oriental y meridional. En el bloque oriental, que incluía buena parte de Asia, la preferencia por salvar a los jóvenes era bastante más débil. En el meridional, que agrupaba sobre todo a países de Latinoamérica, era más fuerte. Curiosamente, la edad, el sexo, la religión o las ideas políticas de cada persona apenas cambiaban sus respuestas.
+
+@@ s44 | ilus | {"fig": "habitacion", "pie": "La habitación china de John Searle (1980)"}
+Otro experimento mental ha vuelto con fuerza por la inteligencia artificial. En mil novecientos ochenta, el filósofo John Searle imaginó a una persona encerrada en una habitación, sin saber ni una palabra de chino. Por una ranura le entran papeles con caracteres chinos, y ella, siguiendo un enorme libro de instrucciones, devuelve otros caracteres. Desde fuera parece que dentro hay alguien que entiende chino perfectamente. Pero dentro solo hay alguien que manipula símbolos sin saber qué significan.
+
+@@ s45 | rotulo | {"t": "¿Manipular símbolos es entender?", "s": "Una pregunta de 1980 que hoy se hace a diario"}
+Searle concluía que un ordenador que sigue un programa, por bien que conteste, no entiende nada. Sus críticos respondieron que quizá no entiende la persona, pero sí el sistema entero, la persona con el libro y la habitación. Más de cuarenta años después, ante programas que conversan con soltura en decenas de idiomas, la pregunta ya no es un pasatiempo de seminario. Y el experimento muestra otra cosa: a veces lo que ponemos a prueba no es una teoría, sino el significado de una palabra, como entender.
+
+@@ s46 | ilus | {"fig": "knobe", "pie": "El efecto Knobe (2003)"}
+Durante siglos, los filósofos dieron por supuesto que sus intuiciones eran las de todo el mundo. A comienzos de este siglo nació la filosofía experimental, que decidió preguntar. En dos mil tres, Joshua Knobe contó a unos transeúntes la historia de un directivo que aprueba un proyecto rentable sabiendo que dañará el medio ambiente, y al que no le importa. Una mayoría muy amplia dijo que había dañado el medio ambiente intencionadamente. Pero si el proyecto lo beneficiaba, solo uno de cada cuatro, más o menos, dijo que lo hubiera beneficiado a propósito.
+
+@@ s47 | rotulo | {"t": "La moral se cuela en conceptos que parecían neutros", "s": "Como «intencionado»"}
+Los dos casos eran idénticos salvo en una cosa, que el efecto secundario fuera bueno o malo. El directivo era igual de indiferente en ambos. Y aun así, nuestro juicio sobre si actuó intencionadamente cambiaba según el efecto. Parece que la valoración moral se mete en conceptos que creíamos puramente descriptivos. Es un buen ejemplo de cómo un experimento mental, combinado con una encuesta, puede revelar algo sobre nuestros propios conceptos que la mera reflexión había pasado por alto.
+
+@@ s48 | capitulo | {"n": "Quinta herramienta", "t": "Las distinciones"}
+El último compartimento de la caja es el más discreto, y quizá el más útil. Contiene distinciones, es decir, pares de conceptos que separan cosas que tendemos a confundir. Una parte enorme de las discusiones filosóficas, y de las otras, se disuelve en cuanto alguien dice: un momento, aquí estamos usando la misma palabra para dos cosas distintas. Se suele atribuir a Tomás de Aquino un consejo de los escolásticos que lo resume: rara vez afirmes, nunca niegues, distingue siempre.
+
+@@ s49 | ilus | {"fig": "condiciones", "pie": "Necesario no es lo mismo que suficiente"}
+La primera distinción es la que hay entre condición necesaria y condición suficiente. Tener oxígeno es necesario para que haya fuego, pero no suficiente, porque también hace falta combustible y calor. Aprobar el examen puede ser suficiente para pasar de curso, pero quizá no necesario, si también se puede pasar por evaluación continua. Confundir las dos es la raíz del error de afirmar el consecuente, y una fuente inagotable de malentendidos en cualquier debate.
+
+@@ s50 | ilus | {"fig": "cefalo", "pie": "Platón, República, libro I: el contraejemplo del amigo"}
+Con estas dos nociones se entiende mejor lo que hacía Sócrates. En el primer libro de la República, el anciano Céfalo propone que la justicia consiste en decir la verdad y devolver lo que se debe. Sócrates le pone un caso. Si un amigo te deja sus armas cuando está cuerdo, y luego te las pide habiendo perdido la razón, ¿sería justo devolvérselas? Céfalo reconoce que no. Su definición no daba condiciones suficientes. Es el mismo método del gallo de Diógenes, pero con mejores modales.
+
+@@ s51 | ilus | {"fig": "lucero", "pie": "Frege (1892): sentido y referencia"}
+Otra distinción decisiva la formuló el matemático alemán Gottlob Frege en mil ochocientos noventa y dos. Los antiguos llamaban lucero del alba al astro brillante que se ve al amanecer, y lucero de la tarde al que se ve al anochecer. Con el tiempo descubrieron que era el mismo, el planeta Venus. Las dos expresiones se refieren a lo mismo, pero no significan lo mismo, porque decir que el lucero del alba es el lucero de la tarde fue un descubrimiento astronómico, y no una obviedad.
+
+@@ s52 | rotulo | {"t": "Sentido y referencia", "s": "Dos maneras de presentar la misma cosa"}
+Frege lo explicó distinguiendo el sentido de una expresión, que es la manera en que nos presenta algo, de su referencia, que es la cosa presentada. Parece un tecnicismo, pero de esa distinción salió buena parte de la filosofía del lenguaje del siglo veinte. Y tiene usos muy prácticos. Muchas discusiones públicas enfrentan a dos personas que hablan del mismo hecho con palabras que lo presentan de forma muy distinta, y que discuten por el sentido creyendo que discuten por la cosa.
+
+@@ s53 | ilus | {"fig": "kant_cruce", "pie": "Kant (1781): dos distinciones cruzadas"}
+Hay otras dos distinciones que acompañarán toda esta serie. Un conocimiento es a priori si se puede justificar sin recurrir a la experiencia, como que dos y dos son cuatro, y a posteriori si depende de ella, como que el agua hierve a cien grados al nivel del mar. Y un juicio es analítico si es verdadero por el significado de sus palabras, como que todos los solteros son no casados, y sintético si añade información. Kant las cruzó en mil setecientos ochenta y uno y se preguntó si había juicios sintéticos a priori.
+
+@@ s54 | ilus | {"fig": "guillotina", "pie": "Hume (1739): de lo que es no se deduce lo que debe ser"}
+Y la última, quizá la más citada en los debates morales, la señaló Hume en su Tratado de la naturaleza humana. Hume observó que muchos autores pasan sin avisar de describir cómo son las cosas a decir cómo deben ser, y que nadie explica cómo se da ese salto. De que algo sea natural no se sigue que sea bueno. De que una costumbre sea antigua no se sigue que deba conservarse. A esa separación se la conoce hoy como la guillotina de Hume.
+
+@@ s55 | rotulo | {"t": "La navaja de Ockham", "s": "No multiplicar las entidades sin necesidad"}
+Junto a las distinciones, la caja guarda algunos principios de método. El más famoso es la navaja de Ockham, por el franciscano inglés Guillermo de Ockham, del siglo catorce. Dice que, entre dos explicaciones que dan cuenta igual de bien de los hechos, conviene preferir la que supone menos cosas. Si oigo cascos por la calle, lo razonable es pensar en caballos y no en cebras, salvo que esté en la sabana. La navaja no dice que lo simple sea verdadero, sino por dónde empezar a buscar.
+
+@@ s56 | rotulo | {"t": "Una frase que Ockham no escribió", "s": "La fórmula clásica es de John Punch (1639)"}
+Lo curioso es que la fórmula más citada, no hay que multiplicar los entes sin necesidad, no aparece en las obras de Ockham. Él escribió cosas parecidas, como que no hay que suponer pluralidad sin necesidad, pero la versión famosa la puso por escrito el franciscano irlandés John Punch en mil seiscientos treinta y nueve, y no se la atribuía a Ockham, sino que la llamaba un axioma corriente entre los escolásticos. La herramienta ya circulaba antes de él, y el nombre de navaja llegó algo más tarde.
+
+@@ s57 | capitulo | {"n": "Para terminar", "t": "Usar la caja con buena fe"}
+Llegamos al final, y conviene hacer una advertencia. Todas estas herramientas sirven para construir y para destruir. Schopenhauer lo sabía bien. Un buen conocedor de la lógica puede usarla para aclarar un problema o para humillar a alguien en una discusión. Puede buscar contraejemplos para afinar una idea o para no tener que tomarse nunca en serio la de los demás. La caja no viene con instrucciones morales, y por eso la filosofía añadió una herramienta más, quizá la más difícil de usar.
+
+@@ s58 | rotulo | {"t": "El principio de caridad", "s": "Interpretar al otro en su versión más razonable"}
+Se llama principio de caridad, y consiste en interpretar lo que dice el otro en su versión más razonable antes de criticarlo. Es lo contrario del hombre de paja. En los últimos años se ha popularizado en inglés el nombre de hombre de acero para esa práctica, construir la mejor versión posible del argumento contrario. No es solo una cuestión de cortesía. Si refutas la peor versión de una idea, no has aprendido nada. Si refutas la mejor, has avanzado de verdad.
+
+@@ s59 | ilus | {"fig": "rapoport", "pie": "Las reglas de Rapoport, según Daniel Dennett (2013)"}
+El filósofo norteamericano Daniel Dennett, que murió en abril de dos mil veinticuatro, lo convirtió en un procedimiento en su libro Bombas de intuición, de dos mil trece. Lo atribuía al teórico de juegos Anatol Rapoport, el de la estrategia del ojo por ojo. Antes de criticar a alguien, primero hay que reformular su postura con tanta claridad y justicia que el otro diga: gracias, ojalá se me hubiera ocurrido decirlo así. Después hay que enumerar los puntos de acuerdo, y luego decir lo que hemos aprendido de él.
+
+@@ s60 | cita | {"q": "Solo entonces se te permite decir una sola palabra de refutación o de crítica.", "a": "Daniel Dennett, sobre las reglas de Rapoport (paráfrasis)"}
+Y solo entonces, decía Dennett, tienes permiso para decir una sola palabra de refutación o de crítica. La ventaja, añadía, es que tu interlocutor estará mucho más dispuesto a escucharte, porque ya le has demostrado que lo entiendes. Es una regla exigente, y casi nadie la cumple del todo. Pero da una medida bastante buena de la calidad de una discusión, sea en un seminario, en el Parlamento o en una cena familiar.
+
+@@ s61 | lista | {"t": "La caja, en resumen", "items": ["Argumentos: premisas y conclusión", "Lógica: validez y forma", "Falacias: lo que engaña", "Experimentos mentales: intuiciones a prueba", "Distinciones: no confundir", "Caridad: la mejor versión del otro"]}
+Repasemos lo que llevamos en la caja. El argumento, con sus premisas y su conclusión. La lógica, que separa la forma del contenido y nos dice cuándo una conclusión se sigue. Las falacias, que parecen argumentos y no lo son. Los experimentos mentales, que aíslan un factor para ver qué pensamos de él. Las distinciones, que impiden que una misma palabra nos haga trampas. Y el principio de caridad, que convierte todo lo anterior en un instrumento para entendernos y no solo para vencer.
+
+@@ s62 | rotulo | {"t": "Las herramientas nacieron de las discusiones", "s": "Y a lo largo de la serie las veremos nacer"}
+A lo largo de esta serie veremos estas herramientas en manos de sus inventores. Veremos a Sócrates acorralando a sus interlocutores en las calles de Atenas, a Aristóteles ordenando el razonamiento, a los estoicos discutiendo sobre el si y el entonces, a los escolásticos distinguiendo sin descanso y a Hume y Kant afilando sus grandes separaciones. Ninguna de estas herramientas cayó del cielo. Todas nacieron en medio de discusiones muy concretas, entre personas muy concretas.
+
+@@ s63 | rotulo | {"t": "Antes de los filósofos, un escenario", "s": "Próximo episodio: el escenario griego"}
+Pero antes de conocer a esas personas tenemos que conocer el lugar donde aparecieron. En el próximo episodio viajaremos al mundo griego anterior a la filosofía, el de Homero y Hesíodo, el de las ciudades independientes que se gobernaban a sí mismas y el de las costas de Jonia donde empezó todo. Y nos haremos una pregunta incómoda pero necesaria: cómo sabemos lo que dijeron unos pensadores de los que casi no se ha conservado ningún texto completo.
+
+@@ s64 | fin | {"t": "Próximamente", "items": ["El escenario griego", "El mismo siglo en otros lugares", "Los milesios: del mito al logos", "Pitágoras y los números"]}
+Hasta entonces, si alguien os dice que el ser humano es un bípedo sin plumas, ya sabéis lo que hay que hacer. Buscar un gallo. Gracias por escuchar.
