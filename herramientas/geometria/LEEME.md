@@ -1,0 +1,24 @@
+# Animaciones geométricas (serie `gi`, Geometría islámica)
+
+Estilo aprobado por el autor el 27-11-2026 con una muestra de 55 segundos: **noche estrellada** azul muy oscuro
+(algunas estrellas titilan), **líneas crema con halo** suave, **dorado** para lo que hay que mirar en cada momento
+y el **compás** dibujado en azul tenue. Las construcciones se dibujan mientras la voz las cuenta, frase a frase.
+
+- `animar_ejemplo.py`: la muestra (dividir la circunferencia en seis con el compás, hexágono y estrella de seis
+  puntas). Dibuja con Pillow a doble resolución, añade el halo con dos desenfoques y envía los fotogramas a ffmpeg
+  (1280x720, 24 fps). Sirve de plantilla: fondo (`cielo`), trazos parciales (`parcial`, `arco`, `seg`), compás
+  (`compas`), capas crema y dorada, y un `escena(t)` que decide qué se ve en cada instante según `tiempos.json`.
+  `python3 animar_ejemplo.py <duración> --fotos 5 12 30` saca fotogramas sueltos para revisar antes de renderizar.
+- `tiempos.py`: después de `narrar.py`, da el instante en que empieza cada frase, para sincronizar.
+- `guion_ejemplo.txt`: el texto de la muestra, ya corregido: el compás mide **en línea recta** (la cuerda), no a lo
+  largo de la curva; la circunferencia mide 2π radios (unos 6,28), y las seis cuerdas suman 6.
+
+Flujo de un episodio animado: guion por escenas → `narrar.py` (con escenas, `escenas.json` da la duración de cada una)
+→ para cada escena, su `escena(t)` con las construcciones de esa parte → un MP4 por escena o uno solo con los tiempos
+acumulados → audio de `mezclar.py` como pista, sin recodificar. Revisa siempre una hoja de fotogramas antes de
+renderizar entero: la animación tarda unas 3 veces su duración en 4 núcleos.
+
+Reglas de la serie (vienen del proyecto GEOMISLAM): ningún diseño se presenta como copia de un monumento ni se nombra
+un monumento como su origen; todas las imágenes son propias (dibujadas aquí o salidas del Taller de Lacería), nunca
+fotos ni láminas de terceros; las láminas de Bourgoin (1879) se pueden citar, pero sus escaneos no se enseñan.
+Las explicaciones geométricas, exactas aunque sencillas: nada dado por sabido, un paso cada vez.

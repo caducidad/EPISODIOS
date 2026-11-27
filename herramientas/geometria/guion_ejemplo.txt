@@ -1,0 +1,9 @@
+Toda esta geometría nace de dos herramientas muy sencillas: una regla sin marcas y un compás.
+
+Clavamos la punta del compás y trazamos una circunferencia. Sin cambiar la abertura, apoyamos la punta en cualquier punto de la línea y marcamos dónde la corta el nuevo arco.
+
+Ese corte está justo a un radio de distancia, medido en línea recta, no a lo largo de la curva. Repetimos el gesto desde cada marca y, al dar la vuelta, la última cae exactamente sobre la primera: la circunferencia queda dividida en seis partes iguales.
+
+¿Por qué seis? Porque cada dos marcas vecinas forman con el centro un triángulo de tres lados iguales, y seis triángulos así llenan la vuelta completa.
+
+Si unimos las marcas una tras otra, aparece un hexágono. Si las unimos saltando una de cada dos, surgen dos triángulos entrelazados: la estrella de seis puntas.
