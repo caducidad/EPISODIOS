@@ -1,1905 +1,1905 @@
 {
- "titulo": "Episodios",
- "subtitulo": "Documentales en audio y vídeo para escuchar andando",
- "rotacion": {
-  "orden": [
-   "ia",
-   "an",
-   "sc",
-   "sh",
-   "fi"
-  ],
-  "ultima": "fi",
-  "nota": "Un episodio de cada serie por turno. El siguiente es el primer pendiente de la serie que va detrás de 'ultima' en 'orden'. Al publicar, 'ultima' pasa a ser la serie de ese episodio.",
-  "prioridad": [
-   "gi"
-  ],
-  "nota_prioridad": "Mientras una serie de 'prioridad' tenga episodios pendientes, se hace el primero pendiente de esa serie antes que la rotación. Publicar un episodio prioritario no cambia 'ultima'."
- },
- "series": [
-  {
-   "id": "gi",
-   "nombre": "Geometría islámica: el arte de la lacería",
-   "descripcion": "Desde cero y poco a poco: por qué, cuándo, dónde y cómo nació este arte, y cómo se construyen sus estrellas y sus lazos con regla y compás, hasta el trabajo de redibujar con exactitud las láminas de Bourgoin.",
-   "nota": "Serie prioritaria (pedida por el autor el 27-11-2026): se hace antes que la rotación mientras tenga pendientes. Estilo «animado»: construcciones dibujadas mientras se narran, sobre noche estrellada, líneas crema con halo y acentos dorados (ver herramientas/geometria/LEEME.md). Explicaciones geométricas exactas pero para público inteligente no experto: nada dado por sabido, un paso cada vez, con el porqué de cada paso. Ningún diseño se presenta como copia de un monumento ni se nombra un monumento como su origen; imágenes siempre propias.",
-   "temporadas": [
-    {
-     "nombre": "Temporada 1: los primeros pasos",
-     "episodios": [
-      {
-       "id": "gi01",
-       "titulo": "Una cinta sin principio ni fin",
-       "descripcion": "Qué es la lacería y qué tiene de especial: una cinta que recorre todo el dibujo, la repetición, la simetría y la idea de lo infinito. Por qué la geometría ocupó un lugar central en el arte del mundo islámico, con sus matices (no fue una prohibición general de las imágenes), y cómo se tocaron el arte y la matemática.",
-       "estado": "pendiente",
-       "formato": "video",
-       "estilo": "animado"
-      },
-      {
-       "id": "gi02",
-       "titulo": "Cuándo y dónde",
-       "descripcion": "Del siglo noveno a la madurez entre los siglos doce y quince; un mapa de al-Ándalus y el Magreb a Persia y Asia Central; cómo viajaban los patrones con los artesanos y los libros.",
-       "estado": "pendiente",
-       "formato": "video",
-       "estilo": "animado"
-      },
-      {
-       "id": "gi03",
-       "titulo": "Los artesanos y sus cuadernos",
-       "descripcion": "Cómo se aprendía el oficio; el tratado de Abu al-Wafa al-Buzjani sobre la geometría que necesitan los artesanos y los debates entre geómetras y artesanos; el Rollo de Topkapı, un cuaderno de patrones con sus trazados.",
-       "estado": "pendiente",
-       "formato": "video",
-       "estilo": "animado"
-      },
-      {
-       "id": "gi04",
-       "titulo": "Una regla sin marcas y un compás",
-       "descripcion": "Las dos herramientas y lo que se puede hacer con ellas: trazar rectas, circunferencias y llevar distancias; qué significa construir algo exactamente; la mediatriz y la perpendicular paso a paso.",
-       "estado": "pendiente",
-       "formato": "video",
-       "estilo": "animado"
-      },
-      {
-       "id": "gi05",
-       "titulo": "Seis partes iguales",
-       "descripcion": "Dividir la circunferencia en seis con el compás: por qué salen exactamente seis (triángulos de lados iguales, seis veces sesenta grados), la diferencia entre la cuerda y el arco, por qué la circunferencia mide unos seis coma veintiocho radios, el hexágono y la estrella de seis puntas.",
-       "estado": "pendiente",
-       "formato": "video",
-       "estilo": "animado"
-      },
-      {
-       "id": "gi06",
-       "titulo": "Cuatro y ocho",
-       "descripcion": "El cuadrado con regla y compás, la diagonal y la raíz de dos, bisecar un ángulo, el octógono y la estrella de ocho puntas.",
-       "estado": "pendiente",
-       "formato": "video",
-       "estilo": "animado"
-      },
-      {
-       "id": "gi07",
-       "titulo": "Doce, dieciséis y los números que no se dejan",
-       "descripcion": "Combinar las divisiones: doce, dieciséis, veinticuatro; el pentágono y el diez; y por qué el siete o el nueve no se pueden construir exactamente con regla y compás (Gauss, 1796), aunque se aproximen.",
-       "estado": "pendiente",
-       "formato": "video",
-       "estilo": "animado"
-      },
-      {
-       "id": "gi08",
-       "titulo": "Cubrir el plano",
-       "descripcion": "Teselar: por qué solo triángulos, cuadrados y hexágonos cubren el plano siendo todos iguales (los ángulos alrededor de un punto suman trescientos sesenta grados), las combinaciones de varios polígonos y la idea de celda que se repite.",
-       "estado": "pendiente",
-       "formato": "video",
-       "estilo": "animado"
-      },
-      {
-       "id": "gi09",
-       "titulo": "De los polígonos a las estrellas",
-       "descripcion": "El método de los polígonos en contacto: desde el centro de cada lado salen dos rayos, se prolongan hasta cortarse y aparecen las estrellas; cómo un solo ángulo cambia por completo el diseño.",
-       "estado": "pendiente",
-       "formato": "video",
-       "estilo": "animado"
-      },
-      {
-       "id": "gi10",
-       "titulo": "La cinta que pasa por encima y por debajo",
-       "descripcion": "De la línea a la cinta: el entrelazado alterno, por qué siempre se puede alternar en un cruce de dos líneas, el relieve y el color.",
-       "estado": "pendiente",
-       "formato": "video",
-       "estilo": "animado"
-      }
-     ]
-    },
-    {
-     "nombre": "Temporada 2: leer las láminas de Bourgoin",
-     "episodios": [],
-     "nota": "Por detallar: Bourgoin y Les Éléments de l'Art Arabe (1879), simetría y grupos de simetría contados sin fórmulas, cómo se lee una lámina y se redibuja con exactitud en el Taller de Lacería, y lo que va aprendiendo el proyecto GEOMISLAM."
-    }
-   ]
+  "titulo": "Episodios",
+  "subtitulo": "Documentales en audio y vídeo para escuchar andando",
+  "rotacion": {
+    "orden": [
+      "ia",
+      "an",
+      "sc",
+      "sh",
+      "fi"
+    ],
+    "ultima": "fi",
+    "nota": "Un episodio de cada serie por turno. El siguiente es el primer pendiente de la serie que va detrás de 'ultima' en 'orden'. Al publicar, 'ultima' pasa a ser la serie de ese episodio.",
+    "prioridad": [
+      "gi"
+    ],
+    "nota_prioridad": "Mientras una serie de 'prioridad' tenga episodios pendientes, se hace el primero pendiente de esa serie antes que la rotación. Publicar un episodio prioritario no cambia 'ultima'."
   },
-  {
-   "id": "sc",
-   "nombre": "Sistemas complejos y efectos inesperados",
-   "descripcion": "Cuando un sistema hecho de muchas piezas que se adaptan responde de forma que nadie había previsto.",
-   "temporadas": [
+  "series": [
     {
-     "nombre": "Temporada 1",
-     "episodios": [
-      {
-       "id": "sc01",
-       "titulo": "Incentivos perversos: cuando la solución alimenta el problema",
-       "descripcion": "Las ratas sin cola de Hanói, el mito de las cobras de Delhi, la ley de Goodhart, Hoy No Circula, los créditos de carbono, el lino, Wells Fargo, Atlanta y el hackeo de la recompensa en la inteligencia artificial.",
-       "estado": "publicado",
-       "formato": "audio",
-       "archivo": "media/sc01-incentivos-perversos.m4a",
-       "guion": "guiones/sc01-incentivos-perversos.txt",
-       "duracion": "27 min",
-       "fecha": "2026-11-07",
-       "fuentes": [
+      "id": "gi",
+      "nombre": "Geometría islámica: el arte de la lacería",
+      "descripcion": "Desde cero y poco a poco: por qué, cuándo, dónde y cómo nació este arte, y cómo se construyen sus estrellas y sus lazos con regla y compás, hasta el trabajo de redibujar con exactitud las láminas de Bourgoin.",
+      "nota": "Serie prioritaria (pedida por el autor el 27-11-2026): se hace antes que la rotación mientras tenga pendientes. Estilo «animado»: construcciones dibujadas mientras se narran, sobre noche estrellada, líneas crema con halo y acentos dorados (ver herramientas/geometria/LEEME.md). Explicaciones geométricas exactas pero para público inteligente no experto: nada dado por sabido, un paso cada vez, con el porqué de cada paso. Ningún diseño se presenta como copia de un monumento ni se nombra un monumento como su origen; imágenes siempre propias.",
+      "temporadas": [
         {
-         "titulo": "Great Hanoi Rat Massacre (Wikipedia)",
-         "url": "https://en.wikipedia.org/wiki/Great_Hanoi_Rat_Massacre"
+          "nombre": "Temporada 1: los primeros pasos",
+          "episodios": [
+            {
+              "id": "gi01",
+              "titulo": "Una cinta sin principio ni fin",
+              "descripcion": "Qué es la lacería y qué tiene de especial: una cinta que recorre todo el dibujo, la repetición, la simetría y la idea de lo infinito. Por qué la geometría ocupó un lugar central en el arte del mundo islámico, con sus matices (no fue una prohibición general de las imágenes), y cómo se tocaron el arte y la matemática.",
+              "estado": "pendiente",
+              "formato": "video",
+              "estilo": "animado"
+            },
+            {
+              "id": "gi02",
+              "titulo": "Cuándo y dónde",
+              "descripcion": "Del siglo noveno a la madurez entre los siglos doce y quince; un mapa de al-Ándalus y el Magreb a Persia y Asia Central; cómo viajaban los patrones con los artesanos y los libros.",
+              "estado": "pendiente",
+              "formato": "video",
+              "estilo": "animado"
+            },
+            {
+              "id": "gi03",
+              "titulo": "Los artesanos y sus cuadernos",
+              "descripcion": "Cómo se aprendía el oficio; el tratado de Abu al-Wafa al-Buzjani sobre la geometría que necesitan los artesanos y los debates entre geómetras y artesanos; el Rollo de Topkapı, un cuaderno de patrones con sus trazados.",
+              "estado": "pendiente",
+              "formato": "video",
+              "estilo": "animado"
+            },
+            {
+              "id": "gi04",
+              "titulo": "Una regla sin marcas y un compás",
+              "descripcion": "Las dos herramientas y lo que se puede hacer con ellas: trazar rectas, circunferencias y llevar distancias; qué significa construir algo exactamente; la mediatriz y la perpendicular paso a paso.",
+              "estado": "pendiente",
+              "formato": "video",
+              "estilo": "animado"
+            },
+            {
+              "id": "gi05",
+              "titulo": "Seis partes iguales",
+              "descripcion": "Dividir la circunferencia en seis con el compás: por qué salen exactamente seis (triángulos de lados iguales, seis veces sesenta grados), la diferencia entre la cuerda y el arco, por qué la circunferencia mide unos seis coma veintiocho radios, el hexágono y la estrella de seis puntas.",
+              "estado": "pendiente",
+              "formato": "video",
+              "estilo": "animado"
+            },
+            {
+              "id": "gi06",
+              "titulo": "Cuatro y ocho",
+              "descripcion": "El cuadrado con regla y compás, la diagonal y la raíz de dos, bisecar un ángulo, el octógono y la estrella de ocho puntas.",
+              "estado": "pendiente",
+              "formato": "video",
+              "estilo": "animado"
+            },
+            {
+              "id": "gi07",
+              "titulo": "Doce, dieciséis y los números que no se dejan",
+              "descripcion": "Combinar las divisiones: doce, dieciséis, veinticuatro; el pentágono y el diez; y por qué el siete o el nueve no se pueden construir exactamente con regla y compás (Gauss, 1796), aunque se aproximen.",
+              "estado": "pendiente",
+              "formato": "video",
+              "estilo": "animado"
+            },
+            {
+              "id": "gi08",
+              "titulo": "Cubrir el plano",
+              "descripcion": "Teselar: por qué solo triángulos, cuadrados y hexágonos cubren el plano siendo todos iguales (los ángulos alrededor de un punto suman trescientos sesenta grados), las combinaciones de varios polígonos y la idea de celda que se repite.",
+              "estado": "pendiente",
+              "formato": "video",
+              "estilo": "animado"
+            },
+            {
+              "id": "gi09",
+              "titulo": "De los polígonos a las estrellas",
+              "descripcion": "El método de los polígonos en contacto: desde el centro de cada lado salen dos rayos, se prolongan hasta cortarse y aparecen las estrellas; cómo un solo ángulo cambia por completo el diseño.",
+              "estado": "pendiente",
+              "formato": "video",
+              "estilo": "animado"
+            },
+            {
+              "id": "gi10",
+              "titulo": "La cinta que pasa por encima y por debajo",
+              "descripcion": "De la línea a la cinta: el entrelazado alterno, por qué siempre se puede alternar en un cruce de dos líneas, el relieve y el color.",
+              "estado": "pendiente",
+              "formato": "video",
+              "estilo": "animado"
+            }
+          ]
         },
         {
-         "titulo": "Entrevista a Michael G. Vann (World History Connected)",
-         "url": "https://worldhistoryconnected.press.uillinois.edu/15.2/vann_interview.html"
-        },
-        {
-         "titulo": "The Great Hanoi Rat Massacre (Atlas Obscura)",
-         "url": "https://www.atlasobscura.com/articles/hanoi-rat-massacre-1902"
-        },
-        {
-         "titulo": "Goodhart's law (Wikipedia)",
-         "url": "https://en.wikipedia.org/wiki/Goodhart%27s_law"
-        },
-        {
-         "titulo": "A lot of hot air: Hoy No Circula (Stanford Social Innovation Review)",
-         "url": "https://ssir.org/articles/entry/a_lot_of_hot_air"
-        },
-        {
-         "titulo": "Driving restrictions haven't cleared Mexico City's air (Pacific Standard)",
-         "url": "https://psmag.com/?p=16970"
-        },
-        {
-         "titulo": "'Perverse' carbon payments send flood of money to China (Yale e360)",
-         "url": "https://e360.yale.edu/features/perverse_co2_payments_send_flood_of_money_to_china"
-        },
-        {
-         "titulo": "China threatens to vent (Climate Control News)",
-         "url": "https://www.climatecontrolnews.com.au/news/china-threatens-to-vent"
-        },
-        {
-         "titulo": "La justicia europea se pronuncia sobre el caso del lino (Modaes)",
-         "url": "https://www.modaes.com/entorno/la-justicia-europea-se-pronuncia-sobre-el-caso-del"
-        },
-        {
-         "titulo": "Garzón concluye la instrucción del caso del lino (Infoagro)",
-         "url": "https://www.infoagro.com/noticias/2003/5/11747_ue-lino_garzon_concluye_instruccion_exculpa_comuni.asp"
-        },
-        {
-         "titulo": "Paying per bone fragment (Freakonomics)",
-         "url": "https://freakonomics.com/2009/10/20/when-youre-paying-per-bone-fragment-expect-more-fragments"
-        },
-        {
-         "titulo": "Effectiveness of a bounty program for reducing wild pig densities",
-         "url": "https://ui.adsabs.harvard.edu/abs/2017WSBu...41..548D"
-        },
-        {
-         "titulo": "Wells Fargo: 3,5 millones de cuentas (AP)",
-         "url": "https://krocnews.com/wells-fargo-scandal-larger-than-first-reported/"
-        },
-        {
-         "titulo": "Atlanta school cheating scandal (NBC News)",
-         "url": "https://www.nbcnews.com/id/wbna43779246"
-        },
-        {
-         "titulo": "UK 100,000 tests target (The Independent)",
-         "url": "https://www.inkl.com/news/coronavirus-tests-posted-to-uk-homes-counted-towards-100-000-a-day-government-target"
-        },
-        {
-         "titulo": "Why AI agents lie and cheat (MIT Technology Review)",
-         "url": "https://technologyreview.com/2026/08/03/1141009/heres-why-ai-agents-lie-and-cheat-to-reach-their-goals"
-        },
-        {
-         "titulo": "Why AI models cheat: reward hacking explained (Decrypt)",
-         "url": "https://decrypt.co/382274/why-ai-models-cheat-reward-hacking-explained"
+          "nombre": "Temporada 2: leer las láminas de Bourgoin",
+          "episodios": [],
+          "nota": "Por detallar: Bourgoin y Les Éléments de l'Art Arabe (1879), simetría y grupos de simetría contados sin fórmulas, cómo se lee una lámina y se redibuja con exactitud en el Taller de Lacería, y lo que va aprendiendo el proyecto GEOMISLAM."
         }
-       ]
-      },
-      {
-       "id": "sc02",
-       "titulo": "Los lobos de Yellowstone",
-       "descripcion": "El exterminio de los lobos, su regreso en 1995 y la famosa cascada trófica: qué hay de verdad en que los lobos devolvieron los sauces, los castores y hasta cambiaron los ríos, qué dicen veinte años de experimentos y cómo están hoy los lobos del parque.",
-       "estado": "publicado",
-       "formato": "video",
-       "estilo": "ilustrado",
-       "archivo": "media/sc02-lobos-yellowstone.mp4",
-       "audio": "media/sc02-lobos-yellowstone.m4a",
-       "guion": "guiones/sc02-lobos-yellowstone.txt",
-       "duracion": "34 min",
-       "fecha": "2026-11-11",
-       "fuentes": [
-        {
-         "titulo": "Wolf Restoration in Yellowstone: Reintroduction to Recovery (NPS)",
-         "url": "https://home.nps.gov/articles/wolf-restoration-in-yellowstone-reintroduction-to-recovery.htm"
-        },
-        {
-         "titulo": "History of Wolf Management (NPS)",
-         "url": "https://www.nps.gov/yell/learn/historyculture/wolf-management.htm"
-        },
-        {
-         "titulo": "Elk (Yellowstone, NPS)",
-         "url": "https://www.nps.gov/yell/learn/nature/elk.htm"
-        },
-        {
-         "titulo": "Beaver (Yellowstone, NPS)",
-         "url": "https://www.nps.gov/yell/learn/nature/beaver.htm"
-        },
-        {
-         "titulo": "Cougar (Yellowstone, NPS)",
-         "url": "https://www.nps.gov/yell/learn/nature/cougar.htm"
-        },
-        {
-         "titulo": "Thinking Like a Mountain, Aldo Leopold (E. O. Wilson Foundation)",
-         "url": "https://eowilsonfoundation.org/wp-content/uploads/2023/10/Thinking-Like-a-Mountain-Essay.pdf"
-        },
-        {
-         "titulo": "How Wolves Change Rivers, George Monbiot (2014)",
-         "url": "https://www.monbiot.com/2014/02/13/how-wolves-change-rivers"
-        },
-        {
-         "titulo": "Wilmers y otros (2005): los lobos amortiguan el cambio climático para los carroñeros (ScienceDaily)",
-         "url": "https://www.sciencedaily.com/releases/2005/03/050322134346.htm"
-        },
-        {
-         "titulo": "Kohl y otros (2018): el paisaje del miedo depende de la hora (Earth.com)",
-         "url": "https://earth.com/news/predators-yellowstone-landscape-fear"
-        },
-        {
-         "titulo": "Brice, MacNulty y Larsen (2021): el sesgo de muestreo exagera la cascada (EurekAlert)",
-         "url": "https://www.eurekalert.org/news-releases/934833"
-        },
-        {
-         "titulo": "Hobbs y Cooper (2024), Ecological Monographs: no hay arreglo rápido (Phys.org)",
-         "url": "https://phys.org/news/2024-02-apex-predators-quick-ecosystems-year.pdf"
-        },
-        {
-         "titulo": "Ripple y otros (2025): aumento del 1.500 % de los sauces (Conservation Biology Institute)",
-         "url": "https://consbio.org/news/wolves-transform-yellowstones-landscape-1500-growth-in-riverside-plants-shows-natures-comeback/"
-        },
-        {
-         "titulo": "MacNulty y otros (2025): crítica a Ripple y otros (ScienceDaily, 2026)",
-         "url": "https://sciencedaily.com/releases/2026/02/260212025612.htm"
-        },
-        {
-         "titulo": "Did reintroducing wolves really cause an ecological cascade? (Live Science)",
-         "url": "https://www.livescience.com/animals/land-mammals/did-reintroducing-wolves-to-yellowstone-really-cause-an-ecological-cascade"
-        },
-        {
-         "titulo": "Yellowstone wolf population declined in 2025 (International Wolf Center)",
-         "url": "https://wolf.org/headlines/yellowstone-national-park-wolf-population-declined-in-2025/"
-        },
-        {
-         "titulo": "Yellowstone wolves struggle to produce pups, again (WyoFile)",
-         "url": "https://wyofile.com/yellowstone-wolves-struggle-to-produce-pups-again-but-dont-blame-disease-this-time/"
-        },
-        {
-         "titulo": "Mollie's Pack leaves the park (Daily Montanan, julio de 2026)",
-         "url": "https://dailymontanan.com/2026/07/16/repub/yellowstones-oldest-wolf-pack-mollies-pack-leaves-the-park-raising-fears-for-its-future/"
-        },
-        {
-         "titulo": "No Mollie's Pack wolves killed as hunt quota reached (Cowboy State Daily)",
-         "url": "https://cowboystatedaily.com/2026/09/22/with-wolf-hunt-quota-reached-whether-any-of-mollies-pack-were-taken-is-unknown/"
-        },
-        {
-         "titulo": "Colorado wolf reintroduction paused (CPR)",
-         "url": "https://www.cpr.org/2026/01/21/colorado-wolf-reintroduction-paused/"
-        },
-        {
-         "titulo": "Colorado wolf population stalls at 45 (Cowboy State Daily)",
-         "url": "https://cowboystatedaily.com/2026/10/01/colorado-backs-off-killing-wolves-that-attack-cattle-as-population-stalls-at-45/"
-        }
-       ]
-      },
-      {
-       "id": "sc03",
-       "titulo": "Mao contra los gorriones",
-       "descripcion": "La guerra de 1958 contra los gorriones, los científicos que se atrevieron a abrir sus estómagos, las plagas y la Gran Hambruna china. Y qué dice el estudio de 2025 que por fin midió cuánto pesaron los gorriones en la tragedia.",
-       "estado": "publicado",
-       "formato": "video",
-       "estilo": "ligero",
-       "archivo": "media/sc03-mao-gorriones.mp4",
-       "audio": "media/sc03-mao-gorriones.m4a",
-       "guion": "guiones/sc03-mao-gorriones.txt",
-       "duracion": "34 min",
-       "fecha": "2026-11-15",
-       "fuentes": [
-        {
-         "titulo": "Eliminate Sparrows campaign (Wikipedia)",
-         "url": "https://en.wikipedia.org/wiki/Eliminate_Sparrows_campaign"
-        },
-        {
-         "titulo": "Four Pests campaign (Wikipedia)",
-         "url": "https://en.wikipedia.org/wiki/Four_Pests_campaign"
-        },
-        {
-         "titulo": "Frank, Wang, Wang, Wang y You (2025): Campaigning for Extinction (Universidad de Chicago)",
-         "url": "https://climate.uchicago.edu/wp-content/uploads/2025/08/Campaigning-for-Extinction-Eradication-of-Sparrows-and-the-Great-Famine-in-China.pdf"
-        },
-        {
-         "titulo": "Resumen del estudio de 2025 (EPIC, Universidad de Chicago)",
-         "url": "https://epic.uchicago.edu/insights/campaigning-for-extinction-eradication-of-sparrows-and-the-great-famine-in-china/"
-        },
-        {
-         "titulo": "Crónica de la campaña en Pekín, Shanghái y Cantón (Aisixiang)",
-         "url": "https://www.aisixiang.com/data/10223.html"
-        },
-        {
-         "titulo": "The man who saved sparrows from catastrophe: Zheng Zuoxin (CGTN)",
-         "url": "https://news.cgtn.com/news/3d3d514f34596a4e32457a6333566d54/index.html"
-        },
-        {
-         "titulo": "Tso-Hsin Cheng: the founder of modern ornithology in China (PMC)",
-         "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7719139/"
-        },
-        {
-         "titulo": "A Soviet scientist on the Four Pests campaign, Mijaíl Klochko (Alpha History)",
-         "url": "https://alphahistory.com/chineserevolution/a-soviet-scientist-on-the-four-pests-campaign-1964/"
-        },
-        {
-         "titulo": "China's worst self-inflicted environmental disaster (Gizmodo)",
-         "url": "https://gizmodo.com/china-s-worst-self-inflicted-environmental-disaster-th-5927112"
-        },
-        {
-         "titulo": "Great Chinese Famine (Wikipedia)",
-         "url": "https://en.wikipedia.org/wiki/Great_Famine_(China)"
-        },
-        {
-         "titulo": "China's serial sparrow sorrows (The World of Chinese)",
-         "url": "https://theworldofchinese.com/2017/09/chinas-serial-sparrow-sorrows"
-        },
-        {
-         "titulo": "House Sparrow History (Sialis)",
-         "url": "https://www.sialis.org/hosphistory/"
-        },
-        {
-         "titulo": "Hong Kong Sparrow Census 2025 (HKBWS)",
-         "url": "https://cms.hkbws.org.hk/cms/en/hkbws/work/resarch/sparrow-tw/sparrowcensus2025-eng"
-        }
-       ]
-      },
-      {
-       "id": "sc04",
-       "titulo": "Fallos en cascada",
-       "descripcion": "Del árbol sin podar que apagó el noreste de Norteamérica en 2003 al crucero que dejó a oscuras media Europa en 2006, el apagón ibérico de 2025 según el informe final europeo, el lunes negro de 1987 y el Flash Crash de 2010: cómo un fallo pequeño tumba un sistema entero.",
-       "estado": "publicado",
-       "formato": "video",
-       "estilo": "ilustrado",
-       "archivo": "media/sc04-fallos-en-cascada.mp4",
-       "audio": "media/sc04-fallos-en-cascada.m4a",
-       "guion": "guiones/sc04-fallos-en-cascada.txt",
-       "duracion": "35 min",
-       "fecha": "2026-11-20",
-       "fuentes": [
-        {
-         "titulo": "28 April 2025 Iberian Blackout (ENTSO-E)",
-         "url": "https://www.entsoe.eu/publications/blackout/28-april-2025-iberian-blackout/"
-        },
-        {
-         "titulo": "Las claves del gran apagón (SINC)",
-         "url": "https://www.agenciasinc.es/Noticias/Las-claves-del-gran-apagon-fallo-en-el-control-de-tension-y-cascada-de-desconexiones"
-        },
-        {
-         "titulo": "El informe final de ENTSO-E confirma el origen multifactorial (Smartgridsinfo)",
-         "url": "https://www.smartgridsinfo.es/2026/03/23/informe-final-entso-e-confirma-origen-multifactorial-apagon-electrico-espana-portugal"
-        },
-        {
-         "titulo": "Apagón del 28A: la secuencia (Energías Renovables)",
-         "url": "https://www.energias-renovables.com/panorama/apag-n-del-28a-la-secuencia-que-20251003"
-        },
-        {
-         "titulo": "Los cinco segundos del caos (El Independiente)",
-         "url": "https://www.elindependiente.com/economia/2025/04/28/los-cinco-segundos-del-caos-asi-cayo-cada-fuente-de-energia-de-repente/"
-        },
-        {
-         "titulo": "Un año después: autopsia del apagón (Diario de León)",
-         "url": "https://www.diariodeleon.es/economia/260426/2082938/ano-despues-autopsia-apagon-historico.html"
-        },
-        {
-         "titulo": "La CNMC abre expedientes sancionadores por el apagón (Ara)",
-         "url": "https://es.ara.cat/economia/energia/cnmc-abre-expedientes-sancionadores-raiz-apagon-electrico_1_5709975.html"
-        },
-        {
-         "titulo": "Repsol denuncia a Iberdrola, Endesa, Naturgy y Red Eléctrica (Ara)",
-         "url": "https://es.ara.cat/economia/repsol-denuncia-iberdrola-endesa-naturgy-red-electrica-apagon-2025_1_5912329.html"
-        },
-        {
-         "titulo": "Northeast blackout of 2003 (Wikipedia)",
-         "url": "https://en.wikipedia.org/wiki/Northeast_blackout_of_2003"
-        },
-        {
-         "titulo": "2003 Italy blackout (Wikipedia)",
-         "url": "https://en.wikipedia.org/wiki/2003_Italy_blackout"
-        },
-        {
-         "titulo": "2006 European blackout (Wikipedia)",
-         "url": "https://en.wikipedia.org/wiki/2006_European_blackout"
-        },
-        {
-         "titulo": "Ems powerline crossing (Wikipedia)",
-         "url": "https://en.wikipedia.org/wiki/Ems_powerline_crossing"
-        },
-        {
-         "titulo": "Buldyrev y otros: Catastrophic cascade of failures in interdependent networks (Nature, 2010)",
-         "url": "https://www.cl.cam.ac.uk/teaching/2021/R02/papers/nature08932.pdf"
-        },
-        {
-         "titulo": "Bak, Tang y Wiesenfeld: Self-organized criticality (Physical Review Letters, 1987)",
-         "url": "https://courses.physics.ucsd.edu/2016/Spring/physics235/BTW-PRL.pdf"
-        },
-        {
-         "titulo": "Stock Market Crash of 1987 (Federal Reserve History)",
-         "url": "https://www.federalreservehistory.org/essays/stock-market-crash-of-1987"
-        },
-        {
-         "titulo": "Peter Fortune: The 1987 crash (New England Economic Review, Boston Fed)",
-         "url": "https://www.bostonfed.org/-/media/Documents/neer/neer293a.pdf"
-        },
-        {
-         "titulo": "Findings Regarding the Market Events of May 6, 2010 (SEC y CFTC)",
-         "url": "https://www.banking.senate.gov/download/joint-staff-report-from-sec-and-cftc-regarding-market-events-of-may-6-2010&download=1"
-        },
-        {
-         "titulo": "The Flash Crash, explained (NPR)",
-         "url": "https://www.npr.org/sections/money/2010/10/01/130272516/the-flash-crash-explained"
-        },
-        {
-         "titulo": "British futures trader who triggered US stock market crash spared prison (ITV)",
-         "url": "https://www.itv.com/news/2020-01-29/british-futures-trader-who-triggered-us-stock-market-crash-spared-prison"
-        },
-        {
-         "titulo": "Microsoft says 8.5M Windows devices were affected by CrowdStrike outage (TechCrunch)",
-         "url": "https://techcrunch.com/2024/07/20/microsoft-says-8.5m-windows-devices-were-affected-by-crowdstrike-outage"
-        }
-       ]
-      },
-      {
-       "id": "sc05",
-       "titulo": "Orden sin jefe",
-       "descripcion": "Bandadas de estorninos, hormigueros y atascos fantasma: el orden que surge sin que nadie lo dirija.",
-       "estado": "pendiente",
-       "formato": "video",
-       "estilo": "ilustrado"
-      },
-      {
-       "id": "sc06",
-       "titulo": "Invasores",
-       "descripcion": "Sapos de caña, conejos y otras especies que se introdujeron para resolver un problema y se convirtieron en otro.",
-       "estado": "pendiente",
-       "formato": "video",
-       "estilo": "ligero"
-      },
-      {
-       "id": "sc07",
-       "titulo": "Burbujas",
-       "descripcion": "De los tulipanes holandeses a las criptomonedas: por qué los mercados enloquecen de vez en cuando.",
-       "estado": "pendiente",
-       "formato": "video",
-       "estilo": "ligero"
-      },
-      {
-       "id": "sc08",
-       "titulo": "Contagios",
-       "descripcion": "Cómo se propagan por una red las epidemias, los rumores y las modas, y qué tienen en común.",
-       "estado": "pendiente",
-       "formato": "video",
-       "estilo": "ilustrado"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "sh",
-   "nombre": "Los Sherlock de la historia",
-   "descripcion": "Personas que, con método y sentido común, desmontaron engaños, supersticiones y errores de su tiempo.",
-   "temporadas": [
-    {
-     "nombre": "Temporada 1",
-     "episodios": [
-      {
-       "id": "sh01",
-       "titulo": "El inquisidor que no creía en brujas (relato)",
-       "descripcion": "Alonso de Salazar Frías y las brujas de Zugarramurdi, contado como un relato de sobremesa.",
-       "estado": "publicado",
-       "formato": "audio",
-       "archivo": "media/sh01-zugarramurdi.m4a",
-       "guion": "guiones/sh01-zugarramurdi.txt",
-       "duracion": "11 min",
-       "fecha": "2026-11-07",
-       "fuentes": [
-        {
-         "titulo": "Logroño conmemora el auto de fe de 1610 (Nuevecuatrouno)",
-         "url": "https://nuevecuatrouno.com/2026/11/07/logrono-conmemora-auto-fe-1610-ultima-gran-hoguera-brujeria-espana-zugarramurdi"
-        },
-        {
-         "titulo": "Nadie espera a la Inquisición española (The Objective)",
-         "url": "https://theobjective.com/elsubjetivo/opinion/2022-09-25/nadie-espera-a-la-inquisicion-espanola/"
-        },
-        {
-         "titulo": "Las brujas y el inquisidor, de Elvira Roca Barea (Planeta)",
-         "url": "https://www.planetadelibros.com/premios/premio-primavera-de-novela/edicion/721"
-        }
-       ]
-      },
-      {
-       "id": "sh02",
-       "titulo": "Friedrich Spee y las hogueras de Würzburg",
-       "descripcion": "El jesuita y poeta que, en plena caza de brujas, demostró que bajo tortura cualquiera confiesa cualquier cosa. Y la leyenda de su paso por las hogueras de Wurzburgo, revisada.",
-       "estado": "publicado",
-       "formato": "video",
-       "estilo": "ligero",
-       "archivo": "media/sh02-friedrich-spee.mp4",
-       "audio": "media/sh02-friedrich-spee.m4a",
-       "guion": "guiones/sh02-friedrich-spee.txt",
-       "duracion": "35 min",
-       "fecha": "2026-11-12",
-       "fuentes": [
-        {
-         "titulo": "Friedrich Spee (Wikipedia)",
-         "url": "https://en.wikipedia.org/wiki/Friedrich_Spee"
-        },
-        {
-         "titulo": "Spee, Friedrich von (Deutsche Biographie)",
-         "url": "https://www.deutsche-biographie.de/sfz80673.html"
-        },
-        {
-         "titulo": "Friedrich Spee von Langenfeld (Rheinische Geschichte, LVR)",
-         "url": "https://www.rheinische-geschichte.lvr.de/Persoenlichkeiten/friedrich-spee-von-langenfeld/DE-2086/lido/57c9537ab741e1.30560080"
-        },
-        {
-         "titulo": "Leibniz, Teodicea, párrafo 97 (Proyecto Gutenberg)",
-         "url": "https://gutenberg.org/files/17147/17147-h/17147-h.htm"
-        },
-        {
-         "titulo": "Spee, Cautio Criminalis, extractos (German History in Documents and Images)",
-         "url": "https://germanhistorydocs.org/de/von-den-reformationen-bis-zum-dreissigjaehrigen-krieg-1500-1648/ein-skeptiker-betrachtet-die-hexenverfolgung-eingehender-friedrich-von-spee-1631"
-        },
-        {
-         "titulo": "Würzburg witch trials (Wikipedia)",
-         "url": "https://en.wikipedia.org/wiki/W%C3%BCrzburg_witch_trials"
-        },
-        {
-         "titulo": "Johannes Junius (Wikipedia)",
-         "url": "https://en.wikipedia.org/wiki/Johannes_Junius"
-        },
-        {
-         "titulo": "Drudenhaus de Bamberg (Wikipedia)",
-         "url": "https://en.wikipedia.org/wiki/Drudenhaus_(prison)"
-        },
-        {
-         "titulo": "Friedrich Spee en Würzburg (WürzburgWiki)",
-         "url": "https://wuerzburgwiki.de/wiki/Friedrich_Spee"
-        },
-        {
-         "titulo": "Kämpfer gegen die Hexenverfolgungen (katholisch.de)",
-         "url": "https://www.katholisch.de/kirche-in-deutschland/kaempfer-gegen-die-hexenverfolgungen"
-        },
-        {
-         "titulo": "Johann Philipp von Schönborn (Catholic Encyclopedia)",
-         "url": "https://www.newadvent.org/cathen/13553b.htm"
-        },
-        {
-         "titulo": "Maria Renata Saenger von Mossau (Wikipedia)",
-         "url": "https://en.wikipedia.org/wiki/Maria_Renata_Saenger_von_Mossau"
-        },
-        {
-         "titulo": "Opfer von Hexenverbrennung in Köln rehabilitiert (domradio, 2012)",
-         "url": "https://www.domradio.de/artikel/opfer-von-hexenverbrennung-koeln-rehabilitiert"
-        },
-        {
-         "titulo": "Wie man Hexen rehabilitiert (Legal Tribune Online)",
-         "url": "https://www.lto.de/recht/feuilleton/f/rechtsgeschichte-hexen-verfolgung-rehabilitation-sozialethik"
-        },
-        {
-         "titulo": "DNA Exonerations in the United States (Innocence Project)",
-         "url": "https://innocenceproject.org/dna-exonerations-in-the-united-states/"
-        },
-        {
-         "titulo": "Plan nacional contra la violencia por acusaciones de brujería en Papúa Nueva Guinea (INAWARA, 2025)",
-         "url": "https://www.theinternationalnetwork.org/blog/sarvnapaug2025launch"
-        },
-        {
-         "titulo": "Hexenglaube gestern und heute: Geburtstag von Friedrich Spee (Kaiserswerth, 2025)",
-         "url": "https://nordbote.de/kalender/hexenglaube-gestern-und-heute-geburtstag-von-friedrich-spee"
-        },
-        {
-         "titulo": "Sonderausstellung Friedrich Spee (SiegfriedMuseum Xanten, 2026)",
-         "url": "https://www.siegfriedmuseum-xanten.de/sonderausstellung-friedrich-spee/"
-        }
-       ]
-      },
-      {
-       "id": "sh03",
-       "titulo": "Lorenzo Valla y la gran falsificación",
-       "descripcion": "Cómo el análisis del latín destapó que la Donación de Constantino, el documento que sostuvo siete siglos de poder papal, era una falsificación. Y por qué el método de Valla sigue desenmascarando falsificaciones hoy.",
-       "estado": "publicado",
-       "formato": "video",
-       "estilo": "ligero",
-       "archivo": "media/sh03-lorenzo-valla.mp4",
-       "audio": "media/sh03-lorenzo-valla.m4a",
-       "guion": "guiones/sh03-lorenzo-valla.txt",
-       "duracion": "34 min",
-       "fecha": "2026-11-16",
-       "fuentes": [
-        {
-         "titulo": "Lorenzo Valla (Wikipedia)",
-         "url": "https://en.wikipedia.org/wiki/Lorenzo_Valla"
-        },
-        {
-         "titulo": "Lorenzo Valla (Stanford Encyclopedia of Philosophy)",
-         "url": "https://plato.stanford.edu/ENTRiES/lorenzo-valla"
-        },
-        {
-         "titulo": "Lorenzo Valla (Catholic Encyclopedia, New Advent)",
-         "url": "https://www.newadvent.org/cathen/15257a.htm"
-        },
-        {
-         "titulo": "Valla, tratado sobre la Donación de Constantino, ed. y trad. de C. B. Coleman (Proyecto Gutenberg)",
-         "url": "https://gutenberg.org/files/70092/70092-h/70092-h.htm"
-        },
-        {
-         "titulo": "Introducción de Coleman al tratado de Valla (Hanover College)",
-         "url": "https://history.hanover.edu/texts/vallaintro.html"
-        },
-        {
-         "titulo": "The fake medieval Donation of Constantine (Brewminate)",
-         "url": "https://brewminate.com/the-fake-medieval-donation-of-constantine/"
-        },
-        {
-         "titulo": "Donation of Constantine Exposed (EBSCO Research Starters)",
-         "url": "https://www.ebsco.com/research-starters/history/donation-constantine-exposed"
-        },
-        {
-         "titulo": "Church History's Biggest Hoax (Christian History Institute)",
-         "url": "https://christianhistoryinstitute.org/magazine/article/church-historys-biggest-hoax"
-        },
-        {
-         "titulo": "Johannes Fried, Donation of Constantine and Constitutum Constantini (De Gruyter, 2007)",
-         "url": "https://ancientworldonline.blogspot.com/2024/07/donation-of-constantine-and-constitutum.html"
-        },
-        {
-         "titulo": "Crítica a la tesis de Fried (blog Pseudo-Isidore)",
-         "url": "https://pseudoisidore.blogspot.com/2011/08/johannes-fried-donation-of-constantine.html"
-        },
-        {
-         "titulo": "Dante and the Donation of Constantine, Quattro Coronati (Duke University)",
-         "url": "https://sites.duke.edu/danteslibrary/dante-and-the-donation-of-constantine-quattro-coronati-rome"
-        },
-        {
-         "titulo": "The Donation of Constantine, pintura (Wikipedia)",
-         "url": "https://en.wikipedia.org/wiki/The_Donation_of_Constantine_(painting)"
-        },
-        {
-         "titulo": "Restauración de la Sala de Constantino (Museos Vaticanos, 2025)",
-         "url": "https://www.museivaticani.va/content/museivaticani/en/eventi-e-novita/iniziative/Eventi/2025/restauro-sala-costantino.html"
-        },
-        {
-         "titulo": "Lorenzo Valla, Reformer (First Things)",
-         "url": "https://firstthings.com/lorenzo-valla-reformer/"
-        },
-        {
-         "titulo": "Schaff, History of the Christian Church, vol. VII (CCEL)",
-         "url": "https://ccel.org/ccel/schaff/hcc7.ii.iii.xiii.html"
-        },
-        {
-         "titulo": "The Hitler Diaries (Museum of Hoaxes)",
-         "url": "https://hoaxes.org/archive/permalink/the_hitler_diaries"
-        },
-        {
-         "titulo": "Beinecke Library's Vinland Map determined to be a fake (Yale, 2021)",
-         "url": "https://library.yale.edu/news/beinecke-librarys-vinland-map-determined-be-fake?page=1"
-        }
-       ]
-      },
-      {
-       "id": "sh04",
-       "titulo": "Franklin y Lavoisier contra Mesmer",
-       "descripcion": "El magnetismo animal de Mesmer, la alta sociedad de París y la comisión real de 1784 que, con vendas, árboles y tazas de agua, hizo uno de los primeros experimentos a ciegas. Y su legado: el placebo y los ensayos clínicos.",
-       "estado": "publicado",
-       "formato": "video",
-       "estilo": "ligero",
-       "archivo": "media/sh04-franklin-lavoisier-mesmer.mp4",
-       "audio": "media/sh04-franklin-lavoisier-mesmer.m4a",
-       "guion": "guiones/sh04-franklin-lavoisier-mesmer.txt",
-       "duracion": "34 min",
-       "fecha": "2026-11-21",
-       "fuentes": [
-        {
-         "titulo": "Informe de la comisión real sobre el magnetismo animal, 1784 (Benjamin Franklin Papers, Founders Online)",
-         "url": "https://founders.archives.gov/documents/Franklin/01-42-02-0304"
-        },
-        {
-         "titulo": "Mesmer a Franklin, 14 de mayo de 1784 (Founders Online)",
-         "url": "https://founders.archives.gov/documents/Franklin/01-42-02-0159"
-        },
-        {
-         "titulo": "Lafayette a Franklin, 20 de mayo de 1784 (Founders Online)",
-         "url": "https://founders.archives.gov/documents/Franklin/01-42-02-0170"
-        },
-        {
-         "titulo": "Mesmerising Science: The Franklin Commission and the Modern Clinical Trial (The Public Domain Review)",
-         "url": "https://publicdomainreview.org/essay/mesmerising-science-the-franklin-commission-and-the-modern-clinical-trial"
-        },
-        {
-         "titulo": "Commission Royale, Bailly (1784) (James Lind Library)",
-         "url": "https://www.jameslindlibrary.org/commission-royale-bailly-a-1784/"
-        },
-        {
-         "titulo": "Franz Mesmer (Wikipedia)",
-         "url": "https://en.wikipedia.org/wiki/Franz_Mesmer"
-        },
-        {
-         "titulo": "Mesmer, Franz Anton (Deutsche Biographie)",
-         "url": "https://www.deutsche-biographie.de/118581309.html"
-        },
-        {
-         "titulo": "Mesmerized (Science History Institute)",
-         "url": "https://www.sciencehistory.org/stories/magazine/mesmerized/"
-        },
-        {
-         "titulo": "Franz Mesmer and the history of hypnotism (National Geographic)",
-         "url": "https://www.nationalgeographic.com/history/history-magazine/article/franz-mesmer-hypnotism-mesmerized"
-        },
-        {
-         "titulo": "Nicolas Bergasse (Early works on animal magnetism, Universidad de Pittsburgh)",
-         "url": "https://hsls.pitt.edu/early-works-on-animal-magnetism/Bergasse%2C%20Nicolas"
-        },
-        {
-         "titulo": "Mesmer and the Animal Magnetism Movement: an archive (History of Information)",
-         "url": "https://historyofinformation.com/detail.php?id=3940"
-        },
-        {
-         "titulo": "Lavoisier y la Revolución francesa (Britannica)",
-         "url": "https://britannica.com/biography/Antoine-Lavoisier/The-French-Revolution-and-Lavoisiers-execution"
-        },
-        {
-         "titulo": "Inventing the randomized double-blind trial: the Nürnberg salt test of 1835 (James Lind Library)",
-         "url": "https://www.jameslindlibrary.org/articles/inventing-the-randomized-double-blind-trial-the-nurnberg-salt-test-of-1835/"
-        },
-        {
-         "titulo": "Darnton, Mesmerism and the End of the Enlightenment in France (Harvard University Press)",
-         "url": "https://www.jstor.org/stable/j.ctvk12q6m"
-        }
-       ]
-      },
-      {
-       "id": "sh05",
-       "titulo": "John Snow y la fuente de Broad Street",
-       "descripcion": "Un mapa de muertes por cólera y la manivela que cambió la epidemiología.",
-       "estado": "pendiente",
-       "formato": "video",
-       "estilo": "ilustrado"
-      },
-      {
-       "id": "sh06",
-       "titulo": "Semmelweis y las manos de los médicos",
-       "descripcion": "El médico que descubrió por qué morían las parturientas y al que nadie quiso creer.",
-       "estado": "pendiente",
-       "formato": "video",
-       "estilo": "ligero"
-      },
-      {
-       "id": "sh07",
-       "titulo": "Hans el Listo",
-       "descripcion": "El caballo que sabía contar y el psicólogo que descubrió lo que de verdad hacía.",
-       "estado": "pendiente",
-       "formato": "video",
-       "estilo": "ligero"
-      },
-      {
-       "id": "sh08",
-       "titulo": "Houdini contra los médiums",
-       "descripcion": "El mago más famoso del mundo al servicio de desenmascarar a los espiritistas.",
-       "estado": "pendiente",
-       "formato": "video",
-       "estilo": "ligero"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "ia",
-   "nombre": "Inteligencia artificial: lo que emerge",
-   "descripcion": "Sistemas complejos y fenómenos emergentes dentro de las redes neuronales.",
-   "temporadas": [
-    {
-     "nombre": "Temporada 1",
-     "episodios": [
-      {
-       "id": "ia01",
-       "titulo": "Qué es una red neuronal, desde cero",
-       "descripcion": "Cajal y las mariposas del alma, Pitts y McCulloch, el perceptrón de Rosenblatt y sus mandos movidos por motores, el invierno tras Minsky y Papert, la retropropagación explicada como bajar una montaña en la niebla, AlexNet y una neurona real que necesita una red de cinco a ocho capas para imitarla.",
-       "estado": "publicado",
-       "formato": "video",
-       "estilo": "ilustrado",
-       "archivo": "media/ia01-que-es-una-red-neuronal.mp4",
-       "audio": "media/ia01-que-es-una-red-neuronal.m4a",
-       "guion": "guiones/ia01-que-es-una-red-neuronal.txt",
-       "duracion": "35 min",
-       "fecha": "2026-11-09",
-       "fuentes": [
-        {
-         "titulo": "Walter Pitts (Wikipedia)",
-         "url": "https://en.wikipedia.org/wiki/Walter_Pitts"
-        },
-        {
-         "titulo": "Warren Sturgis McCulloch (Wikipedia)",
-         "url": "https://en.wikipedia.org/wiki/Warren_Sturgis_McCulloch"
-        },
-        {
-         "titulo": "A Logical Calculus of the Ideas Immanent in Nervous Activity (Wikipedia)",
-         "url": "https://en.wikipedia.org/wiki/A_Logical_Calculus_of_the_Ideas_Immanent_in_Nervous_Activity"
-        },
-        {
-         "titulo": "Perceptron: historia y Mark I (Wikipedia)",
-         "url": "https://en.wikipedia.org/wiki/Perceptron"
-        },
-        {
-         "titulo": "Professor’s perceptron paved the way for AI – 60 years too soon (Cornell Chronicle)",
-         "url": "https://news.cornell.edu/node/313946"
-        },
-        {
-         "titulo": "Perceptrons, XOR, and the first AI winter (Sean Trott)",
-         "url": "https://seantrott.substack.com/p/perceptrons-xor-and-the-first-ai"
-        },
-        {
-         "titulo": "Learning representations by back-propagating errors, Nature 1986 (ADS)",
-         "url": "https://ui.adsabs.harvard.edu/abs/1986Natur.323..533R/abstract"
-        },
-        {
-         "titulo": "How Many Neurons Are in the Brain? Suzana Herculano-Houzel (BrainFacts)",
-         "url": "https://www.brainfacts.org/in-the-lab/meet-the-researcher/2018/how-many-neurons-are-in-the-brain-120418"
-        },
-        {
-         "titulo": "Santiago Ramón y Cajal y el Nobel de 1906 (Muy Interesante)",
-         "url": "https://muyinteresante.okdiario.com/?p=188002"
-        },
-        {
-         "titulo": "LeNet (Wikipedia)",
-         "url": "https://en.wikipedia.org/wiki/LeNet"
-        },
-        {
-         "titulo": "AlexNet (Wikipedia)",
-         "url": "https://en.wikipedia.org/wiki/AlexNet"
-        },
-        {
-         "titulo": "How Computationally Complex Is a Single Neuron? (Quanta Magazine)",
-         "url": "https://www.quantamagazine.org/how-computationally-complex-is-a-single-neuron-20210902/"
-        },
-        {
-         "titulo": "The discovery of tools key to machine learning wins the 2024 physics Nobel (Science News)",
-         "url": "https://sciencenews.org/article/nobel-physics-2024-machine-learning"
-        },
-        {
-         "titulo": "Kimi K2: Open Agentic Intelligence (arXiv)",
-         "url": "https://arxiv.org/abs/2507.20534"
-        }
-       ]
-      },
-      {
-       "id": "ia02",
-       "titulo": "El juego de la vida",
-       "descripcion": "De la máquina autorreproductora de von Neumann a las cuatro reglas de Conway: el planeador, el cañón de Gosper y su apuesta de cincuenta dólares, ordenadores hechos de planeadores, la criatura Géminis, la prueba de dos mil veintitrés de que existen osciladores de todos los periodos, la regla ciento diez, Lenia, la lagartija que se regenera y por qué a las redes neuronales les cuesta aprender el juego.",
-       "estado": "publicado",
-       "formato": "video",
-       "estilo": "ilustrado",
-       "archivo": "media/ia02-juego-de-la-vida.mp4",
-       "audio": "media/ia02-juego-de-la-vida.m4a",
-       "guion": "guiones/ia02-juego-de-la-vida.txt",
-       "duracion": "35 min",
-       "fecha": "2026-11-13",
-       "fuentes": [
-        {
-         "titulo": "Conway's Game of Life (LifeWiki)",
-         "url": "https://conwaylife.com/wiki/Conway's_Game_of_Life"
-        },
-        {
-         "titulo": "Glider: descubrimiento por Richard Guy (Life Lexicon)",
-         "url": "https://playgameoflife.com/lexicon/glider"
-        },
-        {
-         "titulo": "Not Just Fun and Games: John Conway (Scientific American)",
-         "url": "https://www.scientificamerican.com/article/not-just-fun-and-games/"
-        },
-        {
-         "titulo": "John Horton Conway, obituario (The Guardian, MacTutor)",
-         "url": "https://mathshistory.st-andrews.ac.uk/Obituaries/Conway_Guardian/"
-        },
-        {
-         "titulo": "John Horton Conway, obituario (The New York Times, MacTutor)",
-         "url": "https://mathshistory.st-andrews.ac.uk/Obituaries/Conway_NY_Times/"
-        },
-        {
-         "titulo": "Von Neumann universal constructor (Wikipedia)",
-         "url": "https://kiwix.lema.org/wikipedia_en_all_mini_2024-02/Von_Neumann_universal_constructor"
-        },
-        {
-         "titulo": "Life Programmed In Life: el metapíxel OTCA (I Programmer)",
-         "url": "https://www.i-programmer.info/news/181-algorithms/4959-life-programmed-in-life.html"
-        },
-        {
-         "titulo": "Turing machine implemented in Life (Slashdot, 2000)",
-         "url": "https://tech.slashdot.org/story/00/11/29/148202/turing-machine-implemented-in-life"
-        },
-        {
-         "titulo": "Gemini (LifeWiki)",
-         "url": "https://conwaylife.njohnston.ca/wiki/Gemini"
-        },
-        {
-         "titulo": "Math's 'Game of Life' Reveals Long-Sought Repeating Patterns (Quanta Magazine)",
-         "url": "https://www.quantamagazine.org/maths-game-of-life-reveals-long-sought-repeating-patterns-20240118/"
-        },
-        {
-         "titulo": "Conway's Game of Life is Omniperiodic (arXiv)",
-         "url": "https://arxiv.org/pdf/2312.02799"
-        },
-        {
-         "titulo": "Mathematicians prove the omniperiodicity of Conway's Game of Life (Discover)",
-         "url": "https://www.discovermagazine.com/the-sciences/mathematicians-prove-the-omniperiodicity-of-conways-game-of-life"
-        },
-        {
-         "titulo": "Wolfram Research v Cook (LessWrong)",
-         "url": "https://www.greaterwrong.com/posts/scGEKgQWAdYPt2Swh/wolfram-research-v-cook"
-        },
-        {
-         "titulo": "Lenia: Biology of Artificial Life (arXiv)",
-         "url": "https://arxiv.org/pdf/1812.05433"
-        },
-        {
-         "titulo": "Growing Neural Cellular Automata (Google Research, Distill)",
-         "url": "https://research.google/pubs/growing-neural-cellular-automata/"
-        },
-        {
-         "titulo": "It's Hard for Neural Networks To Learn the Game of Life (arXiv)",
-         "url": "https://arxiv.org/pdf/2009.01398"
-        },
-        {
-         "titulo": "Why neural networks struggle with the Game of Life (TechTalks)",
-         "url": "https://bdtechtalks.com/2020/09/16/deep-learning-game-of-life"
-        },
-        {
-         "titulo": "Automating the Search for Artificial Life with Foundation Models (Sakana AI)",
-         "url": "https://sakana.ai/asal/"
-        },
-        {
-         "titulo": "Conway's Game of Life as an Analogue to a Habitable World (Proceedings of the IAU)",
-         "url": "https://www.cambridge.org/core/journals/proceedings-of-the-international-astronomical-union/article/conways-game-of-life-as-an-analogue-to-a-habitable-world-livingness-beyond-the-biological/8034B0A26CDC682C4BCFD563E781E521"
-        }
-       ]
-      },
-      {
-       "id": "ia03",
-       "titulo": "Capacidades emergentes",
-       "descripcion": "Buscando a Nemo con emojis, «más es diferente» de Anderson, las leyes de escala, BIG-bench y las 137 capacidades emergentes de Jason Wei; el artículo de Stanford que las llamó espejismo y la réplica; las cabezas de inducción, el papel del azar según estudios de 2025 y 2026, qué exige de verdad la palabra emergencia y el desalineamiento emergente publicado en Nature.",
-       "estado": "publicado",
-       "formato": "video",
-       "estilo": "ligero",
-       "archivo": "media/ia03-capacidades-emergentes.mp4",
-       "audio": "media/ia03-capacidades-emergentes.m4a",
-       "guion": "guiones/ia03-capacidades-emergentes.txt",
-       "duracion": "35 min",
-       "fecha": "2026-11-18",
-       "fuentes": [
-        {
-         "titulo": "Wei y otros (2022): Emergent Abilities of Large Language Models",
-         "url": "https://arxiv.org/pdf/2206.07682"
-        },
-        {
-         "titulo": "Jason Wei: 137 emergent abilities of large language models",
-         "url": "https://jasonwei.net/blog/emergence"
-        },
-        {
-         "titulo": "Jason Wei: Common arguments regarding emergent abilities",
-         "url": "https://www.jasonwei.net/blog/common-arguments-regarding-emergent-abilities"
-        },
-        {
-         "titulo": "Schaeffer, Miranda y Koyejo (2023): Are Emergent Abilities of Large Language Models a Mirage? (NeurIPS)",
-         "url": "https://papers.neurips.cc/paper_files/paper/2023/file/adc98a266f45005c403b8311ca7e8bd7-Paper-Conference.pdf"
-        },
-        {
-         "titulo": "Entrevista a Brando Miranda (AIhub)",
-         "url": "https://aihub.org/2024/04/25/are-emergent-abilities-of-large-language-models-a-mirage-interview-with-brando-miranda/"
-        },
-        {
-         "titulo": "Anderson (1972): More is Different (Science)",
-         "url": "https://www.fermatslibrary.com/s/more-is-different"
-        },
-        {
-         "titulo": "Srivastava y otros (2022): Beyond the Imitation Game (BIG-bench)",
-         "url": "https://arxiv.org/abs/2206.04615"
-        },
-        {
-         "titulo": "Ganguli y otros (2022): Predictability and Surprise in Large Generative Models",
-         "url": "https://www.anthropic.com/news/predictability-and-surprise-in-large-generative-models"
-        },
-        {
-         "titulo": "The Unpredictable Abilities Emerging From Large AI Models (Quanta Magazine)",
-         "url": "https://www.quantamagazine.org/the-unpredictable-abilities-emerging-from-large-ai-models-20230316/"
-        },
-        {
-         "titulo": "How Quickly Do Large Language Models Learn Unexpected Skills? (Quanta / Nautilus)",
-         "url": "https://lede-v2.nautil.us/how-quickly-do-large-language-models-learn-unexpected-skills-528047"
-        },
-        {
-         "titulo": "GPT-3: resumen de los resultados de aritmética (Alignment Forum)",
-         "url": "https://www.alignmentforum.org/posts/iwgx3BDPnqw2wiNC2"
-        },
-        {
-         "titulo": "GPT-4 Technical Report (OpenAI)",
-         "url": "https://ar5iv.labs.arxiv.org/html/2303.08774"
-        },
-        {
-         "titulo": "Du, Zeng, Dong y Tang (2024): Understanding Emergent Abilities from the Loss Perspective",
-         "url": "https://arxiv.org/abs/2403.15796v2"
-        },
-        {
-         "titulo": "Olsson y otros (2022): In-context Learning and Induction Heads",
-         "url": "https://arxiv.org/abs/2209.11895"
-        },
-        {
-         "titulo": "Zhao y otros (2025-2026): Random Scaling of Emergent Capabilities",
-         "url": "https://arxiv.org/abs/2502.17356"
-        },
-        {
-         "titulo": "Baherwani y otros (2026): Emergent Capabilities Arise Randomly from Learning Sparse Attention Patterns",
-         "url": "https://arxiv.org/pdf/2606.25010"
-        },
-        {
-         "titulo": "Snell, Wallace, Klein y Levine (2024): Predicting Emergent Capabilities by Finetuning",
-         "url": "https://arxiv.org/html/2411.16035v1"
-        },
-        {
-         "titulo": "Krakauer, Krakauer y Mitchell (2025): Large Language Models and Emergence",
-         "url": "https://arxiv.org/html/2506.11135"
-        },
-        {
-         "titulo": "Berti, Giorgi y Kasneci: Emergent Abilities in Large Language Models: A Survey",
-         "url": "https://arxiv.org/html/2503.05788v3"
-        },
-        {
-         "titulo": "Betley y otros, Nature (2026): desalineamiento emergente (nota de prensa)",
-         "url": "https://www.natureasia.com/en/info/press-releases/detail/9204"
-        },
-        {
-         "titulo": "Reacciones de expertos al estudio de Nature (Scimex)",
-         "url": "https://www.scimex.org/newsfeed/ais-behaving-badly-an-ai-trained-to-deliberately-make-bad-code-will-become-bad-at-unrelated-tasks-too"
-        }
-       ]
-      },
-      {
-       "id": "ia04",
-       "titulo": "Grokking",
-       "descripcion": "Redes que memorizan durante mucho tiempo y de repente parecen entender.",
-       "estado": "pendiente",
-       "formato": "video",
-       "estilo": "ligero"
-      },
-      {
-       "id": "ia05",
-       "titulo": "Dentro de la caja negra",
-       "descripcion": "Neuronas que representan conceptos, superposición y cómo se intenta descifrar lo que pasa dentro de un modelo.",
-       "estado": "pendiente",
-       "formato": "video",
-       "estilo": "ilustrado"
-      },
-      {
-       "id": "ia06",
-       "titulo": "El hackeo de la recompensa",
-       "descripcion": "Por qué los sistemas que aprenden por recompensas encuentran atajos, y qué se está haciendo para evitarlo.",
-       "estado": "pendiente",
-       "formato": "video",
-       "estilo": "ligero"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "an",
-   "nombre": "La mente contra sí misma",
-   "descripcion": "Ansiedad, estrés y estado de ánimo: cómo lo que hacemos para aliviar el malestar puede acabar manteniéndolo. Divulgación, no sustituye a la terapia.",
-   "temporadas": [
-    {
-     "nombre": "Temporada 1",
-     "episodios": [
-      {
-       "id": "an01",
-       "titulo": "La trampa de la evitación",
-       "descripcion": "El pequeño Albert y la rata blanca, los perros de Solomon que siguieron saltando sin descargas, el alivio como pegamento, la evitación experiencial, los padres que ayudan a evitar, el conejo de Peter, Wolpe, el aprendizaje inhibitorio y el tratamiento de Bergen en cuatro días.",
-       "estado": "publicado",
-       "formato": "video",
-       "estilo": "ligero",
-       "archivo": "media/an01-trampa-evitacion.mp4",
-       "audio": "media/an01-trampa-evitacion.m4a",
-       "guion": "guiones/an01-trampa-evitacion.txt",
-       "duracion": "33 min",
-       "fecha": "2026-11-10",
-       "fuentes": [
-        {
-         "titulo": "Little Albert experiment (Wikipedia)",
-         "url": "https://en.wikipedia.org/wiki/Little_Albert_experiment"
-        },
-        {
-         "titulo": "Solomon y Wynne (1953): Traumatic avoidance learning (PDF)",
-         "url": "https://www.appstate.edu/~steelekm/classes/psy5150/Documents/Solomon&Wynne 1953.pdf"
-        },
-        {
-         "titulo": "Avoidance response (Wikipedia)",
-         "url": "https://en.wikipedia.org/wiki/Avoidance_response"
-        },
-        {
-         "titulo": "Escape and avoidance: teoría de los dos factores (apuntes, Sacramento State)",
-         "url": "https://www.csus.edu/indiv/w/wickelgren/psyc104/chapter09_escapeclass.pdf"
-        },
-        {
-         "titulo": "Wong, Wieser y Andreatta (2026): The role of relief in persistent avoidance of learnt fear",
-         "url": "https://www.sciencedirect.com/science/article/pii/S0005796726000288"
-        },
-        {
-         "titulo": "Boschet-Lange y otros (2025): Temporal dynamics of costly avoidance in anxiety disorders",
-         "url": "https://www.sciencedirect.com/science/article/pii/S0887618525000416"
-        },
-        {
-         "titulo": "Ferro García (2000): evitación experiencial según Hayes y colaboradores (Psicothema)",
-         "url": "https://www.psicothema.com/pi?pii=355"
-        },
-        {
-         "titulo": "New way to combat childhood anxiety: treat the parents (Yale News, 2019)",
-         "url": "https://news.yale.edu/2019/03/12/new-way-combat-childhood-anxiety-treat-parents"
-        },
-        {
-         "titulo": "Absenteeism at Japanese schools rises again (Nippon.com)",
-         "url": "https://www.nippon.com/en/japan-data/h02594/absenteeism-at-japanese-schools-rises-again.html"
-        },
-        {
-         "titulo": "Mary Cover Jones (Wikipedia)",
-         "url": "https://en.wikipedia.org/wiki/Mary_Cover_Jones"
-        },
-        {
-         "titulo": "Little Peter experiment (Simply Psychology)",
-         "url": "https://www.simplypsychology.org/little_peter_cover_jones_1924.html"
-        },
-        {
-         "titulo": "Joseph Wolpe (Wikipedia)",
-         "url": "https://en.wikipedia.org/wiki/Joseph_Wolpe"
-        },
-        {
-         "titulo": "Craske y otros (2014): Maximizing exposure therapy, an inhibitory learning approach (resumen)",
-         "url": "https://nationalsocialanxietycenter.com/research-summaries/inhibitory-learning-in-exposure-therapy-for-social-anxiety-and-other-anxiety-related-disorders/"
-        },
-        {
-         "titulo": "Öst y Ollendick: One-session treatment of specific phobias (PubMed, 2008)",
-         "url": "https://pubmed.ncbi.nlm.nih.gov/18721635/"
-        },
-        {
-         "titulo": "Hansen y otros (2018): The Bergen 4-day OCD treatment, 12-month follow-up",
-         "url": "https://www.frontiersin.org/articles/10.3389/fpsyg.2018.00639/text"
-        },
-        {
-         "titulo": "New research at Emory examines link between anxiety and avoidance (GPB, 2026)",
-         "url": "https://www.gpb.org/news/2026/07/07/new-research-at-emory-examines-link-between-anxiety-and-avoidance"
-        },
-        {
-         "titulo": "Brown (2026): Anxiety is distinctly associated with maladaptive exploration of uncertainty",
-         "url": "https://ccnp.princeton.edu/2026/09/09/20-may-2026-anxiety-is-distinctly-associated-with-maladaptive-exploration-of-uncertainty/"
-        },
-        {
-         "titulo": "Más de mil millones de personas padecen trastornos de salud mental, según la OMS (Consumer)",
-         "url": "https://www.consumer.es/?p=600051"
-        }
-       ]
-      },
-      {
-       "id": "an02",
-       "titulo": "Conductas de seguridad",
-       "descripcion": "El hombre que chasqueaba los dedos contra los elefantes, Rachman y las señales de seguridad, Salkovskis y la catástrofe que no ocurrió por los pelos, las palomas supersticiosas de Skinner, la claustrofobia de Texas, cómo fabricar ansiedad en una semana, el espejo interior de la ansiedad social, el móvil como manta de seguridad y el debate sobre el uso juicioso de las protecciones.",
-       "estado": "publicado",
-       "formato": "video",
-       "estilo": "ligero",
-       "archivo": "media/an02-conductas-seguridad.mp4",
-       "audio": "media/an02-conductas-seguridad.m4a",
-       "guion": "guiones/an02-conductas-seguridad.txt",
-       "duracion": "33 min",
-       "fecha": "2026-11-14",
-       "fuentes": [
-        {
-         "titulo": "Safety behaviors (anxiety) (Wikipedia)",
-         "url": "https://en.wikipedia.org/wiki/Safety_behaviors_(anxiety)"
-        },
-        {
-         "titulo": "Salkovskis (1991): The importance of behaviour in the maintenance of anxiety and panic",
-         "url": "https://resolve.cambridge.org/core/journals/behavioural-and-cognitive-psychotherapy/article/abs/importance-of-behaviour-in-the-maintenance-of-anxiety-and-panic-a-cognitive-account/B3BAA0EFEF179C99BBCA5F983B05A534"
-        },
-        {
-         "titulo": "Rachman (1984): Agoraphobia, a safety-signal perspective",
-         "url": "https://scilit.com/publications/17ce0065a3a4c2c7ae13c82ba9d4ffbd"
-        },
-        {
-         "titulo": "Stanley Rachman (Wikipedia)",
-         "url": "https://en.wikipedia.org/wiki/Stanley_Rachman"
-        },
-        {
-         "titulo": "Paul Salkovskis (Wikipedia)",
-         "url": "https://en.wikipedia.org/wiki/Paul_Salkovskis"
-        },
-        {
-         "titulo": "Skinner (1948): 'Superstition' in the pigeon (PDF)",
-         "url": "https://psychology.hanover.edu/classes/Learning/papers/Skinner%20Superstion%20%281948%20orig%29.pdf"
-        },
-        {
-         "titulo": "Wells y otros (1995): Social phobia, the role of in-situation safety behaviors",
-         "url": "https://research.manchester.ac.uk/en/publications/social-phobia-the-role-of-in-situation-safety-behaviors-in-mainta/"
-        },
-        {
-         "titulo": "Salkovskis y otros (1999): safety-seeking behaviours in panic disorder with agoraphobia (PDF)",
-         "url": "https://www.personal.kent.edu/~dfresco/CBT_Readings/BRAT_Salkovskis_1999.pdf"
-        },
-        {
-         "titulo": "Sloan y Telch (2002): The effects of safety-seeking behavior and guided threat reappraisal (PDF)",
-         "url": "https://labs.la.utexas.edu/telch/files/2015/02/The-Effects-of-Safety-Seeking.pdf"
-        },
-        {
-         "titulo": "Blakey y Abramowitz (2016): The effects of safety behaviors during exposure therapy (PDF)",
-         "url": "https://jonabram.web.unc.edu/wp-content/uploads/sites/2968/2012/07/Blakey-Abramowitz-2016-Safety-Behavior-Review.pdf"
-        },
-        {
-         "titulo": "Olatunji y otros (2011): The effects of safety behaviors on health anxiety",
-         "url": "https://ro.uow.edu.au/sspapers/2094"
-        },
-        {
-         "titulo": "Sy y otros (2011): Failure to replicate the deleterious effects of safety behaviors",
-         "url": "https://ro.uow.edu.au/sspapers/2096"
-        },
-        {
-         "titulo": "Gangemi, Mancini y van den Hout (2012): Behavior as information (PDF)",
-         "url": "https://www.apc.it/wp-content/uploads/2013/06/2012-behavior-as-information.-if-i-avoid-then-there-must-be-a-danger.pdf"
-        },
-        {
-         "titulo": "Dabas y otros (2023): safety behaviours, likeability and authenticity in social anxiety",
-         "url": "https://www.cambridge.org/core/product/DF904C2C3D6971111045C3C620C2C53B/core-reader"
-        },
-        {
-         "titulo": "Leigh, Chiu y Clark (2021): self-focused attention and safety behaviours in adolescents (PsyPost)",
-         "url": "https://www.psypost.org/2021/09/focusing-on-oneself-and-using-safety-behaviors-during-conversation-unintentionally-perpetuates-social-anxiety-61894"
-        },
-        {
-         "titulo": "Clark y otros (2006): Cognitive therapy versus exposure and applied relaxation in social phobia",
-         "url": "https://ora.ox.ac.uk/objects/uuid:76bb2579-2c73-4188-aea9-d23ea66506b6"
-        },
-        {
-         "titulo": "Smartphones may serve as digital security blankets (Science News Explores, 2018)",
-         "url": "https://www.snexplores.org/article/smartphones-may-serve-digital-security-blankets"
-        },
-        {
-         "titulo": "Goetz (2013): preventative and restorative safety behaviors on contamination fear",
-         "url": "https://minds.wisc.edu/items/c0430d95-052f-4dd8-a8bf-0809e8eebc71/full"
-        },
-        {
-         "titulo": "Zech, Patel y Cougle (2025): Safety behavior fading for social anxiety, ensayo aleatorizado",
-         "url": "https://www.sciencedirect.com/science/article/abs/pii/S0887618525001045"
-        },
-        {
-         "titulo": "Testing judicious use of safety behaviors during exposure (Cognitive Therapy and Research, 2025)",
-         "url": "https://ifp.nyu.edu/2025/journal-article-abstracts/s10608-025-10667-1/"
-        }
-       ]
-      },
-      {
-       "id": "an03",
-       "titulo": "No pienses en un oso blanco",
-       "descripcion": "El experimento de Wegner, el efecto rebote y los procesos irónicos; los pensamientos intrusivos que tiene casi todo el mundo, y los estudios recientes de Cambridge que matizan si suprimir siempre sale mal.",
-       "estado": "publicado",
-       "formato": "video",
-       "estilo": "ligero",
-       "archivo": "media/an03-oso-blanco.mp4",
-       "audio": "media/an03-oso-blanco.m4a",
-       "guion": "guiones/an03-oso-blanco.txt",
-       "duracion": "34 min",
-       "fecha": "2026-11-19",
-       "fuentes": [
-        {
-         "titulo": "Paradoxical effects of thought suppression (Wegner, Schneider, Carter y White, 1987)",
-         "url": "https://dtg.sites.fas.harvard.edu/DANWEGNER/pub/Wegner,Schneider,Carter,&White%201987.pdf"
-        },
-        {
-         "titulo": "Ironic process theory (Wikipedia)",
-         "url": "https://en.wikipedia.org/wiki/Ironic_process_theory"
-        },
-        {
-         "titulo": "Daniel Wegner (Wikipedia)",
-         "url": "https://en.wikipedia.org/wiki/Daniel_Wegner"
-        },
-        {
-         "titulo": "Ironic processes of mental control (Wegner, 1994, PubMed)",
-         "url": "https://pubmed.ncbi.nlm.nih.gov/8121959/"
-        },
-        {
-         "titulo": "Thought suppression (Wenzlaff y Wegner, Annual Review of Psychology, 2000)",
-         "url": "https://dtg.sites.fas.harvard.edu/DANWEGNER/pub/Wenzlaff & Wegner.pdf"
-        },
-        {
-         "titulo": "Ironic effects of sleep urgency (Ansfield, Wegner y Bowser, 1996)",
-         "url": "https://pubmed.ncbi.nlm.nih.gov/8826759/"
-        },
-        {
-         "titulo": "Unwanted thoughts haunt the night: dream rebound (Harvard Gazette, 2004)",
-         "url": "https://news.harvard.edu/gazette/story/2004/03/unwanted-thoughts-haunt-the-night"
-        },
-        {
-         "titulo": "Suprimir pensamientos sobre el chocolate (Erskine, ScienceDaily, 2007)",
-         "url": "https://sciencedaily.com/releases/2007/10/071026213538.htm"
-        },
-        {
-         "titulo": "Paradoxical effects of thought suppression: a meta-analysis (Abramowitz, Tolin y Street, 2001)",
-         "url": "https://contextualscience.org/publications/paradoxical_effects_thought_suppression_metaanalysis_controlled_studies"
-        },
-        {
-         "titulo": "Ironic effects of thought suppression: a meta-analysis (Wang y col., 2020)",
-         "url": "https://researchonline.jcu.edu.au/60795/"
-        },
-        {
-         "titulo": "Pensamientos intrusivos en 13 países (Radomsky y col., ScienceDaily, 2014)",
-         "url": "https://sciencedaily.com/releases/2014/04/140408122137.htm"
-        },
-        {
-         "titulo": "Rachman y de Silva, 1978: obsesiones normales y anormales (No Panic)",
-         "url": "https://nopanic.org.uk/?p=22004"
-        },
-        {
-         "titulo": "Acceptance versus suppression of intrusive thoughts (Marcks y Woods, 2005)",
-         "url": "https://contextualscience.org/node/2995"
-        },
-        {
-         "titulo": "Suppressing distressing thoughts improves mental health (MRC CBU Cambridge, 2023)",
-         "url": "https://www.mrc-cbu.cam.ac.uk/blog/2023/09/suppressing-distressing-thoughts-improves-mental-health-and-this-can-be-trained/"
-        },
-        {
-         "titulo": "A jolt to what we believe (Psychology Today, 2023)",
-         "url": "https://www.psychologytoday.com/us/blog/denying-to-the-grave/202311/a-jolt-to-what-we-believe"
-        },
-        {
-         "titulo": "How the brain stops unwanted thoughts (MRC CBU Cambridge, 2025)",
-         "url": "https://www.mrc-cbu.cam.ac.uk/blog/2025/07/how-the-brain-stops-unwanted-thoughts-a-new-review-traces-the-neural-pathways-behind-mental-control/"
-        },
-        {
-         "titulo": "The life of Tolstoy (Biriukov): el juego del oso blanco",
-         "url": "https://kwx.liehendr.com/content/wikisource_en_all_maxi_2022-09/A/Page%3AThe_life_of_Tolstoy.djvu/35"
-        }
-       ]
-      },
-      {
-       "id": "an04",
-       "titulo": "El círculo vicioso del pánico",
-       "descripcion": "Cómo interpretar un síntoma físico como peligro dispara la crisis.",
-       "estado": "pendiente",
-       "formato": "video",
-       "estilo": "ligero"
-      },
-      {
-       "id": "an05",
-       "titulo": "La intención paradójica",
-       "descripcion": "Viktor Frankl y la idea de buscar a propósito el síntoma que se teme.",
-       "estado": "pendiente",
-       "formato": "video",
-       "estilo": "ligero"
-      },
-      {
-       "id": "an06",
-       "titulo": "Rumiar y preocuparse",
-       "descripcion": "Cuando darle vueltas a algo se disfraza de resolverlo.",
-       "estado": "pendiente",
-       "formato": "video",
-       "estilo": "ligero"
-      },
-      {
-       "id": "an07",
-       "titulo": "La búsqueda de reafirmación",
-       "descripcion": "Preguntar una y otra vez si todo va bien, y por qué la tranquilidad dura tan poco.",
-       "estado": "pendiente",
-       "formato": "video",
-       "estilo": "ligero"
-      },
-      {
-       "id": "an08",
-       "titulo": "Intentar dormir",
-       "descripcion": "El insomnio y por qué esforzarse por dormir es lo que lo impide.",
-       "estado": "pendiente",
-       "formato": "video",
-       "estilo": "ligero"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "fi",
-   "nombre": "Historia de la filosofía",
-   "descripcion": "Cada filósofo en su época: su vida, su ciudad y los problemas a los que respondía.",
-   "temporadas": [
-    {
-     "nombre": "Temporada 0: antes de empezar",
-     "episodios": [
-      {
-       "id": "fi0-1",
-       "titulo": "¿Qué es eso de filosofar?",
-       "descripcion": "Tales en el pozo y las prensas de aceite, Mileto como cruce de caminos, del mito al logos, Pitágoras y la palabra filosofía, el asombro, la filosofía y las ciencias, y los papiros de Herculano que se están leyendo con inteligencia artificial.",
-       "estado": "publicado",
-       "formato": "video",
-       "archivo": "media/fi0-1-que-es-filosofar.mp4",
-       "guion": "guiones/fi0-1-que-es-filosofar.txt",
-       "duracion": "27 min",
-       "fecha": "2026-11-07",
-       "fuentes": [
-        {
-         "titulo": "Tales: textos de Platón y Aristóteles (Teeteto 174a, Política 1259a)",
-         "url": "https://old.maa.org/node/692721"
-        },
-        {
-         "titulo": "Hans Blumenberg, La risa de la muchacha tracia (reseña)",
-         "url": "https://repositorio.uca.edu.ar/handle/123456789/13485"
-        },
-        {
-         "titulo": "Aristóteles, Política 1259a (Perseus, trad. Rackham)",
-         "url": "https://hsalbert.blogspot.com/2017/09/aristotle-politics-1259a.html"
-        },
-        {
-         "titulo": "Eclipse of Thales (Wikipedia)",
-         "url": "https://EN.wikipedia.com/wiki/Eclipse_of_Thales"
-        },
-        {
-         "titulo": "Herodotus's report on Thales' eclipse (Electronic Antiquity)",
-         "url": "https://scholar.lib.vt.edu/ejournals/ElAnt/V3N7/worthen.html"
-        },
-        {
-         "titulo": "Leo of Phlius (Wikipedia)",
-         "url": "https://en.wikipedia.org/wiki/Leo_of_Phlius"
-        },
-        {
-         "titulo": "Cicerón, Tusculanas V (trad. Yonge)",
-         "url": "https://www.attalus.org/cicero/tusc5A.html"
-        },
-        {
-         "titulo": "El paso del mito al logos y sus críticas (Dykinson)",
-         "url": "https://www.dykinson.com/media/pdf/70011011_2027.pdf"
-        },
-        {
-         "titulo": "¿Se ha encontrado la tumba de Platón? (Universidad Pablo de Olavide)",
-         "url": "https://www.upo.es/patio-colorado/2024/04/23/se-ha-encontrado-la-tumba-de-platon/"
-        },
-        {
-         "titulo": "Historic breakthrough, junio de 2026 (Universidad de Kentucky)",
-         "url": "https://ptc.engr.uky.edu/herculaneum"
-        },
-        {
-         "titulo": "New secrets revealed from the Herculaneum scrolls (Diamond Light Source, 2026)",
-         "url": "https://www.diamond.ac.uk/Home/News/LatestNews/2026/New-secrets-revealed-from-the-Herculaneum-scrolls.html"
-        }
-       ],
-       "audio": "media/fi0-1-que-es-filosofar.m4a"
-      },
-      {
-       "id": "fi0-2",
-       "titulo": "El mapa de las grandes preguntas",
-       "descripcion": "Las ramas de la filosofía, cada una con la pregunta que la mueve y la historia de su nombre: del día en que se inventó la palabra «científico» al huevo de los estoicos, el árbol de Descartes y las cuatro preguntas de Kant; metafísica, epistemología, lógica, ética, política y estética; qué piensan hoy los filósofos según la encuesta PhilPapers, y el territorio nuevo de la filosofía de la inteligencia artificial.",
-       "estado": "publicado",
-       "formato": "video",
-       "estilo": "ilustrado",
-       "archivo": "media/fi0-2-mapa-grandes-preguntas.mp4",
-       "audio": "media/fi0-2-mapa-grandes-preguntas.m4a",
-       "guion": "guiones/fi0-2-mapa-grandes-preguntas.txt",
-       "duracion": "33 min",
-       "fecha": "2026-11-12",
-       "fuentes": [
-        {
-         "titulo": "Laura J. Snyder, Inventing the Scientist (Whewell, Coleridge y la palabra «scientist»)",
-         "url": "https://www.laurajsnyder.com/2011/01/inventing-the-scientist/"
-        },
-        {
-         "titulo": "William Whewell (MacTutor, Universidad de St Andrews)",
-         "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Whewell.html"
-        },
-        {
-         "titulo": "Xenocrates (Stanford Encyclopedia of Philosophy)",
-         "url": "https://plato.stanford.edu/entries/xenocrates/"
-        },
-        {
-         "titulo": "Sexto Empírico, Against the Logicians I, 16-19 (trad. Bett, Cambridge University Press)",
-         "url": "https://assets.cambridge.org/052182/4974/excerpt/0521824974_excerpt.htm"
-        },
-        {
-         "titulo": "Stoicism (Stanford Encyclopedia of Philosophy)",
-         "url": "https://plato.stanford.edu/entries/stoicism/"
-        },
-        {
-         "titulo": "S. Marc Cohen, Aristotle: The Organization of the Sciences",
-         "url": "https://staff.washington.edu/smcohen/433/OrganizationSciences.pdf"
-        },
-        {
-         "titulo": "Tree of knowledge (philosophy): el árbol de Descartes (Wikipedia)",
-         "url": "https://en.wikipedia.org/wiki/Tree_of_knowledge_(philosophy)"
-        },
-        {
-         "titulo": "Figurative system of human knowledge: el cuadro de la Enciclopedia (Wikipedia)",
-         "url": "https://en.wikipedia.org/wiki/Figurative_system_of_human_knowledge"
-        },
-        {
-         "titulo": "Christian Wolff (Wikipedia)",
-         "url": "https://en.wikipedia.org/wiki/Christian_Wolff_(philosopher)"
-        },
-        {
-         "titulo": "K. Himi, Kant's Critiques as Fulfillment of the Philosophy in sensu cosmopolitico (las cuatro preguntas)",
-         "url": "https://suzuka.repo.nii.ac.jp/record/1441/files/KJ00006921359.pdf"
-        },
-        {
-         "titulo": "El origen del título «Metafísica»: Reiner, Chroust y otros (Theory and History of Ontology)",
-         "url": "https://www.ontology.co/being-qua-being.htm"
-        },
-        {
-         "titulo": "P. Jaroszyński, From Ta Metá Ta Physiká to Metaphysics (Espíritu, 2013)",
-         "url": "https://dialnet.unirioja.es/descarga/articulo/4318694.pdf"
-        },
-        {
-         "titulo": "Jacob Lorhard, creador del término «ontologia» (Theory and History of Ontology)",
-         "url": "https://ontology.co/jacob-lorhard.htm"
-        },
-        {
-         "titulo": "Barry Smith, The Birth of Ontology (2022)",
-         "url": "https://philarchive.org/rec/AUGTBO-2"
-        },
-        {
-         "titulo": "James Frederick Ferrier (Wikipedia)",
-         "url": "https://en.wikipedia.org/wiki/James_Frederick_Ferrier"
-        },
-        {
-         "titulo": "Gettier problem y el reloj parado de Russell (Wikipedia)",
-         "url": "https://en.wikipedia.org/wiki/Gettier_problem"
-        },
-        {
-         "titulo": "Cicerón, De fato, I (texto latino e inglés, The Logic Museum)",
-         "url": "https://www.logicmuseum.com/wiki/Authors/cicero/defato"
-        },
-        {
-         "titulo": "F. Lolas, Bioethics and animal research: la contribución de Fritz Jahr",
-         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2997650"
-        },
-        {
-         "titulo": "P. Guyer, The Origins of Modern Aesthetics (Baumgarten, 1735)",
-         "url": "https://www.cambridge.org/core/books/values-of-beauty/origins-of-modern-aesthetics/313FE6C30625DF80BD521CBBB3997A3E"
-        },
-        {
-         "titulo": "Hard problem of consciousness (Wikipedia)",
-         "url": "https://en.wikipedia.org/wiki/Hard_problem_of_consciousness"
-        },
-        {
-         "titulo": "The PhilPapers Categorization Project",
-         "url": "https://philpapers.org/help/categorization.html"
-        },
-        {
-         "titulo": "PhilPapers Survey 2020: resultados",
-         "url": "https://survey2020.philpeople.org/survey/results/all"
-        },
-        {
-         "titulo": "¿Qué hacen los filósofos que contrata la industria de IA? (El Comercio, 2026)",
-         "url": "https://www.elcomercio.com/tecnologia/filosofos-inteligencia-artificial-quito/"
-        },
-        {
-         "titulo": "Los filósofos, uno de los perfiles más cotizados de la IA (El Economista, junio de 2026)",
-         "url": "https://www.eleconomista.es/tecnologia/noticias/13990348/06/26/el-nuevo-fichaje-estrella-de-la-ia-no-es-un-ingeniero-los-filosofos-se-convierten-uno-de-los-perfiles-mas-cotizados.html"
-        },
-        {
-         "titulo": "I Congreso Internacional de la Red Española de Filosofía de la IA, Santiago de Compostela, 5-7 de noviembre de 2026",
-         "url": "https://www.santiagoramonycajal.org/2026/10/30/primer-congreso-filosofia-inteligencia-artificial-santiago-2026/"
-        }
-       ]
-      },
-      {
-       "id": "fi0-3",
-       "titulo": "Los debates que nunca se cierran",
-       "descripcion": "Los cinco grandes debates que atraviesan la filosofía: el río de Heráclito y el barco de Teseo; Locke contra Leibniz y la pregunta de Molyneux, respondida en la India en 2011; la objeción de Isabel de Bohemia a Descartes, la habitación de Mary y la apuesta entre Koch y Chalmers; el demonio de Laplace y el experimento de Libet revisado; Protágoras, la peritropé de Platón y el caso Sokal.",
-       "estado": "publicado",
-       "formato": "video",
-       "estilo": "ilustrado",
-       "archivo": "media/fi0-3-debates-que-nunca-se-cierran.mp4",
-       "audio": "media/fi0-3-debates-que-nunca-se-cierran.m4a",
-       "guion": "guiones/fi0-3-debates-que-nunca-se-cierran.txt",
-       "duracion": "34 min",
-       "fecha": "2026-11-17",
-       "fuentes": [
-        {
-         "titulo": "Panta rhei y los fragmentos del río de Heráclito (Wikipedia)",
-         "url": "https://en.wikipedia.org/wiki/Panta_rhei_(doctrine)"
-        },
-        {
-         "titulo": "El barco de Teseo: Plutarco y Hobbes (Wikipedia)",
-         "url": "https://en.wikipedia.org/wiki/Ship_of_Theseus"
-        },
-        {
-         "titulo": "Molyneux's Problem (Stanford Encyclopedia of Philosophy)",
-         "url": "https://plato.stanford.edu/entries/molyneux-problem/"
-        },
-        {
-         "titulo": "MIT News: los recién operados del Proyecto Prakash y la pregunta de Molyneux (2011)",
-         "url": "https://news.mit.edu/2011/vision-problem-0411.html"
-        },
-        {
-         "titulo": "Isabel de Bohemia contra Descartes: la correspondencia de 1643 (Eric Schwitzgebel)",
-         "url": "https://schwitzsplinters.blogspot.com/2023/09/elisabeth-of-bohemia-1-descartes-0.html"
-        },
-        {
-         "titulo": "Descartes and the Discovery of the Mind-Body Problem (MIT Press Reader)",
-         "url": "https://thereader.mitpress.mit.edu/discovery-mind-body-problem"
-        },
-        {
-         "titulo": "The Knowledge Argument Against Physicalism (Internet Encyclopedia of Philosophy)",
-         "url": "https://iep.utm.edu/know-arg/"
-        },
-        {
-         "titulo": "La apuesta de Koch y Chalmers (WION, 2023)",
-         "url": "https://www.wionews.com/trending/in-1998-a-bet-was-made-between-a-neuroscientist-and-philosopher-25-years-after-we-have-a-winner-609300"
-        },
-        {
-         "titulo": "Carl Zimmer: dos grandes teorías de la conciencia, frente a frente (The New York Times, 2023)",
-         "url": "https://carlzimmer.com/2-leading-theories-of-consciousness-square-off/"
-        },
-        {
-         "titulo": "Adversarial testing of global neuronal workspace and integrated information theories (Nature, 2025)",
-         "url": "https://research.birmingham.ac.uk/en/publications/adversarial-testing-of-global-neuronal-workspace-and-integrated-i/"
-        },
-        {
-         "titulo": "Sci.News: siete años de experimento sobre la conciencia (2025)",
-         "url": "https://www.sci.news/othersciences/neuroscience/consciousness-13871.html"
-        },
-        {
-         "titulo": "El demonio de Laplace (Information Philosopher)",
-         "url": "https://www.informationphilosopher.com/freedom/laplaces_demon.2.en.html"
-        },
-        {
-         "titulo": "Revisión sobre Libet, Schurger y el potencial de preparación (PMC)",
-         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8192467"
-        },
-        {
-         "titulo": "Daniel C. Dennett, 1942-2024 (NCSE)",
-         "url": "https://ncse.ngo/daniel-c-dennett-philosopher-and-evolution-enthusiast-dies-82"
-        },
-        {
-         "titulo": "Peritrope: el argumento que se vuelve contra sí mismo (Wikipedia)",
-         "url": "https://en.wikipedia.org/wiki/Peritrope"
-        },
-        {
-         "titulo": "El caso Sokal (Wikipedia)",
-         "url": "https://en.wikipedia.org/wiki/Sokal_affair"
-        },
-        {
-         "titulo": "Resultados de la encuesta PhilPapers 2020",
-         "url": "https://survey2020.philpeople.org/survey/results/all"
-        }
-       ]
-      },
-      {
-       "id": "fi0-4",
-       "titulo": "La caja de herramientas del filósofo",
-       "descripcion": "Las herramientas con las que trabajan los filósofos: el gallo desplumado de Diógenes y el poder del contraejemplo; argumentos válidos y sólidos, el pollo de Russell, el silogismo de Aristóteles y el perro de Crisipo; la tarea de Wason; las trece falacias de Aristóteles, las treinta y ocho estratagemas de Schopenhauer y la prueba LoFa de 2026 con modelos de lenguaje; Giges, Galileo, el tranvía, la Máquina Moral, la habitación china y el efecto Knobe; Frege, Kant, la guillotina de Hume, la navaja de Ockham y las reglas de Rapoport.",
-       "estado": "publicado",
-       "formato": "video",
-       "estilo": "ilustrado",
-       "archivo": "media/fi0-4-caja-de-herramientas.mp4",
-       "audio": "media/fi0-4-caja-de-herramientas.m4a",
-       "guion": "guiones/fi0-4-caja-de-herramientas.txt",
-       "duracion": "33 min",
-       "fecha": "2026-11-22",
-       "fuentes": [
-        {
-         "titulo": "Diógenes de Sinope: el gallo desplumado (Internet Encyclopedia of Philosophy)",
-         "url": "https://iep.utm.edu/diogsino"
-        },
-        {
-         "titulo": "Aristóteles, Refutaciones sofísticas (trad. Pickard-Cambridge, MIT Classics)",
-         "url": "https://classics.mit.edu/Aristotle/sophist_refut.1.1.html"
-        },
-        {
-         "titulo": "Las trece falacias de Aristóteles (Dictionnaire de l'argumentation, ICAR-CNRS)",
-         "url": "https://icar.cnrs.fr/dicoplantin/fallacies-ii-aristotles-foundational-lis/"
-        },
-        {
-         "titulo": "Lógica estoica y los cinco indemostrables de Crisipo (Universidad de Vermont)",
-         "url": "https://www.uvm.edu/~jbailly/courses/196Stoicism/notes/StoicLogic.html"
-        },
-        {
-         "titulo": "Wason selection task (Wikipedia)",
-         "url": "https://en.wikipedia.org/wiki/Wason_selection_task"
-        },
-        {
-         "titulo": "The Art of Being Right: la Dialéctica erística de Schopenhauer (Wikipedia)",
-         "url": "https://en.wikipedia.org/wiki/The_Art_of_Being_Right"
-        },
-        {
-         "titulo": "Truth or Sophistry? LoFa: A Benchmark for LLM Robustness Against Logical Fallacies (ACL 2026)",
-         "url": "https://aclanthology.org/2026.acl-long.1112/"
-        },
-        {
-         "titulo": "Galileo's Leaning Tower of Pisa experiment (Wikipedia)",
-         "url": "https://en.wikipedia.org/wiki/Galileo%27s_Leaning_Tower_of_Pisa_experiment"
-        },
-        {
-         "titulo": "Where did the trolley problem originate? (Britannica)",
-         "url": "https://britannica.com/question/Where-did-the-trolley-problem-originate"
-        },
-        {
-         "titulo": "David Edmonds, Thought experiment #10: the trolley problem (New Statesman, 2025)",
-         "url": "https://www.newstatesman.com/ideas/2025/04/thought-experiment-10-the-trolley-problem"
-        },
-        {
-         "titulo": "How should autonomous vehicles be programmed? La Máquina Moral (MIT News, 2018)",
-         "url": "https://news.mit.edu/2018/how-autonomous-vehicles-programmed-1024"
-        },
-        {
-         "titulo": "The Moral Machine experiment (Nature, 2018)",
-         "url": "https://www.media.mit.edu/publications/the-moral-machine-experiment"
-        },
-        {
-         "titulo": "Sense and reference: Frege, 1892 (Wikipedia)",
-         "url": "https://en.wikipedia.org/wiki/Sense_and_reference"
-        },
-        {
-         "titulo": "John Punch y la fórmula de la navaja de Ockham (Wikipedia)",
-         "url": "https://en.wikipedia.org/wiki/John_Punch_(theologian)"
-        },
-        {
-         "titulo": "Daniel Dennett y las reglas de Rapoport (The Marginalian)",
-         "url": "https://www.themarginalian.org/2014/03/28/daniel-dennett-rapoport-rules-criticism/"
-        }
-       ]
-      },
-      {
-       "id": "fi0-5",
-       "titulo": "El escenario griego",
-       "descripcion": "Homero, Hesíodo, la polis, Jonia y el problema de las fuentes.",
-       "estado": "pendiente",
-       "formato": "video",
-       "estilo": "ilustrado"
-      },
-      {
-       "id": "fi0-6",
-       "titulo": "El mismo siglo en otros lugares",
-       "descripcion": "La era axial: Confucio, Buda y las Upanishads, contemporáneos de los primeros filósofos griegos.",
-       "estado": "pendiente",
-       "formato": "video",
-       "estilo": "ilustrado"
-      }
-     ]
+      ]
     },
     {
-     "nombre": "Temporada 1: Grecia",
-     "episodios": [
-      {
-       "id": "fi01",
-       "titulo": "Los milesios: del mito al logos",
-       "descripcion": "Tales, Anaximandro y Anaxímenes, y la pregunta por el principio de todas las cosas.",
-       "estado": "pendiente",
-       "formato": "video",
-       "estilo": "ligero"
-      },
-      {
-       "id": "fi02",
-       "titulo": "Pitágoras y los números",
-       "descripcion": "Una secta, una escuela matemática y la idea de que el mundo está hecho de proporciones.",
-       "estado": "pendiente",
-       "formato": "video",
-       "estilo": "ligero"
-      },
-      {
-       "id": "fi03",
-       "titulo": "Heráclito y Parménides",
-       "descripcion": "Todo fluye frente a nada cambia: el gran debate sobre el ser y el devenir.",
-       "estado": "pendiente",
-       "formato": "video",
-       "estilo": "ligero"
-      },
-      {
-       "id": "fi04",
-       "titulo": "Los pluralistas y los atomistas",
-       "descripcion": "Empédocles, Anaxágoras, Leucipo y Demócrito.",
-       "estado": "pendiente",
-       "formato": "video",
-       "estilo": "ligero"
-      },
-      {
-       "id": "fi05",
-       "titulo": "Los sofistas",
-       "descripcion": "Protágoras, Gorgias y la Atenas democrática.",
-       "estado": "pendiente",
-       "formato": "video",
-       "estilo": "ligero"
-      },
-      {
-       "id": "fi06",
-       "titulo": "Sócrates",
-       "descripcion": "El hombre que no escribió nada, su método y su juicio.",
-       "estado": "pendiente",
-       "formato": "video",
-       "estilo": "ligero"
-      },
-      {
-       "id": "fi07",
-       "titulo": "Platón I: vida y diálogos",
-       "descripcion": "De la muerte de Sócrates a la Academia y los viajes a Siracusa.",
-       "estado": "pendiente",
-       "formato": "video",
-       "estilo": "ligero"
-      },
-      {
-       "id": "fi08",
-       "titulo": "Platón II: la teoría de las Ideas",
-       "descripcion": "La caverna, la línea dividida y el conocimiento.",
-       "estado": "pendiente",
-       "formato": "video",
-       "estilo": "ligero"
-      },
-      {
-       "id": "fi09",
-       "titulo": "Platón III: la República",
-       "descripcion": "La justicia, el alma y la ciudad ideal.",
-       "estado": "pendiente",
-       "formato": "video",
-       "estilo": "ligero"
-      },
-      {
-       "id": "fi10",
-       "titulo": "Aristóteles I: vida y lógica",
-       "descripcion": "De la Academia al Liceo, y la invención de la lógica.",
-       "estado": "pendiente",
-       "formato": "video",
-       "estilo": "ligero"
-      },
-      {
-       "id": "fi11",
-       "titulo": "Aristóteles II: física y metafísica",
-       "descripcion": "Sustancia, causas, acto y potencia.",
-       "estado": "pendiente",
-       "formato": "video",
-       "estilo": "ligero"
-      },
-      {
-       "id": "fi12",
-       "titulo": "Aristóteles III: ética y política",
-       "descripcion": "La felicidad, la virtud y el animal político.",
-       "estado": "pendiente",
-       "formato": "video",
-       "estilo": "ligero"
-      }
-     ]
+      "id": "sc",
+      "nombre": "Sistemas complejos y efectos inesperados",
+      "descripcion": "Cuando un sistema hecho de muchas piezas que se adaptan responde de forma que nadie había previsto.",
+      "temporadas": [
+        {
+          "nombre": "Temporada 1",
+          "episodios": [
+            {
+              "id": "sc01",
+              "titulo": "Incentivos perversos: cuando la solución alimenta el problema",
+              "descripcion": "Las ratas sin cola de Hanói, el mito de las cobras de Delhi, la ley de Goodhart, Hoy No Circula, los créditos de carbono, el lino, Wells Fargo, Atlanta y el hackeo de la recompensa en la inteligencia artificial.",
+              "estado": "publicado",
+              "formato": "audio",
+              "archivo": "media/sc01-incentivos-perversos.m4a",
+              "guion": "guiones/sc01-incentivos-perversos.txt",
+              "duracion": "27 min",
+              "fecha": "2026-11-07",
+              "fuentes": [
+                {
+                  "titulo": "Great Hanoi Rat Massacre (Wikipedia)",
+                  "url": "https://en.wikipedia.org/wiki/Great_Hanoi_Rat_Massacre"
+                },
+                {
+                  "titulo": "Entrevista a Michael G. Vann (World History Connected)",
+                  "url": "https://worldhistoryconnected.press.uillinois.edu/15.2/vann_interview.html"
+                },
+                {
+                  "titulo": "The Great Hanoi Rat Massacre (Atlas Obscura)",
+                  "url": "https://www.atlasobscura.com/articles/hanoi-rat-massacre-1902"
+                },
+                {
+                  "titulo": "Goodhart's law (Wikipedia)",
+                  "url": "https://en.wikipedia.org/wiki/Goodhart%27s_law"
+                },
+                {
+                  "titulo": "A lot of hot air: Hoy No Circula (Stanford Social Innovation Review)",
+                  "url": "https://ssir.org/articles/entry/a_lot_of_hot_air"
+                },
+                {
+                  "titulo": "Driving restrictions haven't cleared Mexico City's air (Pacific Standard)",
+                  "url": "https://psmag.com/?p=16970"
+                },
+                {
+                  "titulo": "'Perverse' carbon payments send flood of money to China (Yale e360)",
+                  "url": "https://e360.yale.edu/features/perverse_co2_payments_send_flood_of_money_to_china"
+                },
+                {
+                  "titulo": "China threatens to vent (Climate Control News)",
+                  "url": "https://www.climatecontrolnews.com.au/news/china-threatens-to-vent"
+                },
+                {
+                  "titulo": "La justicia europea se pronuncia sobre el caso del lino (Modaes)",
+                  "url": "https://www.modaes.com/entorno/la-justicia-europea-se-pronuncia-sobre-el-caso-del"
+                },
+                {
+                  "titulo": "Garzón concluye la instrucción del caso del lino (Infoagro)",
+                  "url": "https://www.infoagro.com/noticias/2003/5/11747_ue-lino_garzon_concluye_instruccion_exculpa_comuni.asp"
+                },
+                {
+                  "titulo": "Paying per bone fragment (Freakonomics)",
+                  "url": "https://freakonomics.com/2009/10/20/when-youre-paying-per-bone-fragment-expect-more-fragments"
+                },
+                {
+                  "titulo": "Effectiveness of a bounty program for reducing wild pig densities",
+                  "url": "https://ui.adsabs.harvard.edu/abs/2017WSBu...41..548D"
+                },
+                {
+                  "titulo": "Wells Fargo: 3,5 millones de cuentas (AP)",
+                  "url": "https://krocnews.com/wells-fargo-scandal-larger-than-first-reported/"
+                },
+                {
+                  "titulo": "Atlanta school cheating scandal (NBC News)",
+                  "url": "https://www.nbcnews.com/id/wbna43779246"
+                },
+                {
+                  "titulo": "UK 100,000 tests target (The Independent)",
+                  "url": "https://www.inkl.com/news/coronavirus-tests-posted-to-uk-homes-counted-towards-100-000-a-day-government-target"
+                },
+                {
+                  "titulo": "Why AI agents lie and cheat (MIT Technology Review)",
+                  "url": "https://technologyreview.com/2026/08/03/1141009/heres-why-ai-agents-lie-and-cheat-to-reach-their-goals"
+                },
+                {
+                  "titulo": "Why AI models cheat: reward hacking explained (Decrypt)",
+                  "url": "https://decrypt.co/382274/why-ai-models-cheat-reward-hacking-explained"
+                }
+              ]
+            },
+            {
+              "id": "sc02",
+              "titulo": "Los lobos de Yellowstone",
+              "descripcion": "El exterminio de los lobos, su regreso en 1995 y la famosa cascada trófica: qué hay de verdad en que los lobos devolvieron los sauces, los castores y hasta cambiaron los ríos, qué dicen veinte años de experimentos y cómo están hoy los lobos del parque.",
+              "estado": "publicado",
+              "formato": "video",
+              "estilo": "ilustrado",
+              "archivo": "media/sc02-lobos-yellowstone.mp4",
+              "audio": "media/sc02-lobos-yellowstone.m4a",
+              "guion": "guiones/sc02-lobos-yellowstone.txt",
+              "duracion": "34 min",
+              "fecha": "2026-11-11",
+              "fuentes": [
+                {
+                  "titulo": "Wolf Restoration in Yellowstone: Reintroduction to Recovery (NPS)",
+                  "url": "https://home.nps.gov/articles/wolf-restoration-in-yellowstone-reintroduction-to-recovery.htm"
+                },
+                {
+                  "titulo": "History of Wolf Management (NPS)",
+                  "url": "https://www.nps.gov/yell/learn/historyculture/wolf-management.htm"
+                },
+                {
+                  "titulo": "Elk (Yellowstone, NPS)",
+                  "url": "https://www.nps.gov/yell/learn/nature/elk.htm"
+                },
+                {
+                  "titulo": "Beaver (Yellowstone, NPS)",
+                  "url": "https://www.nps.gov/yell/learn/nature/beaver.htm"
+                },
+                {
+                  "titulo": "Cougar (Yellowstone, NPS)",
+                  "url": "https://www.nps.gov/yell/learn/nature/cougar.htm"
+                },
+                {
+                  "titulo": "Thinking Like a Mountain, Aldo Leopold (E. O. Wilson Foundation)",
+                  "url": "https://eowilsonfoundation.org/wp-content/uploads/2023/10/Thinking-Like-a-Mountain-Essay.pdf"
+                },
+                {
+                  "titulo": "How Wolves Change Rivers, George Monbiot (2014)",
+                  "url": "https://www.monbiot.com/2014/02/13/how-wolves-change-rivers"
+                },
+                {
+                  "titulo": "Wilmers y otros (2005): los lobos amortiguan el cambio climático para los carroñeros (ScienceDaily)",
+                  "url": "https://www.sciencedaily.com/releases/2005/03/050322134346.htm"
+                },
+                {
+                  "titulo": "Kohl y otros (2018): el paisaje del miedo depende de la hora (Earth.com)",
+                  "url": "https://earth.com/news/predators-yellowstone-landscape-fear"
+                },
+                {
+                  "titulo": "Brice, MacNulty y Larsen (2021): el sesgo de muestreo exagera la cascada (EurekAlert)",
+                  "url": "https://www.eurekalert.org/news-releases/934833"
+                },
+                {
+                  "titulo": "Hobbs y Cooper (2024), Ecological Monographs: no hay arreglo rápido (Phys.org)",
+                  "url": "https://phys.org/news/2024-02-apex-predators-quick-ecosystems-year.pdf"
+                },
+                {
+                  "titulo": "Ripple y otros (2025): aumento del 1.500 % de los sauces (Conservation Biology Institute)",
+                  "url": "https://consbio.org/news/wolves-transform-yellowstones-landscape-1500-growth-in-riverside-plants-shows-natures-comeback/"
+                },
+                {
+                  "titulo": "MacNulty y otros (2025): crítica a Ripple y otros (ScienceDaily, 2026)",
+                  "url": "https://sciencedaily.com/releases/2026/02/260212025612.htm"
+                },
+                {
+                  "titulo": "Did reintroducing wolves really cause an ecological cascade? (Live Science)",
+                  "url": "https://www.livescience.com/animals/land-mammals/did-reintroducing-wolves-to-yellowstone-really-cause-an-ecological-cascade"
+                },
+                {
+                  "titulo": "Yellowstone wolf population declined in 2025 (International Wolf Center)",
+                  "url": "https://wolf.org/headlines/yellowstone-national-park-wolf-population-declined-in-2025/"
+                },
+                {
+                  "titulo": "Yellowstone wolves struggle to produce pups, again (WyoFile)",
+                  "url": "https://wyofile.com/yellowstone-wolves-struggle-to-produce-pups-again-but-dont-blame-disease-this-time/"
+                },
+                {
+                  "titulo": "Mollie's Pack leaves the park (Daily Montanan, julio de 2026)",
+                  "url": "https://dailymontanan.com/2026/07/16/repub/yellowstones-oldest-wolf-pack-mollies-pack-leaves-the-park-raising-fears-for-its-future/"
+                },
+                {
+                  "titulo": "No Mollie's Pack wolves killed as hunt quota reached (Cowboy State Daily)",
+                  "url": "https://cowboystatedaily.com/2026/09/22/with-wolf-hunt-quota-reached-whether-any-of-mollies-pack-were-taken-is-unknown/"
+                },
+                {
+                  "titulo": "Colorado wolf reintroduction paused (CPR)",
+                  "url": "https://www.cpr.org/2026/01/21/colorado-wolf-reintroduction-paused/"
+                },
+                {
+                  "titulo": "Colorado wolf population stalls at 45 (Cowboy State Daily)",
+                  "url": "https://cowboystatedaily.com/2026/10/01/colorado-backs-off-killing-wolves-that-attack-cattle-as-population-stalls-at-45/"
+                }
+              ]
+            },
+            {
+              "id": "sc03",
+              "titulo": "Mao contra los gorriones",
+              "descripcion": "La guerra de 1958 contra los gorriones, los científicos que se atrevieron a abrir sus estómagos, las plagas y la Gran Hambruna china. Y qué dice el estudio de 2025 que por fin midió cuánto pesaron los gorriones en la tragedia.",
+              "estado": "publicado",
+              "formato": "video",
+              "estilo": "ligero",
+              "archivo": "media/sc03-mao-gorriones.mp4",
+              "audio": "media/sc03-mao-gorriones.m4a",
+              "guion": "guiones/sc03-mao-gorriones.txt",
+              "duracion": "34 min",
+              "fecha": "2026-11-15",
+              "fuentes": [
+                {
+                  "titulo": "Eliminate Sparrows campaign (Wikipedia)",
+                  "url": "https://en.wikipedia.org/wiki/Eliminate_Sparrows_campaign"
+                },
+                {
+                  "titulo": "Four Pests campaign (Wikipedia)",
+                  "url": "https://en.wikipedia.org/wiki/Four_Pests_campaign"
+                },
+                {
+                  "titulo": "Frank, Wang, Wang, Wang y You (2025): Campaigning for Extinction (Universidad de Chicago)",
+                  "url": "https://climate.uchicago.edu/wp-content/uploads/2025/08/Campaigning-for-Extinction-Eradication-of-Sparrows-and-the-Great-Famine-in-China.pdf"
+                },
+                {
+                  "titulo": "Resumen del estudio de 2025 (EPIC, Universidad de Chicago)",
+                  "url": "https://epic.uchicago.edu/insights/campaigning-for-extinction-eradication-of-sparrows-and-the-great-famine-in-china/"
+                },
+                {
+                  "titulo": "Crónica de la campaña en Pekín, Shanghái y Cantón (Aisixiang)",
+                  "url": "https://www.aisixiang.com/data/10223.html"
+                },
+                {
+                  "titulo": "The man who saved sparrows from catastrophe: Zheng Zuoxin (CGTN)",
+                  "url": "https://news.cgtn.com/news/3d3d514f34596a4e32457a6333566d54/index.html"
+                },
+                {
+                  "titulo": "Tso-Hsin Cheng: the founder of modern ornithology in China (PMC)",
+                  "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7719139/"
+                },
+                {
+                  "titulo": "A Soviet scientist on the Four Pests campaign, Mijaíl Klochko (Alpha History)",
+                  "url": "https://alphahistory.com/chineserevolution/a-soviet-scientist-on-the-four-pests-campaign-1964/"
+                },
+                {
+                  "titulo": "China's worst self-inflicted environmental disaster (Gizmodo)",
+                  "url": "https://gizmodo.com/china-s-worst-self-inflicted-environmental-disaster-th-5927112"
+                },
+                {
+                  "titulo": "Great Chinese Famine (Wikipedia)",
+                  "url": "https://en.wikipedia.org/wiki/Great_Famine_(China)"
+                },
+                {
+                  "titulo": "China's serial sparrow sorrows (The World of Chinese)",
+                  "url": "https://theworldofchinese.com/2017/09/chinas-serial-sparrow-sorrows"
+                },
+                {
+                  "titulo": "House Sparrow History (Sialis)",
+                  "url": "https://www.sialis.org/hosphistory/"
+                },
+                {
+                  "titulo": "Hong Kong Sparrow Census 2025 (HKBWS)",
+                  "url": "https://cms.hkbws.org.hk/cms/en/hkbws/work/resarch/sparrow-tw/sparrowcensus2025-eng"
+                }
+              ]
+            },
+            {
+              "id": "sc04",
+              "titulo": "Fallos en cascada",
+              "descripcion": "Del árbol sin podar que apagó el noreste de Norteamérica en 2003 al crucero que dejó a oscuras media Europa en 2006, el apagón ibérico de 2025 según el informe final europeo, el lunes negro de 1987 y el Flash Crash de 2010: cómo un fallo pequeño tumba un sistema entero.",
+              "estado": "publicado",
+              "formato": "video",
+              "estilo": "ilustrado",
+              "archivo": "media/sc04-fallos-en-cascada.mp4",
+              "audio": "media/sc04-fallos-en-cascada.m4a",
+              "guion": "guiones/sc04-fallos-en-cascada.txt",
+              "duracion": "35 min",
+              "fecha": "2026-11-20",
+              "fuentes": [
+                {
+                  "titulo": "28 April 2025 Iberian Blackout (ENTSO-E)",
+                  "url": "https://www.entsoe.eu/publications/blackout/28-april-2025-iberian-blackout/"
+                },
+                {
+                  "titulo": "Las claves del gran apagón (SINC)",
+                  "url": "https://www.agenciasinc.es/Noticias/Las-claves-del-gran-apagon-fallo-en-el-control-de-tension-y-cascada-de-desconexiones"
+                },
+                {
+                  "titulo": "El informe final de ENTSO-E confirma el origen multifactorial (Smartgridsinfo)",
+                  "url": "https://www.smartgridsinfo.es/2026/03/23/informe-final-entso-e-confirma-origen-multifactorial-apagon-electrico-espana-portugal"
+                },
+                {
+                  "titulo": "Apagón del 28A: la secuencia (Energías Renovables)",
+                  "url": "https://www.energias-renovables.com/panorama/apag-n-del-28a-la-secuencia-que-20251003"
+                },
+                {
+                  "titulo": "Los cinco segundos del caos (El Independiente)",
+                  "url": "https://www.elindependiente.com/economia/2025/04/28/los-cinco-segundos-del-caos-asi-cayo-cada-fuente-de-energia-de-repente/"
+                },
+                {
+                  "titulo": "Un año después: autopsia del apagón (Diario de León)",
+                  "url": "https://www.diariodeleon.es/economia/260426/2082938/ano-despues-autopsia-apagon-historico.html"
+                },
+                {
+                  "titulo": "La CNMC abre expedientes sancionadores por el apagón (Ara)",
+                  "url": "https://es.ara.cat/economia/energia/cnmc-abre-expedientes-sancionadores-raiz-apagon-electrico_1_5709975.html"
+                },
+                {
+                  "titulo": "Repsol denuncia a Iberdrola, Endesa, Naturgy y Red Eléctrica (Ara)",
+                  "url": "https://es.ara.cat/economia/repsol-denuncia-iberdrola-endesa-naturgy-red-electrica-apagon-2025_1_5912329.html"
+                },
+                {
+                  "titulo": "Northeast blackout of 2003 (Wikipedia)",
+                  "url": "https://en.wikipedia.org/wiki/Northeast_blackout_of_2003"
+                },
+                {
+                  "titulo": "2003 Italy blackout (Wikipedia)",
+                  "url": "https://en.wikipedia.org/wiki/2003_Italy_blackout"
+                },
+                {
+                  "titulo": "2006 European blackout (Wikipedia)",
+                  "url": "https://en.wikipedia.org/wiki/2006_European_blackout"
+                },
+                {
+                  "titulo": "Ems powerline crossing (Wikipedia)",
+                  "url": "https://en.wikipedia.org/wiki/Ems_powerline_crossing"
+                },
+                {
+                  "titulo": "Buldyrev y otros: Catastrophic cascade of failures in interdependent networks (Nature, 2010)",
+                  "url": "https://www.cl.cam.ac.uk/teaching/2021/R02/papers/nature08932.pdf"
+                },
+                {
+                  "titulo": "Bak, Tang y Wiesenfeld: Self-organized criticality (Physical Review Letters, 1987)",
+                  "url": "https://courses.physics.ucsd.edu/2016/Spring/physics235/BTW-PRL.pdf"
+                },
+                {
+                  "titulo": "Stock Market Crash of 1987 (Federal Reserve History)",
+                  "url": "https://www.federalreservehistory.org/essays/stock-market-crash-of-1987"
+                },
+                {
+                  "titulo": "Peter Fortune: The 1987 crash (New England Economic Review, Boston Fed)",
+                  "url": "https://www.bostonfed.org/-/media/Documents/neer/neer293a.pdf"
+                },
+                {
+                  "titulo": "Findings Regarding the Market Events of May 6, 2010 (SEC y CFTC)",
+                  "url": "https://www.banking.senate.gov/download/joint-staff-report-from-sec-and-cftc-regarding-market-events-of-may-6-2010&download=1"
+                },
+                {
+                  "titulo": "The Flash Crash, explained (NPR)",
+                  "url": "https://www.npr.org/sections/money/2010/10/01/130272516/the-flash-crash-explained"
+                },
+                {
+                  "titulo": "British futures trader who triggered US stock market crash spared prison (ITV)",
+                  "url": "https://www.itv.com/news/2020-01-29/british-futures-trader-who-triggered-us-stock-market-crash-spared-prison"
+                },
+                {
+                  "titulo": "Microsoft says 8.5M Windows devices were affected by CrowdStrike outage (TechCrunch)",
+                  "url": "https://techcrunch.com/2024/07/20/microsoft-says-8.5m-windows-devices-were-affected-by-crowdstrike-outage"
+                }
+              ]
+            },
+            {
+              "id": "sc05",
+              "titulo": "Orden sin jefe",
+              "descripcion": "Bandadas de estorninos, hormigueros y atascos fantasma: el orden que surge sin que nadie lo dirija.",
+              "estado": "pendiente",
+              "formato": "video",
+              "estilo": "ilustrado"
+            },
+            {
+              "id": "sc06",
+              "titulo": "Invasores",
+              "descripcion": "Sapos de caña, conejos y otras especies que se introdujeron para resolver un problema y se convirtieron en otro.",
+              "estado": "pendiente",
+              "formato": "video",
+              "estilo": "ligero"
+            },
+            {
+              "id": "sc07",
+              "titulo": "Burbujas",
+              "descripcion": "De los tulipanes holandeses a las criptomonedas: por qué los mercados enloquecen de vez en cuando.",
+              "estado": "pendiente",
+              "formato": "video",
+              "estilo": "ligero"
+            },
+            {
+              "id": "sc08",
+              "titulo": "Contagios",
+              "descripcion": "Cómo se propagan por una red las epidemias, los rumores y las modas, y qué tienen en común.",
+              "estado": "pendiente",
+              "formato": "video",
+              "estilo": "ilustrado"
+            }
+          ]
+        }
+      ]
     },
     {
-     "nombre": "Temporada 2: helenística y Roma",
-     "episodios": [],
-     "nota": "Cínicos, epicúreos, estoicos, escépticos y Plotino. Por detallar."
+      "id": "sh",
+      "nombre": "Los Sherlock de la historia",
+      "descripcion": "Personas que, con método y sentido común, desmontaron engaños, supersticiones y errores de su tiempo.",
+      "temporadas": [
+        {
+          "nombre": "Temporada 1",
+          "episodios": [
+            {
+              "id": "sh01",
+              "titulo": "El inquisidor que no creía en brujas (relato)",
+              "descripcion": "Alonso de Salazar Frías y las brujas de Zugarramurdi, contado como un relato de sobremesa.",
+              "estado": "publicado",
+              "formato": "audio",
+              "archivo": "media/sh01-zugarramurdi.m4a",
+              "guion": "guiones/sh01-zugarramurdi.txt",
+              "duracion": "11 min",
+              "fecha": "2026-11-07",
+              "fuentes": [
+                {
+                  "titulo": "Logroño conmemora el auto de fe de 1610 (Nuevecuatrouno)",
+                  "url": "https://nuevecuatrouno.com/2026/11/07/logrono-conmemora-auto-fe-1610-ultima-gran-hoguera-brujeria-espana-zugarramurdi"
+                },
+                {
+                  "titulo": "Nadie espera a la Inquisición española (The Objective)",
+                  "url": "https://theobjective.com/elsubjetivo/opinion/2022-09-25/nadie-espera-a-la-inquisicion-espanola/"
+                },
+                {
+                  "titulo": "Las brujas y el inquisidor, de Elvira Roca Barea (Planeta)",
+                  "url": "https://www.planetadelibros.com/premios/premio-primavera-de-novela/edicion/721"
+                }
+              ]
+            },
+            {
+              "id": "sh02",
+              "titulo": "Friedrich Spee y las hogueras de Würzburg",
+              "descripcion": "El jesuita y poeta que, en plena caza de brujas, demostró que bajo tortura cualquiera confiesa cualquier cosa. Y la leyenda de su paso por las hogueras de Wurzburgo, revisada.",
+              "estado": "publicado",
+              "formato": "video",
+              "estilo": "ligero",
+              "archivo": "media/sh02-friedrich-spee.mp4",
+              "audio": "media/sh02-friedrich-spee.m4a",
+              "guion": "guiones/sh02-friedrich-spee.txt",
+              "duracion": "35 min",
+              "fecha": "2026-11-12",
+              "fuentes": [
+                {
+                  "titulo": "Friedrich Spee (Wikipedia)",
+                  "url": "https://en.wikipedia.org/wiki/Friedrich_Spee"
+                },
+                {
+                  "titulo": "Spee, Friedrich von (Deutsche Biographie)",
+                  "url": "https://www.deutsche-biographie.de/sfz80673.html"
+                },
+                {
+                  "titulo": "Friedrich Spee von Langenfeld (Rheinische Geschichte, LVR)",
+                  "url": "https://www.rheinische-geschichte.lvr.de/Persoenlichkeiten/friedrich-spee-von-langenfeld/DE-2086/lido/57c9537ab741e1.30560080"
+                },
+                {
+                  "titulo": "Leibniz, Teodicea, párrafo 97 (Proyecto Gutenberg)",
+                  "url": "https://gutenberg.org/files/17147/17147-h/17147-h.htm"
+                },
+                {
+                  "titulo": "Spee, Cautio Criminalis, extractos (German History in Documents and Images)",
+                  "url": "https://germanhistorydocs.org/de/von-den-reformationen-bis-zum-dreissigjaehrigen-krieg-1500-1648/ein-skeptiker-betrachtet-die-hexenverfolgung-eingehender-friedrich-von-spee-1631"
+                },
+                {
+                  "titulo": "Würzburg witch trials (Wikipedia)",
+                  "url": "https://en.wikipedia.org/wiki/W%C3%BCrzburg_witch_trials"
+                },
+                {
+                  "titulo": "Johannes Junius (Wikipedia)",
+                  "url": "https://en.wikipedia.org/wiki/Johannes_Junius"
+                },
+                {
+                  "titulo": "Drudenhaus de Bamberg (Wikipedia)",
+                  "url": "https://en.wikipedia.org/wiki/Drudenhaus_(prison)"
+                },
+                {
+                  "titulo": "Friedrich Spee en Würzburg (WürzburgWiki)",
+                  "url": "https://wuerzburgwiki.de/wiki/Friedrich_Spee"
+                },
+                {
+                  "titulo": "Kämpfer gegen die Hexenverfolgungen (katholisch.de)",
+                  "url": "https://www.katholisch.de/kirche-in-deutschland/kaempfer-gegen-die-hexenverfolgungen"
+                },
+                {
+                  "titulo": "Johann Philipp von Schönborn (Catholic Encyclopedia)",
+                  "url": "https://www.newadvent.org/cathen/13553b.htm"
+                },
+                {
+                  "titulo": "Maria Renata Saenger von Mossau (Wikipedia)",
+                  "url": "https://en.wikipedia.org/wiki/Maria_Renata_Saenger_von_Mossau"
+                },
+                {
+                  "titulo": "Opfer von Hexenverbrennung in Köln rehabilitiert (domradio, 2012)",
+                  "url": "https://www.domradio.de/artikel/opfer-von-hexenverbrennung-koeln-rehabilitiert"
+                },
+                {
+                  "titulo": "Wie man Hexen rehabilitiert (Legal Tribune Online)",
+                  "url": "https://www.lto.de/recht/feuilleton/f/rechtsgeschichte-hexen-verfolgung-rehabilitation-sozialethik"
+                },
+                {
+                  "titulo": "DNA Exonerations in the United States (Innocence Project)",
+                  "url": "https://innocenceproject.org/dna-exonerations-in-the-united-states/"
+                },
+                {
+                  "titulo": "Plan nacional contra la violencia por acusaciones de brujería en Papúa Nueva Guinea (INAWARA, 2025)",
+                  "url": "https://www.theinternationalnetwork.org/blog/sarvnapaug2025launch"
+                },
+                {
+                  "titulo": "Hexenglaube gestern und heute: Geburtstag von Friedrich Spee (Kaiserswerth, 2025)",
+                  "url": "https://nordbote.de/kalender/hexenglaube-gestern-und-heute-geburtstag-von-friedrich-spee"
+                },
+                {
+                  "titulo": "Sonderausstellung Friedrich Spee (SiegfriedMuseum Xanten, 2026)",
+                  "url": "https://www.siegfriedmuseum-xanten.de/sonderausstellung-friedrich-spee/"
+                }
+              ]
+            },
+            {
+              "id": "sh03",
+              "titulo": "Lorenzo Valla y la gran falsificación",
+              "descripcion": "Cómo el análisis del latín destapó que la Donación de Constantino, el documento que sostuvo siete siglos de poder papal, era una falsificación. Y por qué el método de Valla sigue desenmascarando falsificaciones hoy.",
+              "estado": "publicado",
+              "formato": "video",
+              "estilo": "ligero",
+              "archivo": "media/sh03-lorenzo-valla.mp4",
+              "audio": "media/sh03-lorenzo-valla.m4a",
+              "guion": "guiones/sh03-lorenzo-valla.txt",
+              "duracion": "34 min",
+              "fecha": "2026-11-16",
+              "fuentes": [
+                {
+                  "titulo": "Lorenzo Valla (Wikipedia)",
+                  "url": "https://en.wikipedia.org/wiki/Lorenzo_Valla"
+                },
+                {
+                  "titulo": "Lorenzo Valla (Stanford Encyclopedia of Philosophy)",
+                  "url": "https://plato.stanford.edu/ENTRiES/lorenzo-valla"
+                },
+                {
+                  "titulo": "Lorenzo Valla (Catholic Encyclopedia, New Advent)",
+                  "url": "https://www.newadvent.org/cathen/15257a.htm"
+                },
+                {
+                  "titulo": "Valla, tratado sobre la Donación de Constantino, ed. y trad. de C. B. Coleman (Proyecto Gutenberg)",
+                  "url": "https://gutenberg.org/files/70092/70092-h/70092-h.htm"
+                },
+                {
+                  "titulo": "Introducción de Coleman al tratado de Valla (Hanover College)",
+                  "url": "https://history.hanover.edu/texts/vallaintro.html"
+                },
+                {
+                  "titulo": "The fake medieval Donation of Constantine (Brewminate)",
+                  "url": "https://brewminate.com/the-fake-medieval-donation-of-constantine/"
+                },
+                {
+                  "titulo": "Donation of Constantine Exposed (EBSCO Research Starters)",
+                  "url": "https://www.ebsco.com/research-starters/history/donation-constantine-exposed"
+                },
+                {
+                  "titulo": "Church History's Biggest Hoax (Christian History Institute)",
+                  "url": "https://christianhistoryinstitute.org/magazine/article/church-historys-biggest-hoax"
+                },
+                {
+                  "titulo": "Johannes Fried, Donation of Constantine and Constitutum Constantini (De Gruyter, 2007)",
+                  "url": "https://ancientworldonline.blogspot.com/2024/07/donation-of-constantine-and-constitutum.html"
+                },
+                {
+                  "titulo": "Crítica a la tesis de Fried (blog Pseudo-Isidore)",
+                  "url": "https://pseudoisidore.blogspot.com/2011/08/johannes-fried-donation-of-constantine.html"
+                },
+                {
+                  "titulo": "Dante and the Donation of Constantine, Quattro Coronati (Duke University)",
+                  "url": "https://sites.duke.edu/danteslibrary/dante-and-the-donation-of-constantine-quattro-coronati-rome"
+                },
+                {
+                  "titulo": "The Donation of Constantine, pintura (Wikipedia)",
+                  "url": "https://en.wikipedia.org/wiki/The_Donation_of_Constantine_(painting)"
+                },
+                {
+                  "titulo": "Restauración de la Sala de Constantino (Museos Vaticanos, 2025)",
+                  "url": "https://www.museivaticani.va/content/museivaticani/en/eventi-e-novita/iniziative/Eventi/2025/restauro-sala-costantino.html"
+                },
+                {
+                  "titulo": "Lorenzo Valla, Reformer (First Things)",
+                  "url": "https://firstthings.com/lorenzo-valla-reformer/"
+                },
+                {
+                  "titulo": "Schaff, History of the Christian Church, vol. VII (CCEL)",
+                  "url": "https://ccel.org/ccel/schaff/hcc7.ii.iii.xiii.html"
+                },
+                {
+                  "titulo": "The Hitler Diaries (Museum of Hoaxes)",
+                  "url": "https://hoaxes.org/archive/permalink/the_hitler_diaries"
+                },
+                {
+                  "titulo": "Beinecke Library's Vinland Map determined to be a fake (Yale, 2021)",
+                  "url": "https://library.yale.edu/news/beinecke-librarys-vinland-map-determined-be-fake?page=1"
+                }
+              ]
+            },
+            {
+              "id": "sh04",
+              "titulo": "Franklin y Lavoisier contra Mesmer",
+              "descripcion": "El magnetismo animal de Mesmer, la alta sociedad de París y la comisión real de 1784 que, con vendas, árboles y tazas de agua, hizo uno de los primeros experimentos a ciegas. Y su legado: el placebo y los ensayos clínicos.",
+              "estado": "publicado",
+              "formato": "video",
+              "estilo": "ligero",
+              "archivo": "media/sh04-franklin-lavoisier-mesmer.mp4",
+              "audio": "media/sh04-franklin-lavoisier-mesmer.m4a",
+              "guion": "guiones/sh04-franklin-lavoisier-mesmer.txt",
+              "duracion": "34 min",
+              "fecha": "2026-11-21",
+              "fuentes": [
+                {
+                  "titulo": "Informe de la comisión real sobre el magnetismo animal, 1784 (Benjamin Franklin Papers, Founders Online)",
+                  "url": "https://founders.archives.gov/documents/Franklin/01-42-02-0304"
+                },
+                {
+                  "titulo": "Mesmer a Franklin, 14 de mayo de 1784 (Founders Online)",
+                  "url": "https://founders.archives.gov/documents/Franklin/01-42-02-0159"
+                },
+                {
+                  "titulo": "Lafayette a Franklin, 20 de mayo de 1784 (Founders Online)",
+                  "url": "https://founders.archives.gov/documents/Franklin/01-42-02-0170"
+                },
+                {
+                  "titulo": "Mesmerising Science: The Franklin Commission and the Modern Clinical Trial (The Public Domain Review)",
+                  "url": "https://publicdomainreview.org/essay/mesmerising-science-the-franklin-commission-and-the-modern-clinical-trial"
+                },
+                {
+                  "titulo": "Commission Royale, Bailly (1784) (James Lind Library)",
+                  "url": "https://www.jameslindlibrary.org/commission-royale-bailly-a-1784/"
+                },
+                {
+                  "titulo": "Franz Mesmer (Wikipedia)",
+                  "url": "https://en.wikipedia.org/wiki/Franz_Mesmer"
+                },
+                {
+                  "titulo": "Mesmer, Franz Anton (Deutsche Biographie)",
+                  "url": "https://www.deutsche-biographie.de/118581309.html"
+                },
+                {
+                  "titulo": "Mesmerized (Science History Institute)",
+                  "url": "https://www.sciencehistory.org/stories/magazine/mesmerized/"
+                },
+                {
+                  "titulo": "Franz Mesmer and the history of hypnotism (National Geographic)",
+                  "url": "https://www.nationalgeographic.com/history/history-magazine/article/franz-mesmer-hypnotism-mesmerized"
+                },
+                {
+                  "titulo": "Nicolas Bergasse (Early works on animal magnetism, Universidad de Pittsburgh)",
+                  "url": "https://hsls.pitt.edu/early-works-on-animal-magnetism/Bergasse%2C%20Nicolas"
+                },
+                {
+                  "titulo": "Mesmer and the Animal Magnetism Movement: an archive (History of Information)",
+                  "url": "https://historyofinformation.com/detail.php?id=3940"
+                },
+                {
+                  "titulo": "Lavoisier y la Revolución francesa (Britannica)",
+                  "url": "https://britannica.com/biography/Antoine-Lavoisier/The-French-Revolution-and-Lavoisiers-execution"
+                },
+                {
+                  "titulo": "Inventing the randomized double-blind trial: the Nürnberg salt test of 1835 (James Lind Library)",
+                  "url": "https://www.jameslindlibrary.org/articles/inventing-the-randomized-double-blind-trial-the-nurnberg-salt-test-of-1835/"
+                },
+                {
+                  "titulo": "Darnton, Mesmerism and the End of the Enlightenment in France (Harvard University Press)",
+                  "url": "https://www.jstor.org/stable/j.ctvk12q6m"
+                }
+              ]
+            },
+            {
+              "id": "sh05",
+              "titulo": "John Snow y la fuente de Broad Street",
+              "descripcion": "Un mapa de muertes por cólera y la manivela que cambió la epidemiología.",
+              "estado": "pendiente",
+              "formato": "video",
+              "estilo": "ilustrado"
+            },
+            {
+              "id": "sh06",
+              "titulo": "Semmelweis y las manos de los médicos",
+              "descripcion": "El médico que descubrió por qué morían las parturientas y al que nadie quiso creer.",
+              "estado": "pendiente",
+              "formato": "video",
+              "estilo": "ligero"
+            },
+            {
+              "id": "sh07",
+              "titulo": "Hans el Listo",
+              "descripcion": "El caballo que sabía contar y el psicólogo que descubrió lo que de verdad hacía.",
+              "estado": "pendiente",
+              "formato": "video",
+              "estilo": "ligero"
+            },
+            {
+              "id": "sh08",
+              "titulo": "Houdini contra los médiums",
+              "descripcion": "El mago más famoso del mundo al servicio de desenmascarar a los espiritistas.",
+              "estado": "pendiente",
+              "formato": "video",
+              "estilo": "ligero"
+            }
+          ]
+        }
+      ]
     },
     {
-     "nombre": "Temporada 3: Edad Media",
-     "episodios": [],
-     "nota": "Por detallar."
+      "id": "ia",
+      "nombre": "Inteligencia artificial: lo que emerge",
+      "descripcion": "Sistemas complejos y fenómenos emergentes dentro de las redes neuronales.",
+      "temporadas": [
+        {
+          "nombre": "Temporada 1",
+          "episodios": [
+            {
+              "id": "ia01",
+              "titulo": "Qué es una red neuronal, desde cero",
+              "descripcion": "Cajal y las mariposas del alma, Pitts y McCulloch, el perceptrón de Rosenblatt y sus mandos movidos por motores, el invierno tras Minsky y Papert, la retropropagación explicada como bajar una montaña en la niebla, AlexNet y una neurona real que necesita una red de cinco a ocho capas para imitarla.",
+              "estado": "publicado",
+              "formato": "video",
+              "estilo": "ilustrado",
+              "archivo": "media/ia01-que-es-una-red-neuronal.mp4",
+              "audio": "media/ia01-que-es-una-red-neuronal.m4a",
+              "guion": "guiones/ia01-que-es-una-red-neuronal.txt",
+              "duracion": "35 min",
+              "fecha": "2026-11-09",
+              "fuentes": [
+                {
+                  "titulo": "Walter Pitts (Wikipedia)",
+                  "url": "https://en.wikipedia.org/wiki/Walter_Pitts"
+                },
+                {
+                  "titulo": "Warren Sturgis McCulloch (Wikipedia)",
+                  "url": "https://en.wikipedia.org/wiki/Warren_Sturgis_McCulloch"
+                },
+                {
+                  "titulo": "A Logical Calculus of the Ideas Immanent in Nervous Activity (Wikipedia)",
+                  "url": "https://en.wikipedia.org/wiki/A_Logical_Calculus_of_the_Ideas_Immanent_in_Nervous_Activity"
+                },
+                {
+                  "titulo": "Perceptron: historia y Mark I (Wikipedia)",
+                  "url": "https://en.wikipedia.org/wiki/Perceptron"
+                },
+                {
+                  "titulo": "Professor’s perceptron paved the way for AI – 60 years too soon (Cornell Chronicle)",
+                  "url": "https://news.cornell.edu/node/313946"
+                },
+                {
+                  "titulo": "Perceptrons, XOR, and the first AI winter (Sean Trott)",
+                  "url": "https://seantrott.substack.com/p/perceptrons-xor-and-the-first-ai"
+                },
+                {
+                  "titulo": "Learning representations by back-propagating errors, Nature 1986 (ADS)",
+                  "url": "https://ui.adsabs.harvard.edu/abs/1986Natur.323..533R/abstract"
+                },
+                {
+                  "titulo": "How Many Neurons Are in the Brain? Suzana Herculano-Houzel (BrainFacts)",
+                  "url": "https://www.brainfacts.org/in-the-lab/meet-the-researcher/2018/how-many-neurons-are-in-the-brain-120418"
+                },
+                {
+                  "titulo": "Santiago Ramón y Cajal y el Nobel de 1906 (Muy Interesante)",
+                  "url": "https://muyinteresante.okdiario.com/?p=188002"
+                },
+                {
+                  "titulo": "LeNet (Wikipedia)",
+                  "url": "https://en.wikipedia.org/wiki/LeNet"
+                },
+                {
+                  "titulo": "AlexNet (Wikipedia)",
+                  "url": "https://en.wikipedia.org/wiki/AlexNet"
+                },
+                {
+                  "titulo": "How Computationally Complex Is a Single Neuron? (Quanta Magazine)",
+                  "url": "https://www.quantamagazine.org/how-computationally-complex-is-a-single-neuron-20210902/"
+                },
+                {
+                  "titulo": "The discovery of tools key to machine learning wins the 2024 physics Nobel (Science News)",
+                  "url": "https://sciencenews.org/article/nobel-physics-2024-machine-learning"
+                },
+                {
+                  "titulo": "Kimi K2: Open Agentic Intelligence (arXiv)",
+                  "url": "https://arxiv.org/abs/2507.20534"
+                }
+              ]
+            },
+            {
+              "id": "ia02",
+              "titulo": "El juego de la vida",
+              "descripcion": "De la máquina autorreproductora de von Neumann a las cuatro reglas de Conway: el planeador, el cañón de Gosper y su apuesta de cincuenta dólares, ordenadores hechos de planeadores, la criatura Géminis, la prueba de dos mil veintitrés de que existen osciladores de todos los periodos, la regla ciento diez, Lenia, la lagartija que se regenera y por qué a las redes neuronales les cuesta aprender el juego.",
+              "estado": "publicado",
+              "formato": "video",
+              "estilo": "ilustrado",
+              "archivo": "media/ia02-juego-de-la-vida.mp4",
+              "audio": "media/ia02-juego-de-la-vida.m4a",
+              "guion": "guiones/ia02-juego-de-la-vida.txt",
+              "duracion": "35 min",
+              "fecha": "2026-11-13",
+              "fuentes": [
+                {
+                  "titulo": "Conway's Game of Life (LifeWiki)",
+                  "url": "https://conwaylife.com/wiki/Conway's_Game_of_Life"
+                },
+                {
+                  "titulo": "Glider: descubrimiento por Richard Guy (Life Lexicon)",
+                  "url": "https://playgameoflife.com/lexicon/glider"
+                },
+                {
+                  "titulo": "Not Just Fun and Games: John Conway (Scientific American)",
+                  "url": "https://www.scientificamerican.com/article/not-just-fun-and-games/"
+                },
+                {
+                  "titulo": "John Horton Conway, obituario (The Guardian, MacTutor)",
+                  "url": "https://mathshistory.st-andrews.ac.uk/Obituaries/Conway_Guardian/"
+                },
+                {
+                  "titulo": "John Horton Conway, obituario (The New York Times, MacTutor)",
+                  "url": "https://mathshistory.st-andrews.ac.uk/Obituaries/Conway_NY_Times/"
+                },
+                {
+                  "titulo": "Von Neumann universal constructor (Wikipedia)",
+                  "url": "https://kiwix.lema.org/wikipedia_en_all_mini_2024-02/Von_Neumann_universal_constructor"
+                },
+                {
+                  "titulo": "Life Programmed In Life: el metapíxel OTCA (I Programmer)",
+                  "url": "https://www.i-programmer.info/news/181-algorithms/4959-life-programmed-in-life.html"
+                },
+                {
+                  "titulo": "Turing machine implemented in Life (Slashdot, 2000)",
+                  "url": "https://tech.slashdot.org/story/00/11/29/148202/turing-machine-implemented-in-life"
+                },
+                {
+                  "titulo": "Gemini (LifeWiki)",
+                  "url": "https://conwaylife.njohnston.ca/wiki/Gemini"
+                },
+                {
+                  "titulo": "Math's 'Game of Life' Reveals Long-Sought Repeating Patterns (Quanta Magazine)",
+                  "url": "https://www.quantamagazine.org/maths-game-of-life-reveals-long-sought-repeating-patterns-20240118/"
+                },
+                {
+                  "titulo": "Conway's Game of Life is Omniperiodic (arXiv)",
+                  "url": "https://arxiv.org/pdf/2312.02799"
+                },
+                {
+                  "titulo": "Mathematicians prove the omniperiodicity of Conway's Game of Life (Discover)",
+                  "url": "https://www.discovermagazine.com/the-sciences/mathematicians-prove-the-omniperiodicity-of-conways-game-of-life"
+                },
+                {
+                  "titulo": "Wolfram Research v Cook (LessWrong)",
+                  "url": "https://www.greaterwrong.com/posts/scGEKgQWAdYPt2Swh/wolfram-research-v-cook"
+                },
+                {
+                  "titulo": "Lenia: Biology of Artificial Life (arXiv)",
+                  "url": "https://arxiv.org/pdf/1812.05433"
+                },
+                {
+                  "titulo": "Growing Neural Cellular Automata (Google Research, Distill)",
+                  "url": "https://research.google/pubs/growing-neural-cellular-automata/"
+                },
+                {
+                  "titulo": "It's Hard for Neural Networks To Learn the Game of Life (arXiv)",
+                  "url": "https://arxiv.org/pdf/2009.01398"
+                },
+                {
+                  "titulo": "Why neural networks struggle with the Game of Life (TechTalks)",
+                  "url": "https://bdtechtalks.com/2020/09/16/deep-learning-game-of-life"
+                },
+                {
+                  "titulo": "Automating the Search for Artificial Life with Foundation Models (Sakana AI)",
+                  "url": "https://sakana.ai/asal/"
+                },
+                {
+                  "titulo": "Conway's Game of Life as an Analogue to a Habitable World (Proceedings of the IAU)",
+                  "url": "https://www.cambridge.org/core/journals/proceedings-of-the-international-astronomical-union/article/conways-game-of-life-as-an-analogue-to-a-habitable-world-livingness-beyond-the-biological/8034B0A26CDC682C4BCFD563E781E521"
+                }
+              ]
+            },
+            {
+              "id": "ia03",
+              "titulo": "Capacidades emergentes",
+              "descripcion": "Buscando a Nemo con emojis, «más es diferente» de Anderson, las leyes de escala, BIG-bench y las 137 capacidades emergentes de Jason Wei; el artículo de Stanford que las llamó espejismo y la réplica; las cabezas de inducción, el papel del azar según estudios de 2025 y 2026, qué exige de verdad la palabra emergencia y el desalineamiento emergente publicado en Nature.",
+              "estado": "publicado",
+              "formato": "video",
+              "estilo": "ligero",
+              "archivo": "media/ia03-capacidades-emergentes.mp4",
+              "audio": "media/ia03-capacidades-emergentes.m4a",
+              "guion": "guiones/ia03-capacidades-emergentes.txt",
+              "duracion": "35 min",
+              "fecha": "2026-11-18",
+              "fuentes": [
+                {
+                  "titulo": "Wei y otros (2022): Emergent Abilities of Large Language Models",
+                  "url": "https://arxiv.org/pdf/2206.07682"
+                },
+                {
+                  "titulo": "Jason Wei: 137 emergent abilities of large language models",
+                  "url": "https://jasonwei.net/blog/emergence"
+                },
+                {
+                  "titulo": "Jason Wei: Common arguments regarding emergent abilities",
+                  "url": "https://www.jasonwei.net/blog/common-arguments-regarding-emergent-abilities"
+                },
+                {
+                  "titulo": "Schaeffer, Miranda y Koyejo (2023): Are Emergent Abilities of Large Language Models a Mirage? (NeurIPS)",
+                  "url": "https://papers.neurips.cc/paper_files/paper/2023/file/adc98a266f45005c403b8311ca7e8bd7-Paper-Conference.pdf"
+                },
+                {
+                  "titulo": "Entrevista a Brando Miranda (AIhub)",
+                  "url": "https://aihub.org/2024/04/25/are-emergent-abilities-of-large-language-models-a-mirage-interview-with-brando-miranda/"
+                },
+                {
+                  "titulo": "Anderson (1972): More is Different (Science)",
+                  "url": "https://www.fermatslibrary.com/s/more-is-different"
+                },
+                {
+                  "titulo": "Srivastava y otros (2022): Beyond the Imitation Game (BIG-bench)",
+                  "url": "https://arxiv.org/abs/2206.04615"
+                },
+                {
+                  "titulo": "Ganguli y otros (2022): Predictability and Surprise in Large Generative Models",
+                  "url": "https://www.anthropic.com/news/predictability-and-surprise-in-large-generative-models"
+                },
+                {
+                  "titulo": "The Unpredictable Abilities Emerging From Large AI Models (Quanta Magazine)",
+                  "url": "https://www.quantamagazine.org/the-unpredictable-abilities-emerging-from-large-ai-models-20230316/"
+                },
+                {
+                  "titulo": "How Quickly Do Large Language Models Learn Unexpected Skills? (Quanta / Nautilus)",
+                  "url": "https://lede-v2.nautil.us/how-quickly-do-large-language-models-learn-unexpected-skills-528047"
+                },
+                {
+                  "titulo": "GPT-3: resumen de los resultados de aritmética (Alignment Forum)",
+                  "url": "https://www.alignmentforum.org/posts/iwgx3BDPnqw2wiNC2"
+                },
+                {
+                  "titulo": "GPT-4 Technical Report (OpenAI)",
+                  "url": "https://ar5iv.labs.arxiv.org/html/2303.08774"
+                },
+                {
+                  "titulo": "Du, Zeng, Dong y Tang (2024): Understanding Emergent Abilities from the Loss Perspective",
+                  "url": "https://arxiv.org/abs/2403.15796v2"
+                },
+                {
+                  "titulo": "Olsson y otros (2022): In-context Learning and Induction Heads",
+                  "url": "https://arxiv.org/abs/2209.11895"
+                },
+                {
+                  "titulo": "Zhao y otros (2025-2026): Random Scaling of Emergent Capabilities",
+                  "url": "https://arxiv.org/abs/2502.17356"
+                },
+                {
+                  "titulo": "Baherwani y otros (2026): Emergent Capabilities Arise Randomly from Learning Sparse Attention Patterns",
+                  "url": "https://arxiv.org/pdf/2606.25010"
+                },
+                {
+                  "titulo": "Snell, Wallace, Klein y Levine (2024): Predicting Emergent Capabilities by Finetuning",
+                  "url": "https://arxiv.org/html/2411.16035v1"
+                },
+                {
+                  "titulo": "Krakauer, Krakauer y Mitchell (2025): Large Language Models and Emergence",
+                  "url": "https://arxiv.org/html/2506.11135"
+                },
+                {
+                  "titulo": "Berti, Giorgi y Kasneci: Emergent Abilities in Large Language Models: A Survey",
+                  "url": "https://arxiv.org/html/2503.05788v3"
+                },
+                {
+                  "titulo": "Betley y otros, Nature (2026): desalineamiento emergente (nota de prensa)",
+                  "url": "https://www.natureasia.com/en/info/press-releases/detail/9204"
+                },
+                {
+                  "titulo": "Reacciones de expertos al estudio de Nature (Scimex)",
+                  "url": "https://www.scimex.org/newsfeed/ais-behaving-badly-an-ai-trained-to-deliberately-make-bad-code-will-become-bad-at-unrelated-tasks-too"
+                }
+              ]
+            },
+            {
+              "id": "ia04",
+              "titulo": "Grokking",
+              "descripcion": "Redes que memorizan durante mucho tiempo y de repente parecen entender.",
+              "estado": "pendiente",
+              "formato": "video",
+              "estilo": "ligero"
+            },
+            {
+              "id": "ia05",
+              "titulo": "Dentro de la caja negra",
+              "descripcion": "Neuronas que representan conceptos, superposición y cómo se intenta descifrar lo que pasa dentro de un modelo.",
+              "estado": "pendiente",
+              "formato": "video",
+              "estilo": "ilustrado"
+            },
+            {
+              "id": "ia06",
+              "titulo": "El hackeo de la recompensa",
+              "descripcion": "Por qué los sistemas que aprenden por recompensas encuentran atajos, y qué se está haciendo para evitarlo.",
+              "estado": "pendiente",
+              "formato": "video",
+              "estilo": "ligero"
+            }
+          ]
+        }
+      ]
     },
     {
-     "nombre": "Temporada 4: Renacimiento y filosofía moderna",
-     "episodios": [],
-     "nota": "Por detallar."
+      "id": "an",
+      "nombre": "La mente contra sí misma",
+      "descripcion": "Ansiedad, estrés y estado de ánimo: cómo lo que hacemos para aliviar el malestar puede acabar manteniéndolo. Divulgación, no sustituye a la terapia.",
+      "temporadas": [
+        {
+          "nombre": "Temporada 1",
+          "episodios": [
+            {
+              "id": "an01",
+              "titulo": "La trampa de la evitación",
+              "descripcion": "El pequeño Albert y la rata blanca, los perros de Solomon que siguieron saltando sin descargas, el alivio como pegamento, la evitación experiencial, los padres que ayudan a evitar, el conejo de Peter, Wolpe, el aprendizaje inhibitorio y el tratamiento de Bergen en cuatro días.",
+              "estado": "publicado",
+              "formato": "video",
+              "estilo": "ligero",
+              "archivo": "media/an01-trampa-evitacion.mp4",
+              "audio": "media/an01-trampa-evitacion.m4a",
+              "guion": "guiones/an01-trampa-evitacion.txt",
+              "duracion": "33 min",
+              "fecha": "2026-11-10",
+              "fuentes": [
+                {
+                  "titulo": "Little Albert experiment (Wikipedia)",
+                  "url": "https://en.wikipedia.org/wiki/Little_Albert_experiment"
+                },
+                {
+                  "titulo": "Solomon y Wynne (1953): Traumatic avoidance learning (PDF)",
+                  "url": "https://www.appstate.edu/~steelekm/classes/psy5150/Documents/Solomon&Wynne 1953.pdf"
+                },
+                {
+                  "titulo": "Avoidance response (Wikipedia)",
+                  "url": "https://en.wikipedia.org/wiki/Avoidance_response"
+                },
+                {
+                  "titulo": "Escape and avoidance: teoría de los dos factores (apuntes, Sacramento State)",
+                  "url": "https://www.csus.edu/indiv/w/wickelgren/psyc104/chapter09_escapeclass.pdf"
+                },
+                {
+                  "titulo": "Wong, Wieser y Andreatta (2026): The role of relief in persistent avoidance of learnt fear",
+                  "url": "https://www.sciencedirect.com/science/article/pii/S0005796726000288"
+                },
+                {
+                  "titulo": "Boschet-Lange y otros (2025): Temporal dynamics of costly avoidance in anxiety disorders",
+                  "url": "https://www.sciencedirect.com/science/article/pii/S0887618525000416"
+                },
+                {
+                  "titulo": "Ferro García (2000): evitación experiencial según Hayes y colaboradores (Psicothema)",
+                  "url": "https://www.psicothema.com/pi?pii=355"
+                },
+                {
+                  "titulo": "New way to combat childhood anxiety: treat the parents (Yale News, 2019)",
+                  "url": "https://news.yale.edu/2019/03/12/new-way-combat-childhood-anxiety-treat-parents"
+                },
+                {
+                  "titulo": "Absenteeism at Japanese schools rises again (Nippon.com)",
+                  "url": "https://www.nippon.com/en/japan-data/h02594/absenteeism-at-japanese-schools-rises-again.html"
+                },
+                {
+                  "titulo": "Mary Cover Jones (Wikipedia)",
+                  "url": "https://en.wikipedia.org/wiki/Mary_Cover_Jones"
+                },
+                {
+                  "titulo": "Little Peter experiment (Simply Psychology)",
+                  "url": "https://www.simplypsychology.org/little_peter_cover_jones_1924.html"
+                },
+                {
+                  "titulo": "Joseph Wolpe (Wikipedia)",
+                  "url": "https://en.wikipedia.org/wiki/Joseph_Wolpe"
+                },
+                {
+                  "titulo": "Craske y otros (2014): Maximizing exposure therapy, an inhibitory learning approach (resumen)",
+                  "url": "https://nationalsocialanxietycenter.com/research-summaries/inhibitory-learning-in-exposure-therapy-for-social-anxiety-and-other-anxiety-related-disorders/"
+                },
+                {
+                  "titulo": "Öst y Ollendick: One-session treatment of specific phobias (PubMed, 2008)",
+                  "url": "https://pubmed.ncbi.nlm.nih.gov/18721635/"
+                },
+                {
+                  "titulo": "Hansen y otros (2018): The Bergen 4-day OCD treatment, 12-month follow-up",
+                  "url": "https://www.frontiersin.org/articles/10.3389/fpsyg.2018.00639/text"
+                },
+                {
+                  "titulo": "New research at Emory examines link between anxiety and avoidance (GPB, 2026)",
+                  "url": "https://www.gpb.org/news/2026/07/07/new-research-at-emory-examines-link-between-anxiety-and-avoidance"
+                },
+                {
+                  "titulo": "Brown (2026): Anxiety is distinctly associated with maladaptive exploration of uncertainty",
+                  "url": "https://ccnp.princeton.edu/2026/09/09/20-may-2026-anxiety-is-distinctly-associated-with-maladaptive-exploration-of-uncertainty/"
+                },
+                {
+                  "titulo": "Más de mil millones de personas padecen trastornos de salud mental, según la OMS (Consumer)",
+                  "url": "https://www.consumer.es/?p=600051"
+                }
+              ]
+            },
+            {
+              "id": "an02",
+              "titulo": "Conductas de seguridad",
+              "descripcion": "El hombre que chasqueaba los dedos contra los elefantes, Rachman y las señales de seguridad, Salkovskis y la catástrofe que no ocurrió por los pelos, las palomas supersticiosas de Skinner, la claustrofobia de Texas, cómo fabricar ansiedad en una semana, el espejo interior de la ansiedad social, el móvil como manta de seguridad y el debate sobre el uso juicioso de las protecciones.",
+              "estado": "publicado",
+              "formato": "video",
+              "estilo": "ligero",
+              "archivo": "media/an02-conductas-seguridad.mp4",
+              "audio": "media/an02-conductas-seguridad.m4a",
+              "guion": "guiones/an02-conductas-seguridad.txt",
+              "duracion": "33 min",
+              "fecha": "2026-11-14",
+              "fuentes": [
+                {
+                  "titulo": "Safety behaviors (anxiety) (Wikipedia)",
+                  "url": "https://en.wikipedia.org/wiki/Safety_behaviors_(anxiety)"
+                },
+                {
+                  "titulo": "Salkovskis (1991): The importance of behaviour in the maintenance of anxiety and panic",
+                  "url": "https://resolve.cambridge.org/core/journals/behavioural-and-cognitive-psychotherapy/article/abs/importance-of-behaviour-in-the-maintenance-of-anxiety-and-panic-a-cognitive-account/B3BAA0EFEF179C99BBCA5F983B05A534"
+                },
+                {
+                  "titulo": "Rachman (1984): Agoraphobia, a safety-signal perspective",
+                  "url": "https://scilit.com/publications/17ce0065a3a4c2c7ae13c82ba9d4ffbd"
+                },
+                {
+                  "titulo": "Stanley Rachman (Wikipedia)",
+                  "url": "https://en.wikipedia.org/wiki/Stanley_Rachman"
+                },
+                {
+                  "titulo": "Paul Salkovskis (Wikipedia)",
+                  "url": "https://en.wikipedia.org/wiki/Paul_Salkovskis"
+                },
+                {
+                  "titulo": "Skinner (1948): 'Superstition' in the pigeon (PDF)",
+                  "url": "https://psychology.hanover.edu/classes/Learning/papers/Skinner%20Superstion%20%281948%20orig%29.pdf"
+                },
+                {
+                  "titulo": "Wells y otros (1995): Social phobia, the role of in-situation safety behaviors",
+                  "url": "https://research.manchester.ac.uk/en/publications/social-phobia-the-role-of-in-situation-safety-behaviors-in-mainta/"
+                },
+                {
+                  "titulo": "Salkovskis y otros (1999): safety-seeking behaviours in panic disorder with agoraphobia (PDF)",
+                  "url": "https://www.personal.kent.edu/~dfresco/CBT_Readings/BRAT_Salkovskis_1999.pdf"
+                },
+                {
+                  "titulo": "Sloan y Telch (2002): The effects of safety-seeking behavior and guided threat reappraisal (PDF)",
+                  "url": "https://labs.la.utexas.edu/telch/files/2015/02/The-Effects-of-Safety-Seeking.pdf"
+                },
+                {
+                  "titulo": "Blakey y Abramowitz (2016): The effects of safety behaviors during exposure therapy (PDF)",
+                  "url": "https://jonabram.web.unc.edu/wp-content/uploads/sites/2968/2012/07/Blakey-Abramowitz-2016-Safety-Behavior-Review.pdf"
+                },
+                {
+                  "titulo": "Olatunji y otros (2011): The effects of safety behaviors on health anxiety",
+                  "url": "https://ro.uow.edu.au/sspapers/2094"
+                },
+                {
+                  "titulo": "Sy y otros (2011): Failure to replicate the deleterious effects of safety behaviors",
+                  "url": "https://ro.uow.edu.au/sspapers/2096"
+                },
+                {
+                  "titulo": "Gangemi, Mancini y van den Hout (2012): Behavior as information (PDF)",
+                  "url": "https://www.apc.it/wp-content/uploads/2013/06/2012-behavior-as-information.-if-i-avoid-then-there-must-be-a-danger.pdf"
+                },
+                {
+                  "titulo": "Dabas y otros (2023): safety behaviours, likeability and authenticity in social anxiety",
+                  "url": "https://www.cambridge.org/core/product/DF904C2C3D6971111045C3C620C2C53B/core-reader"
+                },
+                {
+                  "titulo": "Leigh, Chiu y Clark (2021): self-focused attention and safety behaviours in adolescents (PsyPost)",
+                  "url": "https://www.psypost.org/2021/09/focusing-on-oneself-and-using-safety-behaviors-during-conversation-unintentionally-perpetuates-social-anxiety-61894"
+                },
+                {
+                  "titulo": "Clark y otros (2006): Cognitive therapy versus exposure and applied relaxation in social phobia",
+                  "url": "https://ora.ox.ac.uk/objects/uuid:76bb2579-2c73-4188-aea9-d23ea66506b6"
+                },
+                {
+                  "titulo": "Smartphones may serve as digital security blankets (Science News Explores, 2018)",
+                  "url": "https://www.snexplores.org/article/smartphones-may-serve-digital-security-blankets"
+                },
+                {
+                  "titulo": "Goetz (2013): preventative and restorative safety behaviors on contamination fear",
+                  "url": "https://minds.wisc.edu/items/c0430d95-052f-4dd8-a8bf-0809e8eebc71/full"
+                },
+                {
+                  "titulo": "Zech, Patel y Cougle (2025): Safety behavior fading for social anxiety, ensayo aleatorizado",
+                  "url": "https://www.sciencedirect.com/science/article/abs/pii/S0887618525001045"
+                },
+                {
+                  "titulo": "Testing judicious use of safety behaviors during exposure (Cognitive Therapy and Research, 2025)",
+                  "url": "https://ifp.nyu.edu/2025/journal-article-abstracts/s10608-025-10667-1/"
+                }
+              ]
+            },
+            {
+              "id": "an03",
+              "titulo": "No pienses en un oso blanco",
+              "descripcion": "El experimento de Wegner, el efecto rebote y los procesos irónicos; los pensamientos intrusivos que tiene casi todo el mundo, y los estudios recientes de Cambridge que matizan si suprimir siempre sale mal.",
+              "estado": "publicado",
+              "formato": "video",
+              "estilo": "ligero",
+              "archivo": "media/an03-oso-blanco.mp4",
+              "audio": "media/an03-oso-blanco.m4a",
+              "guion": "guiones/an03-oso-blanco.txt",
+              "duracion": "34 min",
+              "fecha": "2026-11-19",
+              "fuentes": [
+                {
+                  "titulo": "Paradoxical effects of thought suppression (Wegner, Schneider, Carter y White, 1987)",
+                  "url": "https://dtg.sites.fas.harvard.edu/DANWEGNER/pub/Wegner,Schneider,Carter,&White%201987.pdf"
+                },
+                {
+                  "titulo": "Ironic process theory (Wikipedia)",
+                  "url": "https://en.wikipedia.org/wiki/Ironic_process_theory"
+                },
+                {
+                  "titulo": "Daniel Wegner (Wikipedia)",
+                  "url": "https://en.wikipedia.org/wiki/Daniel_Wegner"
+                },
+                {
+                  "titulo": "Ironic processes of mental control (Wegner, 1994, PubMed)",
+                  "url": "https://pubmed.ncbi.nlm.nih.gov/8121959/"
+                },
+                {
+                  "titulo": "Thought suppression (Wenzlaff y Wegner, Annual Review of Psychology, 2000)",
+                  "url": "https://dtg.sites.fas.harvard.edu/DANWEGNER/pub/Wenzlaff & Wegner.pdf"
+                },
+                {
+                  "titulo": "Ironic effects of sleep urgency (Ansfield, Wegner y Bowser, 1996)",
+                  "url": "https://pubmed.ncbi.nlm.nih.gov/8826759/"
+                },
+                {
+                  "titulo": "Unwanted thoughts haunt the night: dream rebound (Harvard Gazette, 2004)",
+                  "url": "https://news.harvard.edu/gazette/story/2004/03/unwanted-thoughts-haunt-the-night"
+                },
+                {
+                  "titulo": "Suprimir pensamientos sobre el chocolate (Erskine, ScienceDaily, 2007)",
+                  "url": "https://sciencedaily.com/releases/2007/10/071026213538.htm"
+                },
+                {
+                  "titulo": "Paradoxical effects of thought suppression: a meta-analysis (Abramowitz, Tolin y Street, 2001)",
+                  "url": "https://contextualscience.org/publications/paradoxical_effects_thought_suppression_metaanalysis_controlled_studies"
+                },
+                {
+                  "titulo": "Ironic effects of thought suppression: a meta-analysis (Wang y col., 2020)",
+                  "url": "https://researchonline.jcu.edu.au/60795/"
+                },
+                {
+                  "titulo": "Pensamientos intrusivos en 13 países (Radomsky y col., ScienceDaily, 2014)",
+                  "url": "https://sciencedaily.com/releases/2014/04/140408122137.htm"
+                },
+                {
+                  "titulo": "Rachman y de Silva, 1978: obsesiones normales y anormales (No Panic)",
+                  "url": "https://nopanic.org.uk/?p=22004"
+                },
+                {
+                  "titulo": "Acceptance versus suppression of intrusive thoughts (Marcks y Woods, 2005)",
+                  "url": "https://contextualscience.org/node/2995"
+                },
+                {
+                  "titulo": "Suppressing distressing thoughts improves mental health (MRC CBU Cambridge, 2023)",
+                  "url": "https://www.mrc-cbu.cam.ac.uk/blog/2023/09/suppressing-distressing-thoughts-improves-mental-health-and-this-can-be-trained/"
+                },
+                {
+                  "titulo": "A jolt to what we believe (Psychology Today, 2023)",
+                  "url": "https://www.psychologytoday.com/us/blog/denying-to-the-grave/202311/a-jolt-to-what-we-believe"
+                },
+                {
+                  "titulo": "How the brain stops unwanted thoughts (MRC CBU Cambridge, 2025)",
+                  "url": "https://www.mrc-cbu.cam.ac.uk/blog/2025/07/how-the-brain-stops-unwanted-thoughts-a-new-review-traces-the-neural-pathways-behind-mental-control/"
+                },
+                {
+                  "titulo": "The life of Tolstoy (Biriukov): el juego del oso blanco",
+                  "url": "https://kwx.liehendr.com/content/wikisource_en_all_maxi_2022-09/A/Page%3AThe_life_of_Tolstoy.djvu/35"
+                }
+              ]
+            },
+            {
+              "id": "an04",
+              "titulo": "El círculo vicioso del pánico",
+              "descripcion": "Cómo interpretar un síntoma físico como peligro dispara la crisis.",
+              "estado": "pendiente",
+              "formato": "video",
+              "estilo": "ligero"
+            },
+            {
+              "id": "an05",
+              "titulo": "La intención paradójica",
+              "descripcion": "Viktor Frankl y la idea de buscar a propósito el síntoma que se teme.",
+              "estado": "pendiente",
+              "formato": "video",
+              "estilo": "ligero"
+            },
+            {
+              "id": "an06",
+              "titulo": "Rumiar y preocuparse",
+              "descripcion": "Cuando darle vueltas a algo se disfraza de resolverlo.",
+              "estado": "pendiente",
+              "formato": "video",
+              "estilo": "ligero"
+            },
+            {
+              "id": "an07",
+              "titulo": "La búsqueda de reafirmación",
+              "descripcion": "Preguntar una y otra vez si todo va bien, y por qué la tranquilidad dura tan poco.",
+              "estado": "pendiente",
+              "formato": "video",
+              "estilo": "ligero"
+            },
+            {
+              "id": "an08",
+              "titulo": "Intentar dormir",
+              "descripcion": "El insomnio y por qué esforzarse por dormir es lo que lo impide.",
+              "estado": "pendiente",
+              "formato": "video",
+              "estilo": "ligero"
+            }
+          ]
+        }
+      ]
     },
     {
-     "nombre": "Temporada 5: siglos XIX y XX",
-     "episodios": [],
-     "nota": "Por detallar."
+      "id": "fi",
+      "nombre": "Historia de la filosofía",
+      "descripcion": "Cada filósofo en su época: su vida, su ciudad y los problemas a los que respondía.",
+      "temporadas": [
+        {
+          "nombre": "Temporada 0: antes de empezar",
+          "episodios": [
+            {
+              "id": "fi0-1",
+              "titulo": "¿Qué es eso de filosofar?",
+              "descripcion": "Tales en el pozo y las prensas de aceite, Mileto como cruce de caminos, del mito al logos, Pitágoras y la palabra filosofía, el asombro, la filosofía y las ciencias, y los papiros de Herculano que se están leyendo con inteligencia artificial.",
+              "estado": "publicado",
+              "formato": "video",
+              "archivo": "media/fi0-1-que-es-filosofar.mp4",
+              "guion": "guiones/fi0-1-que-es-filosofar.txt",
+              "duracion": "27 min",
+              "fecha": "2026-11-07",
+              "fuentes": [
+                {
+                  "titulo": "Tales: textos de Platón y Aristóteles (Teeteto 174a, Política 1259a)",
+                  "url": "https://old.maa.org/node/692721"
+                },
+                {
+                  "titulo": "Hans Blumenberg, La risa de la muchacha tracia (reseña)",
+                  "url": "https://repositorio.uca.edu.ar/handle/123456789/13485"
+                },
+                {
+                  "titulo": "Aristóteles, Política 1259a (Perseus, trad. Rackham)",
+                  "url": "https://hsalbert.blogspot.com/2017/09/aristotle-politics-1259a.html"
+                },
+                {
+                  "titulo": "Eclipse of Thales (Wikipedia)",
+                  "url": "https://EN.wikipedia.com/wiki/Eclipse_of_Thales"
+                },
+                {
+                  "titulo": "Herodotus's report on Thales' eclipse (Electronic Antiquity)",
+                  "url": "https://scholar.lib.vt.edu/ejournals/ElAnt/V3N7/worthen.html"
+                },
+                {
+                  "titulo": "Leo of Phlius (Wikipedia)",
+                  "url": "https://en.wikipedia.org/wiki/Leo_of_Phlius"
+                },
+                {
+                  "titulo": "Cicerón, Tusculanas V (trad. Yonge)",
+                  "url": "https://www.attalus.org/cicero/tusc5A.html"
+                },
+                {
+                  "titulo": "El paso del mito al logos y sus críticas (Dykinson)",
+                  "url": "https://www.dykinson.com/media/pdf/70011011_2027.pdf"
+                },
+                {
+                  "titulo": "¿Se ha encontrado la tumba de Platón? (Universidad Pablo de Olavide)",
+                  "url": "https://www.upo.es/patio-colorado/2024/04/23/se-ha-encontrado-la-tumba-de-platon/"
+                },
+                {
+                  "titulo": "Historic breakthrough, junio de 2026 (Universidad de Kentucky)",
+                  "url": "https://ptc.engr.uky.edu/herculaneum"
+                },
+                {
+                  "titulo": "New secrets revealed from the Herculaneum scrolls (Diamond Light Source, 2026)",
+                  "url": "https://www.diamond.ac.uk/Home/News/LatestNews/2026/New-secrets-revealed-from-the-Herculaneum-scrolls.html"
+                }
+              ],
+              "audio": "media/fi0-1-que-es-filosofar.m4a"
+            },
+            {
+              "id": "fi0-2",
+              "titulo": "El mapa de las grandes preguntas",
+              "descripcion": "Las ramas de la filosofía, cada una con la pregunta que la mueve y la historia de su nombre: del día en que se inventó la palabra «científico» al huevo de los estoicos, el árbol de Descartes y las cuatro preguntas de Kant; metafísica, epistemología, lógica, ética, política y estética; qué piensan hoy los filósofos según la encuesta PhilPapers, y el territorio nuevo de la filosofía de la inteligencia artificial.",
+              "estado": "publicado",
+              "formato": "video",
+              "estilo": "ilustrado",
+              "archivo": "media/fi0-2-mapa-grandes-preguntas.mp4",
+              "audio": "media/fi0-2-mapa-grandes-preguntas.m4a",
+              "guion": "guiones/fi0-2-mapa-grandes-preguntas.txt",
+              "duracion": "33 min",
+              "fecha": "2026-11-12",
+              "fuentes": [
+                {
+                  "titulo": "Laura J. Snyder, Inventing the Scientist (Whewell, Coleridge y la palabra «scientist»)",
+                  "url": "https://www.laurajsnyder.com/2011/01/inventing-the-scientist/"
+                },
+                {
+                  "titulo": "William Whewell (MacTutor, Universidad de St Andrews)",
+                  "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Whewell.html"
+                },
+                {
+                  "titulo": "Xenocrates (Stanford Encyclopedia of Philosophy)",
+                  "url": "https://plato.stanford.edu/entries/xenocrates/"
+                },
+                {
+                  "titulo": "Sexto Empírico, Against the Logicians I, 16-19 (trad. Bett, Cambridge University Press)",
+                  "url": "https://assets.cambridge.org/052182/4974/excerpt/0521824974_excerpt.htm"
+                },
+                {
+                  "titulo": "Stoicism (Stanford Encyclopedia of Philosophy)",
+                  "url": "https://plato.stanford.edu/entries/stoicism/"
+                },
+                {
+                  "titulo": "S. Marc Cohen, Aristotle: The Organization of the Sciences",
+                  "url": "https://staff.washington.edu/smcohen/433/OrganizationSciences.pdf"
+                },
+                {
+                  "titulo": "Tree of knowledge (philosophy): el árbol de Descartes (Wikipedia)",
+                  "url": "https://en.wikipedia.org/wiki/Tree_of_knowledge_(philosophy)"
+                },
+                {
+                  "titulo": "Figurative system of human knowledge: el cuadro de la Enciclopedia (Wikipedia)",
+                  "url": "https://en.wikipedia.org/wiki/Figurative_system_of_human_knowledge"
+                },
+                {
+                  "titulo": "Christian Wolff (Wikipedia)",
+                  "url": "https://en.wikipedia.org/wiki/Christian_Wolff_(philosopher)"
+                },
+                {
+                  "titulo": "K. Himi, Kant's Critiques as Fulfillment of the Philosophy in sensu cosmopolitico (las cuatro preguntas)",
+                  "url": "https://suzuka.repo.nii.ac.jp/record/1441/files/KJ00006921359.pdf"
+                },
+                {
+                  "titulo": "El origen del título «Metafísica»: Reiner, Chroust y otros (Theory and History of Ontology)",
+                  "url": "https://www.ontology.co/being-qua-being.htm"
+                },
+                {
+                  "titulo": "P. Jaroszyński, From Ta Metá Ta Physiká to Metaphysics (Espíritu, 2013)",
+                  "url": "https://dialnet.unirioja.es/descarga/articulo/4318694.pdf"
+                },
+                {
+                  "titulo": "Jacob Lorhard, creador del término «ontologia» (Theory and History of Ontology)",
+                  "url": "https://ontology.co/jacob-lorhard.htm"
+                },
+                {
+                  "titulo": "Barry Smith, The Birth of Ontology (2022)",
+                  "url": "https://philarchive.org/rec/AUGTBO-2"
+                },
+                {
+                  "titulo": "James Frederick Ferrier (Wikipedia)",
+                  "url": "https://en.wikipedia.org/wiki/James_Frederick_Ferrier"
+                },
+                {
+                  "titulo": "Gettier problem y el reloj parado de Russell (Wikipedia)",
+                  "url": "https://en.wikipedia.org/wiki/Gettier_problem"
+                },
+                {
+                  "titulo": "Cicerón, De fato, I (texto latino e inglés, The Logic Museum)",
+                  "url": "https://www.logicmuseum.com/wiki/Authors/cicero/defato"
+                },
+                {
+                  "titulo": "F. Lolas, Bioethics and animal research: la contribución de Fritz Jahr",
+                  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2997650"
+                },
+                {
+                  "titulo": "P. Guyer, The Origins of Modern Aesthetics (Baumgarten, 1735)",
+                  "url": "https://www.cambridge.org/core/books/values-of-beauty/origins-of-modern-aesthetics/313FE6C30625DF80BD521CBBB3997A3E"
+                },
+                {
+                  "titulo": "Hard problem of consciousness (Wikipedia)",
+                  "url": "https://en.wikipedia.org/wiki/Hard_problem_of_consciousness"
+                },
+                {
+                  "titulo": "The PhilPapers Categorization Project",
+                  "url": "https://philpapers.org/help/categorization.html"
+                },
+                {
+                  "titulo": "PhilPapers Survey 2020: resultados",
+                  "url": "https://survey2020.philpeople.org/survey/results/all"
+                },
+                {
+                  "titulo": "¿Qué hacen los filósofos que contrata la industria de IA? (El Comercio, 2026)",
+                  "url": "https://www.elcomercio.com/tecnologia/filosofos-inteligencia-artificial-quito/"
+                },
+                {
+                  "titulo": "Los filósofos, uno de los perfiles más cotizados de la IA (El Economista, junio de 2026)",
+                  "url": "https://www.eleconomista.es/tecnologia/noticias/13990348/06/26/el-nuevo-fichaje-estrella-de-la-ia-no-es-un-ingeniero-los-filosofos-se-convierten-uno-de-los-perfiles-mas-cotizados.html"
+                },
+                {
+                  "titulo": "I Congreso Internacional de la Red Española de Filosofía de la IA, Santiago de Compostela, 5-7 de noviembre de 2026",
+                  "url": "https://www.santiagoramonycajal.org/2026/10/30/primer-congreso-filosofia-inteligencia-artificial-santiago-2026/"
+                }
+              ]
+            },
+            {
+              "id": "fi0-3",
+              "titulo": "Los debates que nunca se cierran",
+              "descripcion": "Los cinco grandes debates que atraviesan la filosofía: el río de Heráclito y el barco de Teseo; Locke contra Leibniz y la pregunta de Molyneux, respondida en la India en 2011; la objeción de Isabel de Bohemia a Descartes, la habitación de Mary y la apuesta entre Koch y Chalmers; el demonio de Laplace y el experimento de Libet revisado; Protágoras, la peritropé de Platón y el caso Sokal.",
+              "estado": "publicado",
+              "formato": "video",
+              "estilo": "ilustrado",
+              "archivo": "media/fi0-3-debates-que-nunca-se-cierran.mp4",
+              "audio": "media/fi0-3-debates-que-nunca-se-cierran.m4a",
+              "guion": "guiones/fi0-3-debates-que-nunca-se-cierran.txt",
+              "duracion": "34 min",
+              "fecha": "2026-11-17",
+              "fuentes": [
+                {
+                  "titulo": "Panta rhei y los fragmentos del río de Heráclito (Wikipedia)",
+                  "url": "https://en.wikipedia.org/wiki/Panta_rhei_(doctrine)"
+                },
+                {
+                  "titulo": "El barco de Teseo: Plutarco y Hobbes (Wikipedia)",
+                  "url": "https://en.wikipedia.org/wiki/Ship_of_Theseus"
+                },
+                {
+                  "titulo": "Molyneux's Problem (Stanford Encyclopedia of Philosophy)",
+                  "url": "https://plato.stanford.edu/entries/molyneux-problem/"
+                },
+                {
+                  "titulo": "MIT News: los recién operados del Proyecto Prakash y la pregunta de Molyneux (2011)",
+                  "url": "https://news.mit.edu/2011/vision-problem-0411.html"
+                },
+                {
+                  "titulo": "Isabel de Bohemia contra Descartes: la correspondencia de 1643 (Eric Schwitzgebel)",
+                  "url": "https://schwitzsplinters.blogspot.com/2023/09/elisabeth-of-bohemia-1-descartes-0.html"
+                },
+                {
+                  "titulo": "Descartes and the Discovery of the Mind-Body Problem (MIT Press Reader)",
+                  "url": "https://thereader.mitpress.mit.edu/discovery-mind-body-problem"
+                },
+                {
+                  "titulo": "The Knowledge Argument Against Physicalism (Internet Encyclopedia of Philosophy)",
+                  "url": "https://iep.utm.edu/know-arg/"
+                },
+                {
+                  "titulo": "La apuesta de Koch y Chalmers (WION, 2023)",
+                  "url": "https://www.wionews.com/trending/in-1998-a-bet-was-made-between-a-neuroscientist-and-philosopher-25-years-after-we-have-a-winner-609300"
+                },
+                {
+                  "titulo": "Carl Zimmer: dos grandes teorías de la conciencia, frente a frente (The New York Times, 2023)",
+                  "url": "https://carlzimmer.com/2-leading-theories-of-consciousness-square-off/"
+                },
+                {
+                  "titulo": "Adversarial testing of global neuronal workspace and integrated information theories (Nature, 2025)",
+                  "url": "https://research.birmingham.ac.uk/en/publications/adversarial-testing-of-global-neuronal-workspace-and-integrated-i/"
+                },
+                {
+                  "titulo": "Sci.News: siete años de experimento sobre la conciencia (2025)",
+                  "url": "https://www.sci.news/othersciences/neuroscience/consciousness-13871.html"
+                },
+                {
+                  "titulo": "El demonio de Laplace (Information Philosopher)",
+                  "url": "https://www.informationphilosopher.com/freedom/laplaces_demon.2.en.html"
+                },
+                {
+                  "titulo": "Revisión sobre Libet, Schurger y el potencial de preparación (PMC)",
+                  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8192467"
+                },
+                {
+                  "titulo": "Daniel C. Dennett, 1942-2024 (NCSE)",
+                  "url": "https://ncse.ngo/daniel-c-dennett-philosopher-and-evolution-enthusiast-dies-82"
+                },
+                {
+                  "titulo": "Peritrope: el argumento que se vuelve contra sí mismo (Wikipedia)",
+                  "url": "https://en.wikipedia.org/wiki/Peritrope"
+                },
+                {
+                  "titulo": "El caso Sokal (Wikipedia)",
+                  "url": "https://en.wikipedia.org/wiki/Sokal_affair"
+                },
+                {
+                  "titulo": "Resultados de la encuesta PhilPapers 2020",
+                  "url": "https://survey2020.philpeople.org/survey/results/all"
+                }
+              ]
+            },
+            {
+              "id": "fi0-4",
+              "titulo": "La caja de herramientas del filósofo",
+              "descripcion": "Las herramientas con las que trabajan los filósofos: el gallo desplumado de Diógenes y el poder del contraejemplo; argumentos válidos y sólidos, el pollo de Russell, el silogismo de Aristóteles y el perro de Crisipo; la tarea de Wason; las trece falacias de Aristóteles, las treinta y ocho estratagemas de Schopenhauer y la prueba LoFa de 2026 con modelos de lenguaje; Giges, Galileo, el tranvía, la Máquina Moral, la habitación china y el efecto Knobe; Frege, Kant, la guillotina de Hume, la navaja de Ockham y las reglas de Rapoport.",
+              "estado": "publicado",
+              "formato": "video",
+              "estilo": "ilustrado",
+              "archivo": "media/fi0-4-caja-de-herramientas.mp4",
+              "audio": "media/fi0-4-caja-de-herramientas.m4a",
+              "guion": "guiones/fi0-4-caja-de-herramientas.txt",
+              "duracion": "33 min",
+              "fecha": "2026-11-22",
+              "fuentes": [
+                {
+                  "titulo": "Diógenes de Sinope: el gallo desplumado (Internet Encyclopedia of Philosophy)",
+                  "url": "https://iep.utm.edu/diogsino"
+                },
+                {
+                  "titulo": "Aristóteles, Refutaciones sofísticas (trad. Pickard-Cambridge, MIT Classics)",
+                  "url": "https://classics.mit.edu/Aristotle/sophist_refut.1.1.html"
+                },
+                {
+                  "titulo": "Las trece falacias de Aristóteles (Dictionnaire de l'argumentation, ICAR-CNRS)",
+                  "url": "https://icar.cnrs.fr/dicoplantin/fallacies-ii-aristotles-foundational-lis/"
+                },
+                {
+                  "titulo": "Lógica estoica y los cinco indemostrables de Crisipo (Universidad de Vermont)",
+                  "url": "https://www.uvm.edu/~jbailly/courses/196Stoicism/notes/StoicLogic.html"
+                },
+                {
+                  "titulo": "Wason selection task (Wikipedia)",
+                  "url": "https://en.wikipedia.org/wiki/Wason_selection_task"
+                },
+                {
+                  "titulo": "The Art of Being Right: la Dialéctica erística de Schopenhauer (Wikipedia)",
+                  "url": "https://en.wikipedia.org/wiki/The_Art_of_Being_Right"
+                },
+                {
+                  "titulo": "Truth or Sophistry? LoFa: A Benchmark for LLM Robustness Against Logical Fallacies (ACL 2026)",
+                  "url": "https://aclanthology.org/2026.acl-long.1112/"
+                },
+                {
+                  "titulo": "Galileo's Leaning Tower of Pisa experiment (Wikipedia)",
+                  "url": "https://en.wikipedia.org/wiki/Galileo%27s_Leaning_Tower_of_Pisa_experiment"
+                },
+                {
+                  "titulo": "Where did the trolley problem originate? (Britannica)",
+                  "url": "https://britannica.com/question/Where-did-the-trolley-problem-originate"
+                },
+                {
+                  "titulo": "David Edmonds, Thought experiment #10: the trolley problem (New Statesman, 2025)",
+                  "url": "https://www.newstatesman.com/ideas/2025/04/thought-experiment-10-the-trolley-problem"
+                },
+                {
+                  "titulo": "How should autonomous vehicles be programmed? La Máquina Moral (MIT News, 2018)",
+                  "url": "https://news.mit.edu/2018/how-autonomous-vehicles-programmed-1024"
+                },
+                {
+                  "titulo": "The Moral Machine experiment (Nature, 2018)",
+                  "url": "https://www.media.mit.edu/publications/the-moral-machine-experiment"
+                },
+                {
+                  "titulo": "Sense and reference: Frege, 1892 (Wikipedia)",
+                  "url": "https://en.wikipedia.org/wiki/Sense_and_reference"
+                },
+                {
+                  "titulo": "John Punch y la fórmula de la navaja de Ockham (Wikipedia)",
+                  "url": "https://en.wikipedia.org/wiki/John_Punch_(theologian)"
+                },
+                {
+                  "titulo": "Daniel Dennett y las reglas de Rapoport (The Marginalian)",
+                  "url": "https://www.themarginalian.org/2014/03/28/daniel-dennett-rapoport-rules-criticism/"
+                }
+              ]
+            },
+            {
+              "id": "fi0-5",
+              "titulo": "El escenario griego",
+              "descripcion": "Homero, Hesíodo, la polis, Jonia y el problema de las fuentes.",
+              "estado": "pendiente",
+              "formato": "video",
+              "estilo": "ilustrado"
+            },
+            {
+              "id": "fi0-6",
+              "titulo": "El mismo siglo en otros lugares",
+              "descripcion": "La era axial: Confucio, Buda y las Upanishads, contemporáneos de los primeros filósofos griegos.",
+              "estado": "pendiente",
+              "formato": "video",
+              "estilo": "ilustrado"
+            }
+          ]
+        },
+        {
+          "nombre": "Temporada 1: Grecia",
+          "episodios": [
+            {
+              "id": "fi01",
+              "titulo": "Los milesios: del mito al logos",
+              "descripcion": "Tales, Anaximandro y Anaxímenes, y la pregunta por el principio de todas las cosas.",
+              "estado": "pendiente",
+              "formato": "video",
+              "estilo": "ligero"
+            },
+            {
+              "id": "fi02",
+              "titulo": "Pitágoras y los números",
+              "descripcion": "Una secta, una escuela matemática y la idea de que el mundo está hecho de proporciones.",
+              "estado": "pendiente",
+              "formato": "video",
+              "estilo": "ligero"
+            },
+            {
+              "id": "fi03",
+              "titulo": "Heráclito y Parménides",
+              "descripcion": "Todo fluye frente a nada cambia: el gran debate sobre el ser y el devenir.",
+              "estado": "pendiente",
+              "formato": "video",
+              "estilo": "ligero"
+            },
+            {
+              "id": "fi04",
+              "titulo": "Los pluralistas y los atomistas",
+              "descripcion": "Empédocles, Anaxágoras, Leucipo y Demócrito.",
+              "estado": "pendiente",
+              "formato": "video",
+              "estilo": "ligero"
+            },
+            {
+              "id": "fi05",
+              "titulo": "Los sofistas",
+              "descripcion": "Protágoras, Gorgias y la Atenas democrática.",
+              "estado": "pendiente",
+              "formato": "video",
+              "estilo": "ligero"
+            },
+            {
+              "id": "fi06",
+              "titulo": "Sócrates",
+              "descripcion": "El hombre que no escribió nada, su método y su juicio.",
+              "estado": "pendiente",
+              "formato": "video",
+              "estilo": "ligero"
+            },
+            {
+              "id": "fi07",
+              "titulo": "Platón I: vida y diálogos",
+              "descripcion": "De la muerte de Sócrates a la Academia y los viajes a Siracusa.",
+              "estado": "pendiente",
+              "formato": "video",
+              "estilo": "ligero"
+            },
+            {
+              "id": "fi08",
+              "titulo": "Platón II: la teoría de las Ideas",
+              "descripcion": "La caverna, la línea dividida y el conocimiento.",
+              "estado": "pendiente",
+              "formato": "video",
+              "estilo": "ligero"
+            },
+            {
+              "id": "fi09",
+              "titulo": "Platón III: la República",
+              "descripcion": "La justicia, el alma y la ciudad ideal.",
+              "estado": "pendiente",
+              "formato": "video",
+              "estilo": "ligero"
+            },
+            {
+              "id": "fi10",
+              "titulo": "Aristóteles I: vida y lógica",
+              "descripcion": "De la Academia al Liceo, y la invención de la lógica.",
+              "estado": "pendiente",
+              "formato": "video",
+              "estilo": "ligero"
+            },
+            {
+              "id": "fi11",
+              "titulo": "Aristóteles II: física y metafísica",
+              "descripcion": "Sustancia, causas, acto y potencia.",
+              "estado": "pendiente",
+              "formato": "video",
+              "estilo": "ligero"
+            },
+            {
+              "id": "fi12",
+              "titulo": "Aristóteles III: ética y política",
+              "descripcion": "La felicidad, la virtud y el animal político.",
+              "estado": "pendiente",
+              "formato": "video",
+              "estilo": "ligero"
+            }
+          ]
+        },
+        {
+          "nombre": "Temporada 2: helenística y Roma",
+          "episodios": [],
+          "nota": "Cínicos, epicúreos, estoicos, escépticos y Plotino. Por detallar."
+        },
+        {
+          "nombre": "Temporada 3: Edad Media",
+          "episodios": [],
+          "nota": "Por detallar."
+        },
+        {
+          "nombre": "Temporada 4: Renacimiento y filosofía moderna",
+          "episodios": [],
+          "nota": "Por detallar."
+        },
+        {
+          "nombre": "Temporada 5: siglos XIX y XX",
+          "episodios": [],
+          "nota": "Por detallar."
+        }
+      ]
     }
-   ]
-  }
- ]
+  ]
 }
