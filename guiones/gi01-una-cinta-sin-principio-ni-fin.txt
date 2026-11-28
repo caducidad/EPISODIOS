@@ -1,0 +1,208 @@
+@@ e01 | titulo | {"t": "Una cinta sin principio ni fin", "s": "Geometría islámica · Episodio uno"}
+Una cinta sin principio ni fin.
+
+@@ e02 | cinta | {}
+Imagina que apoyas el dedo sobre una cinta dibujada en una pared y empiezas a seguirla. La cinta avanza en línea recta, pasa por encima de otra, cambia de dirección en un punto preciso, pasa ahora por debajo de una tercera y sigue su camino. Tú sigues detrás, cruce a cruce, esperando llegar a alguna parte.
+
+Al cabo de un rato te das cuenta de algo curioso. La cinta no termina nunca dentro del dibujo. O vuelve sobre sí misma, cerrando un circuito, o desaparece por el borde de la pared como si continuara más allá, en un espacio que no podemos ver. Ese juego de líneas que se cruzan, se alternan y no se acaban es lo que en castellano llamamos lacería.
+
+@@ e03 | texto | {"t": "Geometría islámica", "s": "el arte de la lacería, desde cero"}
+Con este episodio empieza una serie nueva, dedicada a la geometría del arte islámico y, en particular, a la lacería. La idea es ir desde cero y poco a poco. Primero, entender qué es este arte, por qué ocupó un lugar tan importante, cuándo y dónde floreció y quiénes lo practicaban. Después, coger una regla y un compás y aprender a construir sus figuras, paso a paso, con el porqué de cada paso.
+
+Y al final del camino, en una segunda temporada, aprender a leer unas láminas francesas del siglo diecinueve que recogen cientos de estos diseños, y a redibujarlas con exactitud. No hace falta saber matemáticas. Hace falta, eso sí, un poco de paciencia y ganas de mirar con atención.
+
+@@ e04 | texto | {"t": "Lazo · lacería · girih", "s": "una red de líneas que se lee como cintas"}
+Empecemos por las palabras. Lacería viene de lazo, y lazo es la palabra que usaban los carpinteros y alarifes españoles para estos dibujos de líneas entrelazadas. Hablaban de obras de lazo, de techos de lazo y de lazo de ocho o lazo de diez, según el número de puntas de sus estrellas. En persa, a un dibujo de este tipo se le llama girih, que significa nudo.
+
+Las dos palabras, lazo y nudo, apuntan a la misma intuición. Lo que vemos no es un simple mosaico de piezas puestas una junto a otra, sino una red de líneas que el ojo lee como cintas que se anudan. Esa lectura es la clave de todo lo que vamos a ver en la serie.
+
+@@ e05 | tres | {}
+Conviene situar la lacería dentro de un conjunto más amplio. Los historiadores suelen distinguir tres grandes familias en la decoración del mundo islámico. La primera es la geometría, de la que forma parte la lacería. La segunda es la decoración vegetal: tallos que se enroscan, hojas, palmetas y flores estilizadas, lo que en castellano se llama ataurique y en otras lenguas arabesco. La tercera es la caligrafía, la escritura convertida en ornamento.
+
+Las tres conviven a menudo en la misma superficie. Una banda de escritura puede enmarcar un panel de lacería, y dentro de las estrellas puede crecer una pequeña planta. Pero cada familia tiene su propia lógica. En esta serie nos quedaremos con la geometría, que es la más fácil de explicar con exactitud y, a la vez, la que más sorprende cuando se entiende cómo funciona.
+
+@@ e06 | entrelazar | {}
+Volvamos a la cinta del principio y miremos con calma qué ocurre en un cruce. En el dibujo de partida solo hay líneas finas, como las que traza un lápiz. Dos líneas se cortan en un punto y ya está. Para convertirlas en cintas, el artesano dibuja cada línea con un ancho, como si fuera una tira de papel, con dos bordes paralelos.
+
+Ahora, en el cruce, hay que decidir cuál de las dos tiras pasa por encima. Si pasa por encima la primera, sus dos bordes siguen enteros, y los bordes de la segunda se interrumpen justo al llegar a ella. Ese pequeño corte es todo lo que necesita el ojo para creer que una tira se esconde bajo la otra.
+
+En los buenos diseños, además, la decisión no es caprichosa. Si sigues una cinta, la ves pasar una vez por encima, la siguiente por debajo, la siguiente otra vez por encima, y así siempre, sin excepción. Más adelante, en el último episodio de esta temporada, veremos por qué esa alternancia perfecta siempre se puede conseguir cuando en cada cruce se encuentran solo dos líneas. Por ahora basta con quedarse con la imagen: encima, debajo, encima, debajo.
+
+@@ e07 | rotulo | {"t": "Encima, debajo, encima, debajo", "s": "la alternancia que convierte líneas en cintas"}
+Esa alternancia tiene algo de tejido. Si pensamos en una tela, los hilos de la trama pasan por encima y por debajo de los hilos de la urdimbre, uno sí y uno no. La lacería traslada esa lógica del telar al muro, a la madera o al papel, con una diferencia importante.
+
+En un tejido los hilos van en dos direcciones, horizontal y vertical. En la lacería, las cintas pueden ir en cuatro, seis, ocho o muchas más direcciones a la vez, y se doblan formando estrellas. Aun así, la regla de la alternancia se mantiene. Esa combinación de libertad en las formas y disciplina en el cruce es una de las razones por las que estos dibujos resultan tan agradables de mirar.
+
+@@ e08 | repetir | {}
+La segunda idea fundamental es la repetición. Casi todos los paneles de lacería están hechos de un mismo trozo de dibujo que se repite. Pensemos en un rectángulo pequeño con un fragmento del diseño. Si colocamos una copia exacta a su derecha, otra a su izquierda, otra encima y otra debajo, y seguimos así, las líneas de cada copia empalman con las de sus vecinas sin dejar huecos ni saltos.
+
+A ese trozo mínimo que, repetido, reconstruye todo el dibujo se le llama celda o módulo. Lo interesante es que la celda no tiene por qué contener una estrella entera. A menudo corta las estrellas por la mitad o por cuartos, y solo al juntarse cuatro celdas vecinas reaparece la estrella completa. Es como la baldosa de un suelo, con la diferencia de que aquí los bordes de la baldosa son invisibles. No vemos dónde termina una celda y empieza otra. Solo vemos las líneas que cruzan de una a la siguiente como si nada.
+
+@@ e09 | borde | {}
+Esta repetición tiene una consecuencia preciosa. Como el dibujo se fabrica copiando una celda en todas direcciones, no hay ninguna razón geométrica para detenerse. El diseño podría continuar a lo ancho y a lo alto tanto como quisiéramos, cubriendo un plano sin fin.
+
+Lo que vemos en un muro es, en realidad, una ventana recortada en ese dibujo infinito. El borde del panel no es el final del diseño, sino el lugar donde el artesano decidió dejar de mirarlo. Por eso tantas cintas salen por el marco a medio camino. No es un descuido: es la manera de decirnos que el dibujo sigue más allá, aunque la pared se acabe.
+
+Aquí está, por cierto, el sentido exacto de la palabra infinito cuando hablamos de lacería. No es una metáfora vaga. Es la propiedad de un dibujo que, por cómo está construido, puede prolongarse sin límite y sin cambiar nunca de carácter.
+
+@@ e10 | texto | {"t": "Simetría", "s": "hacer algo y que todo quede igual"}
+La tercera idea es la simetría. En el lenguaje de todos los días, decimos que algo es simétrico cuando sus dos mitades son iguales, como las alas de una mariposa. Los matemáticos usan una definición más amplia y más útil. Una simetría es un movimiento que, aplicado a un dibujo, lo deja exactamente igual que estaba.
+
+Con esa definición en la mano, la lacería está llena de simetrías de distintos tipos. Vamos a ver las tres principales, una cada vez, porque las vamos a necesitar durante toda la serie.
+
+@@ e11 | espejo | {}
+La primera es el reflejo, la simetría del espejo. Imagina una línea recta trazada sobre el dibujo. Ahora imagina que doblamos el papel por esa línea. Si cada trazo de un lado cae exactamente encima de un trazo del otro lado, decimos que esa línea es un eje de simetría.
+
+Una estrella de ocho puntas bien construida tiene ocho ejes de simetría. Cuatro pasan por las puntas opuestas y otros cuatro pasan por los huecos que quedan entre punta y punta. Si la estrella tuviera una punta un poco más larga que las demás, la mayoría de esos ejes dejarían de funcionar. Por eso la simetría es también un instrumento de control: cualquier error de trazado salta a la vista.
+
+@@ e12 | giro | {}
+La segunda simetría es el giro. Clavamos un alfiler en el centro de la estrella de ocho puntas y la hacemos girar. Si giramos una vuelta completa, evidentemente queda como estaba. Pero hay giros más pequeños que también la dejan igual. Una vuelta completa son trescientos sesenta grados, y la estrella tiene ocho puntas iguales, así que si la giramos la octava parte de una vuelta, cuarenta y cinco grados, cada punta ocupa el lugar de la siguiente y el dibujo parece no haberse movido.
+
+Decimos entonces que la estrella tiene simetría de giro de orden ocho. Una estrella de seis puntas la tiene de orden seis, con giros de sesenta grados, y una de diez, de orden diez, con giros de treinta y seis grados. El número de puntas y el ángulo de giro van siempre de la mano: el ángulo es la vuelta completa dividida entre el número de puntas.
+
+@@ e13 | rotulo | {"t": "Reflejo, giro y traslación", "s": "tres movimientos que dejan el dibujo igual"}
+La tercera simetría ya la conocemos, aunque no le hayamos puesto nombre. Es la traslación, el desplazamiento sin girar ni voltear. Cuando copiamos la celda y la llevamos un paso a la derecha, el dibujo entero, si fuera infinito, coincidiría consigo mismo. Mover todo el plano exactamente una celda es, por tanto, otra simetría.
+
+Reflejos, giros y traslaciones se combinan entre sí, y no de cualquier manera. A finales del siglo diecinueve, el cristalógrafo ruso Yevgraf Fiódorov demostró que solo hay diecisiete formas esencialmente distintas de combinar simetrías en un dibujo que se repite en dos direcciones. Son los llamados diecisiete grupos de simetría del plano. Hablaremos de ellos con calma en la segunda temporada, contados sin fórmulas. Lo importante ahora es que los artesanos del mundo islámico exploraron muchas de esas combinaciones siglos antes de que nadie las clasificara.
+
+@@ e14 | estrella8 | {}
+Antes de pasar a la historia, veamos con un ejemplo sencillo cómo nace una de estas estrellas. Trazamos una circunferencia con el compás. Dentro de ella dibujamos un cuadrado cuyas cuatro esquinas tocan la circunferencia. Después dibujamos un segundo cuadrado igual, también con las esquinas sobre la circunferencia, pero girado la octava parte de una vuelta, cuarenta y cinco grados, respecto al primero.
+
+Los dos cuadrados se cortan entre sí y su contorno exterior dibuja una estrella de ocho puntas. Cada punta es una esquina de uno de los cuadrados, y los huecos entre puntas son los cruces de los lados. ¿Por qué precisamente cuarenta y cinco grados? Las cuatro esquinas del primer cuadrado dividen la circunferencia en cuatro partes iguales, cada una de noventa grados. Al girar el segundo cuadrado la mitad de eso, cada una de sus esquinas cae justo en medio de dos esquinas del primero. Así, entre los dos, reparten la circunferencia en ocho partes iguales, y por eso las ocho puntas salen idénticas. Es la estrella más frecuente de la lacería, y la hemos obtenido con solo una circunferencia y dos cuadrados. En un episodio posterior veremos cómo se construye ese cuadrado con regla y compás, sin medir nada, y por qué el resultado es exacto.
+
+@@ e15 | trama | {}
+Esta pequeña construcción nos enseña algo que vale para casi toda la lacería. Detrás de cada diseño hay un andamio invisible: circunferencias, rectas auxiliares y polígonos que el artesano traza primero, con trazos finos, para saber dónde deben ir las líneas definitivas. Cuando el dibujo está terminado, el andamio desaparece y solo quedan las cintas.
+
+Quien mira el resultado final no ve el andamio, pero lo intuye. Percibe que hay un orden escondido, que nada está puesto al azar, y esa sensación de orden oculto es parte del atractivo de estos dibujos. Buena parte de esta serie consistirá precisamente en hacer visible ese andamio, en desmontar los diseños hasta encontrar su esqueleto.
+
+@@ e16 | capitulo | {"n": "Segunda parte", "t": "¿Por qué la geometría?"}
+Ya sabemos, en líneas generales, qué es la lacería. La pregunta siguiente es por qué. ¿Por qué la geometría llegó a ocupar un lugar tan central en el arte del mundo islámico, desde la península ibérica hasta Asia Central?
+
+@@ e17 | rotulo | {"t": "No fue una prohibición general", "s": "un matiz que conviene entender bien"}
+La respuesta que suele darse es rápida: el islam prohibiría representar personas y animales, y a los artistas no les quedaría otra cosa que dibujar figuras geométricas. Esa explicación tiene algo de verdad, pero así contada es demasiado simple, y en parte es falsa. Vale la pena ir con cuidado.
+
+Lo primero que hay que saber es que el Corán no contiene ninguna prohibición explícita de las imágenes. Lo que condena con dureza es la idolatría, es decir, adorar estatuas o figuras como si fueran dioses. Las prohibiciones más claras sobre las imágenes aparecen en otro tipo de textos, los hadices, que recogen dichos y hechos atribuidos al profeta Mahoma.
+
+@@ e18 | cita | {"q": "Se pedirá a los que hacen imágenes que den vida a lo que crearon.", "a": "Hadiz recogido por al-Bujari (paráfrasis)"}
+Algunos de esos hadices, recogidos en colecciones como la de al-Bujari en el siglo noveno, condenan a quienes fabrican imágenes de seres vivos. Uno de ellos dice, en esencia, que el día del juicio se pedirá a los que hacen imágenes que den vida a lo que han creado, cosa que naturalmente no podrán hacer.
+
+Estos textos son relativamente pocos, se refieren a menudo a situaciones concretas y fueron objeto de interpretaciones distintas. Con el tiempo, muchos juristas los leyeron de forma cada vez más estricta, sobre todo en lo que se refiere a los espacios religiosos. Pero otros recogían matices, como la tolerancia hacia las figuras en los tejidos o en objetos de uso cotidiano.
+
+@@ e19 | comparar | {"izq": ["Espacios religiosos", "mezquitas", "coranes", "sin figuras"], "der": ["Palacios y libros", "frescos", "miniaturas", "con figuras"]}
+El resultado fue una división bastante clara entre dos ámbitos. En el espacio religioso, en las mezquitas y en los manuscritos del Corán, se evitó casi siempre la representación de personas y animales. Allí la decoración se confió a la geometría, a las plantas estilizadas y a la escritura.
+
+En el ámbito profano, en cambio, en los palacios, los baños, los objetos de lujo y los libros de historia o de poesía, las figuras humanas y animales aparecen una y otra vez, en prácticamente todas las épocas y regiones del mundo islámico. Lo que hubo, por tanto, fue una preferencia muy fuerte por evitar las figuras en lo sagrado, no una prohibición general del arte figurativo.
+
+@@ e20 | fecha | {"a": "Hacia 730", "t": "Frescos de cazadores, músicos y bañistas en un pabellón de baños omeya", "s": "En el desierto de la actual Jordania"}
+Los ejemplos son muy antiguos. En el desierto de la actual Jordania se conserva un pequeño pabellón de baños llamado Qusair Amra, construido hacia los años treinta del siglo octavo para un príncipe de la dinastía omeya, al-Walid ibn Yazid, que más tarde sería califa. Sus paredes están cubiertas de pinturas con cazadores, bañistas, músicos y animales.
+
+En la cúpula de una de sus salas está pintado el cielo, con las constelaciones del zodiaco. Es una de las representaciones del cielo sobre una cúpula más antiguas que se conservan. En otro palacio omeya, en Siria, un fresco del suelo fechado en el año setecientos veintisiete muestra a la diosa de la tierra de los griegos, Gea, sacada directamente del repertorio clásico.
+
+@@ e21 | texto | {"t": "La figura nunca desapareció", "s": "miniaturas persas, otomanas y mogolas"}
+Siglos después, la pintura de libros en Persia, en el Imperio otomano y en la India mogol convirtió la figura humana en protagonista. Las miniaturas persas están llenas de reyes, amantes, guerreros, jardines y animales, pintados con un detalle extraordinario. Los sultanes otomanos y los emperadores mogoles se hicieron retratar.
+
+Así que la geometría no ocupó un hueco dejado por una prohibición absoluta. Se convirtió en la decoración preferida de los espacios religiosos y, desde ahí, en una seña de identidad de todo el arte islámico, también fuera de las mezquitas. Pero para entender su éxito hay que añadir otras razones, y algunas son mucho más positivas.
+
+@@ e22 | rotulo | {"t": "Una herencia antigua", "s": "trenzas y nudos romanos, bizantinos y persas"}
+La primera es la herencia. Cuando el islam se extendió por Siria, Egipto, Mesopotamia, Persia y el norte de África en los siglos séptimo y octavo, encontró allí tradiciones decorativas muy ricas. Los mosaicos romanos y bizantinos ya estaban llenos de trenzas, nudos y cuadrículas de octógonos y cuadrados. El arte persa de la dinastía sasánida tenía su propio repertorio de rosetas y entrelazos.
+
+Los primeros artistas del mundo islámico no partieron de cero. Recogieron ese repertorio, lo combinaron y, con el tiempo, lo llevaron mucho más lejos de lo que nadie lo había llevado. Las trenzas sencillas de los mosaicos antiguos acabarían convertidas en redes de estrellas de una complejidad sin precedentes.
+
+@@ e23 | fecha | {"a": "Siglos VIII y IX", "t": "Los Elementos de Euclides se traducen al árabe en Bagdad", "s": "primero con Harún al-Rashid, después con al-Mamún"}
+La segunda razón es el florecimiento de las matemáticas. A finales del siglo octavo y principios del noveno, en Bagdad, se tradujeron al árabe muchas obras científicas griegas. Entre ellas, los Elementos de Euclides, el gran tratado de geometría de la Antigüedad, construido precisamente sobre la regla y el compás.
+
+Un traductor llamado al-Hajjaj ibn Yusuf hizo una primera versión en tiempos del califa Harún al-Rashid y una segunda, más cuidada, para el califa al-Mamún. A partir de ahí, la geometría griega se estudió, se comentó y se amplió durante siglos en todo el mundo islámico. Esa cultura geométrica, compartida por sabios, arquitectos y, en parte, por los propios artesanos, fue el suelo en el que creció la lacería.
+
+@@ e24 | texto | {"t": "Prestigio y oficio", "s": "un lenguaje que se podía aprender y transmitir"}
+Hay una tercera razón, más práctica. La geometría es un lenguaje que se puede enseñar, copiar y transmitir con fidelidad. Un diseño de lacería se reduce a unas pocas instrucciones: tal circunferencia, tal división en partes iguales, tales líneas unidas de tal manera. Con esas instrucciones, un taller puede reproducir el mismo dibujo en un muro de yeso, en una puerta de madera, en un azulejo o en la encuadernación de un libro.
+
+Esa capacidad de viajar de un material a otro y de una ciudad a otra hizo de la lacería un lenguaje común, reconocible desde Córdoba hasta Samarcanda. Y como su dominio exigía conocimiento y destreza, también se convirtió en una muestra de prestigio para quien lo encargaba.
+
+@@ e25 | capitulo | {"n": "Tercera parte", "t": "Lo infinito y lo que significa"}
+Llegamos así a una de las preguntas más bonitas y más discutidas. ¿Qué significaban estos dibujos para quienes los hacían y los miraban? ¿Eran solo decoración, o querían decir algo?
+
+@@ e26 | rotulo | {"t": "¿Una imagen de lo infinito?", "s": "la lectura simbólica, atractiva pero discutida"}
+Desde mediados del siglo veinte se ha hecho muy popular una interpretación simbólica. En mil novecientos setenta y tres, el arquitecto Nader Ardalan y la escritora Laleh Bakhtiar publicaron un libro titulado El sentido de la unidad, y en mil novecientos setenta y seis el británico Keith Critchlow publicó otro sobre los patrones islámicos con un enfoque cosmológico. Según estas lecturas, la repetición sin fin de la lacería sería una imagen de lo infinito de Dios, y la estrella que irradia desde un centro, una imagen de la unidad de la que todo procede.
+
+La idea es atractiva y encaja con lo que hemos visto. Un dibujo que no termina y que se ordena alrededor de centros invita, desde luego, a pensar en lo ilimitado. Mucha gente siente algo parecido al contemplar estos paneles, y esa experiencia es real.
+
+@@ e27 | persona | {"n": "Gülru Necipoğlu", "r": "historiadora del arte islámico", "a": "El rollo de Topkapı, 1995"}
+Sin embargo, muchos historiadores piden prudencia. Entre ellos está Gulru Necipoglu, profesora en Harvard, autora en mil novecientos noventa y cinco de un estudio fundamental sobre un cuaderno de patrones persa de hacia el año mil quinientos, el llamado rollo de Topkapı, del que hablaremos en un episodio próximo.
+
+El problema que señalan es sencillo de entender. Los textos medievales que hablan de estos dibujos rara vez explican qué significaban. Los artesanos no dejaron escrito que sus estrellas representaran el infinito divino. Las lecturas místicas modernas tienden a dar un significado único y eterno a un arte que se hizo durante mil años, en lugares muy distintos y para propósitos muy distintos, desde una mezquita hasta un baño o una caja de marfil.
+
+@@ e28 | rotulo | {"t": "Significados que cambian", "s": "según la época, el lugar y quien lo encarga"}
+Los historiadores prefieren buscar el significado en cada contexto concreto. Por ejemplo, el historiador Yasser Tabbaa propuso que la lacería de líneas entrelazadas se sistematizó en Bagdad entre finales del siglo diez y el siglo once, y que se difundió como parte de una afirmación religiosa y política del poder del califato abasí, de orientación suní, frente a sus rivales. Es una hipótesis sugerente, aunque otros especialistas la han criticado por dar demasiado peso a Bagdad, cuando muchas de esas formas tenían raíces más antiguas y se compartían entre rivales.
+
+Lo razonable es quedarse con las dos cosas a la vez. La lacería pudo transmitir ideas de orden, de unidad o de poder según dónde y cuándo se hiciera. Y al mismo tiempo, su infinitud no es solo una lectura: es una propiedad geométrica real del dibujo, que cualquiera puede comprobar con un lápiz.
+
+@@ e29 | capitulo | {"n": "Cuarta parte", "t": "Donde se tocan el arte y la matemática"}
+Si la geometría es el lenguaje de la lacería, cabe preguntarse cómo se relacionaban quienes hablaban ese lenguaje con más precisión, los matemáticos, y quienes lo usaban todos los días, los artesanos.
+
+@@ e30 | persona | {"n": "Abu al-Wafa al-Buzjani", "r": "matemático y astrónomo en Bagdad", "a": "940 – 998"}
+Tenemos un testimonio excepcional. Abu al-Wafa al-Buzjani nació en el año novecientos cuarenta en Buzjan, en la región persa del Jorasán, y con diecinueve años se trasladó a Bagdad, donde trabajó hasta su muerte en el novecientos noventa y ocho, bajo la protección de la corte de la dinastía búyida. Fue uno de los grandes matemáticos y astrónomos de su tiempo.
+
+Entre sus obras hay un libro con un título muy elocuente: Libro sobre las construcciones geométricas que necesita el artesano. Reúne más de cien construcciones con regla y compás pensadas para el trabajo práctico, desde dividir una circunferencia en partes iguales hasta trazar polígonos o descomponer figuras.
+
+@@ e31 | cuadrados | {}
+Lo más interesante es que Abu al-Wafa cuenta que asistió a reuniones en las que geómetras y artesanos discutían problemas juntos. Uno de ellos era este: dados tres cuadrados iguales, cortarlos en trozos que, recolocados, formen un único cuadrado grande.
+
+Los geómetras sabían calcular enseguida cuánto debía medir el lado del cuadrado grande, pero no sabían cómo cortar las piezas. Los artesanos, en cambio, proponían cortes ingeniosos que, a simple vista, parecían funcionar, aunque al comprobarlos con rigor no daban un cuadrado exacto. Abu al-Wafa lo resume con una ecuanimidad admirable: los geómetras se equivocaban por falta de práctica, y los artesanos por falta de demostración. Luego propone una solución que es a la vez práctica y exacta. La veremos con detalle cuando hablemos de los artesanos y sus cuadernos.
+
+@@ e32 | rotulo | {"t": "Practicar y demostrar", "s": "dos saberes que se necesitaban"}
+Esta anécdota resume muy bien la relación entre los dos mundos. No era una relación de maestros y alumnos, sino de intercambio, con desconfianzas mutuas y aprendizajes en las dos direcciones. Los artesanos tenían un repertorio de trucos y de diseños transmitidos en los talleres, a menudo de padres a hijos. Los matemáticos aportaban el rigor, la capacidad de distinguir lo exacto de lo aproximado.
+
+No sabemos cuántos artesanos leían tratados de geometría; probablemente pocos. Pero sabemos que los diseños se guardaban en cuadernos y rollos de patrones, con sus trazados auxiliares, y que esos documentos circulaban entre talleres. La lacería nació en esa frontera entre el saber de las manos y el saber de los libros.
+
+@@ e33 | teselas | {}
+Esa frontera dio lugar, siglos después, a un descubrimiento que causó sensación. En dos mil siete, el físico Peter Lu, entonces estudiante en Harvard, y el físico Paul Steinhardt, de Princeton, publicaron un artículo en la revista Science. Proponían que, a partir de algún momento en torno al siglo trece, muchos artesanos dejaron de trazar sus diseños solo con regla y compás y empezaron a usar también un juego de cinco piezas con forma de polígono.
+
+Esas cinco piezas son un decágono regular, un pentágono regular, un hexágono alargado, una pieza con forma de pajarita y un rombo. Cada una lleva dibujadas unas líneas, y al encajar las piezas, esas líneas empalman y forman la red de la lacería. En persa se las llama hoy teselas girih.
+
+@@ e34 | texto | {"t": "Orden sin repetición", "s": "patrones casi cuasicristalinos, siglos antes de Penrose"}
+Lo que de verdad sorprendió fue lo siguiente. Lu y Steinhardt mostraron que, en algunos paneles del siglo quince, en un santuario iraní, estas piezas se combinaban de una forma que se acerca mucho a un tipo de orden muy especial: un dibujo perfectamente ordenado que, sin embargo, nunca se repite exactamente. Es lo que en matemáticas se llama un patrón cuasiperiódico.
+
+En Occidente, el matemático británico Roger Penrose describió dibujos de este tipo a mediados de los años setenta del siglo veinte, y en mil novecientos ochenta y dos el químico israelí Dan Shechtman descubrió materiales cuyos átomos se ordenan así, los cuasicristales, lo que le valió el premio Nobel de Química en dos mil once.
+
+Conviene matizar, como hicieron los propios autores. El panel no es un cuasicristal perfecto, tiene pequeños defectos, y no hay pruebas de que los artesanos conocieran las propiedades matemáticas de lo que hacían. Ni siquiera hay pruebas de que las piezas existieran físicamente; podrían haber sido un método de dibujo. Pero el hallazgo mostró hasta dónde había llegado la exploración geométrica de aquellos talleres.
+
+@@ e35 | capitulo | {"n": "Quinta parte", "t": "El lazo en castellano"}
+Esta historia tiene también un capítulo en castellano, y no pequeño. La lacería llegó a la península ibérica con al-Ándalus y siguió viva mucho después del fin del poder musulmán, en lo que llamamos arte mudéjar.
+
+@@ e36 | fecha | {"a": "1633", "t": "Breve compendio de la carpintería de lo blanco", "s": "Diego López de Arenas · Sevilla"}
+Los carpinteros que trabajaban la madera de los techos y las armaduras, la llamada carpintería de lo blanco, fueron grandes maestros del lazo. En sus techos, las vigas y los listones se cruzan formando estrellas de ocho, de diez o de doce puntas, todo calculado con una precisión asombrosa.
+
+Esa sabiduría quedó por escrito en algunos tratados. El más conocido es el Breve compendio de la carpintería de lo blanco y tratado de alarifes, de Diego López de Arenas, impreso en Sevilla en mil seiscientos treinta y tres, aunque ya había escrito una primera versión manuscrita en mil seiscientos diecinueve. Algo después, hacia mil seiscientos cuarenta, un fraile carmelita que trabajaba en la Nueva España, fray Andrés de San Miguel, dejó otro manuscrito sobre el mismo oficio.
+
+@@ e37 | rotulo | {"t": "Lazo de ocho, lazo de diez", "s": "el número de puntas da nombre al diseño"}
+Lo que más llama la atención de estos textos es su lenguaje. No hablan como Euclides, con definiciones y demostraciones, sino como un maestro que enseña en el taller. Explican cómo usar unas plantillas de madera con ángulos fijos, los cartabones, para trazar los cortes de las piezas. Llaman a los diseños por el número de puntas de sus estrellas: lazo de seis, lazo de ocho, lazo de diez.
+
+Es el mismo conocimiento geométrico que hemos visto, convertido en procedimiento. Un aprendiz no necesitaba entender por qué el ángulo de un cartabón era el correcto; le bastaba con saber usarlo. Pero alguien, en algún momento, sí tuvo que entenderlo. En esta serie intentaremos ser las dos cosas a la vez: el aprendiz que sabe trazar y el geómetra que sabe por qué.
+
+@@ e38 | capitulo | {"n": "Sexta parte", "t": "Hacia las láminas de Bourgoin"}
+Queda por presentar el destino final del viaje, lo que dará sentido a la segunda temporada.
+
+@@ e39 | persona | {"n": "Jules Bourgoin", "r": "arquitecto y estudioso francés del ornamento", "a": "Les éléments de l'art arabe, 1879"}
+En mil ochocientos setenta y nueve, el arquitecto francés Jules Bourgoin publicó en París un libro titulado Los elementos del arte árabe: el trazado de los entrelazos. Es una colección de unas ciento noventa láminas, cada una con un diseño de lacería dibujado a línea, sin color, mostrando solo la geometría. Bourgoin había recogido la mayoría de sus diseños en Oriente Próximo y en Egipto, aunque casi nunca indicó de qué edificio procedía cada uno.
+
+Sus láminas son, todavía hoy, una de las fuentes más usadas por quien quiere estudiar la lacería. Pero tienen un problema. Bourgoin dibujaba el resultado, no el procedimiento. Muestra las líneas finales, pero no siempre el andamio que permite reconstruirlas con exactitud, y a veces los dibujos tienen pequeñas imprecisiones.
+
+@@ e40 | lista | {"t": "Leer una lámina", "items": ["encontrar la celda que se repite", "reconocer sus simetrías", "descubrir el andamio", "redibujarla con exactitud"]}
+Leer una de esas láminas es un ejercicio de detective. Primero hay que encontrar la celda, el trozo mínimo que se repite. Después, reconocer sus simetrías, sus ejes de reflejo y sus centros de giro. Luego hay que descubrir el andamio: qué circunferencias, qué divisiones y qué polígonos se esconden detrás de las líneas.
+
+Y por último, con todo eso, redibujar el diseño con exactitud, de modo que cada línea esté exactamente donde debe estar y no aproximadamente. A eso dedicaremos la segunda temporada, apoyándonos en lo que vayamos aprendiendo en la primera y en el trabajo de un taller de lacería digital que se está construyendo precisamente para eso. Todas las figuras que veas en la serie, por cierto, están dibujadas a propósito para ella.
+
+@@ e41 | seis | {}
+Para despedirnos, volvamos un momento a las herramientas, porque con ellas empezará de verdad el trabajo. Toda esta geometría nace de dos instrumentos muy sencillos: una regla sin marcas y un compás.
+
+Clavamos la punta del compás y trazamos una circunferencia. Sin cambiar la abertura, apoyamos la punta en cualquier punto de la línea y marcamos dónde la corta el nuevo arco. Ese corte está justo a un radio de distancia, medido en línea recta, no a lo largo de la curva. Repetimos el gesto desde cada marca y, al dar la vuelta, la última cae exactamente sobre la primera. La circunferencia queda dividida en seis partes iguales.
+
+Si unimos las marcas una tras otra, aparece un hexágono. Si las unimos saltando una de cada dos, surgen dos triángulos entrelazados que forman una estrella de seis puntas. De ese gesto tan simple, repetido y combinado, salen miles de diseños.
+
+@@ e42 | cinta | {"final": true}
+Hemos visto que la lacería es una red de líneas que se leen como cintas, que se cruzan alternando encima y debajo. Que se construye repitiendo una celda, y que por eso puede continuar sin fin. Que está llena de simetrías, de reflejos, giros y traslaciones. Que su protagonismo no se debe a una prohibición general de las imágenes, sino a una preferencia en lo sagrado, a una herencia antigua y a una cultura geométrica muy viva. Y que en ella se encontraron, no siempre sin discusiones, el saber de los matemáticos y el de los artesanos.
+
+Lo que significaba para quienes la hacían cambió con los siglos y los lugares, y no siempre lo sabemos. Pero hay algo que cualquiera puede comprobar con sus propios ojos. Si sigues una de estas cintas con el dedo, no encontrarás su final.
+
+@@ e43 | fin | {"t": "Próximos episodios", "items": ["Cuándo y dónde", "Los artesanos y sus cuadernos", "Una regla sin marcas y un compás", "Seis partes iguales"]}
+En el próximo episodio viajaremos en el tiempo y en el mapa. Veremos cuándo y dónde floreció este arte, desde los primeros ensayos del siglo noveno hasta su madurez entre los siglos doce y quince, desde al-Ándalus y el Magreb hasta Persia y Asia Central, y cómo viajaban los diseños con los artesanos y con los libros. Después conoceremos a los artesanos y sus cuadernos, y a partir de ahí cogeremos la regla y el compás. Gracias por acompañarme hasta aquí.

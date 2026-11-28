@@ -9,6 +9,12 @@ y el **compás** dibujado en azul tenue. Las construcciones se dibujan mientras 
   (1280x720, 24 fps). Sirve de plantilla: fondo (`cielo`), trazos parciales (`parcial`, `arco`, `seg`), compás
   (`compas`), capas crema y dorada, y un `escena(t)` que decide qué se ve en cada instante según `tiempos.json`.
   `python3 animar_ejemplo.py <duración> --fotos 5 12 30` saca fotogramas sueltos para revisar antes de renderizar.
+- `animar_escenas.py`: el motor por escenas usado desde gi01. Cada escena del guion (`@@ id | tipo | {json}`) se anima
+  con su función (construcciones: cinta, entrelazar, repetir, borde, espejo, giro, estrella8, seis, trama, tres, cuadrados,
+  teselas; rótulos: titulo, texto, rotulo, capitulo, fecha, persona, cita, lista, comparar, fin). Toma los tiempos de cada
+  frase de la caché de `narrar.py`, así que puede renderizar una escena en cuanto su voz está hecha (`--listas`), con varios
+  procesos a la vez (`--trabajador 0/2`), revisar con `--hoja` y unir con `--unir imagen.mp4`. Fuentes: Cormorant Garamond
+  (latin y latin-ext fusionadas en TTF, carpeta `FUENTES_GI`) e Inter del sistema.
 - `tiempos.py`: después de `narrar.py`, da el instante en que empieza cada frase, para sincronizar.
 - `guion_ejemplo.txt`: el texto de la muestra, ya corregido: el compás mide **en línea recta** (la cuerda), no a lo
   largo de la curva; la circunferencia mide 2π radios (unos 6,28), y las seis cuerdas suman 6.

@@ -30,9 +30,68 @@
               "id": "gi01",
               "titulo": "Una cinta sin principio ni fin",
               "descripcion": "Qué es la lacería y qué tiene de especial: una cinta que recorre todo el dibujo, la repetición, la simetría y la idea de lo infinito. Por qué la geometría ocupó un lugar central en el arte del mundo islámico, con sus matices (no fue una prohibición general de las imágenes), y cómo se tocaron el arte y la matemática.",
-              "estado": "pendiente",
+              "estado": "publicado",
               "formato": "video",
-              "estilo": "animado"
+              "estilo": "animado",
+              "archivo": "media/gi01-una-cinta-sin-principio-ni-fin.mp4",
+              "audio": "media/gi01-una-cinta-sin-principio-ni-fin.m4a",
+              "guion": "guiones/gi01-una-cinta-sin-principio-ni-fin.txt",
+              "duracion": "33 min",
+              "fecha": "2026-11-28",
+              "fuentes": [
+                {
+                  "titulo": "Aniconism in Islam (Wikipedia)",
+                  "url": "https://en.wikipedia.org/wiki/Aniconism_in_Islam"
+                },
+                {
+                  "titulo": "Beatrice Leal, Paintings in the early Islamic world (Smarthistory)",
+                  "url": "https://smarthistory.org/?p=59142"
+                },
+                {
+                  "titulo": "Abu al-Wafa al-Buzjani (Wikipedia)",
+                  "url": "https://en.wikipedia.org/wiki/Abu_al-Wafa%27_al-Buzjani"
+                },
+                {
+                  "titulo": "A. Bogomolny, Artisans and Mathematicians (Cut the Knot)",
+                  "url": "https://www.cut-the-knot.org/manifesto/ArtisansAndMathematicians.shtml"
+                },
+                {
+                  "titulo": "Topkapı Scroll (Wikipedia)",
+                  "url": "https://en.wikipedia.org/wiki/Topkap%C4%B1_Scroll"
+                },
+                {
+                  "titulo": "G. Necipoğlu, The Topkapı Scroll: Geometry and Ornament in Islamic Architecture (Getty, 1995)",
+                  "url": "https://www.getty.edu/publications/virtuallibrary/9780892363353.html"
+                },
+                {
+                  "titulo": "P. Lu y P. Steinhardt, Decagonal and quasi-crystalline tilings in medieval Islamic architecture (Science, 2007)",
+                  "url": "https://pubmed.ncbi.nlm.nih.gov/17322056/"
+                },
+                {
+                  "titulo": "P. Ball, Islamic tiles reveal sophisticated maths (Nature News, 2007)",
+                  "url": "https://www.nature.com/news/2007/070219/full/news070219-9.html"
+                },
+                {
+                  "titulo": "Y. Tabbaa, The Transformation of Islamic Art during the Sunni Revival (reseña de F. B. Flood, caa.reviews)",
+                  "url": "https://m.caareviews.org/reviews/476"
+                },
+                {
+                  "titulo": "Al-Hajjaj ibn Yusuf ibn Matar (Wikipedia)",
+                  "url": "https://en.wikipedia.org/wiki/Al-%E1%B8%A4ajj%C4%81j_ibn_Y%C5%ABsuf_ibn_Ma%E1%B9%ADar"
+                },
+                {
+                  "titulo": "Á. L. Candelas, Bóvedas de madera: ¿se pueden construir según describen los tratados? (López de Arenas, fray Andrés de San Miguel)",
+                  "url": "https://core.ac.uk/download/132465104.pdf"
+                },
+                {
+                  "titulo": "J. Bourgoin, Les éléments de l'art arabe: le trait des entrelacs, 1879 (Metropolitan Museum)",
+                  "url": "https://www.metmuseum.org/art/collection/search/368303"
+                },
+                {
+                  "titulo": "T. Lee, Possible Sources for Bourgoin (1879)",
+                  "url": "https://tilingsearch.mit.edu/BourgoinSources.pdf"
+                }
+              ]
             },
             {
               "id": "gi02",
