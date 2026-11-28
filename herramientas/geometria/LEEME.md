@@ -28,3 +28,11 @@ Reglas de la serie (vienen del proyecto GEOMISLAM): ningún diseño se presenta 
 un monumento como su origen; todas las imágenes son propias (dibujadas aquí o salidas del Taller de Lacería), nunca
 fotos ni láminas de terceros; las láminas de Bourgoin (1879) se pueden citar, pero sus escaneos no se enseñan.
 Las explicaciones geométricas, exactas aunque sencillas: nada dado por sabido, un paso cada vez.
+
+## Compresión final (norma desde el 28-11-2026)
+
+Los clips intermedios se pueden seguir renderizando rápido (veryfast, CRF 21); el MP4 que se publica se recodifica
+al final con `comprimir.sh` (CRF 32, preset slow, tune animation, audio copiado). En una prueba con 3 minutos de gi01
+el vídeo bajó al 38 % sin diferencia visible (a CRF 35 ya se pierden las estrellas tenues). Un episodio de 30 minutos
+debería quedar en unos 35–40 MB con su audio, en vez de unos 75. gi01 se queda como está: sustituirlo no reduciría el
+repositorio, porque el archivo antiguo sigue en el historial.
