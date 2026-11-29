@@ -15,6 +15,11 @@ y el **compás** dibujado en azul tenue. Las construcciones se dibujan mientras 
   frase de la caché de `narrar.py`, así que puede renderizar una escena en cuanto su voz está hecha (`--listas`), con varios
   procesos a la vez (`--trabajador 0/2`), revisar con `--hoja` y unir con `--unir imagen.mp4`. Fuentes: Cormorant Garamond
   (latin y latin-ext fusionadas en TTF, carpeta `FUENTES_GI`) e Inter del sistema.
+- `animar_gi02.py`: amplía el motor con los tipos de gi02 (mismos argumentos): `mapa` (tierra y costas con
+  `global-land-mask`, puntos y rutas que aparecen frase a frase; vistas todo, levante, este, oeste y clavijo),
+  `tiempo` (línea del tiempo con hitos), `circulos`, `papel`, `rollo`, `ladrillo`, `simetrias` y `alicatado`.
+  Cualquier escena admite `"S": [índices]` para elegir qué frases marcan sus tiempos. A 1280x720 y 24 fps renderiza
+  a unas 1,4 veces la duración por núcleo, así que puede ir en paralelo con `narrar.py` (que usa un solo núcleo).
 - `tiempos.py`: después de `narrar.py`, da el instante en que empieza cada frase, para sincronizar.
 - `guion_ejemplo.txt`: el texto de la muestra, ya corregido: el compás mide **en línea recta** (la cuerda), no a lo
   largo de la curva; la circunferencia mide 2π radios (unos 6,28), y las seis cuerdas suman 6.

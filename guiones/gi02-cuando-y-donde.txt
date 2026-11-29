@@ -1,0 +1,260 @@
+@@ e01 | titulo | {"t": "Cuándo y dónde", "s": "Geometría islámica · Episodio dos"}
+Cuándo y dónde.
+
+@@ e02 | mapa | {"vista": "todo", "puntos": [["Córdoba", -4.78, 37.88, 3, "a"], ["Samarcanda", 66.96, 39.65, 3, "a"]], "rutas": [[0, 1, 3]], "pie": "más de seis mil kilómetros en línea recta"}
+En el episodio anterior seguimos con el dedo una cinta que no terminaba nunca y vimos qué es la lacería, por qué la geometría ocupó un lugar tan importante en el arte del mundo islámico y cómo se tocaron allí el arte y la matemática. Hoy toca hacer algo distinto: poner este arte sobre un mapa y sobre una línea del tiempo.
+
+Imagina un mapa que va desde la costa atlántica de la península ibérica hasta las ciudades de Asia Central. Entre Córdoba y Samarcanda hay más de seis mil kilómetros en línea recta, y en ese espacio enorme, durante casi mil años, artesanos de lenguas, dinastías y costumbres muy distintas trabajaron con un mismo repertorio de estrellas, polígonos y cintas entrelazadas. La pregunta de este episodio es sencilla de formular y difícil de responder: cómo llegó ese lenguaje a todas partes.
+
+@@ e03 | rotulo | {"t": "Lo que sobrevive", "s": "una historia reconstruida con edificios que siguen en pie"}
+Antes de empezar conviene una advertencia. Casi todo lo que sabemos de la historia de la lacería sale de los edificios y objetos que han llegado hasta nosotros, y lo que sobrevive no es una muestra fiel de lo que existió.
+
+Por eso los historiadores hablan con cautela de los primeros ejemplos de esto o de aquello. Cuando decimos que un tipo de estrella aparece por primera vez en tal sitio, queremos decir que es el ejemplo más antiguo que conocemos, no necesariamente el primero que se hizo. Con esa precaución en la cabeza, vamos a recorrer la historia en orden.
+
+@@ e04 | tiempo | {"desde": 600, "hasta": 1600, "hitos": [[715, "Damasco", 0, 1], [762, "Bagdad", 1, -1], [1067, "girih maduro", 2, 1], [1238, "Granada nazarí", 3, -1], [1404, "Clavijo en Samarcanda", 4, 1]]}
+El recorrido tiene varias etapas. Empieza a principios del siglo octavo, con los califas omeyas de Damasco, que heredan los motivos geométricos del mundo antiguo.
+
+Sigue en Bagdad, fundada en el siglo octavo, desde donde un estilo nuevo se extiende por todo el mundo islámico durante el siglo noveno.
+
+Entre los siglos diez y doce, en Irán y Asia Central, nace la lacería tal como la entendemos hoy, con sus estrellas y sus cintas ordenadas sobre una trama de polígonos.
+
+Entre los siglos doce y quince llega la madurez, con estilos regionales muy marcados, desde el reino nazarí de Granada y el Magreb hasta El Cairo, Anatolia y Persia.
+
+Y a comienzos del siglo quince un viajero castellano llega a Samarcanda y nos deja un testimonio de primera mano sobre cómo viajaban los artesanos, y con ellos los diseños.
+
+@@ e05 | capitulo | {"n": "Primera parte", "t": "Una herencia antigua"}
+Empecemos por el principio, que en realidad es anterior al islam.
+
+@@ e06 | circulos | {"pie": "una red de circunferencias iguales"}
+Cuando los ejércitos árabes salieron de la península arábiga en el siglo séptimo, se encontraron con territorios donde la decoración geométrica tenía una larga tradición. En los suelos de mosaico romanos y bizantinos de Siria, de Palestina o del norte de África había trenzas, nudos, cuadrados, círculos enlazados y estrellas sencillas. En el imperio sasánida de Persia también se usaban patrones de repetición en la arquitectura y en los tejidos.
+
+Muchos de esos dibujos salían de una misma idea muy simple. Si trazas con el compás una circunferencia, y luego otras del mismo tamaño con el centro sobre la primera, aparece una red de círculos que se cortan en puntos exactos. Esa red, repetida, ordena el plano y permite sacar de ella hexágonos, triángulos y estrellas de seis puntas, como veremos con calma en episodios futuros.
+
+Los artesanos que trabajaron para los primeros califas eran, en buena parte, los mismos que antes habían trabajado para Bizancio o para Persia, o sus hijos y aprendices. No hubo una ruptura brusca, sino una herencia que se fue transformando poco a poco.
+
+@@ e07 | fecha | {"a": "706 – 715", "t": "Celosías de mármol en la Gran Mezquita de Damasco", "s": "califato omeya · al-Walid primero"}
+El primer gran escenario es Damasco. Entre los años setecientos seis y setecientos quince, el califa al-Walid primero levantó allí la Gran Mezquita, en el solar de una antigua basílica cristiana. Es famosa por sus mosaicos de paisajes y edificios sobre fondo dorado, pero en sus ventanas hay algo que nos interesa más: celosías de mármol calado con dibujos geométricos de líneas entrelazadas.
+
+Los especialistas las describen como geométricamente sencillas, y lo son si las comparamos con lo que vendrá después. Pero muestran ya una idea que no abandonará este arte: una superficie que deja pasar la luz a través de un dibujo repetido, de modo que la geometría no solo se mira, sino que también se proyecta en sombras sobre el suelo.
+
+@@ e08 | mapa | {"vista": "levante", "arriba": true, "puntos": [["Damasco", 36.29, 33.51, 0, "i"], ["Jericó", 35.44, 31.87, 1, "i"], ["Saná", 44.21, 15.37, 2, "d"], ["Palmira", 38.27, 34.55, 3, "d"]], "rutas": [], "pie": "los omeyas, del año 661 al 750"}
+Damasco no es un caso aislado. Cerca de Jericó, en el palacio omeya que hoy se conoce como Jirbat al-Mafyar, construido hacia los años cuarenta del siglo octavo, los suelos estaban cubiertos de mosaicos con decenas de patrones geométricos distintos, cada sala con el suyo.
+
+En la Gran Mezquita de Saná, en el Yemen, se conservan techos de madera de comienzos del siglo octavo con decoración geométrica. Y en el desierto sirio, cerca de Palmira, la portada del palacio de Qasr al-Hayr al-Garbi, de los años veinte de ese siglo, combinaba motivos de tradición romana y persa.
+
+En todos estos lugares se ve lo mismo. Los primeros califas usaban un vocabulario heredado, y lo usaban sin miedo a mezclarlo con figuras y con plantas. La geometría estaba ahí, pero todavía no era la protagonista.
+
+@@ e09 | capitulo | {"n": "Segunda parte", "t": "Desde Bagdad"}
+En el año setecientos cincuenta, los omeyas fueron derrocados por una nueva dinastía, la de los abasíes, que trasladó el centro del poder hacia el este.
+
+@@ e10 | fecha | {"a": "762", "t": "Al-Mansur funda Bagdad junto al Tigris", "s": "la ciudad redonda, nueva capital de los abasíes"}
+En setecientos sesenta y dos, el califa al-Mansur fundó Bagdad a orillas del Tigris, cerca de las ruinas de la antigua capital persa. Su primer núcleo tenía planta circular, y por eso se la conoce como la ciudad redonda. En pocas décadas se convirtió en una de las mayores ciudades del mundo, un lugar adonde llegaban libros, mercancías y gente de todas partes.
+
+Allí, como vimos en el episodio anterior, se tradujeron al árabe los Elementos de Euclides y se formó una tradición matemática de primer orden. Pero a nosotros nos interesa otra cosa que ocurrió en Bagdad y que cambió la historia de los diseños: el papel.
+
+@@ e11 | papel | {"pie": "el papel: barato, ligero y fácil de enrollar"}
+Se suele contar que los árabes aprendieron a fabricar papel después de la batalla de Talas, en el año setecientos cincuenta y uno, gracias a unos prisioneros chinos llevados a Samarcanda. Es una historia bonita, pero los historiadores del papel, como Jonathan Bloom, la consideran más leyenda que hecho: el papel ya se conocía en Asia Central antes de esa batalla y su llegada fue probablemente más gradual.
+
+Lo que sí está bien documentado es que a finales del siglo octavo ya se fabricaba papel en Bagdad, y que desde allí la técnica se extendió a Siria, a Egipto, al Magreb y finalmente a al-Ándalus. En el siglo doce, el geógrafo al-Idrisi alababa el papel que se hacía en Játiva, cerca de Valencia, como uno de los mejores de su tiempo.
+
+Para la geometría, el papel fue una revolución silenciosa. Un dibujo sobre papel se puede copiar, doblar, enrollar, guardar en un arcón y llevar de una ciudad a otra en una alforja. Más adelante veremos que algunos de los documentos más valiosos de esta historia son precisamente rollos de papel con trazados geométricos.
+
+@@ e12 | fecha | {"a": "836 – 892", "t": "Samarra, capital de los califas abasíes", "s": "un estilo de decoración que se copia en todo el imperio"}
+En el año ochocientos treinta y seis, el califa al-Mutasim trasladó la corte a una ciudad nueva, Samarra, río arriba. Durante algo más de medio siglo, Samarra fue la capital del califato, y en sus palacios y mezquitas se desarrolló un estilo de decoración en yeso tallado o moldeado que los historiadores llaman precisamente estilo de Samarra.
+
+Ese estilo es sobre todo vegetal y abstracto, con formas biseladas que se repiten, pero lo importante para nuestra historia es otra cosa: se copió en todo el imperio.
+
+@@ e13 | mapa | {"vista": "todo", "puntos": [["Bagdad", 44.36, 33.31, 0, "d"], ["Samarra", 43.87, 34.2, 0, "i"], ["Cairuán", 10.1, 35.68, 1, "a"], ["El Cairo", 31.24, 30.04, 4, "b"], ["Balj", 66.9, 36.76, 6, "a"]], "rutas": [[0, 2, 7], [0, 3, 7], [0, 4, 7]], "pie": "los mismos motivos en Cairuán, El Cairo y Balj"}
+Hay tres ejemplos que lo muestran muy bien. En la Gran Mezquita de Cairuán, en el actual Túnez, se conserva un almimbar, el púlpito desde el que se predica, que es uno de los más antiguos del mundo islámico. Es de mediados del siglo noveno, y según la tradición sus paneles de madera tallada se trajeron desde Bagdad. Varios de ellos tienen decoración geométrica.
+
+En Egipto, Ahmad ibn Tulun, un gobernador que se había formado en Samarra, mandó construir entre ochocientos setenta y seis y ochocientos setenta y nueve una gran mezquita que todavía está en pie en El Cairo. Su decoración de yeso sigue de cerca el estilo de la capital.
+
+Y en el otro extremo, en Balj, en el norte del actual Afganistán, una pequeña mezquita de la primera mitad del siglo noveno, conocida como la de las nueve cúpulas, tiene relieves de yeso con estrellas de ocho puntas y cruces.
+
+El historiador Jay Bonner, que ha dedicado décadas a estudiar estos patrones, saca de ahí una conclusión razonable: si los mismos motivos aparecen a la vez en Cairuán, en El Cairo y en Balj, separados por miles de kilómetros, lo más probable es que salieran de un centro común, y ese centro era Bagdad.
+
+@@ e14 | rotulo | {"t": "Una celosía con dos fechas", "s": "lo que vemos no siempre es lo que se hizo al principio"}
+La mezquita de Ibn Tulun nos sirve también para recordar la advertencia del principio. Sus ventanas tienen celosías de yeso con dibujos geométricos, y es fácil pensar que todas son del siglo noveno. No lo son. Muchas son de restauraciones posteriores, y varias de las más complejas se hicieron a finales del siglo trece.
+
+En mil doscientos noventa y seis, el sultán mameluco Lachín, que años antes se había escondido en esta mezquita huyendo de sus enemigos, la restauró en agradecimiento. De esa restauración es también el almimbar de madera de la mezquita, cubierto de estrellas geométricas, que a veces se cita por error como si fuera de la época de Ibn Tulun. Un mismo edificio puede guardar capas de cuatro siglos distintos, y separarlas es uno de los trabajos más delicados de la historia del arte.
+
+@@ e15 | estrella8 | {"S": [0, 3, 4, 6, 6]}
+Volvamos al siglo noveno y a lo que se dibujaba entonces. Los patrones de esta primera época son relativamente sencillos y tienen simetrías de tres, de cuatro o de seis. Entre los más frecuentes está la estrella de ocho puntas, que se obtiene de una forma muy sencilla.
+
+Se traza una circunferencia con el compás y se inscribe en ella un cuadrado, con sus cuatro vértices sobre la curva.
+
+Después se dibuja un segundo cuadrado igual, girado respecto al primero.
+
+El giro no es cualquiera: es exactamente la mitad de lo que separa dos vértices del primer cuadrado, es decir, cuarenta y cinco grados.
+
+Los dos cuadrados juntos dibujan una estrella de ocho puntas, y sus ocho vértices dividen la circunferencia en ocho partes iguales, porque trescientos sesenta grados entre ocho son cuarenta y cinco. Esa estrella, combinada con pequeñas cruces entre estrella y estrella, se convirtió en uno de los motivos más repetidos de todo el mundo islámico, desde Balj hasta Córdoba.
+
+@@ e16 | capitulo | {"n": "Tercera parte", "t": "El nacimiento del girih"}
+El gran salto llega entre los siglos diez y doce, y ocurre sobre todo en el este: en Irán, en el Jorasán y en Asia Central.
+
+@@ e17 | mapa | {"vista": "este", "puntos": [["Bujará", 64.42, 39.77, 2, "a"], ["Nishapur", 58.8, 36.21, 0, "b"], ["Gazni", 68.42, 33.55, 0, "b"], ["Jarraqán", 49.2, 35.9, 4, "a"], ["Isfahán", 51.67, 32.65, 5, "b"]], "rutas": [], "pie": "Irán, el Jorasán y Asia Central: siglos diez a doce"}
+En esa época el califato de Bagdad había perdido gran parte de su poder real, y por todo el este surgieron dinastías regionales con sus propias cortes: los samánidas en Bujará, los gaznávidas en Gazni, los karajánidas en Asia Central y, a partir del siglo once, los selyúcidas, que acabaron dominando un imperio enorme. Cada corte quería sus mezquitas, sus mausoleos y sus minaretes, y competía con las demás en esplendor.
+
+En Bujará se conserva el mausoleo de los samánidas, de la primera mitad del siglo diez, un cubo de ladrillo cocido en el que los ladrillos se colocaron formando dibujos, como si el muro entero fuera un tejido. Esa idea, la de que el propio material de construcción dibuje la geometría, es una de las claves de lo que vino después.
+
+En Jarraqán, cerca de Qazvín, hay dos torres funerarias, de mil sesenta y siete y de mil noventa y tres, cuyos muros exteriores son un muestrario de patrones de ladrillo, algunos con cintas entrelazadas que ya podemos llamar lacería en sentido pleno.
+
+Y en la Gran Mezquita de Isfahán, en la cúpula norte, terminada en mil ochenta y ocho, aparecen algunos de los primeros patrones conocidos con simetría de cinco y de diez, los que más adelante darán lugar a las estrellas de diez puntas.
+
+@@ e18 | ladrillo | {"pie": "el ladrillo como dibujo: unas piezas salen y otras quedan atrás"}
+Merece la pena detenerse un momento en el ladrillo. Un muro de ladrillo es ya, por sí mismo, una cuadrícula: hileras horizontales de piezas iguales, cada una desplazada media pieza respecto a la de abajo. Si el albañil deja algunos ladrillos un poco salientes, o los coloca en otra dirección, o los alterna con piezas vidriadas de color, puede dibujar sobre esa cuadrícula figuras geométricas enteras.
+
+Lo interesante es que la cuadrícula impone sus reglas. No se puede dibujar cualquier cosa, sino lo que encaja en el ritmo de los ladrillos. Por eso muchos de los patrones de ladrillo son de líneas rectas y ángulos de cuarenta y cinco grados, con rombos, escalones y retículas. En Persia y en Asia Central esta técnica tuvo un nombre propio, que se suele transcribir como bannai, el trabajo del constructor.
+
+@@ e19 | simetrias | {}
+Lo que distingue a este periodo es un cambio de método más que de motivos. Los historiadores, y Bonner en particular, sostienen que fue entonces cuando se generalizó una forma sistemática de construir los patrones: primero se dibuja una red de polígonos que cubre el plano, como un andamio, y después, desde el centro de cada lado, se trazan líneas que se cruzan dentro de los polígonos y forman las estrellas.
+
+Ese método tiene una gran ventaja: es muy versátil. Cambiando los polígonos de la red se pasa de una simetría de seis a una de ocho o a una de diez.
+
+Y cambiando el ángulo de las líneas, con la misma red se obtienen estrellas más agudas o más abiertas.
+
+Así surgieron, entre los siglos once y doce, familias enteras de diseños, con nombres y reglas que un artesano podía aprender y repetir. En la temporada siguiente aprenderemos este método paso a paso, porque es la llave para entender casi cualquier lámina de lacería.
+
+@@ e20 | texto | {"t": "Girih", "s": "en persa, nudo"}
+Es en este periodo cuando podemos empezar a hablar con propiedad de girih, la palabra persa para nudo que mencionamos en el primer episodio. Y es también ahora cuando la lacería deja de ser un motivo entre otros para convertirse en un lenguaje completo, capaz de cubrir una cúpula, una portada o las páginas de un libro.
+
+Un buen ejemplo de esto último está en un Corán copiado en Bagdad hacia el año mil por el calígrafo Ibn al-Bawwab, cuya página inicial está decorada con una composición de octógonos entrelazados. Los libros, además, viajaban con más facilidad que los muros, y un artesano podía tener delante una página así a miles de kilómetros de donde se hizo.
+
+@@ e21 | fecha | {"a": "1055", "t": "Los selyúcidas entran en Bagdad", "s": "su poder se extiende de Asia Central a Anatolia"}
+En mil cincuenta y cinco, el jefe selyúcida Tugril Beg entró en Bagdad. El califa siguió en su puesto como autoridad religiosa, pero el poder político pasó a los sultanes selyúcidas, que en pocas décadas dominaron desde Asia Central hasta Siria y, poco después, buena parte de Anatolia.
+
+Con ese imperio, el girih nacido en Irán empezó a moverse hacia el oeste.
+
+@@ e22 | mapa | {"vista": "todo", "puntos": [["Isfahán", 51.67, 32.65, 0, "b"], ["Mosul", 43.13, 36.34, 0, "a"], ["Alepo", 37.16, 36.2, 0, "i"], ["Damasco", 36.29, 33.51, 0, "b"], ["Konya", 32.49, 37.87, 2, "a"], ["El Cairo", 31.24, 30.04, 3, "b"]], "rutas": [[0, 1, 0], [1, 2, 0], [2, 3, 0], [2, 4, 2], [3, 5, 3]], "pie": "siglos doce y trece: el girih hacia el oeste"}
+Durante el siglo doce, los patrones de cintas aparecen en Mosul, en Alepo y en Damasco, bajo dinastías herederas de los selyúcidas, como los zenguíes y los ayubíes. Un ejemplo muy citado es el minarete de la gran mezquita de Nur al-Din en Mosul, de los años setenta de ese siglo, con bandas de ladrillo geométrico.
+
+En Anatolia, los selyúcidas de Rum, con capital en Konya, llenaron el país de mezquitas, madrazas y caravasares, esas posadas fortificadas para comerciantes, con portadas de piedra tallada donde las estrellas y las cintas alcanzan una complejidad extraordinaria.
+
+Y en Egipto, desde finales del siglo doce y sobre todo con los mamelucos, que gobernaron desde mil doscientos cincuenta, El Cairo se convirtió en uno de los grandes centros de la lacería, en madera, en piedra, en bronce y en las páginas iluminadas de sus coranes.
+
+@@ e23 | rotulo | {"t": "¿Un arte con mensaje?", "s": "la hipótesis del renacimiento suní, y sus críticos"}
+El historiador Yasser Tabbaa propuso una interpretación sugerente de este movimiento hacia el oeste. Según él, el girih, junto con otras formas nuevas como las bóvedas de mocárabes, se difundió como parte de lo que se llama el renacimiento suní: un periodo en el que los califas de Bagdad y los sultanes que los apoyaban reafirmaron la ortodoxia suní frente a los fatimíes chiíes de Egipto. La geometría, en esa lectura, habría sido una especie de emblema visual de un orden religioso y político.
+
+Otros especialistas creen que esa lectura va demasiado lejos. Los mismos patrones se usaron en edificios civiles, en objetos cotidianos y bajo dinastías de todas las tendencias, y es difícil probar que un artesano o un cliente pensaran en la teología al elegir una estrella. Lo prudente es tomar la hipótesis como una pista interesante, no como una explicación cerrada.
+
+@@ e24 | capitulo | {"n": "Cuarta parte", "t": "El extremo occidental"}
+Mientras tanto, en el otro extremo del mapa, la historia seguía su propio camino.
+
+@@ e25 | mapa | {"vista": "oeste", "arriba": true, "puntos": [["Córdoba", -4.78, 37.88, 0, "a"], ["Zaragoza", -0.88, 41.65, 2, "d"], ["Sevilla", -5.99, 37.39, 4, "i"], ["Marrakech", -7.99, 31.63, 3, "d"], ["Granada", -3.6, 37.18, 5, "d"], ["Fez", -5.0, 34.03, 5, "b"]], "rutas": [], "pie": "al-Ándalus y el Magreb"}
+En la península ibérica, un superviviente de la familia omeya, Abderramán primero, fundó en Córdoba un emirato independiente y empezó en setecientos ochenta y cinco la construcción de la mezquita. Casi dos siglos después, en tiempos del califa al-Hakam segundo, la ampliación de la mezquita incluyó unas cúpulas sostenidas por arcos que se cruzan entre sí, dibujando estrellas de ocho puntas en el aire, y la de Almanzor, a finales del siglo diez, añadió celosías de piedra con dibujos geométricos.
+
+En el siglo once, tras la desaparición del califato, el reino taifa de Zaragoza construyó el palacio de la Aljafería, con arcos entrecruzados que forman una red de líneas casi tan compleja como una lacería.
+
+Después llegaron los almorávides y los almohades, dos imperios norteafricanos que unieron las dos orillas del estrecho. De época almohade, a finales del siglo doce, es el alminar de Sevilla, la actual Giralda, con grandes paños de una red de rombos que se repite.
+
+Y entre los siglos trece y quince, dos dinastías llevaron la lacería occidental a su punto más alto: los nazaríes en Granada y los meriníes en Fez.
+
+@@ e26 | alicatado | {"pie": "alicatado: piezas de un solo color, cortadas una a una"}
+Aquí aparece una técnica que caracteriza el arte de esta región: el alicatado, que en el Magreb se llama zellij. La idea es distinta de la del azulejo pintado. Se fabrican baldosas de barro vidriadas cada una de un solo color, blanco, negro, verde, azul, melado, y después el artesano las corta a mano con una pequeña piqueta en piezas de formas muy precisas: estrellas, almendrillas, pequeños polígonos.
+
+Las piezas se colocan boca abajo, siguiendo el dibujo, como un rompecabezas visto por detrás, y después se vierte por encima una capa de mortero que las une todas. Cuando el panel se levanta y se le da la vuelta, aparece el diseño completo, con sus colores separados por juntas finísimas.
+
+Es un trabajo que exige una geometría exacta. Si una pieza tiene un ángulo un poco equivocado, el error se acumula al colocar las siguientes y el dibujo no cierra. Por eso los maestros alicatadores conocían de memoria las formas de cada pieza y las proporciones de cada estrella.
+
+@@ e27 | fecha | {"a": "1238 – 1492", "t": "El reino nazarí de Granada", "s": "alicatados, yeserías y techos de madera de lazo"}
+El reino nazarí de Granada nació en mil doscientos treinta y ocho y fue el último estado musulmán de la península hasta mil cuatrocientos noventa y dos. En sus palacios de la Alhambra se combinan los tres grandes oficios de la lacería occidental: los alicatados en la parte baja de los muros, las yeserías talladas o moldeadas en la parte alta y los techos de madera de lazo.
+
+En las yeserías nazaríes se ve muy bien cómo el oficio se fue industrializando. En una primera época el yeso se tallaba directamente sobre el muro. A partir de comienzos del siglo catorce, según los estudios de conservación del museo Victoria y Alberto de Londres, se generalizó el uso de moldes, de modo que un mismo motivo podía repetirse muchas veces con rapidez y exactitud.
+
+@@ e28 | trama | {"S": [0, 2, 3]}
+Los techos de madera merecen una mención especial. En ellos, la lacería se construye con listones que se cruzan, y el carpintero no puede improvisar: cada listón tiene que cortarse con el ángulo justo para encajar con los demás.
+
+Para eso se trazaba primero una red invisible de guías, el andamio del diseño, sobre la que luego se colocaban las piezas definitivas. Es la misma idea del método de los polígonos que vimos antes, llevada a la madera.
+
+El techo del salón de Comares, en la Alhambra, del siglo catorce, se describe a menudo como una representación de los siete cielos, y se suele decir que está formado por más de ocho mil piezas de madera ensambladas.
+
+@@ e29 | fecha | {"a": "1323 – 1355", "t": "Las madrazas meriníes de Fez", "s": "al-Attarin y Bu Inaniya"}
+Al otro lado del estrecho, los meriníes, que gobernaron buena parte del actual Marruecos entre los siglos trece y quince, construyeron en Fez una serie de madrazas, escuelas donde se estudiaba el derecho y la religión. Las más conocidas son la de al-Attarin, de los años veinte del siglo catorce, y la de Bu Inaniya, de mediados de ese siglo.
+
+En sus patios, el alicatado cubre la parte baja de los muros, el yeso tallado la parte media y la madera de cedro la parte alta, de modo que la mirada sube por tres materiales distintos sin que la geometría se interrumpa. Granada y Fez mantuvieron un contacto estrecho, y los artesanos y los diseños pasaban de una corte a otra con facilidad.
+
+@@ e30 | rotulo | {"t": "Lo mudéjar", "s": "el mismo oficio, al servicio de reyes cristianos"}
+La historia no se detuvo con el avance de los reinos cristianos. Muchos musulmanes siguieron viviendo en las ciudades conquistadas, con su religión y sus oficios, y se les llamó mudéjares. Albañiles, yeseros y carpinteros mudéjares, y también cristianos formados con ellos, siguieron trabajando con el lenguaje de la lacería para nuevos clientes: reyes, nobles, conventos e iglesias.
+
+El caso más famoso es el palacio que el rey Pedro primero de Castilla mandó construir en el Alcázar de Sevilla a partir de mil trescientos sesenta y cuatro, en el que trabajaron artesanos llegados de Granada y de Toledo. En Aragón, las torres mudéjares de Teruel, de los siglos trece y catorce, combinan el ladrillo y la cerámica vidriada en dibujos geométricos.
+
+Y la carpintería de lazo, la llamada carpintería de lo blanco, se mantuvo viva durante siglos. En mil seiscientos treinta y tres, el sevillano Diego López de Arenas todavía publicaba un tratado para enseñar a trazarla, como vimos en el primer episodio, y de la península pasó a América, donde hay techos de lazo en iglesias de México, de Perú o de Colombia.
+
+@@ e31 | capitulo | {"n": "Quinta parte", "t": "Mongoles y timúridas"}
+Volvamos al este, donde el siglo trece trajo una catástrofe.
+
+@@ e32 | fecha | {"a": "1258", "t": "Los mongoles toman Bagdad", "s": "fin del califato abasí"}
+En mil doscientos cincuenta y ocho, los ejércitos mongoles de Hulagu tomaron Bagdad, la saquearon y mataron al último califa abasí. Fue un golpe terrible para la ciudad, que había sido durante cinco siglos el gran centro cultural del mundo islámico. Pero, de forma paradójica, los descendientes de Hulagu, la dinastía de los iljanes, se convirtieron al islam a finales del siglo trece y se volvieron grandes mecenas de la arquitectura.
+
+Su capital estuvo primero en Tabriz y después en Sultaniya, donde el sultán Uljaitu se hizo construir un enorme mausoleo, terminado hacia mil trescientos trece, con una cúpula gigantesca y un interior cubierto de ladrillo, cerámica y yeso con patrones geométricos. De esos mismos años son algunos coranes iljanes con páginas de lacería de una perfección asombrosa.
+
+@@ e33 | persona | {"n": "Timur", "r": "conquistador turco-mongol, señor de Samarcanda", "a": "1336 – 1405"}
+A finales del siglo catorce apareció en Asia Central otro conquistador, Timur, al que en castellano llamamos Tamerlán. Desde Samarcanda emprendió campañas devastadoras por Persia, el Cáucaso, la India, Siria y Anatolia, y en cada ciudad conquistada aplicaba una política muy concreta: perdonaba la vida a los artesanos y los enviaba a Samarcanda para que trabajaran en su capital.
+
+Es una forma brutal de transmisión, pero muy eficaz. De golpe, en una misma ciudad, se reunían canteros de un lugar, ceramistas de otro y carpinteros de un tercero, cada uno con sus técnicas y sus repertorios, que se mezclaban en las obras del soberano. Uno de los episodios más conocidos es el de Damasco, tomada en mil cuatrocientos uno, de donde salieron hacia Samarcanda numerosos artesanos.
+
+@@ e34 | mapa | {"vista": "clavijo", "puntos": [["El Puerto de Santa María", -6.23, 36.6, 2, "b"], ["Constantinopla", 28.98, 41.01, 2, "a"], ["Tabriz", 46.29, 38.08, 2, "a"], ["Samarcanda", 66.96, 39.65, 3, "a"]], "rutas": [[0, 1, 2], [1, 2, 2], [2, 3, 3]], "pie": "Ruy González de Clavijo, de 1403 a 1406"}
+Y aquí entra en escena el viajero castellano del que hablábamos al principio. En mil cuatrocientos tres, el rey Enrique tercero de Castilla envió una embajada a Timur, encabezada por Ruy González de Clavijo. Salieron de El Puerto de Santa María en mayo de ese año, cruzaron el Mediterráneo hasta Constantinopla, siguieron por el mar Negro y atravesaron Persia por Tabriz.
+
+En septiembre de mil cuatrocientos cuatro llegaron a Samarcanda, donde Timur los recibió en sus jardines. Clavijo lo anotó todo en un libro que hoy se conoce como Embajada a Tamorlán, uno de los grandes libros de viajes de la Edad Media castellana.
+
+@@ e35 | cita | {"q": "De Damasco trajo tejedores, vidrieros, alfareros y otros maestros de oficios, de los mejores que había.", "a": "Ruy González de Clavijo, Embajada a Tamorlán (paráfrasis)"}
+Entre sus observaciones hay una que interesa muchísimo a nuestra historia. Clavijo cuenta que la ciudad estaba llena de gente traída de las tierras conquistadas, y que de Damasco el señor había llevado a Samarcanda maestros de muchos oficios: tejedores de seda, vidrieros, alfareros y otros artesanos.
+
+También describe con asombro los edificios que vio en construcción, cubiertos de obra de azulejos de oro y azul, y la prisa con que Timur exigía que se terminaran.
+
+@@ e36 | fecha | {"a": "1370 – 1507", "t": "Samarcanda y Herat bajo los timúridas", "s": "mosaico cerámico y ladrillo vidriado"}
+Timur murió en mil cuatrocientos cinco, pero sus descendientes, los timúridas, gobernaron Asia Central y buena parte de Persia durante otro siglo. Sus grandes ciudades, Samarcanda y después Herat, se llenaron de mezquitas, madrazas y mausoleos cubiertos de cerámica de colores, con bandas de escritura, motivos vegetales y patrones geométricos de ladrillo vidriado.
+
+En esta época, según varios especialistas, el girih pierde algo de protagonismo frente a la decoración vegetal en las superficies más visibles, aunque sigue muy presente en Asia Central. Y es también en el mundo timúrida y en el de sus herederos donde se hicieron algunos de los cuadernos de patrones que han llegado hasta nosotros.
+
+@@ e37 | rollo | {"pie": "un rollo de papel con trazados: dibujo propio, no una copia"}
+El más famoso es el llamado rollo de Topkapı, porque se conserva en el palacio de Topkapı de Estambul. Es una tira de papel de casi treinta metros de largo con más de cien dibujos de patrones geométricos y de bóvedas, hechos probablemente en Irán a finales del siglo quince. En muchos de ellos se ven, además de las líneas definitivas, las líneas de construcción, trazadas en seco o en tinta muy fina, que muestran el andamio sobre el que se construyó cada diseño.
+
+La historiadora Gülru Necipoğlu, que lo estudió a fondo, interpretó estos rollos como herramientas de trabajo de los talleres de arquitectos y artesanos: repertorios de modelos que se podían consultar, copiar y llevar de una obra a otra. Dedicaremos buena parte del próximo episodio a este documento y a lo que nos enseña sobre cómo se aprendía el oficio.
+
+@@ e38 | capitulo | {"n": "Sexta parte", "t": "Cómo viajaban los patrones"}
+Con todo este recorrido delante, podemos volver a la pregunta del principio.
+
+@@ e39 | lista | {"t": "Tres caminos", "items": ["las personas", "los objetos", "el papel"], "S": [1, 2, 3]}
+Los historiadores suelen distinguir tres grandes caminos por los que viajaban los diseños. El primero son las personas: artesanos que emigraban buscando trabajo, que eran llamados por un soberano lejano o que eran deportados por un conquistador, como hizo Timur.
+
+El segundo son los objetos: un almimbar enviado desde Bagdad a Cairuán, un Corán iluminado, una pieza de metal taraceado, una alfombra o un tejido de seda que pasaban de mano en mano por el comercio, los regalos diplomáticos o el botín de guerra.
+
+El tercero es el papel: los dibujos y los rollos de patrones que permitían copiar un diseño sin tener delante el edificio original, y que convertían una solución geométrica en algo que se podía guardar y transmitir de maestro a aprendiz.
+
+@@ e40 | rotulo | {"t": "Copiar o reinventar", "s": "la geometría también se descubre dos veces"}
+Hay, sin embargo, un cuarto factor que complica las cosas, y que tiene que ver con la propia geometría. Las posibilidades de dibujar con regla y compás no son infinitas. Si dos artesanos alejados empiezan con una circunferencia dividida en ocho partes y una red de cuadrados, es bastante probable que acaben encontrando estrellas parecidas sin haberse visto nunca.
+
+Por eso, cuando un mismo patrón aparece en dos lugares lejanos, no siempre podemos saber si uno copió al otro o si los dos llegaron por su cuenta a la misma solución. A veces hay pistas claras, como una inscripción o un error que se repite. Otras veces la respuesta honesta es que no lo sabemos.
+
+@@ e41 | comparar | {"izq": ["Este", "ladrillo y cerámica", "cúpulas y portadas", "girih persa"], "der": ["Oeste", "alicatado y yeso", "techos de lazo", "lacería andalusí"]}
+Lo que sí podemos decir es que, con un fondo común, cada región desarrolló su propio acento. En el este, en Irán y Asia Central, la lacería se expresó sobre todo en ladrillo y cerámica, en cúpulas, portadas y minaretes, con un gusto por los patrones de diez y de doce puntas.
+
+En el oeste, en al-Ándalus y el Magreb, dominaron el alicatado, el yeso y los techos de madera, con una predilección muy marcada por la estrella de ocho y los diseños de base cuadrada, aunque sin renunciar a otros. Y entre medias, El Cairo, Siria y Anatolia tuvieron sus propias escuelas, especialmente brillantes en la piedra tallada y en la madera.
+
+@@ e42 | tiempo | {"desde": 600, "hasta": 1700, "hitos": [[715, "Damasco", 1, 1], [860, "Bagdad y Samarra", 1, -1], [1088, "Isfahán", 2, 1], [1250, "El Cairo mameluco", 3, -1], [1364, "Sevilla mudéjar", 3, 1], [1404, "Samarcanda", 4, -2], [1613, "Agra", 6, 1]]}
+Si miramos de nuevo la línea del tiempo, el recorrido entero se ve con claridad. Un vocabulario heredado de la Antigüedad en el siglo octavo, y una moda que se extiende desde Bagdad en el noveno.
+
+Un cambio de método en Irán y Asia Central entre los siglos diez y doce, con el nacimiento del girih.
+
+Una madurez regional entre los siglos doce y quince, de Granada y Fez a El Cairo, Anatolia y Persia, con su prolongación mudéjar en los reinos cristianos.
+
+Las grandes concentraciones de artesanos en las capitales timúridas, con sus cuadernos de patrones.
+
+Y después, los tres grandes imperios de la edad moderna, el otomano, el safávida y el mogol, que siguieron usando este lenguaje durante siglos. En la India, el mausoleo del emperador Akbar, terminado en mil seiscientos trece cerca de Agra, todavía luce estrellas de ocho puntas en sus pavimentos y celosías.
+
+@@ e43 | persona | {"n": "Jay Bonner", "r": "arquitecto y estudioso de los patrones islámicos", "a": "Islamic Geometric Patterns, 2017"}
+Gran parte de esta cronología se ha afinado en las últimas décadas gracias al trabajo de investigadores que miran los patrones con ojos de constructor. Uno de ellos es Jay Bonner, arquitecto y diseñador, que en dos mil diecisiete publicó una obra de referencia sobre el desarrollo histórico de estos patrones y sus métodos tradicionales de construcción.
+
+Su enfoque es muy útil para nosotros: en lugar de clasificar los diseños solo por su aspecto, pregunta cómo se construyeron, con qué red de polígonos y con qué ángulos, y a partir de ahí reconstruye familias y genealogías.
+
+@@ e44 | cinta | {"final": true}
+Y así llegamos al final de este recorrido. Hemos visto que la lacería no nació de golpe en un lugar concreto, sino que se fue formando durante siglos, con herencias antiguas, modas cortesanas, cambios de método y miles de artesanos anónimos que llevaron sus saberes de una ciudad a otra, a veces por voluntad propia y a veces a la fuerza.
+
+Como la cinta que seguíamos con el dedo en el primer episodio, esta historia no tiene un principio ni un final nítidos. Pasa de Damasco a Bagdad, de Bagdad a Isfahán, de Isfahán a Konya y El Cairo, de Córdoba a Granada y Fez, de Sevilla a México, cruzándose una y otra vez consigo misma.
+
+@@ e45 | fin | {"t": "Próximos episodios", "items": ["Los artesanos y sus cuadernos", "Una regla sin marcas y un compás", "Seis partes iguales", "Cuatro y ocho"]}
+En el próximo episodio entraremos en los talleres. Veremos cómo se aprendía el oficio, qué decía el tratado de Abu al-Wafa sobre la geometría que necesitan los artesanos, cómo discutían entre sí geómetras y artesanos y qué nos revela el rollo de Topkapı cuando lo miramos de cerca. Y después, por fin, cogeremos la regla y el compás.
+
+Gracias por acompañarme en este viaje por el mapa y por el tiempo. Hasta el próximo episodio.

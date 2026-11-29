@@ -96,10 +96,73 @@
             {
               "id": "gi02",
               "titulo": "Cuándo y dónde",
-              "descripcion": "Del siglo noveno a la madurez entre los siglos doce y quince; un mapa de al-Ándalus y el Magreb a Persia y Asia Central; cómo viajaban los patrones con los artesanos y los libros.",
-              "estado": "pendiente",
+              "descripcion": "Del Damasco omeya y la Bagdad abasí al nacimiento del girih en Irán y Asia Central, la madurez de al-Ándalus, el Magreb, El Cairo y Anatolia, lo mudéjar y las capitales timúridas; y cómo viajaban los patrones: con los artesanos (a veces deportados), con los objetos y en papel.",
+              "estado": "publicado",
               "formato": "video",
-              "estilo": "animado"
+              "estilo": "animado",
+              "archivo": "media/gi02-cuando-y-donde.mp4",
+              "audio": "media/gi02-cuando-y-donde.m4a",
+              "guion": "guiones/gi02-cuando-y-donde.txt",
+              "duracion": "34 min",
+              "fecha": "2026-11-29",
+              "fuentes": [
+                {
+                  "titulo": "J. F. Bonner, The Historical Significance of the Geometric Designs in the Northeast Dome Chamber of the Friday Mosque at Isfahan (Nexus Network Journal, 2016)",
+                  "url": "https://link.springer.com/10.1007/s00004-015-0275-3"
+                },
+                {
+                  "titulo": "Girih (Wikipedia)",
+                  "url": "https://en.wikipedia.org/wiki/Girih"
+                },
+                {
+                  "titulo": "Geometric Patterns in Islamic Art (Metropolitan Museum, ensayo)",
+                  "url": "https://www.metmuseum.org/en/essays/geometric-patterns-in-islamic-art"
+                },
+                {
+                  "titulo": "Nasrid plasterwork: symbolism, materials and techniques (V&A Conservation Journal, 48)",
+                  "url": "https://www.vam.ac.uk/content/journals/conservation-journal/issue-48/nasrid-plasterwork-symbolism,-materials-and-techniques"
+                },
+                {
+                  "titulo": "Timurid art (Wikipedia)",
+                  "url": "https://en.wikipedia.org/wiki/Timurid_art"
+                },
+                {
+                  "titulo": "Ruy González de Clavijo, La embajada a Tamorlán. Relato del viaje hasta Samarcanda y regreso (1403-1406)",
+                  "url": "https://www.researchgate.net/publication/41395328_Ruy_Gonzalez_de_Clavijo_La_embajada_a_Tamorlan_Relato_del_viaje_hasta_Samarcanda_y_regreso_1403-1406"
+                },
+                {
+                  "titulo": "Paper and Papermaking (Encyclopaedia Iranica)",
+                  "url": "https://www.iranicaonline.org/articles/paper-and-papermaking/"
+                },
+                {
+                  "titulo": "Reseña de J. Bloom, Paper before Print: The History and Impact of Paper in the Islamic World",
+                  "url": "https://www.handpapermaking.org/magazine-articles/review-of-paper-before-print-the-history-and-impact-of-paper-in-the-islamic-world"
+                },
+                {
+                  "titulo": "Mosque of Ibn Tulun (Wikipedia)",
+                  "url": "https://en.wikipedia.org/wiki/Mosque_of_Ibn_Tulun"
+                },
+                {
+                  "titulo": "Zellij (Wikipedia)",
+                  "url": "https://en.wikipedia.org/wiki/Zellji"
+                },
+                {
+                  "titulo": "Bou Inania Madrasa (Wikipedia)",
+                  "url": "https://en.wikipedia.org/wiki/Bou_Inania_Madrasa"
+                },
+                {
+                  "titulo": "Marinid architecture (Wikipedia)",
+                  "url": "https://en.wikipedia.org/wiki/Marinid_architecture"
+                },
+                {
+                  "titulo": "Y. Tabbaa, The Transformation of Islamic Art during the Sunni Revival (reseña de F. B. Flood, caa.reviews)",
+                  "url": "https://m.caareviews.org/reviews/476"
+                },
+                {
+                  "titulo": "G. Necipoğlu, The Topkapı Scroll: Geometry and Ornament in Islamic Architecture (Getty, 1995)",
+                  "url": "https://www.getty.edu/publications/virtuallibrary/9780892363353.html"
+                }
+              ]
             },
             {
               "id": "gi03",
