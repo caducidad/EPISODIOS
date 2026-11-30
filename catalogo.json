@@ -300,7 +300,7 @@
         {
           "nombre": "Temporada 2: leer las láminas de Bourgoin",
           "episodios": [],
-          "nota": "Por detallar: Bourgoin y Les Éléments de l'Art Arabe (1879), simetría y grupos de simetría contados sin fórmulas, cómo se lee una lámina y se redibuja con exactitud en el Taller de Lacería, y lo que va aprendiendo el proyecto GEOMISLAM."
+          "nota": "Por detallar: Bourgoin y Les Éléments de l'Art Arabe (1879), simetría y grupos de simetría contados sin fórmulas, cómo se lee una lámina y se redibuja con exactitud en el Taller de Lacería, y lo que va aprendiendo el proyecto GEOMISLAM. Incluir un episodio sobre la inteligencia artificial y la lacería: qué puede y qué no puede hacer hoy, con el preprint de Hassan Ugail e Irfan Mehmood (Universidad de Bradford, julio de 2026, arXiv 2607.02573): una red neuronal completa patrones a partir de unos pocos puntos con la simetría de giro garantizada por construcción, pero solo con patrones sintéticos, sin espejos ni grupos del plano y con el entrelazado como simple dibujo; contrastarlo con la reconstrucción exacta de láminas históricas."
         }
       ]
     },
