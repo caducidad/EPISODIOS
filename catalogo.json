@@ -167,10 +167,77 @@
             {
               "id": "gi03",
               "titulo": "Los artesanos y sus cuadernos",
-              "descripcion": "Cómo se aprendía el oficio; el tratado de Abu al-Wafa al-Buzjani sobre la geometría que necesitan los artesanos y los debates entre geómetras y artesanos; el Rollo de Topkapı, un cuaderno de patrones con sus trazados.",
-              "estado": "pendiente",
+              "descripcion": "Cómo se aprendía el oficio en el taller; Abu al-Wafa y su libro de lo que necesita el artesano, con el compás de abertura fija y la reunión en la que geómetras y artesanos discutieron cómo convertir tres cuadrados en uno; el compendio persa de hacia 1300 y el triángulo de Omar Jayam; al-Kashi y el cálculo de las bóvedas; el Rollo de Topkapı, sus líneas ciegas y la hipótesis de las teselas girih; y los rollos de Mirza Akbar.",
+              "estado": "publicado",
               "formato": "video",
-              "estilo": "animado"
+              "estilo": "animado",
+              "archivo": "media/gi03-los-artesanos-y-sus-cuadernos.mp4",
+              "audio": "media/gi03-los-artesanos-y-sus-cuadernos.m4a",
+              "guion": "guiones/gi03-los-artesanos-y-sus-cuadernos.txt",
+              "duracion": "35 min",
+              "fecha": "2026-11-30",
+              "fuentes": [
+                {
+                  "titulo": "Abu al-Wafa' al-Buzjani (Wikipedia)",
+                  "url": "https://en.wikipedia.org/wiki/Abu_al-Wafa%27_al-Buzjani"
+                },
+                {
+                  "titulo": "A. P. Youschkevitch, Abu'l-Wafa' (Dictionary of Scientific Biography)",
+                  "url": "https://mathshistory.st-andrews.ac.uk/DSB/Abul-Wafa.pdf"
+                },
+                {
+                  "titulo": "A. Bogomolny, Artisans vs Mathematicians (Cut the Knot), con citas de Sarhangi y Jablan",
+                  "url": "https://www.cut-the-knot.org/manifesto/ArtisansAndMathematicians.shtml"
+                },
+                {
+                  "titulo": "D. Wade, Theoretical Geometry and Artisanal Practice in the Islamic World (Pattern in Islamic Art)",
+                  "url": "https://patterninislamicart.com/theoretical-geometry-and-artisanal-practice-in-the-islamic-world/"
+                },
+                {
+                  "titulo": "G. Necipoğlu (ed.), The Arts of Ornamental Geometry: A Persian Compendium on Similar and Complementary Interlocking Figures, Brill, 2017 (BnF)",
+                  "url": "https://catalogue.bnf.fr/ark:/12148/cb45046164z"
+                },
+                {
+                  "titulo": "A. Özdural, The Use of Cubic Equations in Islamic Art and Architecture (Nexus IV, 2002)",
+                  "url": "https://emis.univie.ac.at/journals/NNJ/conferences/N2002-Ozdural.html"
+                },
+                {
+                  "titulo": "Y. Dold-Samplonius, Calculation of Arches and Domes in 15th Century Samarkand (Nexus 2000)",
+                  "url": "https://emis.univie.ac.at/journals/NNJ/conferences/N2000-DoldSamplonius.html"
+                },
+                {
+                  "titulo": "Topkapı Scroll (Wikipedia)",
+                  "url": "https://en.wikipedia.org/wiki/Topkap%C4%B1_Scroll"
+                },
+                {
+                  "titulo": "The Topkapi Scrolls (Pattern in Islamic Art)",
+                  "url": "https://patterninislamicart.com/n/topkapi-scrolls"
+                },
+                {
+                  "titulo": "G. Necipoğlu, The Topkapı Scroll: Geometry and Ornament in Islamic Architecture (Getty, 1995)",
+                  "url": "https://www.getty.edu/publications/virtuallibrary/9780892363353.html"
+                },
+                {
+                  "titulo": "P. Ball, Islamic tiles reveal sophisticated maths (Nature News, 2007), sobre Lu y Steinhardt",
+                  "url": "https://www.nature.com/news/2007/070219/full/news070219-9.html"
+                },
+                {
+                  "titulo": "Scroll, Mirza Akbar, Teherán, 1840-1870 (Victoria and Albert Museum)",
+                  "url": "https://collections.vam.ac.uk/item/O402859/scroll-mirza-akbar"
+                },
+                {
+                  "titulo": "The Mirza Akbar Architectural Scrolls (Pattern in Islamic Art)",
+                  "url": "https://www.patterninislamicart.com/n/mirza-akbar-architectural-scrolls"
+                },
+                {
+                  "titulo": "L. Werner, Zillij in Fez (Saudi Aramco World, 2001)",
+                  "url": "https://archive.aramcoworld.com/issue/200103/zillij.in.fez.htm"
+                },
+                {
+                  "titulo": "H. Ugail e I. Mehmood, Symmetry-Structured Neural Completion of Islamic Geometric Patterns (arXiv, julio de 2026)",
+                  "url": "https://arxiv.org/abs/2607.02573"
+                }
+              ]
             },
             {
               "id": "gi04",

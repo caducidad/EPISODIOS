@@ -370,7 +370,7 @@ def esc_fin(L, t, D, S, p):
     texto(L, (110, 150), p["t"], "corm7", 64, ORO, fade(t, 0.3, 1.4), anchor="lm")
     for i, it in enumerate(p["items"]):
         t0 = 1.0 + i * 1.2
-        texto(L, (110, 260 + i * 86), f"{i + 2}.  {it}", "corm", 48, CREMA, fade(t, t0, t0 + 0.8), anchor="lm", maxw=760)
+        texto(L, (110, 260 + i * 86), f"{i + p.get('desde', 2)}.  {it}", "corm", 48, CREMA, fade(t, t0, t0 + 0.8), anchor="lm", maxw=760)
 
 # ------------------------------------------------------------------ escenas de construcción
 _cache = {}

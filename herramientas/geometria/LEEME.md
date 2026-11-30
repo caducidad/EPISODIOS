@@ -20,6 +20,10 @@ y el **compás** dibujado en azul tenue. Las construcciones se dibujan mientras 
   `tiempo` (línea del tiempo con hitos), `circulos`, `papel`, `rollo`, `ladrillo`, `simetrias` y `alicatado`.
   Cualquier escena admite `"S": [índices]` para elegir qué frases marcan sus tiempos. A 1280x720 y 24 fps renderiza
   a unas 1,4 veces la duración por núcleo, así que puede ir en paralelo con `narrar.py` (que usa un solo núcleo).
+- `animar_gi03.py`: amplía el motor (con los tipos de gi02) para gi03: `compasfijo` (perpendicular con compás de
+  abertura fija), `geometras` (raíz de tres con Pitágoras), `trescuadrados` (disección de Abu al-Wafa, comprobada con
+  `--comprobar`), `jayam` (altura más cateto menor igual a la hipotenusa) y `estilete` (líneas ciegas con luz rasante).
+  El tipo `fin` admite `"desde"` para numerar los próximos episodios.
 - `tiempos.py`: después de `narrar.py`, da el instante en que empieza cada frase, para sincronizar.
 - `guion_ejemplo.txt`: el texto de la muestra, ya corregido: el compás mide **en línea recta** (la cuerda), no a lo
   largo de la curva; la circunferencia mide 2π radios (unos 6,28), y las seis cuerdas suman 6.

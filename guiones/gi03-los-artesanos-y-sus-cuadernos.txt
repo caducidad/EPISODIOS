@@ -1,0 +1,300 @@
+@@ e01 | titulo | {"t": "Los artesanos y sus cuadernos", "s": "Geometría islámica · Episodio tres"}
+Los artesanos y sus cuadernos.
+
+@@ e02 | rollo | {"pie": "un rollo de papel con trazados: dibujo propio, no una copia", "S": [0, 3, 4]}
+En el episodio anterior pusimos la lacería sobre un mapa y sobre una línea del tiempo, de Damasco a Samarcanda y de Córdoba a Granada y Fez. Vimos que los diseños viajaban con las personas, con los objetos y con el papel. Hoy vamos a entrar en los talleres para hacernos una pregunta muy concreta: quién sabía hacer todo esto, cómo lo había aprendido y dónde lo apuntaba.
+
+Imagina una sala con el suelo cubierto de piezas de cerámica a medio cortar, un muro recién enlucido y, encima de una mesa, un rollo de papel que alguien desenrolla con cuidado. En ese papel hay líneas muy finas, casi invisibles, y encima otras más gruesas, trazadas con tinta. Las primeras son el andamio y las segundas, el dibujo que de verdad se iba a construir.
+
+Esos rollos son de los pocos testimonios que nos quedan del oficio. Pero antes de mirarlos conviene hablar de las personas que los usaban.
+
+@@ e03 | rotulo | {"t": "¿Quién sabía geometría?", "s": "el sabio que demuestra y el artesano que construye"}
+Por un lado estaban los geómetras, hombres de libro que conocían a Euclides traducido al árabe, escribían tratados y sabían demostrar que una construcción es exacta. Por otro lado estaban los artesanos, que no solían escribir, pero que sabían cortar la piedra, el yeso, la madera y la cerámica con una precisión asombrosa.
+
+La pregunta que vamos a seguir es cómo se relacionaban esos dos mundos, si se hablaban y si se entendían. Y tenemos algunos documentos que nos dejan escuchar, casi literalmente, una de esas conversaciones.
+
+@@ e04 | capitulo | {"n": "Primera parte", "t": "Aprender con las manos"}
+Empecemos por el taller, que es donde casi todo ocurría.
+
+@@ e05 | alicatado | {"pie": "cada pieza, cortada a mano", "S": [0, 1, 3, 4, 5, 7]}
+De la formación de los artesanos medievales sabemos menos de lo que nos gustaría, porque casi nunca dejaban nada escrito sobre su propio oficio. Lo que sí sabemos es que el saber pasaba de maestro a aprendiz dentro del taller, muchas veces dentro de una misma familia, y que se aprendía haciendo.
+
+Para hacernos una idea de cómo funciona un taller así, podemos mirar uno que sigue vivo. En Fez, en Marruecos, el alicatado de piezas cortadas a mano se sigue haciendo hoy de una manera muy parecida a la de hace siglos. Un reportaje publicado en dos mil uno describía el trabajo de una familia de maestros que llevaba cinco generaciones en el oficio.
+
+En ese taller, el trabajo estaba repartido. Unos operarios se dedicaban solo a cortar piezas, con un martillo de filo y un pequeño yunque, y podían sacar varios cientos al día si las formas eran sencillas.
+
+Otros montaban las piezas en el suelo, boca abajo, con la cara vidriada contra el suelo, de modo que trabajaban viendo solo el reverso, todo del mismo color. Cuando el panel estaba completo, lo cubrían de mortero y lo levantaban de una pieza. Uno de aquellos montadores había empezado como aprendiz a los trece años.
+
+@@ e06 | lista | {"t": "Lo que aprendía un aprendiz", "items": ["a cortar y preparar las piezas", "a medir con cuerda, regla y compás", "a recordar cientos de trazados"], "S": [1, 3, 5]}
+Ese reparto de tareas nos dice algo importante. El que corta una pieza no necesita saber dibujar el patrón entero, pero sí necesita saber exactamente qué forma tiene que salir, con qué ángulos y con qué tolerancia.
+
+El que traza el patrón necesita algo más. Tiene que saber medir con cuerda, con regla y con compás, llevar una distancia de un sitio a otro sin equivocarse y comprobar que un ángulo es recto.
+
+Y el maestro, además, tiene que recordar. Según el mismo reportaje, un recuento minucioso llegó a identificar unas trescientas sesenta formas distintas de piezas en el alicatado de Fez. Cada una tiene su nombre, y el maestro sabe de memoria cuáles van en cada diseño.
+
+@@ e07 | cita | {"q": "Hay muchos, demasiados para recordarlos, pero casi seguro que los he usado todos.", "a": "Abdelatif Benslimane, maestro de Fez, sobre los diseños (2001, traducción)"}
+Al preguntarle por los diseños que conocía, aquel maestro respondió con una frase que resume muy bien cómo funciona este saber. Había muchos, demasiados para recordarlos todos de golpe, pero casi seguro que los había usado todos alguna vez.
+
+Es un saber que vive en las manos más que en los libros, y que se transmite enseñando, no escribiendo. Por eso los historiadores tienen tan pocos documentos: el oficio no necesitaba papeles para funcionar.
+
+@@ e08 | comparar | {"izq": ["El geómetra", "demuestra", "escribe tratados", "lengua del libro"], "der": ["El artesano", "construye", "aprende en el taller", "lengua del oficio"]}
+Ahora pongamos frente a frente a los dos personajes de esta historia. El geómetra trabaja con definiciones y demostraciones. Para él, una construcción solo es buena si se puede probar que es exacta, paso a paso, a partir de unas pocas verdades aceptadas.
+
+El artesano trabaja con materiales y con plazos. Para él, una construcción es buena si funciona, si las piezas encajan, si el muro queda bien y si se puede repetir mañana con otro equipo. Hablan, en cierto sentido, lenguas distintas.
+
+Y sin embargo, los dos se necesitaban. El artesano tenía problemas que no sabía resolver con exactitud, y el geómetra tenía soluciones que nunca había puesto en un muro. En el mundo islámico medieval hubo personas que intentaron tender un puente entre ambos.
+
+@@ e09 | capitulo | {"n": "Segunda parte", "t": "Un sabio en Bagdad"}
+La primera de esas personas vivió en el siglo décimo, en Bagdad.
+
+@@ e10 | persona | {"n": "Abu al-Wafa al-Buzjani", "r": "matemático y astrónomo", "a": "940 – 997 o 998"}
+Se llamaba Abu al-Wafá al-Buzyaní, y nació el diez de junio del año novecientos cuarenta en Buzyán, una pequeña ciudad del Jorasán, en el noreste del actual Irán, cerca de lo que hoy es Torbat-e Yam.
+
+Fue uno de los grandes matemáticos y astrónomos de su época. Trabajó en trigonometría, hizo observaciones astronómicas, comentó a los clásicos griegos y escribió manuales prácticos. Murió en Bagdad hacia el año novecientos noventa y ocho; algunas fuentes dan el novecientos noventa y siete.
+
+@@ e11 | mapa | {"vista": "este", "puntos": [["Buzyán", 60.62, 35.24, 0, "a"], ["Bagdad", 44.36, 33.31, 1, "a"]], "rutas": [[0, 1, 1]], "pie": "del Jorasán a la capital del califato"}
+El Jorasán era entonces una tierra de ciudades ricas y de sabios, y desde allí muchos jóvenes con talento viajaban hacia el oeste buscando maestros, bibliotecas y protectores.
+
+Abu al-Wafá hizo ese viaje en el año novecientos cincuenta y nueve, cuando tenía diecinueve años. Llegó a Bagdad, la capital del califato abasí, que en aquel momento estaba en manos de una dinastía de origen iraní, los buyíes, grandes protectores de las ciencias.
+
+@@ e12 | fecha | {"a": "959", "t": "Llega a Bagdad con diecinueve años", "s": "y allí vive y trabaja hasta su muerte"}
+En Bagdad pasó el resto de su vida, rodeado de traductores, copistas y astrónomos que llevaban dos siglos ampliando la ciencia griega, india y persa.
+
+Lo curioso de Abu al-Wafá es que, además de escribir para otros sabios, escribió para la gente que trabajaba con números y con figuras en su vida diaria. Entre los años novecientos sesenta y uno y novecientos setenta y seis compuso un manual de aritmética pensado para los escribanos y los funcionarios, los que llevaban las cuentas de la administración.
+
+@@ e13 | texto | {"t": "Lo que necesita el artesano", "s": "de las construcciones geométricas · escrito después del año 990"}
+Y más tarde, ya después del año novecientos noventa, escribió otro libro cuyo título se puede traducir así: el libro de lo que necesita el artesano de las construcciones geométricas.
+
+Es un título que lo dice todo. No es un tratado de geometría para geómetras, sino una selección de problemas pensada para quien tiene que dibujar en un muro, en una tabla o en el suelo. Contiene más de cien construcciones. Explica cómo levantar una perpendicular, cómo dividir un segmento o un ángulo, cómo inscribir polígonos en una circunferencia y cómo recomponer figuras.
+
+No conservamos el original tal y como salió de sus manos. Lo conocemos por varias copias: una en árabe guardada en Estambul, otra en Milán y una versión persa que está en la Biblioteca Nacional de Francia, en París. Esta última volverá a aparecer más adelante.
+
+@@ e14 | compasfijo | {"S": [0, 3, 4, 5, 6, 8, 9, 10, 11, 12, 14]}
+Una de las cosas más llamativas del libro es que muchas construcciones se hacen con un compás que no se abre ni se cierra, es decir, con una abertura fija. Abu al-Wafá fue el primero que resolvió de forma sistemática un gran número de problemas con esa limitación.
+
+Veamos un ejemplo, paso a paso. Tenemos una recta y un punto sobre ella, y queremos levantar una perpendicular en ese punto. Apoyamos la aguja en el punto y trazamos una circunferencia, que corta la recta en un segundo punto.
+
+Ahora, sin cambiar la abertura, apoyamos la aguja en ese segundo punto y marcamos un tercer punto sobre la circunferencia. Recuerda que el compás mide en línea recta: la distancia entre los dos puntos, la cuerda, es igual al radio. Por eso el centro y esos dos puntos forman un triángulo de lados iguales, con un ángulo de sesenta grados.
+
+Repetimos el paso desde el tercer punto y obtenemos un cuarto, otros sesenta grados más allá. Ya estamos a ciento veinte grados de la recta. Por último, con la misma abertura, trazamos dos arcos, uno desde el tercer punto y otro desde el cuarto, y se cortan fuera de la circunferencia.
+
+La recta que une ese corte con el punto de partida es exactamente perpendicular a la primera. ¿Por qué? El corte está a la misma distancia del tercer punto que del cuarto, y el punto de partida también. Así que la recta que los une parte por la mitad el ángulo entre sesenta y ciento veinte grados, es decir, va justo a noventa.
+
+¿Y por qué trabajar así? Porque en una obra real un compás grande, o una cuerda con dos estacas, no se ajusta con facilidad. Una abertura que no cambia es una abertura que no se equivoca. El sabio estaba pensando en las condiciones reales del taller.
+
+@@ e15 | cita | {"q": "Asistí a una reunión en la que participaban varios geómetras y artesanos.", "a": "Abu al-Wafa, Lo que necesita el artesano (paráfrasis de la traducción inglesa)"}
+Pero lo más valioso del libro, para nosotros, no es una construcción, sino un pequeño relato. En el capítulo dedicado a dividir y recomponer cuadrados, Abu al-Wafá cuenta que asistió a una reunión en la que participaban varios geómetras y varios artesanos.
+
+En otro pasaje explica que en algunas sesiones los matemáticos enseñaban principios y prácticas de la geometría. En otras trabajaban en patrones ornamentales, planos y en relieve, o aconsejaban sobre cómo aplicar la geometría a la arquitectura.
+
+Hubo, por tanto, reuniones de trabajo entre sabios y artesanos. Y en una de ellas se planteó un problema que parece un juego de niños.
+
+@@ e16 | cuadrados | {"S": [0, 4, 1]}
+Tenemos tres cuadrados iguales. Queremos cortarlos en piezas y recolocar esas piezas para formar un solo cuadrado grande, sin que sobre ni falte nada.
+
+Para un artesano es un problema muy práctico: si quieres que tres losas iguales se conviertan en una sola más grande, necesitas saber dónde cortar.
+
+La primera pregunta es cuánto tiene que medir el lado del cuadrado grande. Si cada cuadrado pequeño tiene un lado de una unidad, su superficie es una unidad cuadrada, y los tres juntos suman tres. El cuadrado grande tiene que tener una superficie de tres, así que su lado tiene que medir la raíz cuadrada de tres, algo más de uno coma siete.
+
+@@ e17 | geometras | {"S": [0, 2, 3, 4, 6, 7]}
+Los geómetras de la reunión resolvieron enseguida la parte que a ellos les interesaba: cómo dibujar exactamente un segmento que mida la raíz de tres. Y lo hicieron con un razonamiento que se apoya en el teorema de Pitágoras.
+
+Empezamos con un cuadrado de lado uno. Su diagonal mide la raíz de dos, porque el cuadrado de la diagonal es la suma de los cuadrados de los dos lados: uno más uno, dos.
+
+Ahora levantamos, en el extremo de esa diagonal, un segmento perpendicular de longitud uno. Tenemos un triángulo rectángulo con un cateto que mide la raíz de dos y otro que mide uno. Su hipotenusa, por el mismo teorema, mide la raíz de dos más uno, es decir, la raíz de tres.
+
+Ya tenemos el lado del cuadrado grande, construido con regla y compás y sin ningún error. Los geómetras estaban satisfechos. El problema estaba resuelto.
+
+@@ e18 | rotulo | {"t": "Ningún artesano quedó satisfecho", "s": "querían piezas que encajaran, no solo una línea"}
+Pero, según cuenta Abu al-Wafá, ninguno de los artesanos quedó satisfecho. Ellos no querían una línea. Querían saber cómo cortar los tres cuadrados en piezas con las que se pudiera montar el cuadrado grande.
+
+Es una diferencia reveladora. Para el geómetra, saber cuánto mide el lado es la respuesta. Para el artesano, la respuesta es una serie de cortes y unas piezas que encajan sin huecos.
+
+@@ e19 | rotulo | {"t": "Parece un cuadrado, pero no lo es", "s": "el método de los artesanos"}
+Los artesanos, entonces, propusieron su propio método. Colocaban un cuadrado entero en el centro, partían otro por la diagonal y cortaban el tercero en un triángulo y dos trapecios. Con todas esas piezas montaban una figura que, a simple vista, parecía un cuadrado.
+
+Abu al-Wafá explica por qué no lo es. La figura tenía cuatro ángulos rectos, pero sus medidas no cuadraban. En el montaje se trataban como iguales una diagonal, que mide la raíz de dos, y una longitud de uno y medio. La raíz de dos es aproximadamente uno coma cuatro uno cuatro, y la diferencia no se ve a simple vista, pero existe.
+
+Un cálculo moderno estima el error en algo más de un tres por ciento. En una losa pequeña quizá no se note; en un muro grande, o en un dibujo que se repite muchas veces, ese pequeño error se acumula, y al final las piezas dejan de encajar.
+
+@@ e20 | trescuadrados | {"S": [0, 1, 3, 4, 6, 7, 8, 9, 10, 11, 12]}
+Abu al-Wafá ofreció entonces una solución exacta, que respetaba lo que querían los artesanos: piezas que se cortan y se recolocan. Veámosla paso a paso.
+
+Partimos dos de los cuadrados por su diagonal. Obtenemos cuatro triángulos rectángulos iguales, con dos lados de una unidad y un lado largo, la hipotenusa, de raíz de dos.
+
+El tercer cuadrado se queda entero, en el centro. Colocamos cada triángulo junto a uno de sus lados, con la hipotenusa apoyada sobre la línea de ese lado, empezando en una esquina del cuadrado. Como la hipotenusa mide raíz de dos, algo más que el lado, cada triángulo sobresale un poco más allá de la esquina siguiente.
+
+Los cuatro triángulos quedan girando alrededor del cuadrado, como las aspas de un molinillo. Ahora unimos con rectas los cuatro vértices de ángulo recto, los cuatro picos exteriores. Esas cuatro rectas forman un cuadrado, y es justo el que buscamos: su lado mide exactamente la raíz de tres.
+
+Cada recta corta un triangulito de la punta que sobresale. Y aquí viene lo bonito: cada triangulito que queda fuera es idéntico a un hueco que queda dentro, al lado. Basta con girarlo y llevarlo a su hueco. Cuando hemos movido los cuatro, el cuadrado grande queda completo, sin que sobre ni falte nada.
+
+Abu al-Wafá dio además otra forma de hacerlo con menos cortes, y observó que estas manipulaciones de piezas son, en el fondo, una manera de ver el teorema de Pitágoras con las manos.
+
+@@ e21 | cita | {"q": "Los geómetras se equivocan porque no practican la construcción; los artesanos, porque no saben razonar ni demostrar.", "a": "Abu al-Wafa (paráfrasis de la traducción inglesa)"}
+De aquella reunión Abu al-Wafá sacó una conclusión que podría escribirse hoy. Los geómetras cometían errores porque no tenían práctica en construir de verdad, y los artesanos los cometían porque les faltaba el conocimiento del razonamiento y de la demostración.
+
+El artesano tenía el problema real y la intuición de las piezas; el geómetra, la herramienta para comprobar si una solución era exacta. Hacía falta alguien que hablara las dos lenguas.
+
+@@ e22 | rotulo | {"t": "¿Se reunían de verdad?", "s": "un debate abierto entre los historiadores"}
+Conviene, sin embargo, no idealizar la escena. Algunos estudiosos señalan que tenemos muy pocas pruebas de que este tipo de colaboración fuera habitual, y que probablemente nunca hubo un entendimiento completo entre las dos partes.
+
+El texto de Abu al-Wafá prueba que hubo reuniones y que al menos un sabio se tomó en serio los problemas de los artesanos. No prueba que todos los talleres trabajaran así. Lo prudente es pensar en contactos puntuales, más que en una práctica general.
+
+@@ e23 | capitulo | {"n": "Tercera parte", "t": "Un compendio persa"}
+Y uno de esos momentos nos ha dejado un documento extraordinario.
+
+@@ e24 | fecha | {"a": "hacia 1300", "t": "Un compendio anónimo en persa", "s": "sesenta y ocho construcciones · París, Biblioteca Nacional de Francia, manuscrito persa 169"}
+En el mismo manuscrito de París que conserva la versión persa del libro de Abu al-Wafá, unas hojas más adelante, hay un texto breve y anónimo. Su título se puede traducir como sobre el entrelazado de figuras semejantes o complementarias.
+
+Ocupa apenas una veintena de hojas y contiene sesenta y ocho construcciones de patrones ornamentales, explicadas casi siempre con palabras. Por indicios internos se ha fechado hacia el año mil trescientos. Es, hasta donde sabemos, uno de los pocos textos medievales que explican paso a paso cómo se construyen patrones como los que vemos en los edificios.
+
+@@ e25 | mapa | {"vista": "este", "puntos": [["Tabriz", 46.29, 38.08, 1, "a"], ["Bagdad", 44.36, 33.31, 2, "b"], ["Isfahán", 51.67, 32.65, 2, "b"]], "rutas": [], "pie": "Tabriz, capital de los iljanes mongoles, hacia 1300"}
+El investigador turco Alpay Ozdural, que dedicó años a estudiarlo, propuso que el texto se compiló en una serie de reuniones entre matemáticos y artesanos, donde alguien fue anotando lo que se explicaba.
+
+Ozdural también propuso un lugar probable: Tabriz, en el noroeste de Irán, que hacia el año mil trescientos era la capital de los iljanes, la dinastía mongola que gobernaba Persia. Era una ciudad con grandes obras, impulsadas por el soberano Gazán y por su visir, el historiador Rashid al-Din.
+
+Son hipótesis, apoyadas en el contenido del texto, no hechos documentados. Pero encajan muy bien con lo que contaba Abu al-Wafá tres siglos antes: sabios y artesanos alrededor de una mesa, discutiendo cómo construir una figura.
+
+@@ e26 | papel | {"pie": "dibujar, cortar y volver a componer", "S": [0, 1, 2, 3, 2, 3]}
+El compendio tiene un tono muy distinto al de un tratado de geometría. No empieza con definiciones ni con demostraciones largas. Va directamente al problema: cómo trazar tal estrella, cómo encajar tal figura dentro de tal otra, cómo hacer que dos patrones distintos compartan las mismas líneas.
+
+Muchas construcciones se explican con lo que hoy llamaríamos métodos de cortar y pegar: dibujar una figura, recortarla mentalmente, girarla, desplazarla y ver dónde encaja. Es la misma lógica de las piezas de Abu al-Wafá, y es exactamente la lógica del artesano que trabaja con piezas reales.
+
+Ozdural murió antes de terminar el libro que pensaba dedicarle. En dos mil diecisiete se publicó por fin una edición completa, con el texto persa, una traducción inglesa, el facsímil del manuscrito y varios estudios, en un volumen coordinado por la historiadora Gülru Necipoglu.
+
+@@ e27 | jayam | {"S": [0, 2, 3, 4, 5, 7]}
+Entre las construcciones del compendio hay tres que esconden algo sorprendente: problemas que, escritos con el álgebra de hoy, llevan a ecuaciones de tercer grado, las que tienen una incógnita elevada al cubo. Y una de ellas tiene un nombre propio detrás.
+
+Es un triángulo rectángulo con una propiedad muy particular. Trazamos la altura, la línea que baja desde el ángulo recto hasta el lado largo, la hipotenusa, cayendo perpendicular sobre él. La propiedad es esta: la altura más el cateto menor suman exactamente lo mismo que la hipotenusa.
+
+Parece una condición inocente, pero encontrar ese triángulo exacto no es nada fácil. No se puede construir solo con regla y compás, porque su solución pasa por una ecuación cúbica.
+
+El compendio resuelve el problema con lo que Ozdural llamó geometría en movimiento: se va moviendo una regla, apoyada en un punto, hasta que las medidas coinciden. Es un método por tanteo, perfectamente práctico, que da un resultado tan preciso como se quiera.
+
+@@ e28 | persona | {"n": "Omar Jayam", "r": "matemático, astrónomo y poeta", "a": "1048 – 1131"}
+Ese triángulo había interesado mucho antes a uno de los grandes matemáticos persas, Omar Jayam. Hoy se le conoce sobre todo como poeta, pero en vida fue astrónomo, reformador del calendario y autor de un tratado de álgebra muy importante.
+
+Jayam dedicó un escrito a este mismo triángulo. Lo resolvió cortando una circunferencia con otra curva, una hipérbola, que es su manera de tratar las ecuaciones cúbicas. Es decir, el mismo problema aparece en dos niveles: en la obra de un gran sabio, con curvas y demostración, y en un compendio de taller, con una regla que se mueve.
+
+Ozdural fue más lejos y propuso que este triángulo explica las proporciones de una de las cúpulas de la gran mezquita de Isfahán, construida en los años de Jayam. Es una hipótesis suya, discutida, pero muestra hasta qué punto los problemas de los sabios y los de los constructores podían tocarse.
+
+@@ e29 | rotulo | {"t": "Una escuadra en forma de T", "s": "una herramienta para dibujar paralelas y ángulos rectos"}
+En otra de las construcciones del compendio aparece una herramienta muy concreta: una regla con un travesaño, en forma de T, que permite trazar paralelas y ángulos rectos deslizándola por el borde de una tabla.
+
+Ozdural creyó ver en el texto el momento en que se introducía esa herramienta en una de las reuniones. Y sugirió que, a partir de ahí, se extendió más el uso de dibujos sobre una cuadrícula para transmitir diseños, algo que vamos a encontrar enseguida en los rollos.
+
+De nuevo, es una interpretación y no un dato seguro, aunque la idea de fondo es sólida: la cuadrícula y el papel cambian la manera en que un diseño viaja de una cabeza a otra.
+
+@@ e30 | capitulo | {"n": "Cuarta parte", "t": "Medir para pagar"}
+Antes de llegar a los rollos, una parada en Samarcanda, un siglo después.
+
+@@ e31 | persona | {"n": "Yamshid al-Kashi", "r": "astrónomo y calculista de Samarcanda", "a": "muere en 1429"}
+Allí trabajaba Yamshid al-Kashi, uno de los calculistas más extraordinarios de la Edad Media, que formaba parte del círculo de sabios del príncipe Ulugh Beg, nieto de Timur y gran protector de la astronomía.
+
+Al-Kashi es famoso, entre otras cosas, por haber calculado el número pi con dieciséis cifras decimales exactas, un récord que tardó más de siglo y medio en superarse. Pero aquí nos interesa por otro libro, mucho más terrenal.
+
+@@ e32 | fecha | {"a": "1427", "t": "La llave de la aritmética", "s": "último capítulo: medir edificios, arcos y bóvedas de mocárabes"}
+En el año mil cuatrocientos veintisiete, dos años antes de morir, al-Kashi terminó un gran manual de cálculo, la llave de la aritmética. Él mismo dice que reunió en él todo lo que necesita quien calcula con cuidado, evitando tanto la extensión pesada como la brevedad molesta.
+
+El último capítulo se dedica a medir estructuras y edificios. Explica cómo calcular la superficie de arcos, de cúpulas y de las bóvedas de mocárabes, esas bóvedas formadas por pequeñas celdas escalonadas que parecen colgar del techo como un panal.
+
+@@ e33 | rotulo | {"t": "Calcular para presupuestar", "s": "la geometría como herramienta de cálculo, no de construcción"}
+Al-Kashi no explica cómo construir un mocárabe. Usa la geometría como herramienta de cálculo: descompone la bóveda en piezas sencillas y suma sus superficies con fórmulas aproximadas pero suficientes.
+
+¿Para qué podía servir eso? Una hipótesis razonable es que se usara para estimar el coste de una obra. En muchos lugares los artesanos cobraban según la superficie terminada, y quien encargaba una cúpula decorada quería saber, antes de empezar, cuánto le iba a costar. La geometría del sabio entraba así en el taller por la puerta de las cuentas.
+
+@@ e34 | capitulo | {"n": "Quinta parte", "t": "Treinta metros de dibujos"}
+Y ahora sí, llegamos a los cuadernos de los artesanos.
+
+@@ e35 | fecha | {"a": "1986", "t": "El rollo de Topkapı sale a la luz", "s": "Biblioteca del Palacio de Topkapı, Estambul · manuscrito H. 1956"}
+En la biblioteca del palacio de Topkapi, en Estambul, la antigua residencia de los sultanes otomanos, se conserva un rollo extraordinario. Se dio a conocer en mil novecientos ochenta y seis y ha cambiado lo que sabemos sobre el diseño en la arquitectura islámica.
+
+Lo estudió a fondo la historiadora Gülru Necipoglu, profesora en la Universidad de Harvard, que le dedicó un libro monumental publicado en mil novecientos noventa y cinco. Desde entonces se le conoce como el rollo de Topkapi.
+
+@@ e36 | texto | {"t": "29,5 metros", "s": "unos 33 centímetros de ancho · 114 dibujos"}
+Sus medidas impresionan. Tiene unos treinta y tres centímetros de ancho y unos veintinueve metros y medio de largo. Un extremo está sujeto a un rodillo de madera y el otro a una solapa de cuero, y se va desenrollando dibujo tras dibujo.
+
+Contiene ciento catorce diseños: patrones para cubrir paredes, plantas de bóvedas de mocárabes y paneles de caligrafía en cúfico cuadrado. En esa escritura geométrica las letras se construyen con segmentos rectos sobre una cuadrícula, como piezas de ladrillo.
+
+@@ e37 | estilete | {"S": [0, 1, 2, 3, 4, 8]}
+Lo más valioso del rollo es cómo está dibujado. Las líneas definitivas están hechas con cálamo, una pluma de caña, en tinta negra, a veces resaltadas en rojo. Pero debajo hay otras líneas que casi no se ven.
+
+Son líneas de construcción, retículas, arcos y radios, trazadas con una punta metálica que hunde el papel sin dejar tinta. Para verlas hay que mirar el rollo con una luz rasante, que llegue casi de lado y haga sombra en los surcos.
+
+Esas líneas ciegas son el andamio del diseño. Nos enseñan con qué cuadrícula y con qué circunferencias empezó el dibujante, antes de decidir qué líneas se quedaban. Es como encontrar los cálculos que alguien hizo en el margen de un examen.
+
+En algunos dibujos hay además líneas de puntos, en negro o en rojo, que marcan la trama de polígonos sobre la que se construye la estrella. Es la idea de la que hablamos en el primer episodio: debajo de cada lacería hay una red invisible, y aquí, por una vez, la vemos.
+
+@@ e38 | mapa | {"vista": "clavijo", "puntos": [["Tabriz", 46.29, 38.08, 0, "a"], ["Shiraz", 52.53, 29.59, 0, "b"], ["Estambul", 28.98, 41.01, 2, "a"]], "rutas": [[0, 2, 2]], "pie": "hecho en Irán, guardado en Estambul"}
+El rollo no tiene fecha ni firma. Por el estilo de los diseños se suele situar a finales del siglo quince o a principios del dieciséis, en el Irán gobernado por los últimos timúridas y por las dinastías turcomanas. Se han propuesto como lugar de origen Tabriz o Shiraz, pero ninguna de las dos opciones está probada.
+
+Cómo llegó a Estambul tampoco se sabe; quizá como botín de las guerras entre otomanos y safávidas. Además, el rollo actual parece formado por al menos dos rollos distintos, pegados uno detrás de otro.
+
+@@ e39 | rotulo | {"t": "Sin una palabra de explicación", "s": "ni fecha, ni firma, ni instrucciones"}
+Lo más desconcertante es que no explica nada. No hay ni una frase que diga cómo se construye un diseño, por dónde se empieza ni qué medidas se usan. Para quien lo hizo no hacía falta: las líneas ciegas y las líneas de puntos bastaban para alguien que conociera el oficio.
+
+Esto nos dice mucho sobre la relación entre el papel y la memoria. El rollo no sustituye al maestro. Funciona como un recordatorio para alguien que ya sabe, no como un manual para alguien que empieza.
+
+@@ e40 | persona | {"n": "Gülru Necipoğlu", "r": "historiadora del arte islámico, Universidad de Harvard", "a": "The Topkapı Scroll, 1995"}
+Necipoglu propuso que estos rollos son la huella de un cambio en la manera de diseñar. En las grandes cortes de Irán y Asia Central, los diseños se preparaban en talleres de dibujo, junto a los de los libros iluminados. Desde allí se enviaban en papel a las obras, donde los artesanos los ejecutaban.
+
+Si tenía razón, el papel no solo guardaba los diseños, sino que permitía que un mismo estilo apareciera a la vez en edificios muy alejados, sin que el dibujante tuviera que viajar. Los dibujos a escala, sobre una cuadrícula, se podían ampliar sobre el muro con bastante facilidad.
+
+Otros estudiosos han matizado la idea. Uno de ellos señaló que el rollo está muy poco gastado, y que eso encaja mal con un objeto manejado a diario en un taller. Quizá fuera una pieza de lujo, un catálogo de muestra para enseñar en palacio, o un registro de trabajos ya hechos.
+
+@@ e41 | teselas | {"S": [0, 2, 3]}
+Hay otra lectura del rollo que dio la vuelta al mundo. En dos mil siete, los físicos Peter Lu y Paul Steinhardt publicaron en la revista Science un artículo en el que proponían que muchos patrones de lacería persas se construían con un juego reducido de piezas.
+
+Eran cinco teselas con los lados iguales: un decágono, un pentágono, un hexágono alargado, una pajarita y un rombo. Sobre cada una se dibujan unas líneas fijas, y al juntar las teselas las líneas continúan de una a otra y forman la lacería. Uno de los paneles del rollo de Topkapi muestra, debajo del dibujo en negro, el contorno de piezas de este tipo trazado en rojo.
+
+@@ e42 | fecha | {"a": "1453", "t": "Un patrón casi cuasicristalino", "s": "Isfahán · según Lu y Steinhardt (2007)"}
+Su conclusión más llamativa se refería a un patrón de un santuario de Isfahán fechado en mil cuatrocientos cincuenta y tres. Según ellos, ese patrón se acerca mucho a las teselaciones de Penrose, descritas en los años setenta del siglo veinte, que cubren el plano sin repetirse nunca de forma periódica.
+
+Era una idea muy atractiva, porque la física solo encontró ese tipo de orden en materiales reales, los cuasicristales, en mil novecientos ochenta y cuatro.
+
+@@ e43 | rotulo | {"t": "Una hipótesis discutida", "s": "lo que sabemos y lo que suponemos"}
+Pero hay que contarlo con cautela. Los propios autores reconocían que no tenían pruebas de que esas teselas se fabricaran como piezas reales; solo suponían que podían existir. Y varios especialistas han criticado después el entusiasmo inicial.
+
+Señalan que el patrón de Isfahán tiene irregularidades y que no prueba que sus autores buscaran un orden no periódico. Además, los métodos tradicionales con regla, compás y polígonos explican igual de bien muchos de esos diseños. Lo que sí parece claro es que en el rollo hay dibujos que se apoyan en módulos que se combinan, y que esa forma de pensar por piezas es muy antigua.
+
+@@ e44 | capitulo | {"n": "Sexta parte", "t": "Rollos de papel azul"}
+El rollo de Topkapi no está solo. Hay otros cuadernos, más modernos, que nos enseñan el mismo oficio desde dentro.
+
+@@ e45 | fecha | {"a": "1840 – 1870", "t": "Los rollos de Mirza Akbar", "s": "Teherán, época Qayar · hoy en el Victoria and Albert Museum de Londres"}
+En el museo Victoria and Albert de Londres se guarda un conjunto de dibujos de arquitectura procedente de Teherán, hechos a mediados del siglo diecinueve, en la época de la dinastía Qayar. Se los conoce como los rollos de Mirza Akbar, por el nombre de un arquitecto de la corte persa al que, según se contaba, habían pertenecido.
+
+Llegaron a Londres en mil ochocientos setenta y cinco gracias a Caspar Purdon Clarke, un arquitecto británico que estaba en Teherán reformando la embajada. Según su propio relato, dos maestros de obras de la ciudad le entregaron la colección, y él lo describió no como una venta, sino como un intercambio: a cambio, les enseñó técnicas europeas de construcción.
+
+@@ e46 | lista | {"t": "Un rollo de papel azul", "items": ["casi tres metros de largo", "trece diseños de estrellas", "un sello en cada empalme"], "S": [1, 2, 4]}
+Uno de esos rollos permite ver de cerca cómo se trabajaba. Está hecho con diez tiras de papel azul pegadas una tras otra, mide unos dos metros y setenta y nueve centímetros de largo y unos veintidós centímetros de alto.
+
+Contiene trece diseños de estrellas y polígonos dibujados en tinta. Debajo, otra vez, aparecen las líneas de construcción hechas en seco, sin tinta, con regla y compás, y en el centro de los diseños se ve el agujerito que dejó la punta del compás del dibujante.
+
+Y en cada empalme del papel hay un sello con un nombre, Muhammad Yafar, estampado para que nadie pudiera cortar y llevarse una hoja sin que se notara. El cuaderno era valioso, y su dueño lo protegía como se protege un secreto de oficio.
+
+@@ e47 | rotulo | {"t": "Del taller al museo", "s": "dibujos de trabajo de verdad, con huellas de uso"}
+El conjunto de Londres incluye dos rollos completos y más de doscientas piezas sueltas, muchas recortadas de otros rollos y probablemente obra de varias manos.
+
+Algunos dibujos a tamaño real tienen además pequeños agujeros a lo largo de las líneas. Servían para transferir el diseño, probablemente así: se apoyaba el papel sobre la superficie, se golpeaba con una bolsita de polvo de carbón, y el polvo pasaba por los agujeros dejando el dibujo marcado en puntos. Aquí ya no estamos ante una pieza de lujo, sino ante herramientas de trabajo.
+
+@@ e48 | trama | {"S": [0, 1, 4]}
+Si juntamos todo lo que hemos visto, aparece una imagen bastante coherente. El oficio se aprendía en el taller, de maestro a aprendiz, y vivía sobre todo en la memoria y en las manos.
+
+Pero esa memoria tenía apoyos. Libros como el de Abu al-Wafá, que acercaban la geometría exacta a los problemas del taller. Compendios como el de París, que recogían construcciones explicadas paso a paso. Y rollos de dibujos, donde lo que se guardaba no era tanto el dibujo final como su andamio invisible: la trama de polígonos, las circunferencias y las líneas de puntos de las que nacen las estrellas.
+
+Ese andamio es precisamente lo que vamos a aprender a construir nosotros a partir del próximo episodio.
+
+@@ e49 | rotulo | {"t": "Una pregunta que sigue abierta", "s": "cómo pensaban los que construían"}
+La investigación sigue. Cada pocos años aparece una nueva lectura de estos documentos, y la relación entre sabios y artesanos se sigue discutiendo. Este mismo verano, unos investigadores de la Universidad de Bradford, en el Reino Unido, han difundido un estudio preliminar. En él, una red neuronal completa patrones de lacería a partir de unas pocas líneas, respetando sus simetrías.
+
+La máquina hace algo parecido a lo que hace un maestro delante de un muro: a partir de un fragmento y de unas reglas de simetría, reconstruye el resto. De momento, eso sí, solo se ha probado con patrones generados por ordenador.
+
+@@ e50 | cinta | {"final": true}
+Y así terminamos esta visita a los talleres. Hemos visto a un sabio de Bagdad sentado entre artesanos, discutiendo cómo convertir tres cuadrados en uno. Hemos leído un compendio persa que recoge, quizá, lo que se dijo en esas reuniones. Y hemos desenrollado cuadernos de dibujo con líneas que solo se ven con luz rasante.
+
+Detrás de todos ellos hay una misma idea: la lacería no es solo intuición ni solo matemática. Es un oficio en el que la geometría exacta y la práctica del taller se buscan, se equivocan y se corrigen mutuamente, como la cinta que pasa por encima y por debajo sin detenerse nunca.
+
+@@ e51 | fin | {"t": "Próximos episodios", "items": ["Una regla sin marcas y un compás", "Seis partes iguales", "Cuatro y ocho", "Doce, dieciséis y los números que no se dejan"], "desde": 4}
+En el próximo episodio cogeremos por fin las dos herramientas de este oficio, una regla sin marcas y un compás. Veremos qué se puede hacer con ellas, qué significa construir algo exactamente, y trazaremos paso a paso nuestras primeras construcciones: la mediatriz y la perpendicular.
+
+Gracias por acompañarme en este recorrido por los talleres. Hasta el próximo episodio.
