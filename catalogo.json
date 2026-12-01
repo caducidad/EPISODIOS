@@ -2153,5 +2153,11 @@
         }
       ]
     }
-  ]
+  ],
+  "medios": {
+    "desde": "2026-12-01",
+    "repositorio": "caducidad/EPISODIOS_2",
+    "base": "https://caducidad.github.io/EPISODIOS_2/media/",
+    "nota": "Este repositorio se acercó al límite de 1 GB de GitHub Pages. Desde el 1 de diciembre de 2026, el vídeo y el audio de cada episodio nuevo se suben a caducidad/EPISODIOS_2 (carpeta media/), y aquí 'archivo' y 'audio' llevan la dirección completa (base + nombre). El guion y el catálogo siguen aquí. Los episodios anteriores no se mueven."
+  }
 }

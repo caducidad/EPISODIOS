@@ -18,3 +18,11 @@ Página: https://caducidad.github.io/EPISODIOS/
 3. Commit y push a `main`. GitHub Pages actualiza la página en uno o dos minutos.
 
 GitHub no admite archivos de más de 100 MB y recomienda que el repositorio no pase de 1 GB.
+
+## Segundo almacén de medios (desde el 1 de diciembre de 2026)
+
+Este repositorio se acercó al límite de 1 GB que GitHub Pages admite para un sitio publicado. Desde el 1 de diciembre
+de 2026, **el vídeo y el audio de cada episodio nuevo van a `caducidad/EPISODIOS_2`** (carpeta `media/`, publicada con
+GitHub Pages), y en `catalogo.json` los campos `archivo` y `audio` llevan la dirección completa, por ejemplo
+`https://caducidad.github.io/EPISODIOS_2/media/gi05-seis-partes-iguales.mp4`. El catálogo, los guiones, la página y
+las herramientas siguen aquí. Los episodios anteriores se quedan donde están. Ver `medios` en `catalogo.json`.
