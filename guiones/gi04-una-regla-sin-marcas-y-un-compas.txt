@@ -1,0 +1,317 @@
+@@ e01 | titulo | {"t": "Una regla sin marcas y un compás", "s": "Geometría islámica · Episodio cuatro"}
+Una regla sin marcas y un compás.
+
+@@ e02 | rotulo | {"t": "Hoy cogemos las herramientas", "s": "y no damos nada por sabido"}
+En los tres primeros episodios de esta serie hemos hablado de la lacería desde fuera. Hemos visto qué es, de dónde viene, cómo viajó de Bagdad a Granada y quiénes la dibujaban en sus talleres. A partir de hoy cambiamos de lado de la mesa: vamos a coger las herramientas y a dibujar con ellas.
+
+Las herramientas son solo dos, y son muy humildes: una regla sin marcas y un compás. Con ellas se trazaron durante siglos estrellas de ocho, de diez, de doce y de dieciséis puntas, y lazos que cubren paredes enteras sin un solo error de encaje.
+
+Este episodio es el cimiento de todo lo que viene después. Iremos despacio, un paso cada vez, y cada vez que hagamos algo nos preguntaremos por qué funciona. No hace falta recordar nada del colegio: lo que haga falta, lo construiremos aquí.
+
+@@ e03 | herramientas | {"S": [0, 2, 4, 5, 7, 8, 9]}
+Empecemos por la regla. Una regla, en geometría, sirve para una sola cosa: trazar una línea recta que pase por dos puntos que ya tenemos. La apoyamos en los dos puntos, pasamos el lápiz a lo largo del borde y ya está.
+
+Fíjate en un detalle importante: esta regla no tiene marcas. No tiene centímetros ni milímetros, así que no sirve para medir. Solo sirve para unir y para prolongar, como si fuera un hilo tenso que no se dobla.
+
+El compás es la otra herramienta. Tiene dos patas unidas por arriba: una termina en una punta que se clava en el papel y la otra lleva el lápiz. Al girar el compás alrededor de la punta, el lápiz dibuja una curva cerrada, una circunferencia.
+
+Todos los puntos de esa curva están exactamente a la misma distancia de la punta, que es el centro. Esa distancia fija, la abertura del compás, se llama radio.
+
+@@ e04 | rotulo | {"t": "Guardar una distancia", "s": "todos los puntos de la circunferencia están igual de lejos del centro"}
+Merece la pena detenerse en esta idea, porque es la llave de casi todo lo que haremos. Una circunferencia no es solo una figura bonita y redonda. Es una manera de guardar una distancia y de repetirla en todas las direcciones a la vez.
+
+Cuando trazamos una circunferencia con centro en un punto, estamos diciendo: aquí están todos los lugares que quedan a esta distancia exacta de ese punto, ni uno más ni uno menos. Si otro punto cae sobre la curva, sabemos sin medir nada que está a esa distancia del centro.
+
+Por eso el compás es, en el fondo, una máquina de comparar distancias. Y como la regla no puede medir, el compás será nuestro único instrumento para decir que dos longitudes son iguales.
+
+@@ e05 | cuerda | {"S": [1, 3, 4, 6, 8, 10]}
+Hay una pequeña trampa en la que es fácil caer, y conviene desactivarla desde el principio. El compás mide en línea recta. La distancia que guarda es la del segmento recto que une la punta con el lápiz, no la de un camino curvo.
+
+Imagina que, desde un punto de la circunferencia, abrimos el compás con el mismo radio y marcamos otro punto sobre ella. La distancia entre los dos puntos, en línea recta, es igual al radio. Ese segmento recto entre dos puntos de una circunferencia se llama cuerda.
+
+Pero el trozo de curva que hay entre esos dos mismos puntos, el arco, es un poco más largo que la cuerda. Lo es siempre, porque la línea recta es el camino más corto entre dos puntos. En este caso, el arco mide algo menos de un cinco por ciento más que la cuerda.
+
+Esta diferencia entre la cuerda y el arco volverá a aparecer en el próximo episodio, cuando dividamos la circunferencia en seis partes. Por ahora basta con quedarse con la idea: el compás mide cuerdas, no arcos.
+
+@@ e06 | capitulo | {"n": "Primera parte", "t": "Las reglas del juego"}
+Ahora que conocemos las herramientas, veamos qué está permitido hacer con ellas y quién lo dejó por escrito.
+
+@@ e07 | persona | {"n": "Euclides", "r": "geómetra de Alejandría", "a": "hacia el 300 a. C."}
+Hacia el año trescientos antes de Cristo, en Alejandría, un geómetra llamado Euclides reunió en trece libros buena parte de la geometría que se conocía. Los llamó Elementos, y es probablemente el libro de matemáticas más copiado, traducido y estudiado de la historia.
+
+De Euclides como persona no sabemos casi nada. Sabemos mucho más de su libro, que en el mundo islámico se tradujo al árabe varias veces. Como contamos en el primer episodio, la primera traducción la hizo al-Hayyach ibn Yusuf en Bagdad, a finales del siglo octavo, y otras versiones posteriores fueron revisadas por sabios como Thabit ibn Qurra.
+
+Y los Elementos empiezan precisamente por decir qué se puede hacer con una regla y un compás, aunque nunca los nombran.
+
+@@ e08 | lista | {"t": "Las tres peticiones", "items": ["trazar una recta de un punto a otro", "prolongar una recta en línea recta", "trazar una circunferencia con cualquier centro y radio"], "S": [3, 5, 7]}
+Al principio del primer libro, Euclides pide al lector que le conceda unas pocas cosas sin demostrarlas. Son los postulados, que literalmente significa peticiones. Las tres primeras son las que nos interesan hoy.
+
+La primera petición dice que se puede trazar una línea recta desde cualquier punto hasta cualquier otro punto. Es exactamente lo que hace nuestra regla cuando la apoyamos en dos puntos.
+
+La segunda dice que una recta ya trazada se puede prolongar todo lo que se quiera, siguiendo en la misma dirección. Es la regla otra vez, deslizándose para alargar la línea.
+
+La tercera dice que se puede trazar una circunferencia con cualquier centro y cualquier radio. Es el compás. Y aquí termina la lista de herramientas: todo lo demás habrá que deducirlo y construirlo a partir de estas tres operaciones.
+
+@@ e09 | puntos | {"S": [1, 3, 4, 6, 7, 9, 11, 13, 14, 15]}
+Para entender cómo funciona este juego, hagamos la primera construcción del libro de Euclides. Partimos de dos puntos, que llamaremos A y B. No tenemos nada más: ni medidas, ni ángulos, ni papel cuadriculado.
+
+Con la regla podemos unirlos, y obtenemos un segmento. Con el compás podemos trazar una circunferencia con centro en A que pase por B. Su radio es, por tanto, la longitud del segmento.
+
+Ahora, sin cambiar la abertura, trazamos otra circunferencia con centro en B que pase por A. Las dos circunferencias tienen el mismo radio y se cortan en dos puntos, uno por arriba y otro por abajo.
+
+Aquí está la regla de oro de este juego. Los puntos nuevos solo pueden nacer donde se cortan dos líneas: dos rectas, una recta y una circunferencia, o dos circunferencias. No se vale colocar un punto a ojo donde nos parezca bien.
+
+Llamemos C al punto de corte de arriba y unámoslo con A y con B. Acabamos de dibujar un triángulo. Y podemos asegurar, sin medir nada, que sus tres lados son iguales.
+
+¿Por qué? Porque C está sobre la circunferencia de centro A, así que su distancia a A es el radio, que es igual a la distancia de A a B. Y C está también sobre la circunferencia de centro B, así que su distancia a B es ese mismo radio.
+
+Los tres lados miden lo mismo que el segmento de partida. Es un triángulo equilátero, y su exactitud no depende de la vista ni del pulso, sino de un razonamiento que cualquiera puede repetir.
+
+@@ e10 | comparar | {"izq": ["Dibujar", "a ojo", "parece bien", "depende del pulso"], "der": ["Construir", "con regla y compás", "se sabe por qué", "depende del razonamiento"], "S": [0, 1, 2]}
+Esta es la diferencia entre dibujar y construir. Cuando dibujamos a ojo, el resultado parece correcto, pero no sabemos si lo es. Cuando construimos, cada punto tiene una razón para estar donde está.
+
+En una construcción exacta, si trabajáramos con un lápiz infinitamente fino y unas manos perfectas, el resultado sería perfecto. Los errores que aparezcan en la práctica serán errores de ejecución, no errores del método.
+
+Esto tiene una consecuencia muy práctica para un artesano. Si un patrón está bien construido, se puede repetir en otro muro, a otra escala y con otro equipo, y seguirá encajando. Un patrón dibujado a ojo, en cambio, acumula pequeñas desviaciones que acaban notándose.
+
+@@ e11 | persona | {"n": "Enópides de Quíos", "r": "geómetra y astrónomo griego", "a": "hacia 490 – 420 a. C."}
+¿Desde cuándo se exige hacer las construcciones solo con regla y compás? No lo sabemos con seguridad. Pero hay una pista en un comentario a Euclides que escribió el filósofo Proclo en el siglo quinto de nuestra era.
+
+Proclo atribuye a Enópides, un geómetra y astrónomo nacido en la isla de Quíos que vivió en el siglo quinto antes de Cristo, dos construcciones que luego aparecen en los Elementos. Una de ellas es, precisamente, trazar una perpendicular a una recta desde un punto que está fuera de ella.
+
+A partir de ese testimonio, el historiador británico Thomas Heath sugirió que Enópides pudo ser el primero en limitar los medios permitidos a la regla y el compás. Es una conjetura razonable, no un hecho demostrado. Lo seguro es que, siglo y medio después, Euclides ya trabajaba con esa limitación.
+
+@@ e12 | exacto | {"S": [1, 3, 5, 6, 7]}
+Hablemos ahora de qué significa exactamente la palabra exacto. En la geometría de Euclides, un punto no tiene tamaño y una línea no tiene grosor. Son ideas, no manchas de tinta.
+
+En el papel o en el muro, en cambio, la línea del lápiz tiene un grosor y el punto donde se cortan dos líneas es una pequeña mancha. Esto importa más de lo que parece, y los artesanos lo sabían muy bien.
+
+Cuando dos líneas se cortan casi en ángulo recto, la mancha del cruce es pequeña y el punto queda bien definido. Pero cuando se cortan muy tumbadas, casi paralelas, la zona en la que se confunden se alarga, y el punto se vuelve dudoso.
+
+Por eso un buen trazador elige, cuando puede, construcciones en las que las líneas se corten con ángulos amplios. La construcción es igual de exacta en teoría, pero en la práctica es mucho más fiable.
+
+@@ e13 | capitulo | {"n": "Segunda parte", "t": "Llevar una distancia"}
+Ya sabemos unir puntos, prolongar rectas y trazar circunferencias. Veamos ahora algo que parece trivial y que esconde una historia curiosa: llevar una distancia de un sitio a otro.
+
+@@ e14 | llevar | {"S": [0, 2, 4, 5, 6]}
+Supongamos que tenemos un segmento en un rincón del papel y queremos copiar su longitud en otro lugar, sobre una recta que empieza en un punto A. Con un compás corriente es muy fácil.
+
+Clavamos la punta en un extremo del segmento y abrimos el compás hasta que el lápiz toque el otro extremo. Ahora la abertura del compás guarda la longitud del segmento.
+
+Sin cerrar el compás, lo levantamos y lo llevamos hasta el punto A. Clavamos allí la punta y trazamos un pequeño arco que corte la recta. El punto de corte está, desde A, exactamente a la distancia que queríamos copiar.
+
+Esta operación de llevar distancias es la base de todo el trabajo de taller. Con ella se repiten módulos, se reparten longitudes iguales a lo largo de un muro y se comprueba que dos piezas tienen el mismo tamaño.
+
+@@ e15 | rotulo | {"t": "¿Y si el compás se cerrara?", "s": "la segunda proposición de Euclides"}
+Aquí viene la historia curiosa. La tercera petición de Euclides dice que se puede trazar una circunferencia con un centro dado y que pase por un punto dado. Pero no dice en ningún sitio que se pueda levantar el compás y llevar su abertura a otro lugar.
+
+Muchos comentaristas modernos lo explican con una imagen: es como si el compás de Euclides se cerrara en cuanto lo despegamos del papel. Es solo una forma de hablar, porque Euclides nunca menciona ningún instrumento, pero ayuda a entender lo que hace a continuación.
+
+Su segunda proposición resuelve justo este problema: colocar en un punto dado un segmento igual a otro segmento dado. Es decir, demuestra que se puede llevar una distancia aunque el compás no guarde la abertura. Veamos cómo, porque es una pequeña joya.
+
+@@ e16 | proposicion2 | {"S": [0, 1, 2, 3, 4, 6, 7, 9, 10, 11, 12, 14]}
+Tenemos el punto A, donde queremos colocar la distancia, y el segmento de B a C, que es la distancia que queremos copiar. Primero unimos A con B.
+
+Sobre el segmento de A a B construimos un triángulo equilátero, igual que hicimos antes con las dos circunferencias. Llamamos D a su tercer vértice. Así, la distancia de D a A es igual que la distancia de D a B.
+
+Ahora trazamos la circunferencia de centro B que pasa por C. Esto sí está permitido, porque el centro y el punto están en el mismo sitio. Prolongamos la recta que va de D a B hasta que corte esa circunferencia, en un punto que llamaremos G.
+
+La distancia de B a G es el radio de esa circunferencia, así que es igual a la de B a C, que es la que queríamos copiar. Ya la tenemos pegada a la línea que sale de D.
+
+Después trazamos la circunferencia de centro D que pasa por G, y prolongamos la recta que va de D a A hasta cortarla en un punto L. La distancia de D a L es igual que la de D a G, porque las dos son radios de la misma circunferencia.
+
+Y ahora llega el remate. Si a la distancia de D a L le quitamos la de D a A, nos queda la de A a L. Si a la distancia de D a G le quitamos la de D a B, nos queda la de B a G.
+
+Pero estábamos quitando cantidades iguales de cantidades iguales, así que los restos también son iguales. La distancia de A a L es igual que la de B a G, que es igual a la de B a C. La distancia ha llegado hasta A.
+
+@@ e17 | rotulo | {"t": "Nada se pierde", "s": "el compás que se cierra puede lo mismo"}
+La consecuencia es tranquilizadora: todo lo que se puede hacer con un compás que guarda la abertura se puede hacer también con uno que se cierra, aunque cueste algunos pasos más. Los matemáticos lo llaman hoy el teorema de equivalencia del compás.
+
+A partir de ahora, por tanto, usaremos el compás con toda tranquilidad para llevar distancias, como hacían los artesanos. Sabemos que no estamos haciendo trampa, porque Euclides lo dejó demostrado en la segunda página de su libro.
+
+@@ e18 | capitulo | {"n": "Tercera parte", "t": "¿Por qué sin marcas?"}
+Antes de seguir construyendo, respondamos a una pregunta que quizá te esté rondando: ¿por qué insistir tanto en que la regla no tenga marcas?
+
+@@ e19 | marcas | {"S": [4, 5, 6, 7, 8, 9, 12]}
+La respuesta corta es que una regla con dos marcas es una herramienta mucho más poderosa, y cambia por completo las reglas del juego. Lo vemos con un ejemplo que se atribuye a Arquímedes, el gran geómetra de Siracusa.
+
+Está en el Libro de los lemas, una pequeña obra que no conocemos en griego, sino solo por su traducción árabe. La hizo en el siglo noveno Thabit ibn Qurra: otra vez el mundo islámico como puente.
+
+El problema es dividir un ángulo cualquiera en tres partes iguales. Partimos de un ángulo con el vértice en el centro de una circunferencia, y señalamos los dos puntos donde sus lados la cortan.
+
+Ahora tomamos una regla con dos marcas, separadas exactamente por la longitud del radio. Apoyamos la regla en uno de esos puntos y la deslizamos y giramos hasta que una marca quede sobre la circunferencia y la otra sobre la prolongación del otro lado del ángulo.
+
+En esa posición, el ángulo que forma la regla con esa prolongación es exactamente la tercera parte del ángulo de partida. La razón está en dos triángulos con dos lados iguales que se encadenan, y el ángulo grande acaba valiendo tres veces el pequeño.
+
+Lo que no se puede hacer es ese deslizamiento. Con una regla sin marcas solo se puede unir puntos que ya existen, y aquí estamos buscando una posición a tientas, moviendo la regla hasta que dos marcas caigan en su sitio.
+
+Los griegos llamaban a este tipo de construcción neusis, que significa inclinación. No la consideraban ilegítima, pero sí de otro nivel. Papo de Alejandría, a principios del siglo cuarto, escribió que era un defecto resolver un problema con medios más potentes de los necesarios.
+
+Siglos después se demostró que el problema no tiene solución con regla sin marcas y compás. Lo hizo Pierre Wantzel en mil ochocientos treinta y siete. Volveremos sobre ello en el episodio siete, cuando hablemos de los números que no se dejan.
+
+@@ e20 | tiempo | {"desde": 900, "hasta": 1900, "hitos": [[980, "Abu al-Wafá", 1, 1], [1550, "Tartaglia y Ferrari", 2, -1], [1672, "Mohr", 3, 1], [1797, "Mascheroni", 4, -1], [1822, "Poncelet", 5, 2], [1833, "Steiner", 6, -2]], "S": [0, 2, 3, 5, 8, 13, 14]}
+Si una regla con marcas puede más, ¿qué pasa si quitamos herramientas en lugar de añadirlas? Esta pregunta ocupó a los geómetras durante siglos, y las respuestas son sorprendentes.
+
+En el episodio anterior conocimos a Abu al-Wafá, que en el siglo décimo enseñó a los artesanos a construir con un compás de abertura fija, con una sola abertura que nunca cambia.
+
+En el siglo dieciséis, los italianos Tartaglia, Cardano y Ferrari se desafiaron con problemas de este tipo. Llegaron a resolver con regla y compás de abertura fija las construcciones de Euclides.
+
+En mil seiscientos setenta y dos, el danés Georg Mohr publicó una afirmación asombrosa. Todo lo que se construye con regla y compás se puede construir solo con el compás, sin regla. Su libro pasó desapercibido y se olvidó.
+
+En mil setecientos noventa y siete, el italiano Lorenzo Mascheroni llegó a la misma conclusión por su cuenta, en un libro titulado La geometría del compás. Por eso el resultado se conoce hoy como teorema de Mohr y Mascheroni. El libro de Mohr no se redescubrió hasta mil novecientos veintiocho.
+
+Mascheroni dedicó su obra a Napoleón Bonaparte, al que había conocido en Italia. De ahí viene el llamado problema de Napoleón, encontrar el centro de una circunferencia solo con el compás, aunque no hay pruebas de que Napoleón lo resolviera él mismo.
+
+En el otro extremo, el francés Jean-Victor Poncelet sospechó en mil ochocientos veintidós que bastaba con la regla y una sola circunferencia ya dibujada, con su centro. El suizo Jakob Steiner lo demostró en mil ochocientos treinta y tres.
+
+@@ e21 | capitulo | {"n": "Cuarta parte", "t": "La mediatriz"}
+Volvamos al taller con nuestras dos herramientas. La primera construcción de verdad útil que vamos a aprender resuelve un problema muy concreto: encontrar el punto medio de un segmento sin medirlo.
+
+@@ e22 | doblar | {"S": [1, 2, 3, 5, 6, 7, 9]}
+Sin regla graduada, ¿cómo encontramos la mitad de un segmento? Si el segmento estuviera dibujado en una hoja de papel, habría un truco sencillo: doblar la hoja de modo que un extremo caiga exactamente sobre el otro.
+
+El pliegue cruzaría el segmento justo por su mitad. Y además lo cruzaría en ángulo recto, porque las dos mitades del segmento quedan una encima de otra, en la misma dirección.
+
+Pero el pliegue nos enseña algo más interesante todavía. Toma cualquier punto de la línea del pliegue. Al doblar el papel, el extremo A cae sobre el extremo B, así que la distancia de ese punto a A tiene que ser igual a la distancia a B.
+
+Y eso pasa con todos los puntos del pliegue, y solo con ellos. La línea del pliegue es el conjunto de todos los puntos que están a la misma distancia de A que de B. Esa línea tiene nombre: se llama mediatriz.
+
+No podemos doblar una pared de yeso ni un tablero de madera. Pero ya tenemos una máquina para encontrar puntos que están a la misma distancia de otros dos. Esa máquina es el compás.
+
+@@ e23 | mediatriz | {"S": [1, 2, 3, 4, 5, 6, 7, 9, 11, 12, 13]}
+Vamos con la construcción, paso a paso. Tenemos el segmento de A a B. Abrimos el compás con una abertura algo mayor que la mitad del segmento; no hace falta saber cuánto mide, basta con que se vea claramente que pasa de la mitad.
+
+Clavamos la punta en A y trazamos una circunferencia, o simplemente dos arcos, uno por encima y otro por debajo del segmento.
+
+Ahora, sin cambiar la abertura, clavamos la punta en B y hacemos lo mismo. Los nuevos arcos cortan a los primeros en dos puntos, uno arriba y otro abajo. Llamémoslos P y Q.
+
+Fíjate en el punto P. Está en un arco de centro A, así que su distancia a A es la abertura del compás. Y está en un arco de centro B con la misma abertura, así que su distancia a B es la misma. P está a igual distancia de A que de B.
+
+Con Q pasa exactamente lo mismo. Así que P y Q están los dos sobre la mediatriz, sobre esa línea del pliegue que no podíamos doblar.
+
+Y aquí entra la regla. Por dos puntos pasa una sola recta, así que la recta que une P con Q tiene que ser la mediatriz. La trazamos, y corta al segmento en su punto medio, que llamaremos M.
+
+Sin medir nada, hemos partido el segmento en dos mitades exactamente iguales, y de regalo hemos obtenido una recta que lo cruza en ángulo recto.
+
+@@ e24 | mitad | {"S": [2, 3, 4, 6, 8]}
+Antes dijimos que la abertura del compás tenía que ser mayor que la mitad del segmento. Merece la pena ver por qué, porque es un error muy común al empezar.
+
+Si abrimos el compás menos de la mitad, la circunferencia de centro A y la de centro B no llegan a tocarse. Entre ellas queda un hueco, y no hay ningún punto de corte con el que trabajar.
+
+Si la abriéramos exactamente la mitad, las dos circunferencias se tocarían en un solo punto, que sería el punto medio. Pero para eso tendríamos que saber ya dónde está la mitad, que es justo lo que buscábamos.
+
+Así que abrimos el compás de sobra. No importa cuánto, siempre que sea más de la mitad y que la abertura no cambie entre A y B. Cuanto más se abra, más amplio será el ángulo con el que se cortan los arcos, y más nítidos los puntos.
+
+@@ e25 | rombo | {"S": [1, 2, 4, 5, 6]}
+Hay otra manera de ver por qué funciona esta construcción, y es muy útil para lo que vendrá. Unamos los cuatro puntos: A, P, B y Q.
+
+Los cuatro lados de esa figura son iguales, porque todos miden la abertura del compás. Una figura de cuatro lados iguales se llama rombo.
+
+Un rombo es simétrico respecto a sus dos diagonales: si lo doblamos por una de ellas, una mitad cae sobre la otra. Por eso sus diagonales se cortan en ángulo recto y cada una parte a la otra por la mitad.
+
+Una diagonal es nuestro segmento de A a B, y la otra es la recta de P a Q. Que se corten en ángulo recto y por la mitad es exactamente lo que queríamos demostrar.
+
+Este rombo escondido aparecerá muchas veces en la serie: sus lados iguales y su simetría nos regalan ángulos rectos y mitades exactas.
+
+@@ e26 | comparar | {"izq": ["Euclides", "triángulo equilátero", "bisectriz del ángulo", "proposición diez"], "der": ["Hoy", "dos arcos iguales", "recta que los une", "más corta"], "S": [0, 1, 3]}
+Una curiosidad: Euclides no parte el segmento exactamente así. En su proposición diez, primero construye un triángulo equilátero sobre el segmento y luego parte por la mitad el ángulo de arriba con otra construcción que ya ha demostrado antes.
+
+El resultado es el mismo y la idea de fondo también, porque todo descansa en distancias iguales y en simetría. El método de los dos arcos es simplemente más corto, y por eso es el que se enseña hoy y el que usaría cualquier trazador.
+
+@@ e27 | capitulo | {"n": "Quinta parte", "t": "La perpendicular"}
+Con la mediatriz en la mano, la siguiente construcción es casi un regalo. Vamos a levantar perpendiculares.
+
+@@ e28 | rotulo | {"t": "Perpendicular: cuatro ángulos iguales", "s": "cada uno es un ángulo recto"}
+Dos rectas que se cruzan forman cuatro ángulos alrededor del punto de cruce. Si esos cuatro ángulos son iguales entre sí, decimos que las rectas son perpendiculares, y cada uno de esos ángulos es un ángulo recto.
+
+Así lo define Euclides, y es una definición muy inteligente, porque no necesita medir grados. Solo pide que los cuatro ángulos sean iguales, es decir, que la figura sea simétrica.
+
+Para un artesano, el ángulo recto es la esquina de un muro bien escuadrado, el arranque de un pavimento y la base de muchas cuadrículas. Si el primer ángulo recto sale torcido, todo lo demás se tuerce con él.
+
+@@ e29 | perpen | {"S": [0, 1, 2, 4, 5, 6]}
+Primer caso: tenemos una recta y un punto P sobre ella, y queremos levantar desde P una perpendicular.
+
+Clavamos el compás en P, con cualquier abertura, y trazamos dos pequeños arcos que corten la recta a un lado y a otro. Llamemos A y B a esos dos cortes. Como los dos están a la misma distancia de P, el punto P es el punto medio del segmento de A a B.
+
+Ahora solo tenemos que trazar la mediatriz de ese segmento, como hemos aprendido. Abrimos un poco más el compás, trazamos un arco desde A y otro desde B con la misma abertura, y marcamos el punto donde se cortan.
+
+La recta que une ese punto con P es la mediatriz del segmento, y por tanto cruza la recta original en ángulo recto, justo en P. Ya tenemos nuestra perpendicular.
+
+Fíjate en lo que hemos hecho: no hemos inventado nada nuevo. Hemos reducido el problema nuevo a uno que ya sabíamos resolver. Esta es una de las ideas más poderosas de la geometría, y la usaremos una y otra vez.
+
+@@ e30 | perpfuera | {"S": [0, 1, 2, 5, 6, 7, 8]}
+Segundo caso, el de Enópides: tenemos una recta y un punto P que está fuera de ella, y queremos trazar desde P la perpendicular que cae sobre la recta.
+
+Clavamos el compás en P y lo abrimos lo suficiente para que el arco corte la recta en dos puntos, A y B. Los dos están a la misma distancia de P, porque los dos están en el mismo arco.
+
+Esto significa que P está sobre la mediatriz del segmento de A a B. Así que basta con encontrar otro punto de esa mediatriz. Trazamos dos arcos iguales desde A y desde B, al otro lado de la recta, y marcamos su corte.
+
+La recta que une P con ese corte es la perpendicular que buscábamos. El punto donde toca a la recta original es el pie de la perpendicular.
+
+Ese pie tiene una propiedad muy útil: es el punto de la recta más cercano a P. Cualquier otro punto de la recta está más lejos. Por eso, cuando decimos la distancia de un punto a una recta, nos referimos siempre a la longitud de esta perpendicular.
+
+@@ e31 | cuerda12 | {"S": [2, 3, 4, 5, 7, 9, 12]}
+Hay otra manera de obtener un ángulo recto que seguramente has oído contar, y que tiene su propia historia, con su parte de leyenda. Es la de la cuerda con doce nudos.
+
+Se toma una cuerda con doce nudos a la misma distancia y se cierra en un lazo. Si se tensa formando un triángulo cuyos lados tengan tres, cuatro y cinco tramos, el ángulo entre los lados de tres y de cuatro es recto.
+
+La razón es el teorema de Pitágoras. Tres por tres son nueve, cuatro por cuatro son dieciséis, y nueve más dieciséis son veinticinco, que es cinco por cinco. Cuando los números cumplen esa relación, el triángulo tiene un ángulo recto.
+
+Se dice a menudo que los antiguos egipcios trazaban así sus templos y sus pirámides. Los agrimensores egipcios usaban cuerdas, eso es seguro; los griegos los llamaban tensadores de cuerdas. Pero no se ha encontrado ningún texto egipcio que describa el método de los doce nudos.
+
+La idea la propuso como hipótesis, a finales del siglo diecinueve, el historiador alemán Moritz Cantor, y de tanto repetirla se ha convertido en un dato que circula como seguro. Es posible, pero no está demostrado.
+
+Lo que sí sabemos es que en obra, cuando las distancias son grandes, el compás se convierte en una cuerda y una estaca. Se clava la estaca en el centro, se tensa la cuerda y se marca el arco en el suelo. Y la mediatriz y la perpendicular se trazan exactamente igual que en el papel.
+
+@@ e32 | obra | {"S": [0, 1, 2, 3, 4]}
+Imagina un patio en el que hay que trazar el eje de una sala. Dos operarios clavan estacas en los extremos del muro de fondo. Con la misma cuerda tensa, uno y otro trazan arcos en el suelo, que se cortan delante del muro.
+
+Una tercera estaca en ese corte, y otra en el corte del otro lado si hay sitio, y ya tenemos el eje perpendicular al muro, pasando exactamente por su mitad. Una cuerda con almagre, un pigmento rojo, tensada entre las estacas y pellizcada contra el suelo, deja la línea marcada.
+
+No hace falta saber geometría de libro para hacer esto. Basta con saber el procedimiento, y con tener la costumbre de comprobarlo. Pero el procedimiento es exactamente el de la proposición de Euclides.
+
+@@ e33 | fecha | {"a": "1633", "t": "Breve compendio de la carpintería de lo blanco", "s": "Diego López de Arenas, Sevilla"}
+En España tenemos testimonios escritos de ese uso. En mil seiscientos treinta y tres se imprimió en Sevilla el Breve compendio de la carpintería de lo blanco, de Diego López de Arenas. Es un tratado sobre la carpintería que hacía los techos de lazo de tradición mudéjar.
+
+En sus instrucciones aparecen las herramientas de las que hemos hablado. Para trazar ciertas piezas manda poner la punta del compás en el centro del cuadrado. Para marcar otras, tomar un hilo de almagra, el cordel teñido de rojo, y para pasar líneas en escuadra, el cartabón.
+
+El cartabón es una plantilla triangular con ángulos fijos, que guarda una construcción ya hecha para no tener que repetirla cada vez. Es, en cierto modo, una construcción con regla y compás convertida en herramienta. En la carpintería de lazo hay varios cartabones, y hablaremos de ellos más adelante.
+
+@@ e34 | cuadrado | {"S": [1, 2, 3, 4, 5, 6, 7, 9]}
+Ahora juntemos todo lo que hemos aprendido en una sola construcción, que es la puerta de entrada al próximo bloque de la serie: construir un cuadrado sobre un segmento.
+
+Partimos del segmento de A a B, que será un lado del cuadrado. En A levantamos una perpendicular, con el método que acabamos de ver: dos arcos sobre la recta y la mediatriz entre ellos.
+
+Hacemos lo mismo en B, y ya tenemos dos rectas paralelas que suben en escuadra desde los extremos del segmento.
+
+Ahora llevamos la distancia. Abrimos el compás de A a B, clavamos la punta en A y cortamos la perpendicular de A. Clavamos la punta en B y cortamos la perpendicular de B. Así obtenemos dos puntos nuevos, C y D.
+
+Unimos C y D con la regla. Los cuatro lados miden lo mismo, porque los hemos llevado con la misma abertura, y las dos esquinas de abajo son rectas porque las hemos construido así. Es un cuadrado exacto.
+
+Con este cuadrado y con sus diagonales empezaremos dentro de dos episodios a construir la estrella de ocho puntas. Todo lo que hemos hecho hoy es el andamio que la sostiene.
+
+@@ e35 | rotulo | {"t": "El arte de añadir la línea justa", "s": "también para una máquina"}
+Una última reflexión, que nos trae hasta hoy mismo. En geometría, muchas veces la dificultad no está en razonar, sino en saber qué línea añadir: qué circunferencia trazar o qué punto unir con cuál para que el problema se vuelva sencillo.
+
+En enero de dos mil veinticuatro, un equipo de Google DeepMind presentó en la revista Nature un sistema llamado AlphaGeometry, capaz de resolver problemas de geometría de las olimpiadas matemáticas. Una de sus piezas se dedica precisamente a eso: proponer puntos y líneas auxiliares cuando el razonamiento se atasca.
+
+Es curioso que lo más difícil de enseñar a una máquina sea lo mismo que tardaba años en aprender un aprendiz: el gesto de añadir la línea justa. En la lacería, ese gesto lo es todo, porque las líneas que nadie ve son las que sostienen las que todos ven.
+
+@@ e36 | lista | {"t": "Lo que ya sabemos hacer", "items": ["unir, prolongar y trazar circunferencias", "llevar una distancia", "encontrar el punto medio: la mediatriz", "levantar y bajar perpendiculares"], "S": [1, 2, 3, 4]}
+Repasemos lo que hemos conseguido en este episodio con solo dos herramientas. Sabemos unir dos puntos, prolongar una recta y trazar una circunferencia, que son las tres operaciones básicas de Euclides.
+
+Sabemos llevar una distancia de un lugar a otro, y sabemos que es legítimo hacerlo aunque el compás se cerrara al levantarlo.
+
+Sabemos encontrar el punto medio de un segmento trazando su mediatriz, y entendemos por qué funciona: porque sus puntos están a la misma distancia de los dos extremos.
+
+Y sabemos levantar una perpendicular desde un punto de una recta y bajarla desde un punto exterior, reduciendo los dos problemas al de la mediatriz.
+
+@@ e37 | cinta | {"final": true}
+Puede parecer poco, comparado con las grandes estrellas entrelazadas que vimos en los primeros episodios. Pero cada una de esas estrellas está hecha con estos mismos gestos, repetidos con paciencia, uno detrás de otro.
+
+La cinta que parece no tener principio ni fin empieza, en realidad, con dos puntos sobre una superficie lisa, una regla que los une y un compás que guarda una distancia.
+
+@@ e38 | fin | {"t": "Próximos episodios", "items": ["Seis partes iguales", "Cuatro y ocho", "Doce, dieciséis y los que no se dejan", "Cubrir el plano"], "desde": 5}
+En el próximo episodio dividiremos la circunferencia en seis partes iguales con el compás. Veremos por qué salen exactamente seis, qué diferencia hay entre la cuerda y el arco, y cómo aparecen el hexágono y la estrella de seis puntas.
+
+Gracias por acompañarme en este primer día de taller. Hasta el próximo episodio.

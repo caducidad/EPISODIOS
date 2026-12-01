@@ -242,10 +242,73 @@
             {
               "id": "gi04",
               "titulo": "Una regla sin marcas y un compás",
-              "descripcion": "Las dos herramientas y lo que se puede hacer con ellas: trazar rectas, circunferencias y llevar distancias; qué significa construir algo exactamente; la mediatriz y la perpendicular paso a paso.",
-              "estado": "pendiente",
+              "descripcion": "Las dos herramientas y lo que se puede hacer con ellas: las tres peticiones de Euclides, por qué los puntos nuevos solo nacen en los cortes, qué significa construir exactamente, llevar una distancia (y la segunda proposición de Euclides, con su compás que se cierra), por qué la regla no tiene marcas (la trisección de Arquímedes por neusis), Mohr y Mascheroni, la mediatriz y la perpendicular paso a paso, la cuerda de doce nudos (y lo que tiene de leyenda), las estacas y el hilo de almagra de la obra, y el cuadrado sobre un segmento.",
+              "estado": "publicado",
               "formato": "video",
-              "estilo": "animado"
+              "estilo": "animado",
+              "archivo": "media/gi04-una-regla-sin-marcas-y-un-compas.mp4",
+              "audio": "media/gi04-una-regla-sin-marcas-y-un-compas.m4a",
+              "guion": "guiones/gi04-una-regla-sin-marcas-y-un-compas.txt",
+              "duracion": "34 min",
+              "fecha": "2026-12-01",
+              "fuentes": [
+                {
+                  "titulo": "D. E. Joyce, Euclid's Elements, Book I, Proposition 2 (Clark University)",
+                  "url": "https://mathcs.clarku.edu/~djoyce/elements/bookI/propI2.html"
+                },
+                {
+                  "titulo": "Compass equivalence theorem (Wikipedia)",
+                  "url": "https://en.wikipedia.org/wiki/Compass_equivalence_theorem"
+                },
+                {
+                  "titulo": "Euclid, Elements, Book I, Proposition 10 (trad. de T. L. Heath, 1908)",
+                  "url": "https://www.maths.tcd.ie/~dwilkins/Euclid/Elements_Heath1908/BookI/EuclidElementsBk01Prop10_Heath1908.php"
+                },
+                {
+                  "titulo": "Oenopides of Chios (MacTutor History of Mathematics)",
+                  "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Oenopides/"
+                },
+                {
+                  "titulo": "Straightedge and compass construction (Wikipedia)",
+                  "url": "https://en.wikipedia.org/wiki/Straightedge_and_compass_construction"
+                },
+                {
+                  "titulo": "Trisecting the Angle: Archimedes' Method (Encyclopaedia Britannica)",
+                  "url": "https://britannica.com/topic/Trisecting-the-Angle-Archimedes-Method-724632"
+                },
+                {
+                  "titulo": "Angle trisection (Wikipedia)",
+                  "url": "https://en.wikipedia.org/wiki/Angle_trisection"
+                },
+                {
+                  "titulo": "Mohr–Mascheroni theorem (Wikipedia)",
+                  "url": "https://en.wikipedia.org/wiki/Mohr%E2%80%93Mascheroni_theorem"
+                },
+                {
+                  "titulo": "Poncelet–Steiner theorem (Wikipedia)",
+                  "url": "https://en.wikipedia.org/wiki/Poncelet%E2%80%93Steiner_theorem"
+                },
+                {
+                  "titulo": "Rope stretcher (Wikipedia)",
+                  "url": "https://en.wikipedia.org/wiki/Rope_stretcher"
+                },
+                {
+                  "titulo": "T. L. Heath, comentario a Euclides I, 47 (transcripción, Trinity College Dublin)",
+                  "url": "https://www.maths.tcd.ie/~dwilkins/Euclid/Euclid_HeathCommentaries/EuclidElements_HeathCommentary_ElementsBk1Prop47_DraftTranscription.pdf"
+                },
+                {
+                  "titulo": "Á. L. Candelas, Bóvedas de madera: ¿se pueden construir según describen los tratados? (sobre López de Arenas, 1633)",
+                  "url": "https://core.ac.uk/download/132465104.pdf"
+                },
+                {
+                  "titulo": "AlphaGeometry (Wikipedia)",
+                  "url": "https://en.wikipedia.org/wiki/AlphaGeometry"
+                },
+                {
+                  "titulo": "Y. Chervonyi y otros, Gold-medalist Performance in Solving Olympiad Geometry with AlphaGeometry2 (arXiv, 2025)",
+                  "url": "https://arxiv.org/abs/2502.03544"
+                }
+              ]
             },
             {
               "id": "gi05",

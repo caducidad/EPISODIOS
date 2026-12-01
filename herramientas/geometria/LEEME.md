@@ -24,6 +24,10 @@ y el **compás** dibujado en azul tenue. Las construcciones se dibujan mientras 
   abertura fija), `geometras` (raíz de tres con Pitágoras), `trescuadrados` (disección de Abu al-Wafa, comprobada con
   `--comprobar`), `jayam` (altura más cateto menor igual a la hipotenusa) y `estilete` (líneas ciegas con luz rasante).
   El tipo `fin` admite `"desde"` para numerar los próximos episodios.
+- `animar_gi04.py`: amplía el motor (con los tipos de gi02) para gi04: `herramientas`, `cuerda` (cuerda y arco), `puntos`
+  (los puntos nacen en los cortes; triángulo equilátero), `exacto` (grosor del trazo y ángulo de cruce), `llevar`,
+  `proposicion2` (Euclides I, 2), `marcas` (trisección de Arquímedes por neusis), `doblar`, `mediatriz`, `mitad`, `rombo`,
+  `perpen`, `perpfuera`, `cuerda12` (tres, cuatro, cinco y Pitágoras), `obra` (estacas y almagre) y `cuadrado`.
 - `tiempos.py`: después de `narrar.py`, da el instante en que empieza cada frase, para sincronizar.
 - `guion_ejemplo.txt`: el texto de la muestra, ya corregido: el compás mide **en línea recta** (la cuerda), no a lo
   largo de la curva; la circunferencia mide 2π radios (unos 6,28), y las seis cuerdas suman 6.
