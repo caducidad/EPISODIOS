@@ -33,6 +33,11 @@ y el **compás** dibujado en azul tenue. Las construcciones se dibujan mientras 
   se acumula), `euclides` (Elementos IV, 15), `comprobar`, `cuerda6` (seis cuerdas frente a la vuelta estirada), `radian`,
   `ptolomeo` (tabla de cuerdas), `tiempopi` (línea del tiempo con años antes de Cristo), `poligonos` (Arquímedes: de 6 a 96
   lados), `hexagono`, `estrella6`, `flor` (roseta de seis pétalos), `red6` y `panal`.
+- `animar_gi06.py`: amplía el motor (con los tipos de gi02 y los ayudantes de gi04 y gi05) para gi06: `diametros`
+  (Euclides IV, 6), `porque4`, `menon` (el cuadrado sobre la diagonal), `rejilla` (cuadraditos de Vitruvio), `descenso`
+  (la raíz de dos no es una fracción), `tiempo2` (línea del tiempo con notas y niveles), `papel` (A0..A6), `bisectriz`
+  (Euclides I, 9), `octogono`, `esquinas` (octógono cortando esquinas), `octprop` (45, 135 y el número de plata),
+  `teselado488`, `estrella83` (ocho sobre dos y ocho sobre tres) y `estrellacruz` (estrellas y cruces).
 - `tiempos.py`: después de `narrar.py`, da el instante en que empieza cada frase, para sincronizar.
 - `guion_ejemplo.txt`: el texto de la muestra, ya corregido: el compás mide **en línea recta** (la cuerda), no a lo
   largo de la curva; la circunferencia mide 2π radios (unos 6,28), y las seis cuerdas suman 6.

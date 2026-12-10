@@ -392,10 +392,89 @@
             {
               "id": "gi06",
               "titulo": "Cuatro y ocho",
-              "descripcion": "El cuadrado con regla y compás, la diagonal y la raíz de dos, bisecar un ángulo, el octógono y la estrella de ocho puntas.",
-              "estado": "pendiente",
+              "descripcion": "El cuadrado dentro de la circunferencia con dos diámetros perpendiculares (Euclides IV, 6) y por qué es un cuadrado; el Menón de Platón y el cuadrado sobre la diagonal, que es el doble; Vitruvio, la tablilla babilónica YBC 7289 y por qué la raíz de dos no es ninguna fracción; la hoja A4 de Lichtenberg y la norma DIN 476; la bisectriz (Euclides I, 9), dos maneras de construir el octógono y el número de plata; el mosaico de octógonos y cuadrados, la estrella de ocho de dos cuadrados (el rub el hizb) y la de un solo trazo, y el diseño de estrellas y cruces.",
+              "estado": "publicado",
               "formato": "video",
-              "estilo": "animado"
+              "estilo": "animado",
+              "archivo": "https://caducidad.github.io/EPISODIOS_2/media/gi06-cuatro-y-ocho.mp4",
+              "audio": "https://caducidad.github.io/EPISODIOS_2/media/gi06-cuatro-y-ocho.m4a",
+              "guion": "guiones/gi06-cuatro-y-ocho.txt",
+              "duracion": "31 min",
+              "fecha": "2026-12-10",
+              "fuentes": [
+                {
+                  "titulo": "D. E. Joyce, Euclid's Elements, Book IV, Proposition 6 (Clark University)",
+                  "url": "https://mathcs.clarku.edu/~djoyce/elements/bookIV/propIV6.html"
+                },
+                {
+                  "titulo": "Euclides, Elementos, libro IV, proposición 6 (Universidad de Granada)",
+                  "url": "https://www.ugr.es/~jlbueso/euclides/4/prop-6.html"
+                },
+                {
+                  "titulo": "D. Wilkins, Euclid's Elements, Book I, Proposition 9 (Trinity College Dublin)",
+                  "url": "https://www.maths.tcd.ie/~dwilkins/Courses/MAU23302/EuclidStudyNotes/StudyNote_EuclidElementsBk01Prop09.pdf"
+                },
+                {
+                  "titulo": "Platón, Menón, fragmento del esclavo (trad. Jowett, Trinity College Dublin)",
+                  "url": "https://www.maths.tcd.ie/~dwilkins/Courses/ET7246/LocalResources2018/Plato_MenoExtract_Translated_Jowett.html"
+                },
+                {
+                  "titulo": "The geometry in Plato's Meno (arXiv)",
+                  "url": "https://arxiv.org/pdf/2111.03946"
+                },
+                {
+                  "titulo": "Vitruvio, De architectura, libro IX, prefacio (LacusCurtius)",
+                  "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Vitruvius/9*.html"
+                },
+                {
+                  "titulo": "YBC 7289 (Wikipedia)",
+                  "url": "https://en.wikipedia.org/wiki/YBC_7289"
+                },
+                {
+                  "titulo": "Before Pythagoras: YBC 7289 (ISAW, Universidad de Nueva York)",
+                  "url": "https://isaw.nyu.edu/exhibitions/before-pythagoras/items/ybc-7289"
+                },
+                {
+                  "titulo": "B. Casselman, YBC 7289 (Universidad de British Columbia)",
+                  "url": "https://personal.math.ubc.ca/~cass/euclid/ybc/analysis.html"
+                },
+                {
+                  "titulo": "Hippasus (Wikipedia)",
+                  "url": "https://en.wikipedia.org/wiki/Hippasus"
+                },
+                {
+                  "titulo": "Aristotle and Mathematics, suplemento sobre la inconmensurabilidad (Stanford Encyclopedia of Philosophy)",
+                  "url": "https://plato.stanford.edu/archives/win2007/entries/aristotle-mathematics/supplement4.html"
+                },
+                {
+                  "titulo": "The Lichtenberg Ratio (History Today)",
+                  "url": "https://www.historytoday.com/archive/months-past/lichtenberg-ratio"
+                },
+                {
+                  "titulo": "Happy birthday A4 (DIN)",
+                  "url": "https://www.din.de/en/din-and-our-partners/press/press-releases/happy-birthday-a4--880198"
+                },
+                {
+                  "titulo": "Regular Octagon by Paper Folding y el corte de las esquinas (Cut the Knot)",
+                  "url": "https://www.cut-the-knot.org/pythagoras/PaperFolding/Octagon.shtml"
+                },
+                {
+                  "titulo": "Octagon (Wikipedia)",
+                  "url": "https://en.wikipedia.org/wiki/Octagon"
+                },
+                {
+                  "titulo": "Rub el Hizb (Wikipedia)",
+                  "url": "https://en.wikipedia.org/wiki/Rub_el_Hizb"
+                },
+                {
+                  "titulo": "Bourgoin, lámina 67, estrellas y cruces (Tiling Search, MIT)",
+                  "url": "https://tilingsearch.mit.edu/HTML/data11/P067.html"
+                },
+                {
+                  "titulo": "Islamic geometric patterns (Wikipedia)",
+                  "url": "https://en.wikipedia.org/wiki/Islamic_geometric_patterns"
+                }
+              ]
             },
             {
               "id": "gi07",

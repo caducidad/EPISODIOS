@@ -1,0 +1,291 @@
+@@ e01 | titulo | {"t": "Cuatro y ocho", "s": "Geometría islámica · Episodio seis"}
+Cuatro y ocho.
+
+@@ e02 | rotulo | {"t": "Del seis al ocho", "s": "el cuadrado, la diagonal y la estrella"}
+En el episodio anterior dividimos la circunferencia en seis partes iguales con un solo gesto del compás, y vimos nacer de esos seis puntos el hexágono, la estrella de seis puntas y la roseta. Era una familia que salía casi sola, porque el radio cabe exactamente seis veces alrededor de su propia circunferencia.
+
+Hoy vamos a cambiar de familia. Vamos a dejar el seis y a entrar en la del cuatro y el ocho, que es la otra gran raíz de las estrellas de la lacería, quizá la más frecuente de todas en los suelos, las puertas y las celosías.
+
+El camino será un poco más largo que el del seis, porque el cuadrado no se deja dibujar con una sola abertura del compás. Por el camino nos encontraremos con la diagonal, con un número que no se deja escribir como fracción y con un problema que los griegos convirtieron en una lección de filosofía.
+
+Al final de la tarde tendremos en las manos el octógono, la estrella de ocho puntas y el primer mosaico de estrellas y cruces, que es una de las piezas más repetidas de todo este arte.
+
+@@ e03 | capitulo | {"n": "Primera parte", "t": "Un cuadrado dentro de la circunferencia"}
+Empezamos por la figura más familiar de todas, el cuadrado, pero esta vez lo vamos a dibujar dentro de una circunferencia, que es como lo necesita el taller.
+
+@@ e04 | diametros | {"S": [0, 2, 4, 5, 6, 8, 10, 11]}
+Como siempre, partimos de una superficie lisa, una regla sin marcas y un compás. Clavamos la punta en un punto cualquiera, que será el centro, y trazamos una circunferencia completa.
+
+Con la regla trazamos una recta que pase por el centro y corte la circunferencia en dos puntos, uno a cada lado. Esa recta es un diámetro, y sus dos extremos serán los dos primeros vértices de nuestro cuadrado.
+
+Ahora necesitamos otro diámetro que cruce al primero formando cuatro ángulos rectos, y para eso recuperamos un gesto que aprendimos en el episodio cuarto, la mediatriz. Abrimos el compás bastante más que el radio, clavamos la punta en un extremo del diámetro y trazamos un arco por arriba y otro por abajo.
+
+Sin cerrar ni abrir el compás, hacemos lo mismo desde el otro extremo, y los arcos se cortan en dos puntos, uno arriba y otro abajo. Cada uno de esos puntos está exactamente a la misma distancia de los dos extremos del diámetro.
+
+La recta que une esos dos cortes es la mediatriz del diámetro, así que pasa justo por su punto medio, que es el centro, y lo cruza en ángulo recto. Donde corta a la circunferencia aparecen los otros dos vértices, uno arriba y otro abajo.
+
+Solo queda unir con la regla los cuatro puntos, cada uno con sus dos vecinos, y el cuadrado aparece dentro de la circunferencia, tocándola con sus cuatro esquinas.
+
+Es la proposición sexta del cuarto libro de los Elementos de Euclides, la misma serie en la que estaba el hexágono del episodio anterior. Euclides la resuelve exactamente así, con dos diámetros perpendiculares y cuatro rectas.
+
+@@ e05 | porque4 | {"S": [0, 2, 4, 6, 7, 8]}
+Pero no basta con que parezca un cuadrado; hay que saber por qué lo es. Fijémonos en las dos diagonales, que son precisamente los dos diámetros que hemos trazado.
+
+Las diagonales dividen la figura en cuatro triángulos que se juntan en el centro, y cada uno tiene dos lados que son radios y, entre ellos, un ángulo recto. Los cuatro tienen, por tanto, la misma forma y el mismo tamaño.
+
+Eso significa que sus lados de fuera, que son los cuatro lados de la figura, miden todos lo mismo. Ya tenemos cuatro lados iguales, pero eso todavía no basta, porque un rombo también los tiene.
+
+Cada uno de esos triángulos tiene dos lados iguales, así que sus otros dos ángulos son iguales entre sí, y como los tres juntos suman media vuelta, cada uno de esos dos mide cuarenta y cinco grados.
+
+En cada esquina de la figura se juntan dos de esos ángulos, uno de cada triángulo vecino, y cuarenta y cinco más cuarenta y cinco hacen noventa. Las cuatro esquinas son rectas.
+
+Cuatro lados iguales y cuatro ángulos rectos: eso, y nada más, es un cuadrado. Y de paso hemos aprendido que sus diagonales son iguales, se cortan por la mitad y se cruzan en ángulo recto.
+
+@@ e06 | rotulo | {"t": "Dos familias", "s": "el seis nace del radio; el cuatro, del ángulo recto"}
+Conviene detenerse un momento en la diferencia entre las dos construcciones, porque es más profunda de lo que parece.
+
+En el hexágono, el lado era exactamente igual al radio, y por eso bastaba con ir saltando con el compás sin cambiar la abertura. En el cuadrado no ocurre nada parecido: el lado es claramente más largo que el radio, pero bastante más corto que dos radios.
+
+Para el seis, la herramienta decisiva era la distancia guardada en el compás. Para el cuatro, la herramienta decisiva es el ángulo recto, que se consigue cruzando arcos. Son dos maneras distintas de pensar, y la lacería las combina constantemente.
+
+Y esa medida rara, la del lado del cuadrado comparada con su radio, o la de la diagonal comparada con su lado, va a ser la protagonista de la segunda parte.
+
+@@ e07 | capitulo | {"n": "Segunda parte", "t": "La diagonal"}
+Para entender la diagonal del cuadrado tenemos que viajar a Atenas, a principios del siglo cuarto antes de Cristo, y asistir a una clase de geometría muy particular.
+
+@@ e08 | persona | {"n": "Platón", "r": "el Menón: un esclavo, un cuadrado y su doble", "a": "hacia 428 – 348 a. C."}
+En uno de sus diálogos, el Menón, Platón pone a Sócrates a conversar con un joven esclavo de la casa que nunca ha estudiado geometría. Sócrates dibuja un cuadrado en el suelo y le hace una pregunta que parece de niños.
+
+El cuadrado tiene dos pies de lado, así que su superficie es de cuatro pies cuadrados. Sócrates le pregunta al muchacho cuánto tendría que medir el lado de un cuadrado que tuviera exactamente el doble de superficie, es decir, ocho pies cuadrados.
+
+@@ e09 | menon | {"S": [0, 1, 2, 4, 6, 8, 10, 12]}
+Este es el cuadrado de partida: dos pies por dos pies, cuatro cuadraditos de un pie cada uno. Y la pregunta es cómo dibujar otro cuadrado con el doble, con ocho cuadraditos.
+
+El muchacho responde enseguida, con mucha seguridad, que habrá que doblar el lado. Si el cuadrado pequeño tiene dos pies de lado, el grande tendrá cuatro.
+
+Sócrates le deja dibujarlo, y el resultado no tiene ocho cuadraditos sino dieciséis. Al doblar el lado no se dobla la superficie: se multiplica por cuatro, porque el cuadrado crece a lo ancho y a lo alto a la vez.
+
+El muchacho corrige entonces y propone tres pies, a medio camino. Pero tres por tres son nueve, que se pasa de ocho, y el chico confiesa que ya no sabe qué decir.
+
+Entonces Sócrates dibuja dentro del cuadrado grande una línea de esquina a esquina en cada uno de los cuatro cuadrados de dos pies. Esas cuatro líneas forman un cuadrado inclinado, apoyado sobre una punta.
+
+Cada línea parte uno de los cuadrados por la mitad, y dentro del cuadrado inclinado quedan cuatro de esas mitades. Cuatro mitades de un cuadrado de cuatro pies son dieciséis entre dos: ocho pies cuadrados, justo el doble.
+
+El cuadrado que buscábamos no se construye sobre un lado más largo, sino sobre la diagonal del cuadrado de partida. El cuadrado sobre la diagonal es siempre el doble del cuadrado sobre el lado.
+
+@@ e10 | cita | {"q": "Los entendidos llaman a esta línea diagonal", "a": "Platón, Menón (paráfrasis)"}
+Sócrates remata la conversación dándole a esa línea su nombre técnico, diagonal, y concluye que el muchacho ha encontrado la respuesta por sí mismo, sin que nadie se la enseñara. Platón usa la escena para defender una idea filosófica, la de que aprender es en el fondo recordar algo que el alma ya sabía.
+
+Hay un detalle muy humano en la escena. Cuando el muchacho se atasca, Sócrates le hace notar a Menón que el chico está mejor que antes, porque al principio creía saber la respuesta y ahora al menos sabe que no la sabe, y por eso tiene ganas de buscarla.
+
+Se puede discutir la filosofía, pero la geometría es impecable y vale para cualquier cuadrado, no solo para el de dos pies. Y tiene una consecuencia práctica que el taller conoce muy bien: si se inscribe un cuadrado girado dentro de otro, tocando los puntos medios de sus lados, el de dentro tiene exactamente la mitad de superficie.
+
+Unos tres siglos y medio más tarde, el arquitecto romano Vitruvio recogió esta misma demostración en el noveno libro de su tratado y la atribuyó a Platón. Su comentario es muy revelador: el doble de un cuadrado no se puede encontrar con números, pero sí con líneas.
+
+@@ e11 | rejilla | {"S": [0, 1, 2, 4, 5, 7]}
+Vitruvio pone un ejemplo sencillo. Un cuadrado de diez pies de lado tiene cien pies de superficie, y su doble tendría doscientos.
+
+Si probamos con un lado de catorce pies, salen ciento noventa y seis, y nos quedamos cortos. Si probamos con quince, salen doscientos veinticinco, y nos pasamos de largo. Ningún número entero de pies da exactamente doscientos.
+
+Podemos verlo con cuadraditos. Dos cuadrados de cinco por cinco suman cincuenta cuadraditos, y un cuadrado de siete por siete tiene cuarenta y nueve, así que se queda a un solo cuadradito de ser el doble.
+
+Si afinamos, dos cuadrados de doce por doce suman doscientos ochenta y ocho, y uno de diecisiete por diecisiete tiene doscientos ochenta y nueve. Esta vez nos pasamos, pero otra vez por un único cuadradito.
+
+Podemos seguir con veintinueve y cuarenta y uno, o con setenta y noventa y nueve, y siempre ocurre lo mismo: nos quedamos a uno por arriba o a uno por abajo. Las fracciones se acercan cada vez más a la diagonal, pero ninguna da en el blanco.
+
+@@ e12 | fecha | {"a": "1;24,51,10", "t": "la diagonal del cuadrado en la tablilla YBC 7289", "s": "Babilonia, hacia 1800 – 1600 a. C."}
+Mucho antes que los griegos, los escribas de Babilonia ya se habían enfrentado a esta medida. En la colección babilónica de la Universidad de Yale se conserva una tablilla escolar de arcilla, redonda y del tamaño de la palma de la mano, catalogada con las siglas i griega, be, ce y el número siete mil doscientos ochenta y nueve.
+
+En ella hay dibujado un cuadrado con sus dos diagonales, y junto a una diagonal hay un número escrito en base sesenta: uno, veinticuatro, cincuenta y uno, diez. Traducido a nuestra notación es aproximadamente uno coma cuatro uno cuatro dos uno tres, y se equivoca en menos de una parte entre dos millones.
+
+Junto al lado aparece el número treinta, y debajo, el resultado de multiplicar treinta por ese valor, que es la longitud de la diagonal. No sabemos con seguridad cómo calcularon los escribas un valor tan bueno, pero su importancia la reconocieron en mil novecientos cuarenta y cinco los historiadores Otto Neugebauer y Abraham Sachs.
+
+@@ e13 | descenso | {"S": [0, 2, 4, 6, 7, 8, 10, 12]}
+Los babilonios se acercaron muchísimo, pero los griegos dieron un paso de otra naturaleza: demostraron que no hay ninguna fracción exacta. Hay una forma muy visual de verlo, con cuadrados y sin cuentas.
+
+Supongamos que sí existieran dos números enteros que funcionaran, de modo que un cuadrado grande de lado entero fuera exactamente igual a dos cuadrados iguales, también de lado entero. Y elijamos los más pequeños posibles.
+
+Colocamos los dos cuadrados iguales dentro del grande, uno en la esquina de abajo a la izquierda y el otro en la esquina de arriba a la derecha. Como entre los dos suman lo mismo que el grande, no caben sin montarse.
+
+En el centro queda una zona donde se solapan, un cuadrado más pequeño que hemos contado dos veces. Y en las otras dos esquinas quedan dos cuadraditos sin cubrir.
+
+Lo que sobra por contar dos veces tiene que ser igual a lo que falta por cubrir. El cuadrado del centro es igual a los dos cuadraditos de las esquinas juntos, y todos sus lados son números enteros, porque salen de restar enteros.
+
+Pero entonces hemos encontrado una pareja de números todavía más pequeña que también funciona, y habíamos dicho que elegíamos la más pequeña. Podríamos repetir el truco una y otra vez, bajando sin fin por una escalera de enteros, y eso es imposible.
+
+La conclusión es que la diagonal y el lado de un cuadrado no se pueden medir con una misma unidad, por pequeña que sea. Los griegos decían que son inconmensurables, y hoy decimos que la raíz de dos es un número irracional.
+
+@@ e14 | rotulo | {"t": "Sin medida común", "s": "lado y diagonal no comparten ninguna unidad"}
+Los griegos lo demostraban de otra manera, con números pares e impares. Aristóteles lo cita en sus Primeros analíticos como el ejemplo perfecto de razonamiento por reducción al absurdo: si la diagonal fuera conmensurable con el lado, un mismo número tendría que ser a la vez par e impar.
+
+En el Teeteto, Platón cuenta que el matemático Teodoro de Cirene demostraba la misma propiedad para las raíces de tres, de cinco y de otros números hasta el diecisiete. Eso indica que la de dos ya se conocía antes, aunque no sabemos quién la descubrió.
+
+Circula una historia célebre según la cual un pitagórico llamado Hipaso reveló el secreto y sus compañeros lo arrojaron al mar. Es una leyenda tardía: ningún autor antiguo le atribuye claramente el descubrimiento, y los historiadores actuales la consideran pura invención.
+
+Lo que sí es seguro es el desconcierto que produjo. La geometría acababa de descubrir que había longitudes perfectamente dibujables con regla y compás que ningún cociente de números enteros podía expresar.
+
+Para el taller, la lección es tranquilizadora. El artesano no necesita escribir la raíz de dos, porque la tiene ahí mismo, exacta, en la diagonal que traza con la regla.
+
+@@ e15 | tiempo2 | {"desde": -2000, "hasta": 2000, "hitos": [[-1700, "tablilla YBC 7289", 0, 1, "hacia 1700 a. C."], [-385, "el Menón", 1, -1, "hacia 385 a. C."], [-300, "Euclides", 2, 2, "hacia 300 a. C."], [-25, "Vitruvio", 3, -2, "hacia 25 a. C."], [1786, "Lichtenberg", 4, 1, "1786"], [1922, "DIN 476", 5, -1, "1922"]], "notas": ["1;24,51,10 en base sesenta", "el cuadrado sobre la diagonal es el doble", "libro cuarto: el cuadrado en la circunferencia", "el doble no se encuentra con números", "una hoja que se parte sin cambiar de forma", "A4: 21 por 29,7 centímetros"], "S": [1, 2, 3, 4, 5, 6]}
+Si ponemos en fila los momentos que hemos visto, la diagonal del cuadrado recorre casi cuatro mil años de historia. Empieza con la tablilla de Babilonia, escrita cuando la escuela de escribas usaba este cuadrado como ejercicio de cálculo.
+
+Sigue con el Menón de Platón, escrito probablemente hacia el año trescientos ochenta y cinco antes de Cristo, donde el cuadrado sobre la diagonal se convierte en una lección sobre el conocimiento.
+
+Hacia el trescientos antes de Cristo, Euclides recoge en sus Elementos la construcción del cuadrado dentro de la circunferencia y, en otros libros, la teoría de las magnitudes inconmensurables.
+
+Vitruvio, en tiempos del emperador Augusto, la traslada a la arquitectura y recuerda que el doble de un cuadrado se encuentra con líneas, no con números.
+
+Y la historia da un salto inesperado hasta mil setecientos ochenta y seis, cuando el científico alemán Georg Christoph Lichtenberg escribe una carta sobre el tamaño ideal de una hoja de papel.
+
+El último hito es de mil novecientos veintidós y probablemente lo tenemos ahora mismo encima de la mesa, aunque nunca hayamos pensado en él como una pieza de geometría.
+
+@@ e16 | papel | {"S": [0, 1, 2, 4, 5, 6, 7]}
+Lichtenberg se preguntaba qué forma debería tener una hoja para que, al doblarla por la mitad, las dos mitades tuvieran exactamente la misma forma que la hoja entera, solo que más pequeñas.
+
+Al doblar una hoja rectangular por la mitad, el lado largo de cada mitad es el lado corto de la hoja original, y el lado corto de cada mitad es la mitad del lado largo.
+
+Para que la forma no cambie, la proporción entre el lado largo y el corto tiene que ser la raíz de dos, la misma que hay entre la diagonal y el lado de un cuadrado. Con cualquier otra proporción, las mitades salen más alargadas o más achatadas.
+
+Así, una hoja se puede partir en dos, cada mitad en otras dos, y así sucesivamente, y todas las hojas que salen son copias exactas a distinta escala, como una espiral de rectángulos encajados.
+
+Ciento treinta y seis años después de la carta de Lichtenberg, el ingeniero Walter Porstmann convirtió la idea en una norma alemana, la DIN cuatrocientos setenta y seis, publicada el dieciocho de agosto de mil novecientos veintidós. La hoja más grande, el formato A cero, tiene un metro cuadrado de superficie.
+
+Cuatro dobleces después sale el A cuatro, de veintiún centímetros por veintinueve coma siete, que es el folio con el que trabajamos casi todos los días. Un A cuatro es la dieciseisava parte de un metro cuadrado, así que si el papel pesa ochenta gramos por metro cuadrado, cada hoja pesa exactamente cinco gramos. La diagonal del cuadrado de Platón está escondida en el papel de la impresora.
+
+@@ e17 | capitulo | {"n": "Tercera parte", "t": "Partir un ángulo por la mitad"}
+Volvemos al taller. Ya tenemos cuatro puntos sobre la circunferencia, y para llegar al ocho nos hace falta un gesto nuevo: partir un ángulo en dos mitades exactamente iguales.
+
+@@ e18 | bisectriz | {"S": [0, 2, 4, 5, 7, 9, 11]}
+Partimos de un ángulo cualquiera, dos rectas que salen de un mismo punto, el vértice. Queremos trazar la recta que lo divide en dos partes iguales, y que se llama bisectriz.
+
+Clavamos el compás en el vértice, con una abertura cualquiera, y trazamos un arco que corte las dos rectas. Así obtenemos dos puntos, uno en cada lado del ángulo, que están a la misma distancia del vértice.
+
+Ahora, con una abertura igual para los dos, aunque no tiene por qué coincidir con la primera, clavamos el compás en cada uno de esos dos puntos y trazamos dos arcos que se crucen dentro del ángulo.
+
+Con la regla unimos el vértice con el punto donde se han cruzado los arcos, y esa recta es la bisectriz. Divide el ángulo en dos mitades iguales, sin medir nada y sin transportador.
+
+¿Por qué funciona? Porque a cada lado de la bisectriz queda un triángulo, y los dos tienen sus tres lados iguales: comparten la bisectriz, tienen un lado igual por el primer arco y otro igual por los dos arcos con la misma abertura. Dos triángulos con los tres lados iguales son idénticos, y sus ángulos en el vértice también lo son.
+
+Es la proposición novena del primer libro de los Elementos. Euclides la hace levantando un triángulo equilátero, pero el fondo es el mismo: reflejar el ángulo sobre sí mismo hasta encontrar su eje.
+
+Y lo mejor es que el gesto se puede repetir. La mitad de la mitad es un cuarto, y la mitad de ese cuarto es un octavo, sin acumular errores si cada vez se trabaja con cuidado.
+
+@@ e19 | octogono | {"S": [0, 1, 2, 3, 4, 6, 7, 8]}
+Volvemos al cuadrado dentro de la circunferencia, con sus dos diámetros perpendiculares que dividen la vuelta en cuatro ángulos rectos iguales.
+
+Partimos uno de esos ángulos rectos por la mitad con el gesto que acabamos de aprender, y la bisectriz llega a la circunferencia justo a medio camino entre dos vértices del cuadrado.
+
+Si prolongamos esa recta al otro lado del centro, parte también el ángulo opuesto. Y haciendo lo mismo con los otros dos ángulos rectos, obtenemos un segundo par de rectas cruzadas.
+
+Ahora la circunferencia tiene ocho puntos, separados todos por el mismo ángulo. Cada ángulo recto, de noventa grados, ha quedado partido en dos de cuarenta y cinco, y ocho por cuarenta y cinco hacen trescientos sesenta.
+
+Uniendo cada punto con su vecino aparece el octógono regular, con ocho lados iguales y ocho ángulos iguales. Y fijémonos en que las dos rectas nuevas son también las mediatrices de los lados del cuadrado, así que hay más de un camino para llegar a ellas.
+
+Los cuatro puntos nuevos forman además un segundo cuadrado, igual que el primero pero girado cuarenta y cinco grados. Dos cuadrados girados dentro de la misma circunferencia: guardemos esta imagen, porque es el germen de la estrella de ocho.
+
+@@ e20 | esquinas | {"S": [0, 1, 3, 5, 6, 8, 9, 11]}
+Hay otro camino al octógono, muy querido en los talleres, que no necesita circunferencia: sale directamente de un cuadrado, por ejemplo de una baldosa o de un tablero.
+
+Clavamos el compás en una esquina del cuadrado y lo abrimos hasta el centro, es decir, hasta el punto donde se cruzan las diagonales. Esa abertura es la mitad de la diagonal.
+
+Con esa abertura trazamos un arco que corta los dos lados que salen de esa esquina. Como la mitad de la diagonal es más larga que la mitad del lado, los cortes caen un poco más allá del punto medio de cada lado.
+
+Repetimos lo mismo desde las otras tres esquinas, sin cambiar la abertura, y sobre cada lado del cuadrado quedan dos marcas, ocho en total.
+
+Si cortamos las cuatro esquinas uniendo las marcas vecinas, lo que queda es un octógono regular. Es la forma más sencilla de convertir una pieza cuadrada en una octogonal, y la que permite a un carpintero sacar un tablero de ocho lados de una plancha cuadrada sin hacer ni una sola cuenta, con un listón y un clavo como compás.
+
+¿Por qué salen iguales los ocho lados? En cada lado del cuadrado se tumban dos medias diagonales, una desde cada esquina, y como juntas miden más que el lado, se solapan en el centro. Ese tramo central mide exactamente lo que sobra, la diagonal menos el lado.
+
+El corte de cada esquina, por su parte, es la diagonal de un pequeño cuadrado cuyo lado es el lado grande menos media diagonal. Si se hace la cuenta, esa diagonal pequeña mide también la diagonal menos el lado, y por eso los ocho lados son iguales.
+
+@@ e21 | octprop | {"S": [1, 2, 4, 6, 7, 9]}
+Miremos el octógono con más detalle. Si unimos su centro con los ocho vértices, se divide en ocho triángulos iguales, y cada uno tiene en el centro un ángulo de cuarenta y cinco grados.
+
+Cada ángulo interior del octógono mide ciento treinta y cinco grados, que es lo que queda de los ciento ochenta de media vuelta cuando le quitamos los cuarenta y cinco de cada esquina.
+
+Y hay una proporción que aparece por todas partes. La anchura del octógono, de un lado al lado opuesto, es uno más la raíz de dos veces su lado, unas dos coma cuarenta y una veces. Algunos la llaman el número de plata, como primo del famoso número de oro.
+
+Pero el octógono tiene un problema si queremos cubrir con él una superficie entera. Dos octógonos apoyados por un lado dejan, en la esquina de arriba, ciento treinta y cinco más ciento treinta y cinco grados, doscientos setenta, y para completar la vuelta faltan noventa.
+
+Noventa grados es precisamente el ángulo de un cuadrado. En ese hueco cabe un cuadrado cuyo lado es igual al del octógono, y eso nos lleva directamente al primer mosaico de esta familia.
+
+@@ e22 | teselado488 | {"S": [0, 1, 2, 3, 4, 6]}
+Ponemos una fila de octógonos, todos iguales, tocándose por un lado. Debajo, otra fila exactamente igual, de modo que cada octógono toque a su vecino de arriba.
+
+Entre cuatro octógonos queda siempre un hueco con forma de cuadrado inclinado, y lo rellenamos con un cuadrado cuyo lado es el mismo que el de los octógonos.
+
+En cada vértice del mosaico se encuentran dos octógonos y un cuadrado: ciento treinta y cinco más ciento treinta y cinco más noventa, trescientos sesenta grados, una vuelta completa sin huecos y sin montarse.
+
+El mosaico puede seguir en todas las direcciones tanto como queramos, y es uno de los pocos que combinan polígonos regulares distintos repitiendo siempre el mismo vértice. Hay solo ocho de esos mosaicos, y lo veremos con calma en el episodio dedicado a cubrir el plano.
+
+Y si desde el centro de cada lado lanzamos dos rayos inclinados, como haremos en un episodio próximo, el mosaico de octógonos y cuadrados se convierte en una red de estrellas de ocho puntas enlazadas. Es el andamio escondido de muchos diseños de lacería.
+
+@@ e23 | capitulo | {"n": "Cuarta parte", "t": "La estrella de ocho puntas"}
+Nos queda la pieza que da nombre a toda esta familia, la estrella de ocho puntas, y la vamos a construir de dos maneras distintas.
+
+@@ e24 | estrella8 | {"S": [0, 1, 2, 4, 7]}
+Volvemos a empezar desde el principio: un punto, el compás abierto y una circunferencia completa alrededor del centro.
+
+Inscribimos el primer cuadrado con los dos diámetros perpendiculares, como hicimos al principio del episodio, con sus cuatro vértices tocando la circunferencia.
+
+Después, partiendo los ángulos rectos por la mitad, inscribimos el segundo cuadrado, girado cuarenta y cinco grados respecto al primero. Las esquinas de uno caen justo a medio camino entre las del otro.
+
+Si nos quedamos solo con el contorno exterior de los dos cuadrados superpuestos, aparece la estrella de ocho puntas. Cada punta es una esquina de uno de los cuadrados, y por eso forma un ángulo recto.
+
+Y en el centro, donde los dos cuadrados se cruzan, queda un octógono regular. Las ocho puntas están repartidas a intervalos de cuarenta y cinco grados, las mismas ocho divisiones de la vuelta que habíamos conseguido partiendo los ángulos por la mitad.
+
+@@ e25 | rotulo | {"t": "Un cuarto de hizb", "s": "la estrella de dos cuadrados en los márgenes del Corán"}
+Esta estrella de dos cuadrados tiene una vida propia fuera de la arquitectura. En muchas copias del Corán aparece en el margen o entre los versículos para marcar las divisiones del texto que ayudan a la recitación.
+
+El Corán se reparte en sesenta partes llamadas hizb, y cada una se divide a su vez en cuatro cuartos. El signo que marca esos cuartos se llama rub el hizb, que significa precisamente un cuarto de hizb, y suele dibujarse como dos cuadrados superpuestos con un pequeño círculo en el centro.
+
+Es un símbolo tan reconocible que tiene incluso su propio carácter en la norma Unicode de los ordenadores, y se ha usado en emblemas y banderas. Sobre su origen exacto se cuentan muchas historias, pero las fuentes fiables no permiten fijarlo con seguridad.
+
+Lo que sí podemos decir es que su geometría es justo la que acabamos de trazar: dos cuadrados iguales, girados cuarenta y cinco grados, dentro de una misma circunferencia.
+
+@@ e26 | estrella83 | {"S": [0, 1, 3, 5, 7, 8]}
+La segunda manera de hacer una estrella de ocho parte de los ocho puntos repartidos sobre la circunferencia, y lo que cambia es cómo los unimos.
+
+Si unimos cada punto con el que está dos lugares más allá, saltándonos uno, volvemos a obtener los dos cuadrados. Son dos figuras cerradas y separadas: para dibujarlas hay que levantar la regla al terminar la primera.
+
+Pero si unimos cada punto con el que está tres lugares más allá, saltándonos dos, ocurre algo distinto. La línea va pasando de punto en punto y no se cierra hasta que los ha visitado todos, así que la estrella entera se dibuja de un solo trazo.
+
+Esta segunda estrella tiene las puntas mucho más afiladas. En la de dos cuadrados cada punta forma un ángulo recto, de noventa grados, mientras que en esta cada punta mide solo cuarenta y cinco.
+
+En su centro vuelve a quedar un octógono, más pequeño que el de la otra, y las líneas se cruzan muchas más veces, lo que da más juego a la hora de convertirlas en cintas que pasan por encima y por debajo.
+
+Los matemáticos llaman a la primera ocho sobre dos y a la segunda ocho sobre tres, según el salto que se da entre puntos. Muchas rosetas de ocho de la lacería se parecen más a la segunda, con su trazo continuo, aunque el artesano ajusta luego el ángulo de las puntas según el diseño.
+
+@@ e27 | estrellacruz | {"S": [1, 2, 4, 5, 6, 8, 10]}
+Terminamos con un diseño que reúne todo lo que hemos visto. Empezamos con una sola estrella de dos cuadrados, la de las puntas en ángulo recto.
+
+Colocamos otras estrellas iguales alrededor, en diagonal, de modo que cada punta inclinada toque la punta de la estrella vecina. Así cada estrella queda rodeada por cuatro, una en cada esquina.
+
+Repetimos el gesto y la red de estrellas se extiende por todo el plano, siempre con la misma distancia entre centros y siempre tocándose punta con punta. Si unimos los centros, forman una cuadrícula girada cuarenta y cinco grados, de modo que todo el diseño descansa sobre los dos cuadrados del principio.
+
+Entre cada cuatro estrellas queda un hueco, y ese hueco tiene forma de cruz. Sus cuatro brazos acaban en una muesca donde encajan las puntas rectas de las estrellas que lo rodean.
+
+Con solo dos piezas, la estrella y la cruz, se cubre el plano entero sin dejar ni un resquicio. Es el diseño de estrellas y cruces, uno de los más antiguos y repetidos de este arte, extendido por Oriente Medio y Asia Central desde al menos el siglo once, en azulejos, en madera y en yeso.
+
+Y fijémonos en que todo ha salido de cuatro gestos: un diámetro, una perpendicular, una bisectriz y la regla para unir los puntos. Ni una medida, ni una cuenta.
+
+@@ e28 | lista | {"t": "Lo que hemos aprendido", "items": ["dos diámetros perpendiculares: el cuadrado", "sobre la diagonal, el doble del cuadrado", "la raíz de dos no es ninguna fracción", "la bisectriz: del cuatro al ocho", "octógono, dos estrellas y estrellas y cruces"], "S": [0, 1, 2, 3, 4]}
+Hemos inscrito un cuadrado en la circunferencia con dos diámetros perpendiculares, y hemos comprobado que lo es, con sus cuatro lados iguales y sus cuatro ángulos rectos.
+
+Con Sócrates y el esclavo del Menón hemos visto que el cuadrado construido sobre la diagonal tiene exactamente el doble de superficie que el cuadrado de partida.
+
+Hemos descubierto que la diagonal y el lado no comparten ninguna medida, y que la raíz de dos no se puede escribir como fracción, aunque esté exacta en cada folio.
+
+Hemos aprendido a partir un ángulo por la mitad con la bisectriz, el gesto que nos lleva del cuatro al ocho, y del ocho al dieciséis.
+
+Y con él hemos construido el octógono de dos maneras, las dos estrellas de ocho puntas y el mosaico de estrellas y cruces.
+
+@@ e29 | cinta | {"final": true}
+Con dos diámetros, una bisectriz y la regla hemos pasado del cuadrado más sencillo a una de las estrellas más queridas de la lacería. Por el camino, la diagonal nos ha llevado a Babilonia, a la Atenas de Platón y hasta el papel de la impresora.
+
+La familia del ocho y la del seis son las dos grandes raíces de este arte. Pronto veremos que se pueden combinar, y que hay números que se resisten a la regla y al compás.
+
+@@ e30 | fin | {"t": "Próximos episodios", "items": ["Doce, dieciséis y los que no se dejan", "Cubrir el plano", "De los polígonos a las estrellas", "Por encima y por debajo"], "desde": 7}
+En el próximo episodio combinaremos lo que ya sabemos para llegar al doce, al dieciséis y al veinticuatro, construiremos el pentágono y el decágono, y veremos por qué el siete y el nueve no se pueden construir exactamente con regla y compás, como demostró un joven Gauss a finales del siglo dieciocho.
+
+Gracias por acompañarme otra vez en el taller. Hasta el próximo episodio.
