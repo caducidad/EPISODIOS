@@ -1,0 +1,293 @@
+@@ e01 | titulo | {"t": "Seis partes iguales", "s": "Geometría islámica · Episodio cinco"}
+Seis partes iguales.
+
+@@ e02 | rotulo | {"t": "Una circunferencia, seis marcas", "s": "y el porqué de cada paso"}
+En el episodio anterior cogimos por primera vez las dos herramientas de este oficio, la regla sin marcas y el compás, y aprendimos a usarlas con calma. Vimos que la regla solo sirve para unir dos puntos y para prolongar una recta, y que el compás guarda una distancia y la repite en todas las direcciones.
+
+Hoy vamos a hacer con ellas el primer gesto de verdad, el que aparece al principio de casi todas las estrellas de la lacería. Vamos a dividir una circunferencia en seis partes exactamente iguales, sin medir nada, sin transportador y sin hacer ni una sola cuenta.
+
+Es un gesto tan sencillo que se aprende en un minuto, y por eso mismo suele enseñarse deprisa, como un truco. Nosotros vamos a hacer lo contrario: lo haremos despacio y nos preguntaremos por qué funciona, por qué salen seis partes y no cinco o siete, y qué tiene que ver todo esto con el famoso número pi.
+
+@@ e03 | seis | {"S": [0, 1, 3, 4, 6, 8, 9]}
+Tenemos una superficie lisa, una regla sin marcas y un compás, nada más que eso. Clavamos la punta del compás en un punto cualquiera, que será el centro, y trazamos una circunferencia completa.
+
+Ahora, sin cerrar ni abrir el compás, ponemos la punta en un punto cualquiera de esa circunferencia. Con el lápiz cortamos la circunferencia un poco más allá y marcamos un punto nuevo.
+
+La abertura del compás no ha cambiado, así que la distancia entre esos dos puntos es exactamente igual al radio, la distancia del centro a la circunferencia. Esa es la clave de todo lo que viene después, y conviene no olvidarla.
+
+Repetimos el mismo gesto desde el punto nuevo, y luego desde el siguiente, siempre con la misma abertura. Al sexto paso ocurre algo que parece un pequeño milagro: el lápiz cae justo sobre el punto de partida.
+
+Si unimos los seis puntos con la regla, uno detrás de otro, aparece un hexágono regular, con sus seis lados iguales y sus seis ángulos iguales. Y si unimos los puntos saltando de dos en dos, aparecen dos triángulos que se cruzan y forman una estrella de seis puntas.
+
+@@ e04 | rotulo | {"t": "¿Por qué exactamente seis?", "s": "el compás no lo sabe; lo sabe la geometría"}
+Lo primero que conviene preguntarse es por qué el lápiz vuelve al punto de partida justo en el sexto paso. El compás no cuenta, no sabe cuántas vueltas lleva, y sin embargo la circunferencia se cierra con una exactitud perfecta.
+
+No es una casualidad ni una aproximación que funcione más o menos bien. Es una consecuencia necesaria de lo que hemos hecho, y para verla basta con fijarse en tres puntos y en las distancias que hay entre ellos.
+
+@@ e05 | capitulo | {"n": "Primera parte", "t": "Por qué salen seis"}
+Vamos a desmontar el gesto pieza a pieza, como se desmonta un reloj para ver cómo funciona por dentro.
+
+@@ e06 | trilado | {"S": [0, 1, 2, 3, 5, 6]}
+Fijémonos en el centro de la circunferencia y en los dos primeros puntos que hemos marcado sobre ella. Del centro al primer punto hay un radio, porque el primer punto está sobre la circunferencia.
+
+Del centro al segundo punto también hay un radio, por la misma razón. Y del primer punto al segundo hay, otra vez, un radio, porque los marcamos con el compás sin cambiar su abertura.
+
+Así que tenemos tres puntos que forman un triángulo con sus tres lados exactamente iguales. Un triángulo así se llama equilátero, que quiere decir de lados iguales.
+
+Esto es justo lo que hacía Euclides en la primera proposición de sus Elementos, la que abre todo el libro. Allí construía un triángulo equilátero sobre un segmento con dos circunferencias, y nosotros acabamos de encontrar el mismo triángulo escondido dentro de una sola.
+
+@@ e07 | angulos | {"S": [0, 2, 4, 5, 6, 8]}
+Ahora hace falta un segundo hecho, que se aprende en el colegio y casi nunca se explica: los tres ángulos de cualquier triángulo suman lo mismo que media vuelta, es decir, ciento ochenta grados. Vamos a ver por qué, porque es muy bonito.
+
+Tomamos un triángulo cualquiera y, por su vértice de arriba, trazamos una recta paralela al lado de abajo. Junto a ese vértice quedan ahora tres ángulos, uno al lado del otro, que juntos forman una línea recta, es decir, media vuelta.
+
+El de en medio es el propio ángulo del triángulo en ese vértice. El de la izquierda es igual al ángulo de abajo a la izquierda, porque las dos rectas paralelas cortan al lado del triángulo con la misma inclinación.
+
+Y por la misma razón, el de la derecha es igual al ángulo de abajo a la derecha. Así que los tres ángulos del triángulo, puestos uno al lado del otro, llenan exactamente media vuelta.
+
+En un triángulo equilátero, además, los tres ángulos son iguales entre sí, porque ningún lado es distinto de los otros. Si tres ángulos iguales suman ciento ochenta grados, cada uno mide sesenta grados.
+
+@@ e08 | seistri | {"S": [0, 1, 3, 4, 6]}
+Volvamos a la circunferencia. El triángulo que formaban el centro y los dos primeros puntos es equilátero, así que su ángulo en el centro mide sesenta grados.
+
+Cada vez que damos un paso con el compás, añadimos otro triángulo igual, apoyado en el anterior, y giramos otros sesenta grados alrededor del centro. Después de seis pasos hemos girado seis veces sesenta, que son trescientos sesenta grados, una vuelta completa.
+
+Por eso el sexto punto cae exactamente sobre el primero. Los seis triángulos encajan alrededor del centro sin dejar ningún hueco y sin montarse uno sobre otro, como seis porciones iguales de una tarta.
+
+Y por eso no salen cinco ni siete. Cinco triángulos equiláteros dejarían un hueco de sesenta grados, y el séptimo ya no cabría.
+
+@@ e09 | rotulo | {"t": "¿Y por qué trescientos sesenta?", "s": "una herencia de Babilonia, con preguntas abiertas"}
+Hemos dicho trescientos sesenta grados con mucha naturalidad, pero ese número también tiene su historia. Lo heredamos de los astrónomos babilonios, que contaban en base sesenta, y de los griegos que tradujeron su astronomía, como Hiparco en el siglo segundo antes de Cristo.
+
+Por qué eligieron precisamente trescientos sesenta es algo que los historiadores no saben con seguridad. Hay varias explicaciones posibles: es un número que se deja dividir de muchísimas maneras, se parece a los días de un año redondeado y encaja muy bien con su manera de contar de sesenta en sesenta.
+
+Algunos investigadores han propuesto que el hexágono tuvo algo que ver, porque si el radio cabe seis veces alrededor y cada parte se divide en sesenta, salen justo trescientas sesenta. Es una idea atractiva, pero conviene contarla como lo que es, una hipótesis que nadie ha podido demostrar.
+
+Lo que sí está claro es que la división en seis es muy antigua y muy natural. Y que, con grados o sin ellos, el compás llega a la misma conclusión por su cuenta.
+
+@@ e10 | capitulo | {"n": "Segunda parte", "t": "Trazar sin acumular errores"}
+Hasta aquí, la geometría perfecta, la de los puntos sin tamaño y las líneas sin grosor. Pero en un taller real el compás tiembla un poco y el lápiz tiene grosor, y eso tiene consecuencias.
+
+@@ e11 | error | {"S": [0, 1, 3, 4, 5]}
+Imaginemos que, al tomar la abertura, nos hemos pasado un pelo, apenas medio milímetro. En el primer paso el error es tan pequeño que no se ve.
+
+Pero en el segundo paso partimos de un punto que ya estaba un poco desplazado, y le sumamos otro medio milímetro. En el tercero, otro más, y así sucesivamente, porque cada paso hereda el error de todos los anteriores.
+
+Al llegar al sexto paso, los errores se han ido sumando y el lápiz ya no cae sobre el punto de partida. Queda un pequeño hueco, o un pequeño solape, que delata que algo no ha ido bien.
+
+Eso tiene una ventaja inesperada: el propio trazado nos avisa del error. Si el sexto punto no cierra, sabemos que hay que corregir la abertura y empezar de nuevo.
+
+Pero un buen artesano prefiere un método que no acumule errores desde el principio. Y ese método está, precisamente, en los Elementos de Euclides.
+
+@@ e12 | persona | {"n": "Euclides", "r": "Elementos, libro cuarto, proposición quince", "a": "hacia el 300 a. C."}
+En el libro cuarto de los Elementos, dedicado a inscribir y circunscribir figuras en circunferencias, la proposición quince enseña a inscribir un hexágono regular en una circunferencia dada. Y al terminar la demostración, Euclides añade un corolario que dice, más o menos, que el lado del hexágono es igual al radio de la circunferencia.
+
+Es exactamente lo que hemos descubierto con el compás, pero Euclides no da los seis pasos uno detrás de otro. Su construcción es más ingeniosa y mucho más robusta.
+
+@@ e13 | euclides | {"S": [0, 1, 2, 4, 5, 6, 7]}
+Empezamos con la circunferencia y su centro, y trazamos con la regla un diámetro, una recta que pasa por el centro y corta la circunferencia en dos puntos opuestos. Ya tenemos dos de los seis vértices, uno arriba y otro abajo, sin ningún error.
+
+Ahora ponemos la punta del compás en el punto de abajo y, con la abertura del radio, trazamos una segunda circunferencia. Esa circunferencia pasa por el centro y corta a la primera en dos puntos, uno a cada lado.
+
+Esos dos puntos están a un radio del punto de abajo, así que son dos vértices más del hexágono. Ya llevamos cuatro.
+
+Para los dos que faltan no hace falta volver a usar el compás. Basta con trazar con la regla dos rectas que salgan de esos puntos nuevos y pasen por el centro, hasta cortar la circunferencia al otro lado.
+
+Cada una de esas rectas es otro diámetro, y su otro extremo es el punto opuesto, que también es un vértice del hexágono. Con eso ya tenemos los seis vértices.
+
+La ventaja es enorme. Cada punto se apoya directamente en el diámetro o en el centro, y no en el punto anterior, así que los errores no se van sumando a lo largo del camino.
+
+Y hay un detalle más: con la misma abertura se trazan a la vez los puntos de los dos lados. El trazado es simétrico desde el principio, y cualquier pequeño error queda repartido por igual.
+
+@@ e13b | comprobar | {"S": [0, 2, 3, 4, 6, 8]}
+Una vez trazado el hexágono, ¿cómo sabemos si ha quedado bien? La geometría nos da varias comprobaciones muy sencillas, que se pueden hacer con la regla y el compás sin medir nada.
+
+La primera es mirar las tres diagonales largas, las que unen cada vértice con el opuesto. Si el hexágono es correcto, las tres pasan por el mismo punto, que es el centro de la circunferencia, y se cortan allí sin formar un triangulito.
+
+La segunda es mirar los lados opuestos, que tienen que ser paralelos dos a dos. El de arriba con el de abajo, y cada lado inclinado con el que tiene enfrente.
+
+La tercera se hace con el compás: tomamos la abertura de un lado y la llevamos a todos los demás. Si alguno no coincide, sabemos dónde está el fallo.
+
+Estas comprobaciones no son un adorno, porque en la lacería un pequeño error al principio se convierte en un desastre después. Una estrella torcida en el centro de un panel obliga a deformar todo lo que la rodea.
+
+@@ e14 | persona | {"n": "Abu al-Wafá al-Buzyaní", "r": "matemático y astrónomo en Bagdad", "a": "940 – 998"}
+Unos mil trescientos años después de Euclides, en el Bagdad del siglo décimo, el matemático y astrónomo Abu al-Wafá escribió un libro pensado para los artesanos. Su título viene a decir algo así como lo que el artesano necesita de las construcciones geométricas.
+
+En ese libro, Abu al-Wafá se impuso una restricción curiosa: usar un compás de abertura fija, que no se abre ni se cierra, al que hoy se llama a veces compás oxidado. La razón era práctica: un compás que no se mueve no se descuadra por el camino, y es más fiable en manos de un trabajador.
+
+Con esa restricción tuvo que rehacer desde cero muchas de las construcciones de Euclides, y logró trazar con ella perpendiculares, cuadrados, pentágonos y muchas otras figuras. No sabemos con certeza cómo presentaba en ese libro la división en seis, pero salta a la vista que es la construcción perfecta para un compás que no cambia de abertura: el radio que dibuja la circunferencia es el mismo que la divide.
+
+@@ e14b | rotulo | {"t": "En la pared, una cuerda y una estaca", "s": "el mismo gesto, a escala de obra"}
+En una hoja de papel el compás basta, pero en un techo o en una pared hacen falta otras herramientas. Para trazar en grande, el artesano clavaba un clavo o una estaca en el centro y ataba a ella una cuerda, con un punzón o un trozo de yeso en el otro extremo.
+
+Con la cuerda tensa se traza la circunferencia, y con la misma cuerda, sin cambiar su longitud, se dan los seis pasos alrededor. La cuerda hace exactamente lo mismo que el compás: guarda una distancia en línea recta.
+
+Por eso el trazado de seis es tan agradecido en la obra. No necesita ninguna medida previa ni ninguna regla graduada, y se comprueba solo, porque el sexto paso tiene que caer sobre el primero.
+
+Un error de un dedo en una cuerda de dos metros se nota enseguida al cerrar la vuelta, y se corrige antes de que el yeso o la madera lo hagan irremediable. El método de Euclides, con sus diámetros, es igual de útil a esa escala: basta con tender la cuerda de lado a lado pasando por la estaca.
+
+@@ e15 | rotulo | {"t": "Seis veces el radio", "s": "pero ¿cuánto mide la vuelta entera?"}
+Volvamos ahora al hexágono con una pregunta nueva, que parece inocente. Cada lado del hexágono mide un radio, así que el contorno del hexágono, sumando sus seis lados, mide seis radios.
+
+¿Y la circunferencia, cuánto mide? Si el compás ha dado seis pasos de un radio cada uno, uno tendría la tentación de decir que la circunferencia también mide seis radios. Y ahí está el error más común de todo este asunto.
+
+@@ e16 | capitulo | {"n": "Tercera parte", "t": "La cuerda y el arco"}
+Para entenderlo hay que mirar con atención qué mide de verdad el compás.
+
+@@ e17 | cuerda6 | {"S": [0, 1, 2, 3, 6, 7, 10]}
+Cuando apoyamos el compás en dos puntos de la circunferencia, la distancia que guarda es la distancia en línea recta entre ellos. Esa línea recta que une dos puntos de una circunferencia se llama cuerda.
+
+Pero entre esos dos mismos puntos, la circunferencia no va en línea recta, sino que se curva hacia fuera. Ese trozo curvo se llama arco, y es un poco más largo que la cuerda, porque la línea recta es siempre el camino más corto entre dos puntos.
+
+Cuanto más abierto es el arco, mayor es la diferencia con su cuerda; y cuanto más cerrado, más se parecen, hasta confundirse a simple vista. Así que el compás no ha recorrido la circunferencia, sino que ha saltado de punto en punto por el camino más corto. Las seis cuerdas suman seis radios, pero los seis arcos suman algo más.
+
+¿Cuánto más? Si estiráramos la circunferencia como si fuera un hilo y la pusiéramos recta junto a los seis lados del hexágono, veríamos que mide unos seis radios y veintiocho centésimas. Es decir, algo menos de un cinco por ciento más que el contorno del hexágono.
+
+Ese número, seis coma veintiocho, es el doble de un número muy famoso. Es el doble de pi, que vale tres coma catorce y un poco más.
+
+Pi es, precisamente, lo que mide una circunferencia cuando la comparamos con su diámetro. Si el diámetro mide uno, la circunferencia mide pi; y como el diámetro son dos radios, la circunferencia mide dos veces pi radios, unos seis coma veintiocho.
+
+@@ e18 | radian | {"S": [0, 1, 2, 4, 5]}
+Hay una manera muy bonita de ver ese pequeño exceso. En lugar de llevar el radio en línea recta, imaginemos que lo doblamos como un hilo y lo colocamos sobre la propia curva, siguiendo el arco.
+
+Un arco que mide exactamente un radio, medido a lo largo de la curva, abarca un ángulo un poco menor que sesenta grados, unos cincuenta y siete. Ese ángulo tiene nombre propio: se llama radián, y es la unidad de ángulo que prefieren los matemáticos.
+
+Si vamos colocando hilos de un radio a lo largo de la circunferencia, caben seis, y todavía sobra un trocito. Ese trocito es la parte que el compás se salta al ir por las cuerdas.
+
+Una vuelta completa mide, por tanto, seis radianes y un poco más, exactamente dos veces pi. Y por eso, en matemáticas, se dice que una vuelta son dos pi radianes, que es una manera de recordar que el radio cabe algo más de seis veces alrededor.
+
+@@ e19 | ptolomeo | {"S": [0, 1, 3, 4]}
+Los astrónomos antiguos sacaron mucho partido de esta relación entre el radio y la cuerda. En el siglo segundo, Claudio Ptolomeo construyó en Alejandría una gran tabla de cuerdas para sus cálculos del cielo.
+
+Ptolomeo eligió una circunferencia de sesenta unidades de radio, para poder calcular en la base sesenta de los babilonios. Y en su tabla aparece un valor que ya conocemos: la cuerda de un arco de sesenta grados mide exactamente sesenta, lo mismo que el radio.
+
+Es el lado del hexágono, escrito en números. Toda la trigonometría antigua, y buena parte de la astronomía árabe que vino después, se apoyó en tablas como esta.
+
+@@ e20 | tiempopi | {"desde": -2000, "hasta": 2000, "hitos": [[-1800, "tablilla de Susa", 0, 1], [-250, "Arquímedes", 2, -1], [150, "Ptolomeo", 3, 1], [1424, "al-Kashi", 4, -1], [1882, "Lindemann", 5, 1]], "S": [0, 1, 3, 4, 6, 8]}
+La pregunta de cuánto mide exactamente la circunferencia es una de las más antiguas de las matemáticas, y el hexágono ha estado en el centro de la historia desde el principio. Las tablillas encontradas en Susa, en el actual Irán, tienen unos cuatro mil años y una de ellas muestra un hexágono inscrito en una circunferencia.
+
+En esa tablilla aparece una proporción entre el contorno del hexágono y el de la circunferencia, escrita en base sesenta, que equivale a veinticuatro veinticincoavos. Si se toma al pie de la letra, esa proporción da para pi un valor de tres y un octavo, es decir, tres coma ciento veinticinco.
+
+Hay que decir que la interpretación está discutida y que los especialistas no se ponen de acuerdo sobre qué quería decir exactamente aquel escriba. Pero la idea de comparar la circunferencia con el hexágono ya estaba ahí.
+
+Mucho después, hacia el año doscientos cincuenta antes de Cristo, Arquímedes de Siracusa convirtió esa comparación en un método. Ptolomeo, con su tabla, usó un valor de pi muy afinado para su época.
+
+Y en el año mil cuatrocientos veinticuatro, en Samarcanda, Yamshid al-Kashi llevó el método de Arquímedes hasta un extremo asombroso. Lo veremos enseguida.
+
+La historia termina, en cierto modo, en mil ochocientos ochenta y dos, cuando el alemán Ferdinand von Lindemann demostró que pi es un número trascendente. Eso significa, entre otras cosas, que es imposible construir con regla y compás un segmento que mida exactamente lo mismo que la circunferencia.
+
+@@ e21 | poligonos | {"S": [0, 2, 4, 6, 7, 13]}
+El método de Arquímedes empieza exactamente donde estamos nosotros: con un hexágono dentro de la circunferencia. Su contorno mide seis radios, así que la circunferencia mide más que eso.
+
+Luego dibujó otro hexágono por fuera, tocando la circunferencia por el centro de cada lado, y su contorno es algo mayor que la circunferencia. Así pi quedaba atrapado entre dos números, entre el hexágono de dentro y el de fuera.
+
+Después dobló el número de lados. Partiendo cada arco del hexágono por la mitad se obtiene un polígono de doce lados, que se pega más a la curva por dentro y por fuera.
+
+Siguió doblando: veinticuatro, cuarenta y ocho y, por último, noventa y seis lados. Con ese polígono de noventa y seis lados demostró que pi es mayor que tres y diez setentaiunavos y menor que tres y un séptimo.
+
+Ese tres y un séptimo, que es veintidós séptimos, se usó durante siglos en el mundo griego y en el mundo árabe. Y todo había empezado con el gesto del compás que divide la circunferencia en seis.
+
+Conviene darse cuenta de lo que supone ese cálculo. Arquímedes no tenía nuestras cifras decimales ni nuestras calculadoras, y tenía que sacar raíces cuadradas a mano, aproximándolas con fracciones, en cada uno de los pasos. Cada vez que doblaba los lados debía asegurarse de redondear en la dirección correcta, para que el número de dentro siguiera quedándose corto y el de fuera siguiera pasándose.
+
+Lo más bonito del método es que cada vez que se dobla el número de lados, la diferencia entre cuerda y arco se hace más pequeña. Con muchísimos lados, el polígono y la circunferencia son prácticamente indistinguibles.
+
+@@ e22 | persona | {"n": "Yamshid al-Kashi", "r": "astrónomo en el observatorio de Ulugh Beg, Samarcanda", "a": "hacia 1380 – 1429"}
+Al-Kashi trabajaba en Samarcanda, en el observatorio del príncipe y astrónomo Ulugh Beg, y en julio de mil cuatrocientos veinticuatro terminó un tratado titulado la epístola sobre la circunferencia. Se propuso calcular pi con tanta precisión que, si se aplicara a una circunferencia del tamaño del universo tal como lo imaginaban entonces, el error fuera menor que el grosor de un pelo.
+
+Para conseguirlo, partió también del hexágono y fue doblando el número de lados una y otra vez, veintisiete veces seguidas. Al final llegó a un polígono de ochocientos cinco millones trescientos seis mil trescientos sesenta y ocho lados.
+
+Trabajando a mano y en base sesenta, obtuvo el valor de dos veces pi con nueve cifras sexagesimales, lo que equivale a dieciséis decimales exactos. Nadie superó esa precisión hasta unos ciento ochenta años después, cuando el holandés Ludolph van Ceulen calculó veinte decimales.
+
+@@ e23 | rotulo | {"t": "314 billones de cifras", "s": "el récord actual de pi, calculado en 2025"}
+Hoy las cifras de pi se calculan con ordenadores y con métodos muy distintos a los de los polígonos. A finales de dos mil veinticinco, un equipo anunció un nuevo récord: trescientos catorce billones de cifras, calculadas durante unos cuatro meses en un solo servidor.
+
+Ningún uso práctico necesita tantas cifras; para la navegación espacial basta con unas pocas decenas. Pero esos cálculos sirven para poner a prueba máquinas y programas, y conservan algo del espíritu de al-Kashi: el placer de llegar un poco más lejos que nadie.
+
+Para nuestro taller, sin embargo, la lección es otra, mucho más modesta y mucho más útil. El compás nunca mide arcos, solo cuerdas, y por eso divide la circunferencia en seis partes perfectas, aunque la vuelta mida algo más de seis radios.
+
+@@ e24 | capitulo | {"n": "Cuarta parte", "t": "El hexágono y la estrella"}
+Volvamos a los seis puntos y veamos qué figuras nacen de ellos, porque son las piezas con las que se construye una parte enorme de la lacería.
+
+@@ e25 | hexagono | {"S": [0, 2, 4, 7, 9, 10]}
+Unimos con la regla cada punto con el siguiente y obtenemos el hexágono regular. Si trazamos además las tres diagonales largas, las que pasan por el centro, el hexágono queda dividido en los seis triángulos equiláteros que ya conocemos.
+
+Cada diagonal larga es un diámetro, y mide dos radios, el doble que un lado. Cada ángulo del hexágono está formado por dos ángulos de triángulo, así que mide ciento veinte grados.
+
+Hay también diagonales cortas, las que unen un punto con el que está dos lugares más allá. Esas diagonales miden el radio multiplicado por la raíz cuadrada de tres, algo más de uno coma siete radios, y son perpendiculares a uno de los diámetros.
+
+Fijémonos en esa raíz de tres, porque volverá a salir muchas veces. Es la altura de dos triángulos equiláteros puestos uno sobre otro, y aparece en todos los trazados de base seis.
+
+Y hay una propiedad del hexágono que lo hace especial entre todos los polígonos. Si ponemos hexágonos iguales uno junto a otro, encajan sin dejar huecos, porque en cada vértice se juntan tres ángulos de ciento veinte grados, que suman justo una vuelta.
+
+Solo hay tres polígonos regulares que cubren el plano así, ellos solos: el triángulo, el cuadrado y el hexágono. Lo veremos con calma en otro episodio, pero conviene quedarse ya con la idea.
+
+@@ e26 | estrella6 | {"S": [0, 2, 3, 4, 6, 7]}
+Ahora unimos los puntos saltando de dos en dos, empezando por el de arriba. Salen tres segmentos que cierran un triángulo equilátero grande, con un vértice arriba y la base abajo.
+
+Hacemos lo mismo desde el segundo punto y sale otro triángulo igual, pero girado, con un vértice abajo. Los dos triángulos juntos forman la estrella de seis puntas.
+
+En el centro de la estrella aparece un hexágono pequeño, girado respecto del grande. Sus vértices están donde se cortan los lados de los dos triángulos.
+
+Cada lado de un triángulo queda dividido en tres partes exactamente iguales por esos cortes. El tercio de en medio es un lado del hexágono pequeño, y los dos tercios de los extremos son los lados de dos puntas de la estrella.
+
+Esta estrella es muy antigua y aparece en muchas culturas. En el mundo islámico se la conoce a menudo como el sello de Salomón, y fue un motivo frecuente en monedas, cerámicas y manuscritos.
+
+Conviene subrayar que la estrella no es un símbolo exclusivo de ninguna tradición, sino una consecuencia directa de la geometría: cualquiera que divida una circunferencia en seis y una los puntos alternos la encuentra.
+
+En la lacería, la estrella de seis es la puerta de entrada a toda una familia de trazados. Si alargamos sus lados, o si repetimos la estrella sobre una red de hexágonos, empiezan a aparecer los lazos de seis.
+
+@@ e27 | flor | {"S": [0, 1, 2, 3, 5]}
+Hay otra figura que nace del mismo gesto y que seguramente has visto muchas veces. Tomamos la circunferencia con sus seis puntos y, con la misma abertura, trazamos seis circunferencias más, una con centro en cada punto.
+
+Cada una de esas circunferencias pasa por el centro y por los dos puntos vecinos. Al cruzarse, dibujan dentro de la primera una flor de seis pétalos, perfectamente regular.
+
+Es la llamada roseta de seis pétalos, uno de los dibujos geométricos más extendidos de la historia. Aparece grabada en piedras, vigas y utensilios de muchísimas épocas y lugares, a menudo hecha con un simple compás de punta.
+
+Si seguimos trazando circunferencias desde los puntos nuevos, la flor se extiende en todas direcciones y forma una red de círculos entrelazados. Esa red esconde una malla de triángulos equiláteros y de hexágonos, la misma que vimos hace un momento.
+
+Es, en el fondo, el andamio invisible de muchos diseños de base seis. El artesano traza la red con el compás, elige qué líneas se quedan y borra el resto.
+
+@@ e27b | red6 | {"S": [1, 2, 3, 4, 5]}
+Detengámonos un momento en esa red, porque es muy importante para lo que vendrá. Si unimos los centros de todas las circunferencias, aparece una malla de triángulos equiláteros que cubre toda la superficie.
+
+En cada punto de la malla se juntan seis triángulos, igual que alrededor de nuestro primer centro. Y si agrupamos los triángulos de seis en seis, la misma malla se convierte en un mosaico de hexágonos, cada uno con su centro.
+
+Sobre esa malla podemos dibujar estrellas de seis puntas alrededor de cada centro. Las puntas de una estrella tocan las de sus vecinas, y las líneas empiezan a continuarse de una estrella a otra.
+
+Ese es el momento en que el dibujo deja de ser una colección de figuras sueltas y se convierte en un tejido. Las líneas ya no terminan en ninguna parte: salen de una estrella y entran en la siguiente.
+
+Los tracistas no necesitaban una regla graduada para todo esto, solo la red y el criterio para escoger qué líneas conservar. En los próximos episodios aprenderemos a hacer lo mismo con otras redes, de cuatro, de ocho y de doce.
+
+@@ e28 | panal | {"S": [0, 4, 5, 6, 8, 10]}
+Antes de terminar, una visita a un taller muy distinto: el de las abejas. Los panales están hechos de celdillas hexagonales, y desde la Antigüedad se preguntaron por qué.
+
+En el siglo cuarto, Papo de Alejandría escribió que las abejas, con una especie de sabiduría geométrica, eligieron el hexágono porque con la misma cantidad de cera encierra más miel que el triángulo o el cuadrado. La idea es más antigua todavía y ya aparece en el romano Varrón.
+
+Entre las tres figuras que cubren el plano sin huecos, el hexágono es la más redonda, la que más se parece al círculo. Para encerrar la misma superficie necesita menos contorno, es decir, menos pared y menos cera.
+
+Pero demostrar que ninguna otra forma de dividir el plano en celdas iguales gasta menos pared resultó dificilísimo. Durante siglos se dio por cierto sin que nadie lo hubiera probado.
+
+La demostración completa llegó en mil novecientos noventa y nueve, de la mano del matemático estadounidense Thomas Hales. Hoy se la llama el teorema del panal.
+
+Y hay un matiz interesante sobre las propias abejas: varios estudios sugieren que las celdillas empiezan siendo casi redondas y se ajustan después, cuando la cera caliente y la presión entre celdas vecinas tienden a enderezar las paredes. El hexágono, en parte, se forma solo.
+
+@@ e29 | lista | {"t": "Lo que hemos aprendido", "items": ["el radio cabe seis veces como cuerda", "seis triángulos equiláteros llenan la vuelta", "el método de Euclides no acumula errores", "el arco es más largo: unos 6,28 radios", "hexágono, estrella y roseta de seis"], "S": [0, 1, 2, 3, 4]}
+Recapitulemos lo que hemos visto hoy. El compás, sin cambiar de abertura, divide la circunferencia en seis partes iguales, porque la cuerda de cada paso es igual al radio.
+
+Salen exactamente seis porque cada paso forma un triángulo equilátero, cuyos ángulos miden sesenta grados, y seis veces sesenta completan la vuelta.
+
+Para trazar sin que los errores se acumulen, conviene seguir a Euclides: un diámetro, una segunda circunferencia y dos diámetros más.
+
+El compás mide cuerdas y no arcos, y por eso la circunferencia mide algo más de seis radios, dos veces pi, unos seis coma veintiocho.
+
+Y de los seis puntos nacen el hexágono, la estrella de seis puntas y la roseta de seis pétalos, que son las primeras piezas del taller.
+
+@@ e30 | cinta | {"final": true}
+Con un solo gesto del compás, repetido seis veces con paciencia, hemos llegado desde un punto cualquiera hasta el corazón de muchas estrellas. Y por el camino hemos rozado una de las preguntas más antiguas de las matemáticas.
+
+La lacería está hecha de gestos así, sencillos y exactos, que se encadenan uno detrás de otro hasta cubrir una pared entera. Cada uno tiene su porqué, y conocerlo es lo que separa copiar un dibujo de saber construirlo.
+
+@@ e31 | fin | {"t": "Próximos episodios", "items": ["Cuatro y ocho", "Doce, dieciséis y los que no se dejan", "Cubrir el plano", "De los polígonos a las estrellas"], "desde": 6}
+En el próximo episodio cambiaremos de familia y pasaremos del seis al cuatro y al ocho. Construiremos el cuadrado con regla y compás, nos encontraremos con la raíz de dos, aprenderemos a partir un ángulo por la mitad y llegaremos al octógono y a la estrella de ocho puntas.
+
+Gracias por acompañarme otra vez en el taller. Hasta el próximo episodio.

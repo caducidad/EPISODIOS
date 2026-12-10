@@ -313,10 +313,81 @@
             {
               "id": "gi05",
               "titulo": "Seis partes iguales",
-              "descripcion": "Dividir la circunferencia en seis con el compás: por qué salen exactamente seis (triángulos de lados iguales, seis veces sesenta grados), la diferencia entre la cuerda y el arco, por qué la circunferencia mide unos seis coma veintiocho radios, el hexágono y la estrella de seis puntas.",
-              "estado": "pendiente",
+              "descripcion": "Dividir la circunferencia en seis con el compás: por qué salen exactamente seis (tres radios forman un triángulo equilátero y seis veces sesenta grados completan la vuelta), el método de Euclides que no acumula errores, el compás de abertura fija de Abu al-Wafá y la cuerda en la obra, la diferencia entre la cuerda y el arco (unos seis coma veintiocho radios), el radián, la tabla de cuerdas de Ptolomeo, pi desde la tablilla de Susa hasta Arquímedes y al-Kashi, el hexágono, la estrella de seis puntas, la roseta de seis pétalos y el panal.",
+              "estado": "publicado",
               "formato": "video",
-              "estilo": "animado"
+              "estilo": "animado",
+              "archivo": "https://caducidad.github.io/EPISODIOS_2/media/gi05-seis-partes-iguales.mp4",
+              "audio": "https://caducidad.github.io/EPISODIOS_2/media/gi05-seis-partes-iguales.m4a",
+              "guion": "guiones/gi05-seis-partes-iguales.txt",
+              "duracion": "31 min",
+              "fecha": "2026-12-10",
+              "fuentes": [
+                {
+                  "titulo": "D. E. Joyce, Euclid's Elements, Book IV, Proposition 15 (Clark University)",
+                  "url": "https://mathcs.clarku.edu/~djoyce/elements/bookIV/propIV15.html"
+                },
+                {
+                  "titulo": "Euclides, Elementos, libro IV, proposición 15 (Universidad de Granada)",
+                  "url": "https://www.ugr.es/~jlbueso/euclides/4/prop-15.html"
+                },
+                {
+                  "titulo": "Measurement of a Circle (Wikipedia)",
+                  "url": "https://en.wikipedia.org/wiki/Measurement_of_a_Circle"
+                },
+                {
+                  "titulo": "Measurement of the Circle (Encyclopaedia Britannica)",
+                  "url": "https://www.britannica.com/topic/Measurement-of-the-Circle"
+                },
+                {
+                  "titulo": "Al-Kashi (Dictionary of Scientific Biography, MacTutor)",
+                  "url": "https://mathshistory.st-andrews.ac.uk/DSB/Al-Kashi.pdf"
+                },
+                {
+                  "titulo": "Risala al-muhitiyya (Encyclopaedia Britannica)",
+                  "url": "https://www.britannica.com/topic/Risala-al-muhitiyya"
+                },
+                {
+                  "titulo": "Jamshid al-Kashi (Wikipedia)",
+                  "url": "https://en.wikipedia.org/wiki/Jamshid_al-Kashi"
+                },
+                {
+                  "titulo": "Susa Mathematical Tablets (MoMath y Wolfram)",
+                  "url": "https://wolframcloud.com/obj/history-of-mathematics/production/artifacts/susa-mathematical-tablets"
+                },
+                {
+                  "titulo": "Circular Figures in Elamite Mathematics (arXiv)",
+                  "url": "https://arxiv.org/pdf/2212.12423"
+                },
+                {
+                  "titulo": "Ptolemy's table of chords (Wikipedia)",
+                  "url": "https://en.wikipedia.org/wiki/Ptolemy%27s_table_of_chords"
+                },
+                {
+                  "titulo": "Abu al-Wafa' al-Buzjani (Wikipedia)",
+                  "url": "https://en.wikipedia.org/wiki/Abu_al-Wafa%27_al-Buzjani"
+                },
+                {
+                  "titulo": "Abu'l-Wafa (Dictionary of Scientific Biography, MacTutor)",
+                  "url": "https://mathshistory.st-andrews.ac.uk/DSB/Abul-Wafa.pdf"
+                },
+                {
+                  "titulo": "Why a Circle Has 360 Degrees (History Today)",
+                  "url": "https://www.historytoday.com/archive/history-matters/why-circle-has-360-degrees"
+                },
+                {
+                  "titulo": "T. C. Hales, The Honeycomb Conjecture (arXiv, 1999)",
+                  "url": "https://arxiv.org/abs/math/9906042"
+                },
+                {
+                  "titulo": "Honeycomb theorem (Wikipedia)",
+                  "url": "https://en.wikipedia.org/wiki/Honeycomb_theorem"
+                },
+                {
+                  "titulo": "StorageReview sets new pi record: 314 trillion digits",
+                  "url": "https://www.storagereview.com/review/storagereview-sets-new-pi-record-314-trillion-digits"
+                }
+              ]
             },
             {
               "id": "gi06",

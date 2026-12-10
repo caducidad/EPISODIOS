@@ -28,6 +28,11 @@ y el **compás** dibujado en azul tenue. Las construcciones se dibujan mientras 
   (los puntos nacen en los cortes; triángulo equilátero), `exacto` (grosor del trazo y ángulo de cruce), `llevar`,
   `proposicion2` (Euclides I, 2), `marcas` (trisección de Arquímedes por neusis), `doblar`, `mediatriz`, `mitad`, `rombo`,
   `perpen`, `perpfuera`, `cuerda12` (tres, cuatro, cinco y Pitágoras), `obra` (estacas y almagre) y `cuadrado`.
+- `animar_gi05.py`: amplía el motor (con los tipos de gi02 y los ayudantes de gi04) para gi05: `trilado` (tres radios,
+  triángulo equilátero), `angulos` (los ángulos suman media vuelta), `seistri` (seis por sesenta), `error` (el error que
+  se acumula), `euclides` (Elementos IV, 15), `comprobar`, `cuerda6` (seis cuerdas frente a la vuelta estirada), `radian`,
+  `ptolomeo` (tabla de cuerdas), `tiempopi` (línea del tiempo con años antes de Cristo), `poligonos` (Arquímedes: de 6 a 96
+  lados), `hexagono`, `estrella6`, `flor` (roseta de seis pétalos), `red6` y `panal`.
 - `tiempos.py`: después de `narrar.py`, da el instante en que empieza cada frase, para sincronizar.
 - `guion_ejemplo.txt`: el texto de la muestra, ya corregido: el compás mide **en línea recta** (la cuerda), no a lo
   largo de la curva; la circunferencia mide 2π radios (unos 6,28), y las seis cuerdas suman 6.
