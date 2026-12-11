@@ -1,0 +1,283 @@
+@@ e01 | titulo | {"t": "Doce, dieciséis y los números que no se dejan", "s": "Geometría islámica · Episodio siete"}
+Doce, dieciséis y los números que no se dejan.
+
+@@ e02 | rotulo | {"t": "Dos familias, y más", "s": "combinar, doblar y chocar con un límite"}
+En los dos episodios anteriores aprendimos a dividir la circunferencia en seis y en cuatro partes iguales, y con un gesto más, partir los ángulos por la mitad, llegamos al ocho. Teníamos ya dos familias de estrellas, la del seis y la del ocho, que son las dos grandes raíces de la lacería.
+
+Hoy vamos a ver qué pasa cuando esas familias se combinan entre sí, y cuando seguimos doblando una y otra vez. Así llegaremos al doce, al dieciséis, al veinticuatro y a otros números que aparecen constantemente en las rosetas de los suelos, los techos y las puertas.
+
+Después entraremos en una familia nueva, la del cinco, con el pentágono y el decágono, que tienen detrás una de las proporciones más famosas de la historia. Y al final chocaremos con un límite: hay números que la regla y el compás no consiguen dividir, por mucho que lo intentemos.
+
+Esa última parte es una de las historias más bonitas de las matemáticas. Empieza con un problema que los geómetras de Bagdad estudiaron con pasión en el siglo diez y acaba con un muchacho alemán de dieciocho años que, una mañana de mil setecientos noventa y seis, decidió dedicar su vida a los números.
+
+@@ e03 | capitulo | {"n": "Primera parte", "t": "Combinar y doblar"}
+Empezamos por lo más sencillo: usar lo que ya sabemos hacer, combinarlo y repetirlo.
+
+@@ e04 | doce | {"S": [0, 2, 3, 6, 7, 8, 9, 12]}
+Partimos de la circunferencia dividida en seis, con el gesto del compás que ya conocemos: el radio, llevado seis veces sobre su propia circunferencia, marca seis puntos exactos.
+
+Entre cada dos puntos vecinos hay un ángulo de sesenta grados desde el centro. Si partimos cada uno de esos ángulos por la mitad con la bisectriz, aparecen seis puntos nuevos, justo a medio camino entre los anteriores.
+
+En total tenemos doce puntos, separados por ángulos de treinta grados, y uniéndolos aparece el dodecágono, el polígono regular de doce lados.
+
+Hay un detalle práctico que conviene notar. Las bisectrices de los ángulos del hexágono son también las mediatrices de sus lados, así que se pueden trazar con el mismo gesto de los dos pares de arcos que aprendimos en el episodio cuarto.
+
+Hay otra manera de llegar al doce que no necesita bisectrices, y es muy elegante. Inscribimos en la misma circunferencia un triángulo equilátero y un cuadrado que compartan un vértice, el de arriba.
+
+El siguiente vértice del triángulo está a ciento veinte grados del primero, y el siguiente vértice del cuadrado, a noventa. La diferencia entre los dos es de treinta grados, que es exactamente la doceava parte de la vuelta.
+
+Con el tres y el cuatro juntos hemos conseguido el doce. Es la misma idea que usa Euclides en el último problema de su cuarto libro, como veremos enseguida con el cinco y el tres.
+
+Y fijémonos en una cosa: con los doce puntos podemos trazar a la vez el hexágono, el cuadrado, el triángulo y la estrella de doce puntas. Por eso las rosetas de doce son tan agradecidas: en ellas conviven las dos familias que ya conocíamos.
+
+@@ e05 | doblar2 | {"S": [0, 2, 3, 4, 5, 6, 7]}
+El otro recurso es todavía más sencillo: doblar. Cada vez que partimos por la mitad todos los ángulos de una división, el número de partes se multiplica por dos.
+
+Desde el cuatro, partiendo los ángulos rectos, llegamos al ocho, como vimos en el episodio anterior. Y si partimos ahora los ángulos de cuarenta y cinco grados, llegamos al dieciséis.
+
+Con otra bisectriz más pasamos al treinta y dos, con ángulos de once grados y cuarto, y así podríamos seguir indefinidamente, aunque en la práctica las marcas acaban tan juntas que el lápiz ya no las distingue.
+
+Lo mismo ocurre con la familia del tres. Del triángulo pasamos al hexágono, del hexágono al dodecágono y del dodecágono al polígono de veinticuatro lados, con ángulos de quince grados.
+
+Así que, solo con regla y compás, ya sabemos dividir la circunferencia en tres, cuatro, seis, ocho, doce, dieciséis, veinticuatro o treinta y dos partes iguales. Son precisamente los números de muchísimas rosetas de la lacería. Y también los de la rosa de los vientos de los navegantes, que dividía el horizonte en ocho, dieciséis y treinta y dos rumbos, cada uno a medio camino entre dos anteriores.
+
+@@ e06 | rotulo | {"t": "Combinar y doblar", "s": "las dos herramientas para fabricar números nuevos"}
+Conviene apuntar las dos reglas que acabamos de descubrir, porque nos van a acompañar el resto del episodio.
+
+La primera es que doblar siempre se puede: si sabemos dividir la circunferencia en un número de partes, también sabemos dividirla en el doble, gracias a la bisectriz.
+
+La segunda es que combinar también funciona, aunque con una condición. Si sabemos hacer el tres y el cuatro, sabemos hacer el doce, porque la diferencia entre un tercio y un cuarto de vuelta es un doceavo. Pero los dos números no deben compartir ningún divisor, como pasa con tres y cuatro, o con tres y cinco.
+
+Con estas dos reglas, cada número nuevo que consigamos construir abre la puerta a una familia entera. Desde el tres y el cuatro salen todas las divisiones que hemos visto en los dos últimos episodios, y no hay ninguna otra escondida entre ellas. Y el siguiente número que necesitamos es el cinco.
+
+@@ e07 | capitulo | {"n": "Segunda parte", "t": "El pentágono"}
+El cinco no sale ni del radio ni del ángulo recto. Para construirlo hace falta un camino nuevo, y el más bonito nos lo dejó un astrónomo de Alejandría.
+
+@@ e08 | persona | {"n": "Claudio Ptolomeo", "r": "astrónomo en Alejandría; el Almagesto", "a": "hacia 100 – 170 d. C."}
+Ya conocimos a Ptolomeo en el episodio del seis, con su tabla de cuerdas. Para calcularla necesitaba la cuerda de setenta y dos grados, que es el lado del pentágono, y la de treinta y seis, que es el lado del decágono.
+
+En el primer libro del Almagesto explica cómo obtenerlas con una figura muy sencilla, apoyada en los Elementos de Euclides. Esa figura se ha convertido en la manera más conocida de dibujar un pentágono con regla y compás, y es la que vamos a seguir paso a paso.
+
+@@ e09 | pentagono | {"S": [0, 2, 3, 4, 5, 6, 7, 9, 11]}
+Trazamos una circunferencia con su centro, un diámetro horizontal y el radio vertical que sube desde el centro hasta arriba. Ese punto de arriba será el primer vértice del pentágono.
+
+Ahora buscamos el punto medio del radio de la derecha, el que va del centro hasta el extremo derecho del diámetro, con la mediatriz que ya conocemos.
+
+Clavamos el compás en ese punto medio y lo abrimos hasta el vértice de arriba. Con esa abertura trazamos un arco que baja hacia la izquierda y corta el diámetro horizontal en un punto nuevo, cerca del centro.
+
+La distancia desde el centro hasta ese punto nuevo es exactamente el lado del decágono, el polígono de diez lados inscrito en la circunferencia. Y la distancia desde ese punto nuevo hasta el vértice de arriba es exactamente el lado del pentágono.
+
+Fijémonos en el triángulo que acaba de aparecer, con un ángulo recto en el centro. Uno de sus lados es el radio, que es el lado del hexágono; otro es el lado del decágono, y el más largo es el lado del pentágono.
+
+Euclides lo había demostrado en su libro trece: el cuadrado sobre el lado del pentágono es igual a la suma de los cuadrados sobre los lados del hexágono y del decágono. Seis, diez y cinco, reunidos en un solo triángulo rectángulo.
+
+Ya solo queda abrir el compás con la longitud del lado del pentágono y llevarla cinco veces alrededor de la circunferencia, empezando por el vértice de arriba. El quinto paso cae exactamente sobre el punto de partida.
+
+@@ e10 | oro | {"S": [1, 2, 4, 6, 8]}
+¿De dónde sale tanta exactitud? Detrás del pentágono hay una proporción muy especial, que los griegos llamaban dividir una línea en media y extrema razón, y que hoy conocemos como número de oro o proporción áurea.
+
+Si trazamos las cinco diagonales del pentágono, forman una estrella de cinco puntas, y cada diagonal es más larga que el lado en una proporción fija: uno coma seis uno ocho, aproximadamente.
+
+Además, cada diagonal queda cortada por las otras en tres trozos, y el trozo grande es al trozo pequeño lo mismo que la diagonal entera es al trozo grande. Es una proporción que se repite a sí misma a todas las escalas.
+
+Dentro de la estrella aparece otro pentágono más pequeño, al revés, y en él se podría dibujar otra estrella, y otra, sin fin. Las mismas proporciones vuelven una y otra vez, cada vez más pequeñas.
+
+Hay una forma curiosa de acercarse a ese número con fracciones sencillas. Cinco tercios, ocho quintos, trece octavos, veintiún treceavos: cada fracción se forma con los dos números anteriores de la serie de Fibonacci, y se acerca cada vez más a uno coma seis uno ocho, sin llegar nunca, igual que nos pasaba con la raíz de dos.
+
+Y el lado del decágono que hemos encontrado con la construcción de Ptolomeo es justamente el radio dividido por ese número de oro. Por eso la construcción sale exacta: no es un truco, es la proporción áurea escondida en la circunferencia.
+
+@@ e11 | rotulo | {"t": "Media y extrema razón", "s": "Euclides, Elementos, libros segundo, cuarto y trece"}
+Euclides también construye el pentágono, en la proposición once de su cuarto libro, pero por un camino más largo. Primero divide una línea en media y extrema razón, después construye un triángulo con ángulos de treinta y seis, setenta y dos y setenta y dos grados, y por último lo encaja en la circunferencia.
+
+Ese triángulo, alto y estrecho, es la pieza clave. Su ángulo de arriba, treinta y seis grados, es la décima parte de la vuelta, y los de abajo, el doble. Con él se obtienen a la vez el decágono y el pentágono.
+
+Según la tradición, los pitagóricos usaban la estrella de cinco puntas como señal de reconocimiento entre ellos, quizá precisamente por estas proporciones que se repiten.
+
+Durante siglos, este tema ha atraído también una buena dosis de fantasía. Es fácil encontrar afirmaciones de que el número de oro está en todas partes, desde las pirámides hasta las caracolas, y muchas de ellas no resisten una medición cuidadosa.
+
+En el pentágono y en el decágono, en cambio, el número de oro no es una opinión: está ahí por construcción, exacto, igual que la raíz de dos en la diagonal del cuadrado.
+
+@@ e12 | quince | {"S": [2, 3, 4, 5, 6, 9]}
+Con el cinco en la mano podemos volver a combinar. Euclides cierra su cuarto libro, en la proposición dieciséis, con el polígono de quince lados, y lo construye combinando el pentágono con el triángulo equilátero.
+
+Inscribimos los dos en la misma circunferencia, con un vértice común arriba. El siguiente vértice del pentágono está a setenta y dos grados del de arriba, y el siguiente vértice del triángulo, a ciento veinte.
+
+Tomamos el segundo vértice del pentágono, que está a ciento cuarenta y cuatro grados, y lo comparamos con el del triángulo, a ciento veinte. Entre los dos quedan veinticuatro grados, que es exactamente la quinceava parte de la vuelta.
+
+Con esa cuerda llevada quince veces alrededor de la circunferencia aparece el polígono de quince lados. Siglos después, el filósofo Proclo comentó que esta proposición interesaba a los astrónomos, porque la inclinación de la eclíptica se tomaba entonces como unos veinticuatro grados.
+
+El polígono de quince lados no es muy frecuente en la lacería, pero la idea de combinar sí lo es: las rosetas de diez y de doce conviven a veces en un mismo diseño, y el artesano tiene que encontrar puntos y ángulos que sirvan a las dos familias a la vez.
+
+Y desde el cinco podemos doblar: el decágono, el polígono de veinte lados, el de cuarenta. La familia del cinco y del diez es la tercera gran raíz de la lacería, con sus estrellas de diez puntas.
+
+@@ e13 | estrella10 | {"S": [0, 1, 2, 3, 4]}
+Con los diez puntos del decágono se pueden trazar varias estrellas de diez puntas, según cuántos puntos nos saltemos al unirlos, igual que vimos con las estrellas de ocho.
+
+Si unimos cada punto con el que está dos lugares más allá, salen dos pentágonos superpuestos, girados uno respecto al otro. Si saltamos a tres lugares más allá, sale una estrella de diez puntas trazada de un solo trazo continuo.
+
+Y si saltamos cuatro, sale una estrella con las puntas muy afiladas, formada por dos estrellas de cinco puntas entrelazadas.
+
+Cuanto más lejos saltamos, más afiladas son las puntas: en la estrella de un solo trazo, cada punta mide setenta y dos grados, y en la de las dos estrellas de cinco, solo treinta y seis.
+
+Las estrellas de diez son de las más queridas de este arte, y muchas de sus proporciones nacen del número de oro. Además, combinadas con las de cinco, permiten construir composiciones que nunca se repiten exactamente igual, algo que veremos con calma en otra temporada.
+
+@@ e13b | rotulo | {"t": "Un nudo en una tira de papel", "s": "el pentágono que aparece solo"}
+Antes de dejar el cinco, hay un experimento que cualquiera puede hacer en casa. Se coge una tira de papel larga y estrecha, de anchura constante, como las que se cortan del borde de un folio, y se hace con ella un nudo simple, el mismo que se hace con un cordón.
+
+Si se aprieta el nudo con cuidado, sin arrugarlo, y se aplana sobre la mesa, el papel adopta por sí solo la forma de un pentágono regular. Y si se mira al trasluz, se ven además las diagonales que forman la estrella de cinco puntas.
+
+No es magia: al aplanar el nudo, la tira se pliega formando ángulos iguales, y la anchura constante del papel obliga a que todos los lados midan lo mismo. Es una manera preciosa de comprobar que el pentágono, con sus ángulos de ciento ocho grados, está escondido en reglas muy sencillas.
+
+@@ e14 | capitulo | {"n": "Tercera parte", "t": "Los números que no se dejan"}
+Hasta ahora todo ha salido bien. Pero ¿qué pasa con el siete, con el nueve, con el once? Aquí empieza la parte más extraña del episodio.
+
+@@ e15 | persona | {"n": "Arquímedes", "r": "El heptágono en el círculo, conservado solo en árabe", "a": "hacia 287 – 212 a. C."}
+El primero en atacar en serio el heptágono fue probablemente Arquímedes. Su tratado sobre el heptágono inscrito en el círculo no se conserva en griego: lo conocemos solo por una traducción al árabe, revisada en Bagdad por Thábit ibn Qurra en el siglo nueve y redescubierta en el siglo veinte.
+
+La construcción de Arquímedes no usa solo la regla y el compás. Necesita un recurso extra, una regla que se desliza hasta que dos marcas quedan en su sitio, el mismo truco de las dos marcas que vimos en el episodio cuarto con la trisección.
+
+En la segunda mitad del siglo diez, los geómetras del mundo islámico retomaron el problema con verdadera pasión. Matemáticos como Abu Sahl al-Kuhi buscaron caminos nuevos, por ejemplo cortando dos curvas llamadas cónicas, y discutieron entre ellos quién había llegado primero y con más elegancia.
+
+Incluso Ibn al-Haytham, el gran estudioso de la óptica, escribió sobre la manera de obtener el lado del heptágono. Era uno de los problemas de moda entre los geómetras de su tiempo, una especie de desafío en el que cada uno quería demostrar su ingenio.
+
+Ninguno lo consiguió con regla y compás solos. Hoy sabemos que no era por falta de talento: era imposible. Pero tardaríamos ocho siglos más en saber por qué, y la respuesta no vendría de la geometría, sino de la aritmética, de las propiedades más íntimas de los números.
+
+@@ e16 | heptagono | {"S": [2, 3, 4, 5, 6, 7, 8]}
+Mientras tanto, los talleres necesitaban heptágonos de vez en cuando, y se las arreglaron con aproximaciones. La más famosa es sencilla y sorprendentemente buena.
+
+Inscribimos en la circunferencia un triángulo equilátero, como ya sabemos hacer con los seis puntos del compás. Tomamos uno de sus lados y lo partimos por la mitad.
+
+Esa mitad del lado del triángulo se usa como si fuera el lado del heptágono. Abrimos el compás con esa longitud y la llevamos siete veces alrededor de la circunferencia.
+
+A simple vista, el heptágono se cierra perfectamente. Pero si ampliamos mucho el punto de llegada, vemos que el séptimo paso se queda corto por muy poco: la mitad del lado del triángulo es un dos por mil más corta que el lado verdadero.
+
+En una circunferencia de un metro de radio, el error de cada lado es de menos de dos milímetros, y el hueco final, de poco más de un centímetro, que un buen artesano reparte entre los lados sin que nadie lo note.
+
+Reglas parecidas aparecen ya en la Métrica de Herón de Alejandría, en el siglo primero, que daba recetas prácticas para calcular el lado y la superficie del heptágono a partir del hexágono, sin pretender que fueran exactas.
+
+Esta regla se atribuye a veces a Abu al-Wafá, aunque no sabemos con seguridad quién la ideó, y reaparece en el tratado de geometría que publicó el pintor Alberto Durero en mil quinientos veinticinco, sin avisar de que era aproximada.
+
+@@ e17 | nueve | {"S": [1, 2, 3, 6, 7, 8]}
+El nueve tiene un problema distinto, pero igual de terco. Para dividir la circunferencia en nueve partes, cada una de cuarenta grados, bastaría con partir en tres cada tercio de la vuelta.
+
+Partir un ángulo por la mitad es fácil, como vimos con la bisectriz. Pero partirlo en tres partes iguales es otra cosa: es el famoso problema de la trisección del ángulo, que los griegos plantearon y nunca resolvieron con regla y compás solos.
+
+En el episodio cuarto vimos cómo Arquímedes lo resolvía con una regla con dos marcas, deslizándola hasta que las marcas caían en su sitio. Funciona perfectamente, pero ya no es la regla sin marcas de Euclides.
+
+Algunos ángulos sí se dejan trisecar: el de noventa grados, por ejemplo, porque treinta grados sale del hexágono. Pero el de ciento veinte no se deja, y por eso el nueve queda fuera del alcance de la regla y el compás.
+
+Lo mismo ocurre con el once, el trece, el catorce, el dieciocho o el diecinueve. Durante dos mil años, nadie supo explicar qué tenían en común esos números rebeldes, ni si era cuestión de encontrar el truco adecuado.
+
+@@ e17b | rotulo | {"t": "Tres problemas famosos", "s": "trisecar el ángulo, duplicar el cubo y cuadrar el círculo"}
+La trisección del ángulo forma parte de un trío de problemas que los griegos dejaron planteados y que obsesionaron a los geómetras durante más de dos mil años.
+
+El segundo es duplicar el cubo: construir con regla y compás la arista de un cubo que tenga exactamente el doble de volumen que otro. Es el hermano mayor del problema del Menón que vimos en el episodio anterior, pero en tres dimensiones, y ahí la diagonal ya no sirve.
+
+El tercero es cuadrar el círculo: construir un cuadrado con la misma superficie que un círculo dado. Ese está ligado al número pi, que conocimos en el episodio del seis.
+
+Los griegos encontraron soluciones a los tres, pero siempre con alguna ayuda extra: una regla con marcas, curvas especiales como la cuadratriz de Hipias o la concoide de Nicomedes, o cortes de cónicas, como harían después los geómetras de Bagdad. Lo que nadie consiguió fue resolverlos solo con la regla sin marcas y el compás.
+
+Hoy sabemos que los tres son imposibles con esas dos herramientas. Los dos primeros, por la misma razón que el heptágono y el nueve, como vamos a ver enseguida; el tercero, porque pi es un número trascendente, como demostró Lindemann en mil ochocientos ochenta y dos.
+
+@@ e18 | capitulo | {"n": "Cuarta parte", "t": "La regla escondida"}
+La respuesta llegó de quien menos se esperaba, y empezó con un número que nadie había sospechado: el diecisiete.
+
+@@ e19 | persona | {"n": "Carl Friedrich Gauss", "r": "matemático alemán", "a": "1777 – 1855"}
+Carl Friedrich Gauss nació en Brunswick en mil setecientos setenta y siete, en una familia humilde, y desde niño llamó la atención por su facilidad con los números. Se cuenta que, en la escuela, sumó en un momento todos los números del uno al cien emparejándolos de dos en dos, aunque la anécdota ha ido creciendo con los años y sus detalles son inciertos. A los dieciocho años estudiaba en la Universidad de Gotinga y todavía no había decidido si dedicarse a las matemáticas o a las lenguas clásicas.
+
+@@ e20 | fecha | {"a": "30 de marzo de 1796", "t": "el polígono de diecisiete lados se puede construir", "s": "primera anotación del diario de Gauss, con dieciocho años"}
+El treinta de marzo de mil setecientos noventa y seis, Gauss descubrió que el polígono regular de diecisiete lados se puede construir con regla y compás. Era el primer avance en esta cuestión desde los tiempos de Euclides, más de dos mil años antes.
+
+Ese mismo día empezó un pequeño diario matemático, y la primera anotación es precisamente esta, escrita en latín: los principios en que se apoya la división de la circunferencia en diecisiete partes. Se cuenta que el descubrimiento le decidió a dedicarse a las matemáticas.
+
+Lo curioso es que Gauss nunca necesitó dibujar el polígono. Le bastó con demostrar que la longitud clave se podía obtener con sumas, restas, multiplicaciones, divisiones y raíces cuadradas, que son exactamente las operaciones que pueden hacer la regla y el compás.
+
+@@ e21 | constructibles | {"S": [1, 2, 4, 6, 7, 10, 13]}
+Cinco años después, en su gran libro sobre los números, Gauss explicó la regla que había detrás. Pongamos en fila los números del tres al veinte y veamos cuáles se pueden construir.
+
+Hay unos números primos muy especiales, llamados primos de Fermat: el tres, el cinco, el diecisiete, el doscientos cincuenta y siete y el sesenta y cinco mil quinientos treinta y siete. Cada uno es una potencia de dos más uno, con una forma muy concreta.
+
+Un polígono regular se puede construir con regla y compás cuando su número de lados es una potencia de dos multiplicada por primos de Fermat distintos, cada uno una sola vez. Es justo lo que habíamos descubierto doblando y combinando.
+
+Así se explican todos los que sí se dejan: el cuatro y el ocho son potencias de dos, el seis es dos por tres, el doce es cuatro por tres, el quince es tres por cinco y el veinte es cuatro por cinco.
+
+Y así se explican también los rebeldes. El siete, el once, el trece y el diecinueve son primos, pero no de Fermat. El nueve es tres por tres, con el tres repetido, y el catorce y el dieciocho arrastran el siete y el nueve.
+
+¿Hay más primos de Fermat? Fermat creyó, en el siglo diecisiete, que todos los números de esa forma eran primos, pero se equivocó. En mil setecientos treinta y dos, Euler demostró que el siguiente, que tiene diez cifras, se puede dividir por seiscientos cuarenta y uno. Hasta hoy no se ha encontrado ningún otro primo de Fermat, y nadie sabe si existe.
+
+Gauss afirmó que la condición era necesaria, pero no publicó la demostración completa. Lo hizo en mil ochocientos treinta y siete el joven matemático francés Pierre Wantzel, que en el mismo trabajo demostró que el ángulo no se puede trisecar en general. Su trabajo pasó casi desapercibido durante un siglo.
+
+@@ e21b | rotulo | {"t": "Raíces cuadradas, sí; cúbicas, no", "s": "lo que pueden y lo que no pueden la regla y el compás"}
+¿Por qué precisamente potencias de dos? La idea de fondo se puede contar sin fórmulas.
+
+Cada vez que la regla corta a la regla, el punto nuevo se obtiene con sumas, restas, multiplicaciones y divisiones de las medidas que ya teníamos. Cada vez que el compás corta a la regla o a otro compás, aparece además, como mucho, una raíz cuadrada.
+
+Así que todas las longitudes que se pueden construir están hechas de raíces cuadradas, raíces de raíces, raíces de raíces de raíces, apiladas unas sobre otras. Cada piso de la torre dobla la complejidad, y por eso aparecen siempre las potencias de dos.
+
+El heptágono, en cambio, conduce a una ecuación de tercer grado, que pide una raíz cúbica, y una raíz cúbica no se puede fabricar apilando raíces cuadradas. Lo mismo pasa con la trisección del ángulo de ciento veinte grados, que daría el nueve, y con la duplicación del cubo, que pide la raíz cúbica de dos.
+
+Para el artesano, todo esto se traduce en una regla práctica muy sencilla: si el compás cierra solo, el número es amigo; si hay que tantear, el número es de los rebeldes, y ninguna habilidad conseguirá que cierre exactamente.
+
+Lo genial de Gauss fue darse cuenta de que con el diecisiete pasa lo contrario: la ecuación parece muy complicada, pero se puede desmontar en una cadena de ecuaciones de segundo grado, cuatro pisos de raíces cuadradas, y por eso el polígono se puede construir.
+
+@@ e22 | diecisiete | {"S": [0, 1, 2, 4, 6, 7, 9, 11]}
+Así es el polígono de diecisiete lados, con sus ángulos de algo más de veintiún grados desde el centro. Visto de lejos, se parece mucho a una circunferencia.
+
+Se cuenta que Gauss pidió que lo grabaran en su lápida, y que el cantero se negó porque, con tantos lados, parecería un simple círculo. Es una anécdota muy repetida, pero probablemente es una leyenda.
+
+Gauss se convirtió en uno de los matemáticos más grandes de la historia. Con veinticuatro años calculó la órbita del planeta enano Ceres, que los astrónomos habían perdido de vista, y pasó casi toda su vida en Gotinga como director de su observatorio.
+
+Lo que sí existe es un homenaje en su ciudad natal: en el pedestal de una estatua de Gauss en Brunswick hay una estrella de diecisiete puntas.
+
+Después del diecisiete venía el doscientos cincuenta y siete. Su construcción la publicó en mil ochocientos treinta y dos el matemático alemán Friedrich Julius Richelot, en un trabajo de muchas páginas.
+
+Y la historia tiene un epílogo casi heroico. El polígono de sesenta y cinco mil quinientos treinta y siete lados también se puede construir, y a finales del siglo diecinueve el matemático Johann Gustav Hermes dedicó unos diez años a escribir su construcción completa.
+
+Su manuscrito, demasiado extenso para publicarse, se guarda todavía en la Universidad de Gotinga. Es probablemente la construcción con regla y compás más larga que se ha escrito nunca.
+
+@@ e23 | rotulo | {"t": "¿Y el artesano?", "s": "exacto cuando se puede, aproximado cuando no"}
+Volvamos al taller. Lo que acabamos de ver explica algo que se observa en toda la lacería: las rosetas más frecuentes son las de seis, ocho, diez, doce y dieciséis puntas, que salen exactas con regla y compás.
+
+Las de siete, nueve u once existen, pero son mucho más raras. Cuando aparecen, el artesano ha tenido que recurrir a aproximaciones como la del heptágono, o a ajustar el dibujo con paciencia hasta que el error desaparece a la vista.
+
+Ningún artesano medieval conocía el teorema de Gauss, pero el trazado le enseñaba lo mismo de otra manera. Con unos números el compás cerraba solo, sin esfuerzo, y con otros había que pelear con cada marca.
+
+En la práctica, el taller tenía también un recurso muy sencillo: el tanteo. Se abre el compás con una medida aproximada, se lleva siete veces alrededor de la circunferencia, se mira cuánto sobra o cuánto falta y se corrige la abertura un poco. Tras dos o tres intentos, el error es menor que el grosor del trazo.
+
+Esa diferencia se nota en los diseños. Las familias exactas permiten mallas enormes que se repiten sin acumular errores, y por eso dominan los grandes paños de suelos y paredes.
+
+@@ e24 | rosetas | {"S": [1, 2, 3, 4, 5, 6]}
+Pongamos una al lado de otra las rosetas que salen exactas. La de ocho, nacida del cuadrado y de la bisectriz, con su aire sereno.
+
+La de diez, que sale del pentágono y lleva dentro el número de oro, con puntas más finas y una sensación de movimiento.
+
+La de doce, que reúne en sí el triángulo, el cuadrado y el hexágono, y que por eso encaja con tanta facilidad en mallas de seis y de cuatro.
+
+Y la de dieciséis, que sale de doblar el ocho, más densa y más cercana a la circunferencia, y que suele ocupar el centro de las composiciones más ambiciosas.
+
+Más allá del dieciséis, las rosetas de veinte, veinticuatro o treinta y dos puntas también existen, sobre todo en cúpulas y techos de madera, donde hay mucha superficie que llenar desde un solo centro.
+
+Cada una tiene su carácter, pero todas salen del mismo puñado de gestos: el radio llevado sobre la circunferencia, la perpendicular, la bisectriz y la construcción del pentágono.
+
+@@ e25 | lista | {"t": "Lo que hemos aprendido", "items": ["doblar: de cuatro a ocho, dieciséis y treinta y dos", "combinar: tres y cuatro dan doce; tres y cinco, quince", "el pentágono de Ptolomeo y el número de oro", "el siete y el nueve no se dejan: aproximaciones", "Gauss: potencias de dos y primos de Fermat"], "S": [0, 1, 2, 3, 4]}
+Hemos visto que doblar siempre se puede, y que con la bisectriz pasamos del cuatro al ocho, al dieciséis y al treinta y dos, y del tres al seis, al doce y al veinticuatro.
+
+Hemos visto que combinar también funciona, cuando los números no comparten divisores: el tres y el cuatro dan el doce, y el tres y el cinco dan el quince de Euclides.
+
+Hemos construido el pentágono y el decágono con la figura de Ptolomeo, y hemos encontrado detrás el número de oro.
+
+Hemos comprobado que el siete y el nueve no se dejan construir exactamente, y que los artesanos usaron aproximaciones muy buenas, como la mitad del lado del triángulo para el heptágono.
+
+Y con Gauss y Wantzel hemos descubierto la regla escondida: potencias de dos multiplicadas por primos de Fermat distintos.
+
+@@ e26 | cinta | {"final": true}
+Con esto terminamos el recorrido por las divisiones de la circunferencia, que es el primer escalón de todo el oficio. Ya sabemos qué números salen exactos, cuáles hay que aproximar y por qué.
+
+Hemos visto también que las matemáticas tienen límites muy precisos, y que esos límites no son un fracaso: son un conocimiento. Saber que el heptágono no se puede construir exactamente ahorra siglos de intentos inútiles y explica por qué los artesanos eligieron unas familias de estrellas y no otras.
+
+En el próximo episodio daremos el salto de la circunferencia al plano entero, y nos preguntaremos con qué piezas se puede cubrir una superficie sin dejar huecos ni montar unas sobre otras.
+
+@@ e27 | fin | {"t": "Próximos episodios", "items": ["Cubrir el plano", "De los polígonos a las estrellas", "Por encima y por debajo"], "desde": 8}
+Veremos por qué solo el triángulo, el cuadrado y el hexágono cubren el plano siendo todos iguales, qué combinaciones de varios polígonos funcionan y cómo nace la idea de la celda que se repite, que es el secreto de los grandes paños de lacería.
+
+Gracias por acompañarme otra vez en el taller. Hasta el próximo episodio.

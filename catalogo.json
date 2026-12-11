@@ -479,10 +479,81 @@
             {
               "id": "gi07",
               "titulo": "Doce, dieciséis y los números que no se dejan",
-              "descripcion": "Combinar las divisiones: doce, dieciséis, veinticuatro; el pentágono y el diez; y por qué el siete o el nueve no se pueden construir exactamente con regla y compás (Gauss, 1796), aunque se aproximen.",
-              "estado": "pendiente",
+              "descripcion": "Doce y dieciséis combinando divisiones; el pentágono de Ptolomeo y el triángulo de Euclides (XIII, 10), el número de oro, el quince (ciento cuarenta y cuatro menos ciento veinte) y las estrellas de diez; el heptágono aproximado con medio lado del triángulo y el tratado de Arquímedes conservado en árabe; el nueve y la trisección; la noche del 30 de marzo de 1796 en que Gauss, con dieciocho años, vio que el polígono de diecisiete lados se puede construir; los primos de Fermat, Wantzel (1837), el de 257 lados de Richelot y el de 65537 de Hermes; y rosetas de ocho, diez, doce y dieciséis.",
+              "estado": "publicado",
               "formato": "video",
-              "estilo": "animado"
+              "estilo": "animado",
+              "archivo": "https://caducidad.github.io/EPISODIOS_2/media/gi07-doce-dieciseis-y-los-numeros-que-no-se-dejan.mp4",
+              "audio": "https://caducidad.github.io/EPISODIOS_2/media/gi07-doce-dieciseis-y-los-numeros-que-no-se-dejan.m4a",
+              "guion": "guiones/gi07-doce-dieciseis-y-los-numeros-que-no-se-dejan.txt",
+              "duracion": "31 min",
+              "fecha": "2026-12-11",
+              "fuentes": [
+                {
+                  "titulo": "Gauss's diary (Wikipedia)",
+                  "url": "https://en.wikipedia.org/wiki/Gauss%27s_diary"
+                },
+                {
+                  "titulo": "Heptadecagon (Wikipedia)",
+                  "url": "https://en.wikipedia.org/wiki/Heptadecagon"
+                },
+                {
+                  "titulo": "Constructible polygon (Wikipedia)",
+                  "url": "https://en.wikipedia.org/wiki/Constructible_polygon"
+                },
+                {
+                  "titulo": "Pierre Wantzel (MacTutor History of Mathematics)",
+                  "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Wantzel/"
+                },
+                {
+                  "titulo": "Fermat number (Wikipedia)",
+                  "url": "https://en.wikipedia.org/wiki/Fermat_number"
+                },
+                {
+                  "titulo": "65537-gon (Wolfram MathWorld)",
+                  "url": "https://mathworld.wolfram.com/65537-gon.html"
+                },
+                {
+                  "titulo": "D. E. Joyce, Euclid's Elements, Book IV, Proposition 11 (Clark University)",
+                  "url": "https://mathcs.clarku.edu/~djoyce/elements/bookIV/propIV11.html"
+                },
+                {
+                  "titulo": "D. E. Joyce, Euclid's Elements, Book IV, Proposition 16 (Clark University)",
+                  "url": "https://mathcs.clarku.edu/~djoyce/elements/bookIV/propIV16.html"
+                },
+                {
+                  "titulo": "D. E. Joyce, Euclid's Elements, Book XIII, Proposition 10 (Clark University)",
+                  "url": "https://mathcs.clarku.edu/~djoyce/elements/bookXIII/propXIII10.html"
+                },
+                {
+                  "titulo": "Ptolemy's table of chords (Wikipedia)",
+                  "url": "https://en.wikipedia.org/wiki/Ptolemy%27s_table_of_chords"
+                },
+                {
+                  "titulo": "Pentagon (Wikipedia)",
+                  "url": "https://en.wikipedia.org/wiki/Pentagon"
+                },
+                {
+                  "titulo": "Heptagon (Wikipedia)",
+                  "url": "https://en.wikipedia.org/wiki/Heptagon"
+                },
+                {
+                  "titulo": "Thābit ibn Qurra (Wikipedia)",
+                  "url": "https://en.wikipedia.org/wiki/Th%C4%81bit_ibn_Qurra"
+                },
+                {
+                  "titulo": "Angle trisection (Wikipedia)",
+                  "url": "https://en.wikipedia.org/wiki/Angle_trisection"
+                },
+                {
+                  "titulo": "Doubling the cube (Wikipedia)",
+                  "url": "https://en.wikipedia.org/wiki/Doubling_the_cube"
+                },
+                {
+                  "titulo": "Squaring the circle (Wikipedia)",
+                  "url": "https://en.wikipedia.org/wiki/Squaring_the_circle"
+                }
+              ]
             },
             {
               "id": "gi08",

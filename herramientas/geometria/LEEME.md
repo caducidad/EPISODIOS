@@ -38,6 +38,10 @@ y el **compás** dibujado en azul tenue. Las construcciones se dibujan mientras 
   (la raíz de dos no es una fracción), `tiempo2` (línea del tiempo con notas y niveles), `papel` (A0..A6), `bisectriz`
   (Euclides I, 9), `octogono`, `esquinas` (octógono cortando esquinas), `octprop` (45, 135 y el número de plata),
   `teselado488`, `estrella83` (ocho sobre dos y ocho sobre tres) y `estrellacruz` (estrellas y cruces).
+- `animar_gi07.py`: tipos de gi07 sobre el motor y los ayudantes de gi06: `doce`, `doblar2` (doce y dieciséis
+  partiendo ángulos), `pentagono` (Ptolomeo, el triángulo de Euclides XIII, 10 y el compás), `oro`, `quince`
+  (144 – 120 = 24), `estrella10` (diez sobre dos, tres y cuatro), `heptagono` (medio lado del triángulo, con lupa),
+  `nueve`, `constructibles` (3 a 20, primos de Fermat), `diecisiete` y `rosetas` (8, 10, 12 y 16).
 - `tiempos.py`: después de `narrar.py`, da el instante en que empieza cada frase, para sincronizar.
 - `guion_ejemplo.txt`: el texto de la muestra, ya corregido: el compás mide **en línea recta** (la cuerda), no a lo
   largo de la curva; la circunferencia mide 2π radios (unos 6,28), y las seis cuerdas suman 6.
