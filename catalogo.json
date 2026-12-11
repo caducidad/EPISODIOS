@@ -21,7 +21,7 @@
       "id": "gi",
       "nombre": "Geometría islámica: el arte de la lacería",
       "descripcion": "Desde cero y poco a poco: por qué, cuándo, dónde y cómo nació este arte, y cómo se construyen sus estrellas y sus lazos con regla y compás, hasta el trabajo de redibujar con exactitud las láminas de Bourgoin.",
-      "nota": "Serie prioritaria (pedida por el autor el 27-11-2026): se hace antes que la rotación mientras tenga pendientes. Estilo «animado»: construcciones dibujadas mientras se narran, sobre noche estrellada, líneas crema con halo y acentos dorados (ver herramientas/geometria/LEEME.md). Explicaciones geométricas exactas pero para público inteligente no experto: nada dado por sabido, un paso cada vez, con el porqué de cada paso. Ningún diseño se presenta como copia de un monumento ni se nombra un monumento como su origen; imágenes siempre propias.",
+      "nota": "Serie prioritaria (pedida por el autor el 27-11-2026): se hace antes que la rotación mientras tenga pendientes. Estilo «animado»: construcciones dibujadas mientras se narran, sobre noche estrellada, líneas crema con halo y acentos dorados (ver herramientas/geometria/LEEME.md). Explicaciones geométricas exactas pero para público inteligente no experto: nada dado por sabido, un paso cada vez, con el porqué de cada paso. Ningún diseño se presenta como copia de un monumento ni se nombra un monumento como su origen; imágenes siempre propias. En la temporada 2, leer también la nota de la temporada (fuentes en GEOMISLAM y qué se puede enseñar).",
       "temporadas": [
         {
           "nombre": "Temporada 1: los primeros pasos",
@@ -666,8 +666,89 @@
         },
         {
           "nombre": "Temporada 2: leer las láminas de Bourgoin",
-          "episodios": [],
-          "nota": "Por detallar: Bourgoin y Les Éléments de l'Art Arabe (1879), simetría y grupos de simetría contados sin fórmulas, cómo se lee una lámina y se redibuja con exactitud en el Taller de Lacería, y lo que va aprendiendo el proyecto GEOMISLAM. Incluir un episodio sobre la inteligencia artificial y la lacería: qué puede y qué no puede hacer hoy, con el preprint de Hassan Ugail e Irfan Mehmood (Universidad de Bradford, julio de 2026, arXiv 2607.02573): una red neuronal completa patrones a partir de unos pocos puntos con la simetría de giro garantizada por construcción, pero solo con patrones sintéticos, sin espejos ni grupos del plano y con el entrelazado como simple dibujo; contrastarlo con la reconstrucción exacta de láminas históricas."
+          "episodios": [
+            {
+              "id": "gi11",
+              "titulo": "Un francés que dibujaba lazos",
+              "descripcion": "Jules Bourgoin (1838–1908) y Les Éléments de l'Art Arabe: le trait des entrelacs (1879): quién era, qué vio y midió en sus viajes, cómo y para quién publicó sus 190 láminas, y por qué un libro de dibujos de hace siglo y medio sigue siendo la colección de referencia. Qué es una lámina y qué hay que mirar en ella: la celda, los centros y la retícula punteada de construcción.",
+              "estado": "pendiente",
+              "formato": "video",
+              "estilo": "animado"
+            },
+            {
+              "id": "gi12",
+              "titulo": "Espejos, giros y deslizamientos",
+              "descripcion": "La simetría contada sin fórmulas: espejos, giros de media vuelta, de un tercio, de un cuarto y de un sexto, y reflejos con desplazamiento. Cómo se reconoce cada tipo de repetición en una lámina (p6m, p4m, cmm, pmm, p6, p4, p4g) y por qué a veces engaña: rectas largas que fingen un giro de seis o una lámina que parecía rectangular y resultó hexagonal.",
+              "estado": "pendiente",
+              "formato": "video",
+              "estilo": "animado"
+            },
+            {
+              "id": "gi13",
+              "titulo": "Leer una lámina",
+              "descripcion": "Cómo se pasa de un dibujo impreso a una regla exacta: la periodicidad da precisión (promediar todas las copias de la celda), la simetría da exactitud, primero las rectas y después los vértices, y comprobar siempre sobre la lámina entera. El papel estirado unas décimas por ciento, la tinta tenue y cómo se mide si una regla encaja: cobertura y precisión.",
+              "estado": "pendiente",
+              "formato": "video",
+              "estilo": "animado"
+            },
+            {
+              "id": "gi14",
+              "titulo": "Polígonos que no se ven",
+              "descripcion": "El hallazgo más repetido del análisis: muchas estrellas de doce y de ocho son los lados prolongados de dodecágonos u octógonos regulares, a veces varios concéntricos, que nunca se dibujan, y rectas que parecían sueltas son lados de un polígono invisible en otro centro. Por qué casi ninguna lámina sale entera con el método de polígonos en contacto, y la retícula punteada de circunferencias y radios.",
+              "estado": "pendiente",
+              "formato": "video",
+              "estilo": "animado"
+            },
+            {
+              "id": "gi15",
+              "titulo": "Donde se cruzan tres",
+              "descripcion": "Medida o construcción: cuando tres rectas pasan por un mismo punto, la medida deja de ser libre y se vuelve exacta. Láminas que salen enteras de la red sin una sola medida, y otras con un radio que no sale de ninguna construcción conocida y hay que decidir (raíz de dos partido por ocho). Qué significa que un diseño sea exacto y qué podía hacer de verdad el artesano con el compás.",
+              "estado": "pendiente",
+              "formato": "video",
+              "estilo": "animado"
+            },
+            {
+              "id": "gi16",
+              "titulo": "Lazos de arcos",
+              "descripcion": "La lacería curva: estrellas con lados de arco, circunferencias tangentes y anillos entrelazados. Láminas que son el mismo trazado de rectas con arcos (los cruces caen en el mismo sitio), cómo se encuentra una circunferencia de la que solo se ve un trozo y por qué las curvas en S salen de dos arcos tangentes.",
+              "estado": "pendiente",
+              "formato": "video",
+              "estilo": "animado"
+            },
+            {
+              "id": "gi17",
+              "titulo": "La rejilla fina",
+              "descripcion": "Patrones dibujados entero sobre una retícula triangular muy fina, como un papel cuadriculado de triángulos: laberintos de espirales, ganchos y muescas en Y donde no hay nada que medir, solo saber qué lados llevan tinta. Lo que dice esto de cómo se trazaban en el taller.",
+              "estado": "pendiente",
+              "formato": "video",
+              "estilo": "animado"
+            },
+            {
+              "id": "gi18",
+              "titulo": "Una regla, muchos dibujos",
+              "descripcion": "Lo que pasa al mover una medida: familias de diseños que salen de una misma construcción, el punto de contacto desplazado que hace remolinos, polígonos que crecen o menguan sin dejar de teselar (octógonos de lados alternos), y el medallón, que cierra un dibujo infinito en una figura alrededor de un centro de giro.",
+              "estado": "pendiente",
+              "formato": "video",
+              "estilo": "animado"
+            },
+            {
+              "id": "gi19",
+              "titulo": "Doce, diez y nueve puntas",
+              "descripcion": "Hacia las rosetas de muchas puntas en Bourgoin: estrellas de doce con simetría propia de orden doce dentro de una red que solo gira un sexto, las primeras rosetas de diez en una red rectangular y estrellas de nueve puntas que no se pueden construir con regla y compás. Lo que enlaza con el número de oro y con Gauss.",
+              "estado": "pendiente",
+              "formato": "video",
+              "estilo": "animado"
+            },
+            {
+              "id": "gi20",
+              "titulo": "Una máquina que completa lazos",
+              "descripcion": "Qué puede y qué no puede hacer hoy la inteligencia artificial con la lacería, a partir del preprint de Hassan Ugail e Irfan Mehmood (Universidad de Bradford, julio de 2026, arXiv 2607.02573): una red neuronal completa patrones desde unos pocos puntos con la simetría de giro garantizada por construcción, pero solo con patrones sintéticos, sin espejos ni grupos del plano y con el entrelazado como simple dibujo. Contrastarlo con la reconstrucción exacta de láminas históricas y con el uso de la IA como ayudante para construir herramientas, no para generar imágenes.",
+              "estado": "pendiente",
+              "formato": "video",
+              "estilo": "animado"
+            }
+          ],
+          "nota": "Detallada el 11-12-2026 a partir de lo aprendido en el proyecto GEOMISLAM (repositorio privado caducidad/GEOMISLAM, clonado en /home/user/geomislam): antes de escribir cada episodio, leer docs/estado.md y, de reglas/bourgoin/, METODO.md, BITACORA.md (sobre todo el «Diagnóstico rápido» y la sección de la lámina que se cite) y ESTADO.md, porque el proyecto avanza cada noche y puede haber hallazgos nuevos que contar. Reglas: los escaneos de Bourgoin nunca se enseñan; los diseños se redibujan en las animaciones a partir de su construcción contada con palabras (por ejemplo, un dodecágono regular de apotema un cuarto con los lados prolongados), y no se copian al repositorio público los archivos de reglas (reglas/*.json) ni los del Taller: compartir las reglas vectoriales lo decide solo el autor. Se pueden citar las láminas por su número. Ningún diseño se presenta como copia de un monumento ni se nombra un monumento como su origen. El Taller de Lacería es la aplicación del autor; se desarrolló con ayuda de una IA, pero sus láminas no usan IA generativa de imágenes. Investigar en internet lo histórico (Bourgoin, su viaje, su obra) y contrastar las cifras del proyecto con su estado del día."
         }
       ]
     },
