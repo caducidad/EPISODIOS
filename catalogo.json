@@ -21,7 +21,7 @@
       "id": "gi",
       "nombre": "Geometría islámica: el arte de la lacería",
       "descripcion": "Desde cero y poco a poco: por qué, cuándo, dónde y cómo nació este arte, y cómo se construyen sus estrellas y sus lazos con regla y compás, hasta el trabajo de redibujar con exactitud las láminas de Bourgoin.",
-      "nota": "Serie prioritaria (pedida por el autor el 27-11-2026): se hace antes que la rotación mientras tenga pendientes. Estilo «animado»: construcciones dibujadas mientras se narran, sobre noche estrellada, líneas crema con halo y acentos dorados (ver herramientas/geometria/LEEME.md). Explicaciones geométricas exactas pero para público inteligente no experto: nada dado por sabido, un paso cada vez, con el porqué de cada paso. Ningún diseño se presenta como copia de un monumento ni se nombra un monumento como su origen; imágenes siempre propias. En la temporada 2, leer también la nota de la temporada (fuentes en GEOMISLAM y qué se puede enseñar).",
+      "nota": "Serie prioritaria (pedida por el autor el 27-11-2026): se hace antes que la rotación mientras tenga pendientes. Estilo «animado»: construcciones dibujadas mientras se narran, sobre noche estrellada, líneas crema con halo y acentos dorados (ver herramientas/geometria/LEEME.md). Explicaciones geométricas exactas pero para público inteligente no experto: nada dado por sabido, un paso cada vez, con el porqué de cada paso. Imágenes siempre propias. Desde el 11-12-2026 (decisión del autor, que usa la serie para aprender): se pueden nombrar monumentos y decir dónde se ve un diseño, siempre que esté documentado, y se pueden usar las reglas exactas de GEOMISLAM; esto prevalece sobre la regla contraria de la habilidad. En la temporada 2, leer también la nota de la temporada (fuentes en GEOMISLAM y qué se puede enseñar).",
       "temporadas": [
         {
           "nombre": "Temporada 1: los primeros pasos",
@@ -694,7 +694,7 @@
             {
               "id": "gi14",
               "titulo": "Polígonos que no se ven",
-              "descripcion": "El hallazgo más repetido del análisis: muchas estrellas de doce y de ocho son los lados prolongados de dodecágonos u octógonos regulares, a veces varios concéntricos, que nunca se dibujan, y rectas que parecían sueltas son lados de un polígono invisible en otro centro. Por qué casi ninguna lámina sale entera con el método de polígonos en contacto, y la retícula punteada de circunferencias y radios.",
+              "descripcion": "El hallazgo más repetido del análisis: muchas estrellas de doce y de ocho son los lados prolongados de dodecágonos u octógonos regulares, a veces varios concéntricos, que nunca se dibujan, y rectas que parecían sueltas son lados de un polígono invisible en otro centro (lámina 52). Por qué casi ninguna lámina sale entera con el método de polígonos en contacto. Ejercicio con regla y compás: la lámina 85 (o la 89), un dodecágono regular de apotema un cuarto de la red con los lados prolongados, exacta y sin una sola medida.",
               "estado": "pendiente",
               "formato": "video",
               "estilo": "animado"
@@ -702,7 +702,7 @@
             {
               "id": "gi15",
               "titulo": "Donde se cruzan tres",
-              "descripcion": "Medida o construcción: cuando tres rectas pasan por un mismo punto, la medida deja de ser libre y se vuelve exacta. Láminas que salen enteras de la red sin una sola medida, y otras con un radio que no sale de ninguna construcción conocida y hay que decidir (raíz de dos partido por ocho). Qué significa que un diseño sea exacto y qué podía hacer de verdad el artesano con el compás.",
+              "descripcion": "Medida o construcción: cuando tres rectas pasan por un mismo punto, la medida deja de ser libre y se vuelve exacta. Láminas que salen enteras de la red sin una sola medida, y otras con un radio que no sale de ninguna construcción conocida y hay que decidir (raíz de dos partido por ocho). Ejercicio con regla y compás: la lámina 64, estrellas de ocho y octógonos con dos octógonos regulares iguales de apotema seno de veintidós grados y medio partido por dos, fijados por los puntos triples de los centros de orden dos.",
               "estado": "pendiente",
               "formato": "video",
               "estilo": "animado"
@@ -710,7 +710,7 @@
             {
               "id": "gi16",
               "titulo": "Lazos de arcos",
-              "descripcion": "La lacería curva: estrellas con lados de arco, circunferencias tangentes y anillos entrelazados. Láminas que son el mismo trazado de rectas con arcos (los cruces caen en el mismo sitio), cómo se encuentra una circunferencia de la que solo se ve un trozo y por qué las curvas en S salen de dos arcos tangentes.",
+              "descripcion": "La lacería curva: estrellas con lados de arco, circunferencias tangentes y anillos entrelazados. Láminas que son el mismo trazado de rectas con arcos (la 78 y la 79), cómo se encuentra una circunferencia de la que solo se ve un trozo y por qué las curvas en S salen de dos arcos tangentes. Ejercicio con regla y compás: las estrellas de seis con lados de arco (lámina 1) y los círculos tangentes de la lámina 24.",
               "estado": "pendiente",
               "formato": "video",
               "estilo": "animado"
@@ -718,7 +718,7 @@
             {
               "id": "gi17",
               "titulo": "La rejilla fina",
-              "descripcion": "Patrones dibujados entero sobre una retícula triangular muy fina, como un papel cuadriculado de triángulos: laberintos de espirales, ganchos y muescas en Y donde no hay nada que medir, solo saber qué lados llevan tinta. Lo que dice esto de cómo se trazaban en el taller.",
+              "descripcion": "Patrones dibujados enteros sobre una retícula triangular muy fina, como un papel cuadriculado de triángulos: laberintos de espirales, ganchos y muescas en Y donde no hay nada que medir, solo saber qué lados llevan tinta. Ejercicio práctico: dividir el lado de la red para trazar la rejilla con regla y compás y dibujar sobre ella el laberinto de la lámina 101.",
               "estado": "pendiente",
               "formato": "video",
               "estilo": "animado"
@@ -726,7 +726,7 @@
             {
               "id": "gi18",
               "titulo": "Una regla, muchos dibujos",
-              "descripcion": "Lo que pasa al mover una medida: familias de diseños que salen de una misma construcción, el punto de contacto desplazado que hace remolinos, polígonos que crecen o menguan sin dejar de teselar (octógonos de lados alternos), y el medallón, que cierra un dibujo infinito en una figura alrededor de un centro de giro.",
+              "descripcion": "Lo que pasa al mover una medida en el Taller: familias de diseños que salen de una misma construcción, el punto de contacto desplazado que hace remolinos, polígonos que crecen o menguan sin dejar de teselar (octógonos de lados alternos) y el medallón, que cierra un dibujo infinito en una figura alrededor de un centro de giro. Ejercicio: una misma regla de Bourgoin con tres valores de su parámetro y el medallón de un diseño, construido paso a paso.",
               "estado": "pendiente",
               "formato": "video",
               "estilo": "animado"
@@ -734,13 +734,29 @@
             {
               "id": "gi19",
               "titulo": "Doce, diez y nueve puntas",
-              "descripcion": "Hacia las rosetas de muchas puntas en Bourgoin: estrellas de doce con simetría propia de orden doce dentro de una red que solo gira un sexto, las primeras rosetas de diez en una red rectangular y estrellas de nueve puntas que no se pueden construir con regla y compás. Lo que enlaza con el número de oro y con Gauss.",
+              "descripcion": "Hacia las rosetas de muchas puntas en Bourgoin: estrellas de doce con simetría propia de orden doce dentro de una red que solo gira un sexto, las primeras rosetas de diez en una red rectangular y estrellas de nueve puntas que no se pueden construir con regla y compás. Ejercicio con regla y compás: una roseta de doce sobre dodecágonos prolongados (láminas 76 u 86), paso a paso.",
               "estado": "pendiente",
               "formato": "video",
               "estilo": "animado"
             },
             {
               "id": "gi20",
+              "titulo": "Cinco piezas y una estrella de diez",
+              "descripcion": "Un diseño del Taller de Lacería que no es de Bourgoin: las piezas girih (decágono, pentágono, hexágono alargado, pajarita y rombo), todas con lados iguales y ángulos múltiplos de treinta y seis grados, con sus líneas a cincuenta y cuatro grados que al juntarse forman la lacería de diez. Los rollos de patrones de los artesanos, la propuesta de Lu y Steinhardt (2007) sobre mosaicos casi cuasiperiódicos y lo que se discute de ella. Ejercicio: construir las cinco piezas con regla y compás y montar con ellas un dibujo.",
+              "estado": "pendiente",
+              "formato": "video",
+              "estilo": "animado"
+            },
+            {
+              "id": "gi21",
+              "titulo": "Un lazo de principio a fin",
+              "descripcion": "Ejercicio práctico completo con uno de los patrones más representativos de los analizados (elegido por ser claro y exacto, por ejemplo uno de estrellas de ocho o de doce): elegir el tamaño de la celda, trazar la red sobre el papel o el muro, los centros y los espejos, las circunferencias y rectas generadoras, borrar lo que sobra, convertir las líneas en cintas, decidir el por encima y por debajo, y colorear. Con los consejos prácticos del compás y de la regla que ha ido reuniendo el proyecto.",
+              "estado": "pendiente",
+              "formato": "video",
+              "estilo": "animado"
+            },
+            {
+              "id": "gi22",
               "titulo": "Una máquina que completa lazos",
               "descripcion": "Qué puede y qué no puede hacer hoy la inteligencia artificial con la lacería, a partir del preprint de Hassan Ugail e Irfan Mehmood (Universidad de Bradford, julio de 2026, arXiv 2607.02573): una red neuronal completa patrones desde unos pocos puntos con la simetría de giro garantizada por construcción, pero solo con patrones sintéticos, sin espejos ni grupos del plano y con el entrelazado como simple dibujo. Contrastarlo con la reconstrucción exacta de láminas históricas y con el uso de la IA como ayudante para construir herramientas, no para generar imágenes.",
               "estado": "pendiente",
@@ -748,7 +764,7 @@
               "estilo": "animado"
             }
           ],
-          "nota": "Detallada el 11-12-2026 a partir de lo aprendido en el proyecto GEOMISLAM (repositorio privado caducidad/GEOMISLAM, clonado en /home/user/geomislam): antes de escribir cada episodio, leer docs/estado.md y, de reglas/bourgoin/, METODO.md, BITACORA.md (sobre todo el «Diagnóstico rápido» y la sección de la lámina que se cite) y ESTADO.md, porque el proyecto avanza cada noche y puede haber hallazgos nuevos que contar. Reglas: los escaneos de Bourgoin nunca se enseñan; los diseños se redibujan en las animaciones a partir de su construcción contada con palabras (por ejemplo, un dodecágono regular de apotema un cuarto con los lados prolongados), y no se copian al repositorio público los archivos de reglas (reglas/*.json) ni los del Taller: compartir las reglas vectoriales lo decide solo el autor. Se pueden citar las láminas por su número. Ningún diseño se presenta como copia de un monumento ni se nombra un monumento como su origen. El Taller de Lacería es la aplicación del autor; se desarrolló con ayuda de una IA, pero sus láminas no usan IA generativa de imágenes. Investigar en internet lo histórico (Bourgoin, su viaje, su obra) y contrastar las cifras del proyecto con su estado del día."
+          "nota": "Detallada el 11-12-2026 a partir de lo aprendido en el proyecto GEOMISLAM (repositorio privado caducidad/GEOMISLAM, en /home/user/geomislam; si no está, clonarlo con --depth 1): antes de escribir cada episodio, leer docs/estado.md y, de reglas/bourgoin/, METODO.md, BITACORA.md (el «Diagnóstico rápido» y la sección de cada lámina que se cite) y ESTADO.md, porque el proyecto avanza cada noche. Permitido por el autor (11-12-2026): usar las reglas exactas (reglas/bourgoin/reglas/*.json, especificaciones y los parámetros del Taller) para dibujar las animaciones, citar láminas por número y nombrar monumentos con fuentes. Los escaneos de Bourgoin no se enseñan: los diseños se redibujan. Enfoque práctico siempre que proceda: construir en pantalla, paso a paso y con el porqué de cada paso, cómo se llega al patrón con regla y compás desde la red (trazar la red, los centros, las circunferencias y rectas generadoras, los cruces que fijan cada medida, qué se borra y qué queda), como si el oyente lo fuera a trazar; cuando una medida de la regla no tenga construcción conocida, decirlo y enseñar cómo se llevaría con el compás. Elegir para los ejercicios los patrones más representativos y más distintos entre sí, y comprobar cada construcción con la regla exacta antes de animarla. También caben diseños del Taller de Lacería que no son de Bourgoin (mosaicos clásicos con polígonos en contacto, piezas girih, medallones), diciendo siempre de dónde sale cada uno. El Taller se desarrolló con ayuda de una IA, pero sus láminas no usan IA generativa de imágenes. Investigar en internet lo histórico (Bourgoin, sus viajes, su obra, los monumentos) y contrastar las cifras del proyecto con su estado del día."
         }
       ]
     },
