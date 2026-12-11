@@ -558,10 +558,93 @@
             {
               "id": "gi08",
               "titulo": "Cubrir el plano",
-              "descripcion": "Teselar: por qué solo triángulos, cuadrados y hexágonos cubren el plano siendo todos iguales (los ángulos alrededor de un punto suman trescientos sesenta grados), las combinaciones de varios polígonos y la idea de celda que se repite.",
-              "estado": "pendiente",
+              "descripcion": "Alrededor de cada punto, trescientos sesenta grados: por qué solo triángulos, cuadrados y hexágonos regulares cubren el plano solos; los diecisiete vértices posibles y los once mosaicos de Kepler (1619), con el que falla por un número impar; cualquier triángulo y cualquier cuadrilátero teselan; los quince pentágonos, de Reinhardt (1918) a Marjorie Rice y la demostración de Rao (2017); la celda que se repite, por qué no hay giros de un quinto de vuelta y las diecisiete maneras de repetir; estrellas en celdas cuadradas, de rombos y rectangulares; y el sombrero de 2023, una sola pieza que nunca se repite.",
+              "estado": "publicado",
               "formato": "video",
-              "estilo": "animado"
+              "estilo": "animado",
+              "archivo": "https://caducidad.github.io/EPISODIOS_2/media/gi08-cubrir-el-plano.mp4",
+              "audio": "https://caducidad.github.io/EPISODIOS_2/media/gi08-cubrir-el-plano.m4a",
+              "guion": "guiones/gi08-cubrir-el-plano.txt",
+              "duracion": "30 min",
+              "fecha": "2026-12-11",
+              "fuentes": [
+                {
+                  "titulo": "Euclidean tilings by convex regular polygons (Wikipedia)",
+                  "url": "https://en.wikipedia.org/wiki/Euclidean_tilings_by_convex_regular_polygons"
+                },
+                {
+                  "titulo": "Harmonices Mundi (Wikipedia)",
+                  "url": "https://en.wikipedia.org/wiki/Harmonice_Mundi"
+                },
+                {
+                  "titulo": "Kepler's Monsters (Wolfram MathWorld)",
+                  "url": "https://mathworld.wolfram.com/KeplersMonsters.html"
+                },
+                {
+                  "titulo": "C. S. Kaplan, A meditation on Kepler's Aa (2006)",
+                  "url": "https://cs.uwaterloo.ca/~csk/publications/Papers/kaplan_2006.pdf"
+                },
+                {
+                  "titulo": "Any Quadrilateral Can Tile (Wolfram Demonstrations)",
+                  "url": "https://demonstrations.wolfram.com/AnyQuadrilateralCanTile/"
+                },
+                {
+                  "titulo": "Simple Quadrilaterals Tessellate the Plane (Cut the Knot)",
+                  "url": "https://www.cut-the-knot.org/Curriculum/Geometry/QuadTessellation.shtml"
+                },
+                {
+                  "titulo": "Pentagonal tiling (Wikipedia)",
+                  "url": "https://en.wikipedia.org/wiki/Pentagonal_tiling"
+                },
+                {
+                  "titulo": "M. Rao, Exhaustive search of convex pentagons which tile the plane (arXiv, 2017)",
+                  "url": "https://arxiv.org/abs/1708.00274"
+                },
+                {
+                  "titulo": "There are only 15 possible pentagonal tiles (CNRS)",
+                  "url": "https://news.cnrs.fr/ZkD"
+                },
+                {
+                  "titulo": "Pentagon Tiling Proof Solves Century-Old Math Problem (Quanta Magazine)",
+                  "url": "https://www.quantamagazine.org/pentagon-tiling-proof-solves-century-old-math-problem-20170711"
+                },
+                {
+                  "titulo": "Marjorie Rice (Wikipedia)",
+                  "url": "https://en.wikipedia.org/wiki/Marjorie_Rice"
+                },
+                {
+                  "titulo": "Marjorie Rice's Secret Pentagons (Quanta Magazine)",
+                  "url": "https://www.quantamagazine.org/marjorie-rices-secret-pentagons-20170711"
+                },
+                {
+                  "titulo": "Wallpaper group (Wikipedia)",
+                  "url": "https://en.wikipedia.org/wiki/Wallpaper_group"
+                },
+                {
+                  "titulo": "Crystallographic restriction theorem (Wikipedia)",
+                  "url": "https://en.wikipedia.org/wiki/Crystallographic_restriction_theorem"
+                },
+                {
+                  "titulo": "B. Grünbaum, What symmetry groups are present in the Alhambra? (Notices AMS, 2006)",
+                  "url": "https://faculty.washington.edu/moishe/branko/BG262.Alhambra.pdf"
+                },
+                {
+                  "titulo": "Primary Characteristics of Islamic Geometric Decoration (The Met)",
+                  "url": "https://www.metmuseum.org/learn/educators/curriculum-resources/art-of-the-islamic-world/unit-three/primary-characteristics-of-islamic-geometric-decoration"
+                },
+                {
+                  "titulo": "Smith, Myers, Kaplan y Goodman-Strauss, An aperiodic monotile (arXiv, 2023)",
+                  "url": "https://arxiv.org/abs/2303.10798"
+                },
+                {
+                  "titulo": "Smith, Myers, Kaplan y Goodman-Strauss, A chiral aperiodic monotile (arXiv, 2023)",
+                  "url": "https://arxiv.org/abs/2305.17743"
+                },
+                {
+                  "titulo": "Einstein problem (Wikipedia)",
+                  "url": "https://en.wikipedia.org/wiki/Einstein_problem"
+                }
+              ]
             },
             {
               "id": "gi09",

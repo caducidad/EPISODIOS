@@ -42,6 +42,12 @@ y el **compás** dibujado en azul tenue. Las construcciones se dibujan mientras 
   partiendo ángulos), `pentagono` (Ptolomeo, el triángulo de Euclides XIII, 10 y el compás), `oro`, `quince`
   (144 – 120 = 24), `estrella10` (diez sobre dos, tres y cuatro), `heptagono` (medio lado del triángulo, con lupa),
   `nueve`, `constructibles` (3 a 20, primos de Fermat), `diecisiete` y `rosetas` (8, 10, 12 y 16).
+- `animar_gi08.py`: tipos de gi08: `vuelta` (alrededor de un punto), `angulosint`, `mosaicos` (teselados de
+  `teselados.py` que crecen desde un vértice, con su código), `vertices` (los veintiún vértices), `fallo` (5.5.10 y
+  3.7.42), `cualquiera` (triángulos, cuadriláteros y el bocado), `linea` (línea del tiempo con contador), `celda`,
+  `cinco` (no hay giros de cinco), `celdas` (estrellas en redes) y `sombrero` (el sombrero y el espectro de 2023).
+- `teselados.py`: los once teselados de Kepler, el de ladrillos y sus duales, calculados desde los vértices (las
+  aristas son los pares a distancia 1 y las caras salen recorriendo el grafo plano).
 - `tiempos.py`: después de `narrar.py`, da el instante en que empieza cada frase, para sincronizar.
 - `guion_ejemplo.txt`: el texto de la muestra, ya corregido: el compás mide **en línea recta** (la cuerda), no a lo
   largo de la curva; la circunferencia mide 2π radios (unos 6,28), y las seis cuerdas suman 6.

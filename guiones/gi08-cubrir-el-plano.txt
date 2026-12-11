@@ -1,0 +1,204 @@
+@@ e01 | titulo | {"t": "Cubrir el plano", "s": "Geometría islámica · Episodio ocho"}
+Cubrir el plano.
+
+@@ e02 | rotulo | {"t": "Sin huecos y sin montarse", "s": "lo que de verdad le pedimos a un suelo"}
+En los episodios anteriores aprendimos a dividir la circunferencia en tres, cuatro, cinco, seis, ocho, diez y doce partes, y con esas divisiones fabricamos polígonos y estrellas. Pero una estrella sola no es todavía un mosaico. Un mosaico es una superficie entera cubierta de piezas, como un suelo o una pared, y para eso hace falta algo más que saber dibujar una figura bonita.
+
+Hace falta que las piezas encajen unas con otras sin dejar huecos y sin montarse, y que puedan seguir encajando tanto como queramos, hacia todos los lados. Los matemáticos llaman a esto teselar el plano, de la palabra latina que designaba las teselas, las piedrecitas cuadradas de los mosaicos romanos. Hoy vamos a ver qué figuras lo consiguen, por qué tan pocas lo hacen siendo todas iguales, y qué significa que un dibujo se repita.
+
+@@ e03 | capitulo | {"n": "Primera parte", "t": "Alrededor de un punto"}
+Empecemos por la pregunta más sencilla, la que se haría cualquier solador que tuviera delante un montón de baldosas iguales.
+
+@@ e04 | vuelta | {"S": [0, 2, 4, 5, 6, 7, 8, 9, 11, 13]}
+Fijémonos en un solo punto del suelo, uno de los sitios donde se juntan las esquinas de varias baldosas. Alrededor de ese punto las baldosas tienen que dar la vuelta completa, ni más ni menos, y una vuelta completa son trescientos sesenta grados. Si los ángulos de las esquinas que se juntan suman menos, queda un hueco; si suman más, las piezas se montan unas sobre otras. Esa regla tan simple, que cualquiera puede comprobar con un transportador, va a ser nuestra herramienta principal durante todo el episodio.
+
+Con triángulos equiláteros funciona, porque cada esquina mide sesenta grados y seis esquinas de sesenta suman exactamente trescientos sesenta. Con cuadrados también, porque cada esquina es un ángulo recto de noventa grados y cuatro de ellas cierran la vuelta. Y con hexágonos regulares, cuyas esquinas miden ciento veinte grados, bastan tres para completarla.
+
+Probemos ahora con el pentágono regular, cuyas esquinas miden ciento ocho grados cada una. Tres pentágonos alrededor de un punto suman trescientos veinticuatro grados, y queda un hueco de treinta y seis grados en el que no cabe ningún otro pentágono. Si intentamos meter un cuarto, la suma pasa a cuatrocientos treinta y dos grados y las piezas se montan.
+
+Con siete lados o más pasa algo parecido, pero todavía peor. Las esquinas de esos polígonos miden más de ciento veinte grados y menos de ciento ochenta, de modo que dos no llegan a dar la vuelta y tres ya se pasan. El heptágono, por ejemplo, tiene esquinas de algo menos de ciento veintinueve grados, y tres de ellas suman unos trescientos ochenta y seis.
+
+Así que, si todas las baldosas tienen que ser el mismo polígono regular, solo hay tres maneras de cubrir el suelo: con triángulos, con cuadrados o con hexágonos. No es una costumbre de los soladores ni una tradición de ningún sitio, sino una consecuencia de la aritmética de los ángulos.
+
+@@ e05 | angulosint | {"S": [1, 2, 3, 4, 5, 7, 8]}
+Merece la pena ver de dónde salen esos números, porque los vamos a usar durante todo el episodio. Cualquier polígono se puede partir en triángulos trazando líneas desde uno de sus vértices hasta todos los demás que no tiene al lado. Un cuadrado se parte así en dos triángulos, un pentágono en tres y un hexágono en cuatro, siempre dos triángulos menos que lados tiene la figura.
+
+Como los ángulos de un triángulo suman siempre ciento ochenta grados, los de un polígono de cinco lados suman tres veces ciento ochenta, quinientos cuarenta grados. Si el pentágono es regular, sus cinco esquinas son iguales y cada una mide la quinta parte de quinientos cuarenta, que son ciento ocho grados.
+
+Del mismo modo salen los ciento veinte grados del hexágono, los ciento treinta y cinco del octógono y los ciento cincuenta del dodecágono. Cuantos más lados tiene el polígono, más abiertas son sus esquinas y más se acercan a los ciento ochenta grados de una línea recta, sin llegar nunca a ellos.
+
+Para que un único polígono regular cubra el suelo, su esquina tiene que caber un número exacto de veces en trescientos sesenta. Sesenta cabe seis veces, noventa cabe cuatro y ciento veinte cabe tres; ciento ocho, ciento treinta y cinco o ciento cincuenta no caben un número entero de veces, y ahí se acaba la lista.
+
+@@ e06 | mosaicos | {"m": ["3.3.3.3.3.3", "4.4.4.4", "6.6.6", "ladrillo"], "notas": ["seis triángulos en cada vértice", "cuatro cuadrados en cada vértice", "tres hexágonos en cada vértice", "cuadrados desplazados media pieza"], "S": [1, 2, 4, 7]}
+Los tres mosaicos que salen tienen nombres sencillos: el de triángulos, el de cuadrados y el de hexágonos. En el de triángulos, cada punto de encuentro reúne seis piezas, y las líneas forman tres familias de rectas paralelas que se cruzan.
+
+En el de cuadrados se juntan cuatro piezas en cada vértice, y es el mosaico de los tableros de ajedrez, de las cuadrículas y de casi todas las cocinas. Las líneas forman ahora dos familias de rectas paralelas, perpendiculares entre sí.
+
+En el de hexágonos se juntan tres piezas en cada vértice, y es el que se ve en los panales de las abejas. Y no es casualidad, porque entre todas las maneras de dividir el plano en celdas de la misma superficie, la de hexágonos es la que usa menos borde, algo que Thomas Hales demostró en mil novecientos noventa y nueve.
+
+Hay un detalle que conviene notar antes de seguir adelante. Los cuadrados se pueden desplazar media pieza en cada fila, como los ladrillos de una pared, y siguen cubriendo el plano, aunque ahora la esquina de una pieza cae en mitad del lado de otra. Con los triángulos se puede hacer lo mismo, pero con los hexágonos no, porque sus lados no forman rectas largas por las que deslizar una fila.
+
+@@ e07 | rotulo | {"t": "Tres, y ninguno más", "s": "triángulos, cuadrados y hexágonos"}
+En lo que sigue vamos a pedir que los polígonos se toquen siempre lado con lado, como en los tres primeros mosaicos, sin esquinas que caigan en mitad de un lado ajeno. Es la condición que cumplen casi todos los mosaicos de la lacería, y la que hace que el problema tenga una respuesta limpia.
+
+@@ e08 | capitulo | {"n": "Segunda parte", "t": "Mezclar polígonos"}
+La siguiente pregunta es natural: ¿y si mezclamos polígonos regulares de distintas clases, siempre con lados de la misma longitud?
+
+@@ e09 | persona | {"n": "Johannes Kepler", "r": "astrónomo; Harmonices Mundi, libro segundo, 1619", "a": "1571 – 1630"}
+El primero que la planteó con todo rigor y la contestó por escrito fue Johannes Kepler, el astrónomo que descubrió que los planetas giran en elipses. En mil seiscientos diecinueve publicó La armonía del mundo, y en el libro segundo, dedicado a lo que llamaba la congruencia de las figuras, clasificó los mosaicos hechos con polígonos regulares que se tocan lado con lado. Kepler buscaba armonías en el cielo y en la música, y las encontró también en los suelos. En el mismo libro hizo la lista equivalente en el espacio, la de los trece sólidos que hoy llamamos arquimedianos, poliedros cuyas caras son polígonos regulares de varias clases y cuyos vértices son todos iguales.
+
+@@ e10 | vertices | {"S": [1, 3, 5, 6, 7, 8, 9]}
+El razonamiento empieza otra vez alrededor de un punto. Elegimos unos cuantos polígonos regulares, los ponemos esquina con esquina alrededor de un vértice, y exigimos que sus ángulos sumen trescientos sesenta grados. Como la esquina más pequeña posible es la del triángulo, de sesenta grados, alrededor de un punto caben como mucho seis piezas, y como ninguna esquina llega a ciento ochenta, hacen falta al menos tres.
+
+Con tres piezas, la cuenta da diez combinaciones posibles. Algunas son conocidas, como tres hexágonos, o un cuadrado con dos octógonos, que suman noventa más ciento treinta y cinco más ciento treinta y cinco. Otras son sorprendentes, como un triángulo, un heptágono y un polígono de cuarenta y dos lados, cuyos ángulos también suman exactamente una vuelta.
+
+Con cuatro piezas salen otras cuatro combinaciones, entre ellas cuatro cuadrados o un triángulo, dos cuadrados y un hexágono. Con cinco piezas salen dos, que mezclan triángulos con cuadrados o con un hexágono, y con seis solo cabe la de seis triángulos.
+
+En total son diecisiete combinaciones de polígonos que cierran la vuelta alrededor de un punto. Pero en cuatro de ellas las mismas piezas se pueden colocar en dos órdenes distintos, por ejemplo con los dos cuadrados juntos o separados por un triángulo, y si contamos también el orden salen veintiún vértices distintos.
+
+Ahora viene lo interesante, porque que un vértice cierre bien no significa que se pueda construir un suelo entero con él. Un vértice es solo el principio, y la pregunta es si al seguir colocando piezas alrededor de los vértices vecinos todo sigue encajando.
+
+@@ e11 | fallo | {"S": [0, 2, 4, 5, 7, 9]}
+Veamos un ejemplo que falla, el de dos pentágonos y un decágono. Ciento ocho más ciento ocho más ciento cuarenta y cuatro suman trescientos sesenta, así que alrededor de un vértice encajan a la perfección, sin hueco ni solape.
+
+Pero miremos ahora uno de los pentágonos y vayamos rodeándolo. En cada una de sus cinco esquinas tienen que juntarse, además de él, otro pentágono y un decágono. Eso obliga a que, al dar la vuelta al pentágono, sus vecinos de lado vayan alternando: decágono, pentágono, decágono, pentágono.
+
+Y aquí está el problema, porque el pentágono tiene cinco lados, y cinco es un número impar. Una alternancia de dos cosas solo se cierra bien si hay un número par de sitios, igual que no se puede sentar a cinco personas en una mesa redonda alternando hombres y mujeres. Al llegar al quinto lado, el vecino debería ser a la vez pentágono y decágono, y el vértice que queda no cierra. Hay quien lo comprueba en la mesa con fichas de cartón, y el tropiezo aparece siempre en el mismo sitio, al dar la vuelta completa.
+
+El mismo argumento elimina el vértice del triángulo, el heptágono y el de cuarenta y dos lados, que antes nos sorprendió. Alrededor del triángulo, sus vecinos tendrían que alternar heptágono y polígono de cuarenta y dos, y un triángulo tiene tres lados, otra vez un número impar.
+
+Con razonamientos de este tipo, mirando qué obliga cada vértice a hacer en los vértices de al lado, Kepler descartó una a una las combinaciones imposibles. De los veintiún vértices solo sobreviven unos pocos que permiten un mosaico en el que todos los vértices son iguales, y otros que solo sirven si se mezclan con vértices de otras clases.
+
+@@ e12 | mosaicos | {"m": ["3.3.3.3.6", "3.3.3.4.4", "3.3.4.3.4", "3.4.6.4", "3.6.3.6", "3.12.12", "4.6.12", "4.8.8"], "notas": ["cuatro triángulos y un hexágono", "tres triángulos y dos cuadrados juntos", "los cuadrados, separados por un triángulo", "triángulo, cuadrado, hexágono y cuadrado", "triángulo y hexágono, alternando", "un triángulo y dos dodecágonos", "cuadrado, hexágono y dodecágono", "un cuadrado y dos octógonos"], "S": [2, 3, 4, 5, 6, 8, 9, 10]}
+El resultado son once mosaicos en los que todos los vértices son iguales: los tres regulares que ya conocemos y otros ocho que mezclan polígonos, a los que hoy se llama semirregulares o arquimedianos. Vamos a recorrerlos uno por uno, nombrando las piezas que se juntan en cada vértice en el orden en que aparecen al dar la vuelta.
+
+El primero tiene cuatro triángulos y un hexágono en cada vértice, y tiene una propiedad curiosa: existe en dos versiones, una imagen en el espejo de la otra, como una mano derecha y una mano izquierda. El segundo tiene tres triángulos y dos cuadrados juntos, y se construye alternando filas de cuadrados con filas de triángulos.
+
+El tercero tiene las mismas piezas, tres triángulos y dos cuadrados, pero con los cuadrados separados por un triángulo, y el resultado es un mosaico de cuadrados ladeados que parecen girar. El cuarto reúne un triángulo, un cuadrado, un hexágono y otro cuadrado, y sus hexágonos parecen flores rodeadas de pétalos cuadrados.
+
+El quinto alterna triángulos y hexágonos, de modo que cada hexágono queda rodeado de triángulos y cada triángulo de hexágonos. Es el dibujo que se ve en ciertas cestas de mimbre trenzado, y por eso a veces se le llama con el nombre japonés de esas cestas.
+
+El sexto junta un triángulo con dos dodecágonos, y se obtiene recortando las esquinas de los hexágonos del panal. El séptimo junta un cuadrado, un hexágono y un dodecágono, y en cada uno de sus vértices se encuentran tres piezas, todas de clase distinta.
+
+Y el octavo, el último, es el de un cuadrado y dos octógonos, que ya vimos en el episodio de los cuatro y los ocho, y que esconde dentro la estrella de ocho puntas de la lacería.
+
+@@ e13 | rotulo | {"t": "Once mosaicos", "s": "tres regulares y ocho semirregulares: Kepler, 1619"}
+Kepler demostró que no hay más, aunque su obra pasó bastante inadvertida en este punto, y a lo largo de los siglos diecinueve y veinte otros autores volvieron a encontrar la misma lista sin saber que él ya la tenía. Hoy se sabe también que, si se permite que en un mismo mosaico haya vértices de varias clases, las posibilidades son infinitas, y son precisamente esos mosaicos mezclados los que dan más juego en el diseño. Si se pide, por ejemplo, que haya exactamente dos clases de vértices, y que cada clase esté repartida de manera uniforme, salen veinte mosaicos más, como contó el alemán Otto Krötenheerdt en mil novecientos sesenta y nueve. Con tres clases de vértices salen muchos más, y la cuenta sigue creciendo a medida que se permiten más clases.
+
+@@ e14 | rotulo | {"t": "El monstruo de Kepler", "s": "pentágonos, estrellas de cinco y decágonos unidos"}
+Kepler no se conformó con los once. Quiso saber si el pentágono, que no cubre el plano por sí solo, podía hacerlo acompañado, y dibujó un mosaico de pentágonos, estrellas de cinco puntas y decágonos. Para cerrarlo necesitó una pieza extraña, dos decágonos fundidos en uno, que él mismo describió como muy enrevesada, y que en los libros modernos se suele llamar el monstruo de Kepler. Ese dibujo, que no se repite de la manera habitual, inspiró siglos después a quienes estudiaron los mosaicos que nunca se repiten, de los que hablaremos al final.
+
+@@ e15 | capitulo | {"n": "Tercera parte", "t": "Si no tienen que ser regulares"}
+Hasta ahora hemos exigido que las piezas fueran polígonos regulares, con todos los lados y todos los ángulos iguales. ¿Qué pasa si dejamos esa condición y solo pedimos que todas las piezas sean iguales entre sí, aunque tengan una forma cualquiera?
+
+@@ e16 | cualquiera | {"S": [0, 1, 2, 4, 5, 6, 8, 11]}
+Empecemos por el triángulo, y no uno equilátero, sino un triángulo cualquiera, con los lados que queramos. Si tomamos dos copias iguales y giramos una media vuelta, las dos juntas forman un paralelogramo, una figura de cuatro lados con los lados opuestos paralelos.
+
+Y los paralelogramos se colocan en filas sin ningún problema, unos al lado de otros, y las filas se apilan unas sobre otras como los ladrillos. Así que cualquier triángulo, por raro que sea, cubre el plano.
+
+Lo sorprendente es que con los cuadriláteros pasa lo mismo, también con los más irregulares que podamos dibujar, incluso los que tienen una esquina hundida hacia dentro. El truco consiste en girar el cuadrilátero media vuelta alrededor del punto medio de uno de sus lados, de modo que la copia comparte ese lado con el original pero puesto al revés.
+
+Repitiendo el giro alrededor del punto medio de cada lado aparecen copias por todas partes, y encajan siempre. La razón es otra vez la suma de los ángulos, porque los de un cuadrilátero suman trescientos sesenta grados, dos triángulos de ciento ochenta.
+
+En cada vértice del mosaico se juntan cuatro copias, y cada una aporta una esquina distinta, la primera, la segunda, la tercera y la cuarta, de modo que entre todas suman exactamente una vuelta. Dos giros de media vuelta seguidos equivalen a un simple desplazamiento, y por eso el dibujo entero se repite como una red.
+
+Este truco tiene un pariente que usan los diseñadores desde hace mucho. Si a un lado de una pieza le quitamos un bocado y se lo añadimos al lado de enfrente, o al mismo lado pero girado media vuelta alrededor de su punto medio, la pieza nueva sigue encajando consigo misma exactamente igual que la original. Con este procedimiento, repetido con paciencia, un cuadrado o un hexágono puede convertirse en un pájaro, un pez o una hoja, y el mosaico sigue cubriendo el plano sin un solo hueco.
+
+Con pentágonos la historia cambia por completo, y se convierte en uno de los problemas más largos de la geometría del siglo veinte.
+
+@@ e17 | mosaicos | {"m": ["dual:3.3.4.3.4"], "notas": ["un pentágono con tres ángulos de 120 y dos rectos"], "S": [1]}
+Ya sabemos que el pentágono regular no cubre el plano, pero muchos pentágonos irregulares sí lo hacen. Aquí tenemos uno con cuatro lados iguales, tres esquinas de ciento veinte grados y dos ángulos rectos, que encaja consigo mismo formando un dibujo de parejas de pentágonos cruzadas. La pregunta que tardó un siglo en contestarse fue cuántas familias de pentágonos convexos, es decir, sin esquinas hundidas, pueden cubrir el plano.
+
+@@ e18 | linea | {"desde": 1910, "hasta": 2020, "hitos": [[1918, "Reinhardt", 0, 1, "cinco familias"], [1968, "Kershner", 1, -1, "tres más"], [1975, "James", 2, 1, "una más"], [1977, "Rice", 3, -2, "cuatro más"], [1985, "Stein", 4, 2, "una más"], [2015, "Mann, McLoud y Von Derau", 5, -1, "una más"], [2017, "Rao", 6, 1, "no hay más"]], "S": [0, 1, 2, 4, 5, 6, 8]}
+En mil novecientos dieciocho, el matemático alemán Karl Reinhardt encontró cinco familias de pentágonos que cubren el plano. Medio siglo después, en mil novecientos sesenta y ocho, el estadounidense Richard Kershner añadió otras tres, y anunció que con ellas la lista estaba completa.
+
+En mil novecientos setenta y cinco, Martin Gardner contó el problema en su columna de juegos matemáticos, y un lector llamado Richard James encontró enseguida una novena familia que Kershner había pasado por alto.
+
+Entre los lectores de esa columna estaba Marjorie Rice, una ama de casa de San Diego, sin más estudios de matemáticas que los del instituto, que se puso a buscar en la mesa de la cocina con una notación que inventó ella misma. Entre mil novecientos setenta y seis y mil novecientos setenta y siete encontró cuatro familias nuevas.
+
+En mil novecientos ochenta y cinco, Rolf Stein añadió una más, y el contador se quedó en catorce durante treinta años.
+
+En dos mil quince, un equipo de la Universidad de Washington en Bothell, formado por Casey Mann, Jennifer McLoud y David Von Derau, encontró la decimoquinta con ayuda de un ordenador. La noticia dio la vuelta al mundo, porque nadie esperaba ya que apareciera ninguna.
+
+Y en dos mil diecisiete, el matemático francés Michaël Rao presentó una demostración, también con ayuda del ordenador, de que no hay más: los pentágonos convexos que cubren el plano son exactamente esas quince familias. Su prueba reduce el problema a un número finito de casos posibles alrededor de los vértices y los revisa todos de forma exhaustiva.
+
+@@ e19 | persona | {"n": "Marjorie Rice", "r": "aficionada; cuatro familias de pentágonos que cubren el plano", "a": "1923 – 2017"}
+Al principio, los especialistas recibieron con escepticismo las cartas de Marjorie Rice, llenas de símbolos que nadie más usaba. Fue la matemática Doris Schattschneider quien se tomó el trabajo de descifrarlas, comprobó que los pentágonos eran correctos y nuevos, y dio a conocer el hallazgo. Uno de sus mosaicos acabó en el suelo del vestíbulo de la Asociación Matemática de América, en Washington, y ella murió en dos mil diecisiete, el mismo año en que Rao cerró la lista.
+
+@@ e20 | rotulo | {"t": "Hexágonos: tres familias", "s": "de siete lados en adelante, ningún polígono convexo"}
+Con hexágonos convexos el problema es más sencillo, y ya lo resolvió Reinhardt en mil novecientos dieciocho: solo tres familias cubren el plano. Y a partir de siete lados ningún polígono convexo lo consigue, porque sus ángulos son de media demasiado abiertos para que quepan al menos tres en cada vértice. Con eso queda cerrada la lista de los polígonos convexos que, todos iguales, cubren el plano: todos los triángulos, todos los cuadriláteros, quince familias de pentágonos y tres de hexágonos.
+
+@@ e21 | capitulo | {"n": "Cuarta parte", "t": "La celda que se repite"}
+Hasta aquí hemos hablado de piezas. Ahora vamos a hablar de dibujos, y de una idea que es la clave de toda la lacería: la celda que se repite.
+
+@@ e22 | celda | {"S": [0, 1, 2, 3, 4, 5, 6, 8]}
+Tomemos un mosaico cualquiera de los que hemos visto, por ejemplo el de un cuadrado y dos octógonos. Si lo desplazamos hacia la derecha exactamente la distancia entre dos octógonos vecinos, el dibujo cae justo encima de sí mismo, y no se nota que lo hemos movido.
+
+Y si lo desplazamos hacia arriba la misma distancia, ocurre lo mismo. Esos dos desplazamientos, combinados de todas las maneras posibles, forman una red de puntos que se extiende por todo el plano.
+
+Los cuatro puntos de la red más próximos entre sí dibujan un paralelogramo, en este caso un cuadrado, que se llama celda. Todo lo que hay dentro de esa celda basta para reconstruir el mosaico entero: no hay más que copiarla y pegarla una y otra vez, hacia la derecha y hacia arriba, como un sello que se estampa.
+
+La celda no es única, porque se puede elegir de varias maneras y todas sirven. Lo que sí es único es la red de desplazamientos, que es la huella dactilar del dibujo.
+
+En los mosaicos de la familia del seis, como el de hexágonos o el de triángulos y hexágonos, la red ya no es cuadrada. Sus puntos forman triángulos equiláteros, y la celda más natural es un rombo de sesenta y ciento veinte grados, o un hexágono.
+
+Cuadrado y rombo de sesenta grados: son los dos esqueletos de casi toda la lacería, uno para las estrellas de ocho y de cuatro, y el otro para las de seis y de doce.
+
+@@ e23 | cinco | {"S": [1, 2, 3, 5, 6, 7, 8, 10, 12]}
+Y aquí llega un descubrimiento sorprendente, que conecta con lo que aprendimos sobre el pentágono. Un dibujo que se repite en red puede tener centros de giro, puntos alrededor de los cuales el dibujo entero puede girar y caer sobre sí mismo.
+
+En el mosaico de cuadrados, el centro de cada cuadrado es un centro de giro de un cuarto de vuelta, y en el de hexágonos, el centro de cada hexágono lo es de un sexto de vuelta.
+
+Pero nunca puede haber un centro de giro de un quinto de vuelta en un dibujo que se repite en red. La demostración es corta y muy bonita, así que vale la pena seguirla paso a paso.
+
+Supongamos que lo hubiera. Como el dibujo se repite, habría infinitos centros como ese, y podemos elegir dos de ellos, A y B, que estén a la distancia más corta posible entre centros de ese tipo.
+
+Ahora giramos el punto B un quinto de vuelta alrededor de A, y obtenemos otro centro de giro, porque girar el dibujo alrededor de A lo deja igual. Y giramos el punto A un quinto de vuelta alrededor de B, pero en sentido contrario, y obtenemos un cuarto centro.
+
+Esos dos centros nuevos están más cerca el uno del otro que A y B, y eso contradice que A y B eran los más cercanos. Así que la suposición era falsa, y no hay centros de cinco. Con el seis, en cambio, el truco no funciona: al girar un sexto de vuelta, los dos puntos nuevos caen exactamente uno encima del otro, y no hay contradicción ninguna. Con el cuatro quedan a la misma distancia que A y B, y tampoco pasa nada.
+
+Con el mismo razonamiento se descartan los giros de siete, de ocho, de diez, de doce y de cualquier otro número, y solo sobreviven cuatro: media vuelta, un tercio, un cuarto y un sexto. Es lo que los cristalógrafos llaman la restricción cristalográfica, porque gobierna también la forma en que se ordenan los átomos de los cristales.
+
+@@ e24 | rotulo | {"t": "Diecisiete maneras de repetir", "s": "Fedorov, 1891; Pólya, 1924"}
+Combinando desplazamientos, giros, reflejos en un espejo y reflejos con desplazamiento, se puede demostrar que solo hay diecisiete maneras distintas de que un dibujo se repita en el plano. Lo demostró el cristalógrafo ruso Evgraf Fedorov en mil ochocientos noventa y uno, y volvió a hacerlo de forma independiente el húngaro George Pólya en mil novecientos veinticuatro. El artista holandés Escher recibió el artículo de Pólya a través de su hermanastro, geólogo, y lo copió a mano entero; décadas después, la matemática Doris Schattschneider encontró esa copia entre sus papeles.
+
+Se ha repetido muchas veces que en un único conjunto de la arquitectura andalusí aparecen las diecisiete maneras de repetir. En dos mil seis, el matemático Branko Grünbaum revisó la cuestión y mostró que las cuentas variaban mucho según el autor, que varias de las maneras que se decían encontradas eran dudosas, y que contar grupos sin atender a cómo entendían la simetría los propios artesanos no explica gran cosa. Es un buen ejemplo de una historia demasiado redonda para ser del todo cierta.
+
+@@ e25 | celdas | {"S": [0, 2, 4, 5, 7]}
+Pero entonces, ¿cómo es posible que la lacería esté llena de estrellas de diez, de doce o de dieciséis puntas? La respuesta es que una estrella de diez puede estar dentro del dibujo sin que el dibujo entero gire un décimo de vuelta.
+
+Las estrellas se colocan en los puntos de una red, en las esquinas de la celda, y cada una tiene su propia simetría, pero el conjunto solo gira lo que la red permite. En una celda cuadrada con estrellas de ocho, el dibujo entero gira un cuarto de vuelta alrededor de cada estrella, aunque cada estrella sola admitiría un octavo.
+
+En una red de rombos de sesenta grados, las estrellas de doce caben con comodidad, y el conjunto gira un sexto de vuelta alrededor de cada una. Y las estrellas de diez suelen colocarse en las esquinas de una celda rectangular o de un rombo, y el espacio que queda entre ellas se rellena con otras piezas: pentágonos, estrellas menores y figuras que no tienen nombre.
+
+Esta es, en el fondo, la manera de trabajar del artesano que vimos en el episodio de los cuadernos. No dibuja el muro entero: dibuja una sola celda con todo cuidado, a veces solo la mitad o la cuarta parte si el dibujo tiene espejos, y luego la repite. Esa porción mínima, a partir de la cual todo lo demás sale por reflejos y giros, se llama región fundamental, y en los dibujos de estrellas de ocho puede ser apenas un triángulo, la octava parte de la celda cuadrada.
+
+La celda es la unidad del oficio, como el compás de una partitura que se repite. Y saber qué celdas existen y qué estrellas caben en cada una es saber qué mosaicos se pueden hacer.
+
+@@ e26 | capitulo | {"n": "Epílogo", "t": "Mosaicos que nunca se repiten"}
+Queda una última pregunta, que parece una curiosidad pero que ocupó a los matemáticos durante más de medio siglo: ¿se puede cubrir el plano de manera que el dibujo nunca se repita?
+
+@@ e27 | sombrero | {"S": [2, 5, 6, 7, 9, 10]}
+Con piezas fáciles es sencillo hacerlo a propósito, pero eso no tiene gracia. Lo difícil es encontrar unas piezas que solo puedan cubrir el plano sin repetirse nunca, por mucho que se intente colocarlas de otra manera. En mil novecientos setenta y cuatro, el físico inglés Roger Penrose encontró una pareja de piezas con esa propiedad, emparentadas con el pentágono y con el número de oro, y unos años después se descubrieron cristales reales con simetría de cinco que no se repiten, los cuasicristales, por los que Dan Shechtman recibió el premio Nobel de Química en dos mil once.
+
+Quedaba la pregunta más difícil: ¿existe una sola pieza que lo consiga? A esa pieza hipotética se la llamaba einstein, que no tiene nada que ver con el físico, sino que en alemán significa una piedra.
+
+En noviembre de dos mil veintidós, un aficionado inglés, David Smith, jugando con formas en la pantalla de su ordenador, dio con una figura que parecía no repetirse nunca. Está hecha de ocho cometas, que son los trozos en que se parte un hexágono uniendo su centro con los puntos medios de los lados.
+
+Por su perfil la llamaron el sombrero, aunque también recuerda a una camiseta. Smith escribió a Craig Kaplan, que trabaja en ordenadores y geometría, y junto con los matemáticos Joseph Myers y Chaim Goodman-Strauss demostraron en marzo de dos mil veintitrés que el sombrero cubre el plano, y que nunca lo hace de forma periódica.
+
+Había un pero: para cubrir el plano, algunos sombreros tienen que ponerse dados la vuelta, como en un espejo. Dos meses después, los mismos cuatro autores encontraron otra pieza, a la que llamaron el espectro, que lo consigue sin necesidad de darle la vuelta a ninguna.
+
+Así, más de cuatro siglos después de que Kepler dibujara su monstruo, la pregunta de qué formas cubren el plano todavía daba sorpresas, y la más grande la encontró un aficionado.
+
+@@ e28 | rotulo | {"t": "Repetirse o no repetirse", "s": "la lacería, del lado de los dibujos que se repiten"}
+En dos mil siete, dos físicos propusieron que algunos artesanos medievales habían llegado a trazar patrones de diez muy cercanos a los que no se repiten, combinando unas pocas piezas decoradas. Es una propuesta sugerente pero discutida, y lo que se puede decir con seguridad es que la inmensa mayoría de la lacería se construye con celdas que se repiten, que es justamente lo que hace posible trazarla con regla y compás sobre un muro.
+
+@@ e29 | lista | {"t": "Lo que hemos aprendido", "items": ["alrededor de un punto: 360 grados", "solo tres polígonos regulares, solos", "Kepler, 1619: once mosaicos", "pentágonos que teselan: quince familias", "la celda: giros de 2, 3, 4 y 6"], "S": [1, 1, 2, 3, 4]}
+Recapitulemos lo que hemos visto en este episodio. Alrededor de cada punto de un mosaico los ángulos tienen que sumar trescientos sesenta grados, y eso basta para ver que solo los triángulos, los cuadrados y los hexágonos regulares cubren el plano por sí solos. Mezclando polígonos regulares, Kepler encontró en mil seiscientos diecinueve once mosaicos con todos los vértices iguales. Si las piezas no tienen que ser regulares, todos los triángulos y todos los cuadriláteros cubren el plano, mientras que los pentágonos convexos solo lo hacen en quince familias, como demostró Rao en dos mil diecisiete. Y un dibujo que se repite tiene una celda, una red de desplazamientos y solo giros de media vuelta, un tercio, un cuarto o un sexto de vuelta.
+
+@@ e30 | cinta | {"final": true}
+Con esto tenemos ya el suelo sobre el que se dibuja la lacería: una red, una celda y unos polígonos que encajan. En el próximo episodio vamos a ver cómo, a partir de esos mosaicos de polígonos, nacen las estrellas, con un método tan sencillo que parece un truco: desde el centro de cada lado salen dos rayos, se prolongan hasta cortarse, y donde antes había polígonos aparece la lacería.
+
+@@ e31 | fin | {"t": "Próximos episodios", "items": ["De los polígonos a las estrellas", "Por encima y por debajo"], "desde": 9}
+Gracias por acompañarnos.
