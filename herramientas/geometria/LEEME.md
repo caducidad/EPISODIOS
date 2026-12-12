@@ -46,6 +46,11 @@ y el **compás** dibujado en azul tenue. Las construcciones se dibujan mientras 
   `teselados.py` que crecen desde un vértice, con su código), `vertices` (los veintiún vértices), `fallo` (5.5.10 y
   3.7.42), `cualquiera` (triángulos, cuadriláteros y el bocado), `linea` (línea del tiempo con contador), `celda`,
   `cinco` (no hay giros de cinco), `celdas` (estrellas en redes) y `sombrero` (el sombrero y el espectro de 2023).
+- `animar_gi09.py`: tipos de gi09 (polígonos en contacto de Hankin): `rayos` (el cuadrado, los dos rayos, el ángulo
+  que se mueve, los vecinos y las equis), `angulo` (un teselado con varios ángulos que cambian sin saltos), `regla`
+  (180 × salto : lados con el ángulo tangente-cuerda), `compas` (67,5 grados con dos bisectrices), `octogono` (4.8.8
+  desde una cuadrícula), `borrar`, `galeria`, `dospuntos` y `familias` (aguda, media, obtusa y de dos puntos).
+  `rayos_poli(v, ángulo, delta)` da los caminos de cualquier polígono, también con dos puntos de contacto.
 - `teselados.py`: los once teselados de Kepler, el de ladrillos y sus duales, calculados desde los vértices (las
   aristas son los pares a distancia 1 y las caras salen recorriendo el grafo plano).
 - `tiempos.py`: después de `narrar.py`, da el instante en que empieza cada frase, para sincronizar.

@@ -1,0 +1,201 @@
+@@ e01 | titulo | {"t": "De los polígonos a las estrellas", "s": "Geometría islámica · Episodio nueve"}
+De los polígonos a las estrellas.
+
+@@ e02 | rotulo | {"t": "Un método que cabe en una frase", "s": "dos rayos desde el centro de cada lado"}
+En el episodio anterior aprendimos qué polígonos cubren el plano sin dejar huecos, y vimos que un mosaico se reduce a una celda que se repite. Pero un suelo de baldosas, por bonito que sea, todavía no es lacería. La lacería son esas estrellas enlazadas por cintas que parecen no tener principio ni fin, y que a primera vista dan la impresión de haber exigido un cálculo endiablado.
+
+Hoy vamos a ver que no es así. Existe un método que cabe en una sola frase, y que convierte cualquier mosaico de polígonos en un dibujo de estrellas: desde el centro de cada lado salen dos rayos, se prolongan hasta que se cortan con otros, y luego se borran los polígonos. Con ese gesto, repetido con paciencia, aparecen muchas de las estrellas que hemos visto en esta serie, y también otras que todavía no conocemos.
+
+Veremos quién redescubrió el método, cómo se hace paso a paso con regla y compás, por qué un solo ángulo basta para cambiar por completo el dibujo, y también hasta dónde llega, porque no todo se explica con él.
+
+@@ e03 | capitulo | {"n": "Primera parte", "t": "Un bacteriólogo en Agra"}
+La historia de cómo se redescubrió este método empieza con un personaje inesperado, que no era ni arquitecto, ni artista, ni historiador del arte.
+
+@@ e04 | persona | {"n": "Ernest Hanbury Hankin", "r": "bacteriólogo y estudioso de la lacería", "a": "1865 – 1939"}
+Ernest Hanbury Hankin nació en Inglaterra en mil ochocientos sesenta y cinco, estudió ciencias en Cambridge y se formó en bacteriología en los laboratorios de Robert Koch, en Berlín, y de Louis Pasteur, en París, dos de los fundadores de la microbiología. En mil ochocientos noventa y dos llegó a la India como bacteriólogo del gobierno colonial, con un laboratorio en la ciudad de Agra.
+
+Su trabajo consistía, entre otras cosas, en analizar venenos para los tribunales y en estudiar el agua de los ríos y las epidemias. En mil ochocientos noventa y seis publicó que el agua del Ganges y del Yamuna contenía algo que mataba a la bacteria del cólera y que atravesaba filtros muy finos. Hoy se le recuerda como uno de los primeros en observar lo que dos décadas después se llamaría bacteriófago, un virus que infecta bacterias.
+
+Pero Hankin era un hombre de curiosidades muy variadas. Escribió un libro sobre el vuelo de las aves, basado en años de observar buitres y milanos, y durante mucho tiempo se dedicó a mirar con atención los dibujos geométricos de los edificios mogoles que tenía alrededor, en Agra y en la ciudad de Fatehpur Sikri, a unos cuarenta kilómetros, construida por el emperador Akbar a finales del siglo dieciséis.
+
+@@ e05 | fecha | {"a": "1925", "t": "The Drawing of Geometric Patterns in Saracenic Art", "s": "Memorias del Servicio Arqueológico de la India"}
+En mil novecientos veinticinco publicó sus conclusiones en las memorias del Servicio Arqueológico de la India, con el título de El dibujo de los patrones geométricos en el arte sarraceno, que era como se llamaba entonces en inglés al arte islámico. Era un cuaderno lleno de figuras, dibujadas con la minuciosidad de quien está acostumbrado al microscopio, en el que Hankin explicaba cómo creía que se habían trazado los diseños que veía cada día.
+
+Su tesis era sencilla. Los diseños no se habían dibujado copiando estrellas sueltas, sino a partir de una red escondida de polígonos que se tocan lado con lado, a la que llamó polígonos en contacto. Según él, en algunos muros de Fatehpur Sikri todavía se podían adivinar, bajo el dibujo terminado, restos de esas líneas de construcción.
+
+@@ e06 | rotulo | {"t": "Polígonos en contacto", "s": "la red escondida debajo de las estrellas"}
+La idea tuvo una suerte desigual. Hankin siguió escribiendo sobre el tema en los años siguientes, pero durante décadas su trabajo se citó poco. En los años ochenta y noventa la recuperaron varios estudiosos del arte islámico, y en dos mil cinco el informático canadiense Craig Kaplan la convirtió en un programa de ordenador que dibuja lacería a partir de cualquier mosaico, con un solo parámetro que se puede mover a voluntad.
+
+Hoy el historiador y diseñador estadounidense Jay Bonner, en su gran estudio de dos mil diecisiete, defiende que esta técnica, a la que llama técnica poligonal, fue la principal herramienta de los maestros que crearon estos diseños durante siglos. Veamos cómo funciona.
+
+@@ e07 | capitulo | {"n": "Segunda parte", "t": "Dos rayos"}
+Empezaremos con la figura más sencilla posible, un cuadrado, y luego iremos complicando las cosas poco a poco.
+
+@@ e08 | rayos | {"S": [0, 2, 4, 6, 8, 10, 15]}
+Dibujamos un cuadrado y marcamos el punto medio de cada uno de sus cuatro lados. Ya sabemos hacerlo con regla y compás: dos arcos desde los extremos del lado, una recta por sus cruces, y donde esa recta corta el lado está su centro.
+
+Desde uno de esos puntos medios trazamos dos rayos hacia dentro del cuadrado, uno inclinado hacia cada extremo del lado, y los dos con la misma inclinación. El ángulo que forma cada rayo con el lado se llama ángulo de contacto, y es la única decisión que hay que tomar en todo el método.
+
+Hacemos lo mismo en los otros tres lados, siempre con el mismo ángulo. Ahora cada rayo avanza hacia el interior del cuadrado hasta que se encuentra con el rayo que viene del lado vecino, y ahí se detiene.
+
+Los ocho tramos que quedan dibujan una figura con cuatro puntas, una en el centro de cada lado. Si el ángulo es pequeño, los rayos van casi pegados al lado y la figura engorda hasta parecerse a un octógono redondeado; si el ángulo es grande, los rayos se clavan hacia dentro y la figura adelgaza hasta convertirse en una estrella fina de cuatro puntas.
+
+Pero lo interesante aparece cuando el cuadrado no está solo. Si lo rodeamos de otros cuadrados iguales, como en un suelo, cada punto medio es compartido por dos baldosas, y los rayos que salen de él hacia un lado continúan en línea recta hacia el otro.
+
+En cada punto medio, por tanto, se cruzan dos líneas en forma de equis, y esas líneas atraviesan las baldosas de una en una, como si siguieran un camino. Por eso Hankin hablaba de polígonos en contacto: las equis están justo en los puntos donde se tocan.
+
+Aquí se ve también por qué el ángulo tiene que ser el mismo en todas las baldosas. Una recta que cruza el lado común forma con él el mismo ángulo a un lado y al otro, como un rayo de luz que atravesara un cristal sin desviarse. Si una baldosa usara un ángulo y su vecina otro, la línea se quebraría justo en el punto de contacto, y la cinta dejaría de ser recta.
+
+Al final se borran las baldosas, que solo eran andamios, y queda un dibujo de estrellas de cuatro puntas enlazadas, en el que ya no se ve el cuadrado que lo engendró.
+
+@@ e09 | angulo | {"cod": "4.4.4.4", "thetas": [30, 45, 60, 75], "S": [1, 2, 4, 5]}
+Ahora vamos a jugar con la única decisión del método, el ángulo de contacto, sobre el mismo suelo de cuadrados. Con treinta grados, los rayos salen muy tumbados y cada baldosa encierra una figura gruesa, casi redonda, que se toca con sus vecinas por las puntas.
+
+Con cuarenta y cinco grados ocurre algo especial: cada rayo va derecho hacia el centro del lado vecino, y las líneas forman una cuadrícula de cuadrados girados. Es el mismo suelo visto de otra manera, como si lo hubiéramos inclinado.
+
+Con sesenta grados aparecen las estrellas de cuatro puntas, y entre ellas, alrededor de cada esquina de las baldosas, unos huecos redondeados de ocho lados.
+
+Y con setenta y cinco grados las estrellas se afilan todavía más, y los huecos de alrededor de las esquinas crecen hasta parecer cuadrados de lados curvados. Basta mover un solo número para pasar de un diseño a otro completamente distinto, y todos son exactos, porque todos salen del mismo mosaico.
+
+@@ e10 | angulo | {"cod": "6.6.6", "thetas": [30, 60, 75], "S": [1, 2, 4]}
+Hagamos lo mismo con el suelo de hexágonos, el de los panales. Con un ángulo de treinta grados, los rayos de cada hexágono van directos al centro del lado de al lado y dibujan otro hexágono, más pequeño y girado, rodeado de triángulos.
+
+Con sesenta grados, los rayos de cada hexágono se cortan justo donde deben para formar la estrella de seis puntas clásica, la de dos triángulos superpuestos, y entre estrella y estrella quedan hexágonos más pequeños. Es uno de los diseños más antiguos de la lacería, y lo vimos nacer con el compás en el episodio de los seis.
+
+Con setenta y cinco grados, las puntas de las estrellas se alargan, se cruzan con las de sus vecinas y forman una trama más densa. Si aplicamos la regla de las estrellas regulares que veremos enseguida, el ángulo de treinta grados corresponde a saltar un lado, y el de sesenta, a saltar dos. Fijémonos en que el hexágono ya no se ve en ninguno de los tres dibujos, aunque esté detrás de todos.
+
+@@ e11 | angulo | {"cod": "4.8.8", "thetas": [67.5, 45, 72], "S": [1, 5, 6], "notas": ["la estrella de ocho clásica", "octógonos y cruces", "estrellas más agudas"]}
+Y ahora el mosaico de octógonos y cuadrados, el que ya conocemos de los episodios anteriores. Con un ángulo de sesenta y siete grados y medio, en cada octógono aparece la estrella de ocho puntas más famosa de la lacería, y en cada cuadrado una pequeña estrella de cuatro que la enlaza con sus vecinas.
+
+¿Por qué ese ángulo tan raro? Porque con sesenta y siete grados y medio los rayos de cada octógono van a parar exactamente a los centros de los lados que están a tres puestos de distancia, y la estrella resulta perfectamente regular. Es la estrella de ocho que dibujamos con el compás en el episodio de los cuatro y los ocho, y ahora aparece sola.
+
+Con cuarenta y cinco grados, el mismo mosaico da un dibujo de octógonos girados unidos por cruces. Y con setenta y dos grados las estrellas se vuelven más agudas, y los huecos entre ellas cambian de forma, aunque el esqueleto de octógonos y cuadrados siga siendo el mismo.
+
+@@ e12 | regla | {"S": [0, 2, 5, 6, 12, 16]}
+Ese sesenta y siete y medio no hay que memorizarlo, porque sale de una regla muy sencilla. Los puntos medios de los lados de un polígono regular están todos sobre una misma circunferencia, la que toca cada lado por dentro.
+
+Si unimos el centro de un lado con el centro de otro lado, la cuerda que trazamos forma con el lado un ángulo que es la mitad del arco que abarca. Es un teorema clásico de la geometría de las circunferencias, el del ángulo entre una tangente y una cuerda.
+
+En el octógono, cada lado ocupa un octavo de la vuelta, cuarenta y cinco grados. Si queremos saltar tres lados, el arco es de tres octavos, ciento treinta y cinco grados, y la mitad son sesenta y siete y medio.
+
+La regla general dice así: el ángulo de contacto es ciento ochenta multiplicado por el salto y dividido por el número de lados. En el hexágono, saltando dos lados, ciento ochenta por dos entre seis da sesenta, la estrella de David. En el cuadrado, saltando uno, cuarenta y cinco, la cuadrícula girada.
+
+En el octógono hay más saltos posibles. Saltando dos lados, el ángulo es de cuarenta y cinco grados y salen dos cuadrados superpuestos, la estrella de ocho más sencilla, la que en Marruecos y en al Ándalus se ve por todas partes. Saltando tres, sesenta y siete y medio, la estrella aguda que acabamos de ver.
+
+Y en el decágono, saltando tres lados, ciento ochenta por tres entre diez da cincuenta y cuatro grados. Recordemos ese número, porque volverá a aparecer más adelante.
+
+Y si en el octógono saltamos un solo lado, el ángulo es de veintidós grados y medio, y lo que sale es otro octógono, más pequeño y girado, sin puntas. Cada salto da su propia figura, y entre un salto y el siguiente quedan todas las estrellas intermedias, que no son regulares pero sí perfectamente simétricas.
+
+Con esta regla, el artesano sabía de antemano qué ángulo poner para que la estrella saliera regular, y cualquier otro ángulo daba estrellas igual de exactas, pero de puntas más finas o más gruesas.
+
+@@ e13 | compas | {"S": [0, 2, 3, 5, 7]}
+¿Y cómo se lleva un ángulo de sesenta y siete grados y medio al papel, sin transportador? Con el compás, por el camino que ya conocemos: levantando perpendiculares y partiendo ángulos por la mitad.
+
+En el punto medio del lado levantamos la perpendicular, con dos arcos de igual abertura a un lado y otro del punto, como hemos hecho tantas veces. Ya tenemos noventa grados.
+
+Partimos ese ángulo recto por la mitad: un arco con centro en el punto medio corta el lado y la perpendicular, y desde esos dos cortes trazamos dos arcos iguales que se cruzan. La recta que pasa por el cruce forma cuarenta y cinco grados con el lado.
+
+Volvemos a partir por la mitad, ahora el ángulo que queda entre los cuarenta y cinco y la perpendicular, y obtenemos sesenta y siete grados y medio. Son dos bisectrices, nada más.
+
+En la práctica, el artesano no repetía esto en cada lado. Bastaba con construir la estrella en un solo octógono y trasladarla, o mejor aún, con unir los puntos medios saltando de tres en tres, que es exactamente lo mismo y no exige medir ningún ángulo.
+
+@@ e13b | octogono | {"S": [1, 3, 6, 8, 10]}
+Y el mosaico de octógonos y cuadrados, ¿cómo se dibuja con regla y compás? Hay una construcción muy antigua que solo usa una cuadrícula. Partimos de una red de cuadrados grandes, que serán las celdas del mosaico.
+
+Clavamos el compás en una esquina de un cuadrado y lo abrimos hasta el centro del cuadrado, es decir, media diagonal. Trazamos un arco que corta los dos lados que salen de esa esquina. Hacemos lo mismo desde las otras tres esquinas.
+
+Los ocho cortes que han quedado sobre los lados son los vértices de un octógono regular. ¿Por qué regular? Porque cada esquina recorta un triángulo rectángulo e isósceles, y la medida de media diagonal está elegida justo para que el lado del octógono sea igual a los trozos que quedan en las esquinas cortadas.
+
+Al repetirlo en todos los cuadrados de la red, entre cuatro octógonos vecinos queda un hueco cuadrado, pequeño y girado. Ya tenemos el mosaico de octógonos y cuadrados, sin haber medido un solo ángulo.
+
+Y sobre ese mosaico, con los puntos medios y los saltos de tres en tres, la estrella de ocho aparece sola. Todo el panel, desde la cuadrícula hasta la última estrella, se hace con una regla, un compás y un poco de paciencia.
+
+@@ e14 | borrar | {"S": [0, 2, 4, 6]}
+Fijémonos ahora en el último paso, el de borrar, que es el que da al resultado su aspecto de magia. Partimos del mosaico de octógonos y cuadrados con sus rayos a sesenta y siete grados y medio.
+
+Primero borramos los lados de las baldosas, que han cumplido su función. Lo que queda es una red de líneas rectas que van de punto medio a punto medio, cruzándose en equis, y que ya no deja adivinar el mosaico.
+
+Después, cada línea se ensancha hasta convertirse en una cinta con dos orillas. En el próximo episodio veremos cómo se decide en cada cruce qué cinta pasa por encima y cuál por debajo, que es lo que da a la lacería su apariencia de tejido.
+
+Y ya tenemos un panel completo, construido con un mosaico de dos piezas, un ángulo y un gesto repetido. El artesano no necesitaba memorizar el dibujo de la estrella: le bastaba con saber qué mosaico usar y qué ángulo poner.
+
+@@ e15 | rotulo | {"t": "El dibujo hereda la simetría", "s": "los mismos giros y espejos que el mosaico"}
+Hay una consecuencia de todo esto que merece una pausa. Como cada baldosa recibe exactamente el mismo tratamiento, el dibujo de estrellas tiene, por lo menos, todas las simetrías del mosaico que lo engendró: los mismos giros, los mismos espejos y la misma celda que se repite. Si el mosaico tiene centros de giro de un octavo de vuelta, las estrellas también los tienen. Es una garantía de exactitud que no depende de la habilidad de la mano, y explica por qué los paneles de lacería, por grandes que sean, nunca se tuercen ni se descuadran. El trabajo difícil, el de pensar el diseño, se hace una sola vez, en el mosaico; lo demás es repetir con cuidado.
+
+@@ e16 | capitulo | {"n": "Tercera parte", "t": "Un gesto, muchos mosaicos"}
+El método no se limita a los tres mosaicos más sencillos. Funciona con cualquier mosaico, y cada uno da su propia familia de estrellas.
+
+@@ e17 | galeria | {"m": [["3.6.3.6", 60], ["3.12.12", 75], ["4.6.12", 75], ["3.4.6.4", 60], ["dual:3.3.4.3.4", 60]], "notas": ["triángulos y hexágonos", "triángulos y dodecágonos", "cuadrados, hexágonos y dodecágonos", "triángulo, cuadrado, hexágono, cuadrado", "pentágonos irregulares"], "S": [0, 1, 4, 5, 6]}
+Con el mosaico que alterna triángulos y hexágonos aparece una red de estrellas de seis puntas que se tocan por las puntas, separadas por triángulos, un dibujo muy frecuente en celosías de madera.
+
+Con el mosaico de triángulos y dodecágonos aparecen estrellas de doce puntas, grandes y luminosas, enlazadas por los triángulos que quedan entre ellas. Aquí funciona bien un ángulo mayor, de setenta y cinco grados, que afila las puntas. Y no es un número caprichoso: ciento ochenta por cinco entre doce da exactamente setenta y cinco, de modo que la estrella de doce sale regular, uniendo cada punto medio con el que está cinco lados más allá.
+
+Con cuadrados, hexágonos y dodecágonos juntos, y el mismo ángulo de setenta y cinco grados, las estrellas de doce se rodean de estrellas de seis y de cuatro, y el dibujo se vuelve más rico, con tres tamaños de estrella que conviven en armonía.
+
+Con el mosaico de triángulos, cuadrados y hexágonos, el que parecía una flor de pétalos cuadrados, aparecen estrellas de seis rodeadas de una corona de pequeñas figuras, como un encaje.
+
+Y el método no exige que los polígonos sean regulares. Con el mosaico de pentágonos iguales que vimos en el episodio anterior, el de tres ángulos de ciento veinte grados y dos rectos, sale un dibujo de estrellas alargadas que no se parece a nada de lo anterior. Los artesanos aprovecharon mucho esta libertad, y usaron mosaicos de polígonos irregulares pensados a propósito para obtener las estrellas que querían.
+
+@@ e18 | rotulo | {"t": "Del mosaico a la estrella, y al revés", "s": "se elegía el mosaico pensando en la estrella"}
+Esto invierte la manera de pensar el diseño. El artesano no empezaba por el mosaico para ver qué estrella salía, sino al revés: si quería una estrella de diez y otra de cinco, buscaba un mosaico con decágonos y pentágonos, y rellenaba los huecos con las piezas irregulares que hiciera falta, cuidando que todas tuvieran lados de la misma longitud y ángulos emparentados con los de las estrellas. Ya vimos en el episodio anterior que los decágonos y los pentágonos regulares no pueden cubrir el plano ellos solos: siempre queda algún hueco que no encaja. Por eso hacían falta piezas de relleno, con formas menos evidentes pero con los mismos lados y con ángulos que fueran múltiplos de treinta y seis grados. Las piezas del mosaico se convertían así en un vocabulario oculto, que el ojo del espectador ya no ve, pero que gobierna todo el dibujo.
+
+@@ e19 | teselas | {"S": [0, 1, 3]}
+El ejemplo más famoso de ese vocabulario son las piezas que los especialistas llaman girih, una palabra persa que significa nudo. Son cinco piezas con todos los lados iguales: un decágono regular, un pentágono regular, un hexágono alargado, una pieza con forma de pajarita y un rombo. Todos sus ángulos son múltiplos de treinta y seis grados, la décima parte de la vuelta.
+
+Con esas cinco piezas se pueden formar mosaicos muy variados, y cada pieza lleva dentro sus líneas de lacería, trazadas desde el centro de cada lado con el mismo ángulo de cincuenta y cuatro grados, el del decágono saltando tres lados. Como el ángulo es el mismo en todas, las líneas pasan de una pieza a otra sin quebrarse, sea cual sea la manera en que se junten.
+
+En dos mil siete, el físico Peter Lu y el cosmólogo Paul Steinhardt publicaron en la revista Science que muchos diseños de estrellas de diez puntas, a partir del siglo trece, se explican muy bien con estas cinco piezas. Mostraron que en el santuario de Darb i Imam, en la ciudad iraní de Isfahán, terminado en mil cuatrocientos cincuenta y tres, las piezas se combinan en dos tamaños, unas dentro de otras, y dan un dibujo que se parece mucho a los mosaicos sin repetición que los matemáticos estudiaron cinco siglos después. Ese parecido se ha discutido mucho, y lo dejaremos para otra ocasión, pero el uso de las piezas como andamio está bien documentado.
+
+@@ e19b | rotulo | {"t": "Del compás al ordenador", "s": "Kaplan, 2005: un mosaico y un ángulo como datos"}
+El método tiene una ventaja que no podían imaginar ni los artesanos ni Hankin: es tan regular que un ordenador lo ejecuta sin dudar. En dos mil cinco, Craig Kaplan, profesor en la universidad canadiense de Waterloo, presentó un programa que recibe un mosaico cualquiera y un ángulo de contacto, y devuelve el dibujo de lacería entero, con sus cintas entrelazadas. Moviendo el ángulo con el ratón, el dibujo cambia a la vista, como en las escenas de este episodio, que se han dibujado precisamente así. También el programa con el que se redibujan las láminas de Bourgoin, del que hablaremos dentro de un momento, lleva dentro una prueba con este método, y lo que salió de esa prueba es una de las lecciones más interesantes de todo el trabajo.
+
+@@ e20 | dospuntos | {"S": [0, 2, 6, 9]}
+Hay todavía otra variante del método, que da algunos de los diseños más elegantes. En lugar de hacer salir los dos rayos del mismo punto medio, los hacemos salir de dos puntos separados, uno a cada lado del centro del lado, a la misma distancia.
+
+Ahora, en el lado ya no se cruzan dos líneas en equis. Cada uno de los dos puntos recibe una línea que llega de una baldosa y rebota hacia la otra, como una uve, y entre las dos uves queda un pequeño hueco. Las estrellas se encogen un poco y se separan, y entre ellas aparecen piezas nuevas.
+
+Bonner llama a estos diseños de dos puntos, y los considera una de las grandes familias de la lacería. La distancia entre los dos puntos es un segundo número que se puede mover, igual que el ángulo, y con los dos a la vez las posibilidades se multiplican.
+
+Con regla y compás no añade ninguna dificultad: basta con llevar con el compás la misma distancia a un lado y otro de cada punto medio, y trazar desde allí los rayos con el ángulo de siempre, paralelos a los que habríamos trazado desde el centro.
+
+Si los separamos poco, el dibujo se parece mucho al original, con las equis abiertas por la mitad. Si los separamos mucho, las estrellas se encogen y entre ellas florecen figuras que antes no existían.
+
+@@ e21 | familias | {"S": [1, 3, 7, 8, 10]}
+Bonner organiza los diseños de la técnica poligonal según el ángulo con que se cruzan las dos líneas en cada punto medio, medido hacia el interior de la baldosa. En el mosaico de octógonos y cuadrados, si las líneas se cruzan con un ángulo agudo de cuarenta y cinco grados, habla de un diseño agudo. Y aquí viene una sorpresa: ese diseño agudo es precisamente el de la estrella de ocho clásica, la de sesenta y siete grados y medio.
+
+Si las líneas se cruzan en ángulo recto, el diseño es medio: es el de octógonos y cruces que salía con cuarenta y cinco grados.
+
+Hay una manera sencilla de reconocerlo a simple vista: el ángulo de cruce es ciento ochenta menos dos veces el ángulo de contacto. Con sesenta y siete y medio de contacto, el cruce es de cuarenta y cinco; con cuarenta y cinco, de noventa. Cuanto más se clavan los rayos hacia dentro, más cerrado es el cruce.
+
+Si se cruzan con un ángulo obtuso, de ciento treinta y cinco grados, que corresponde a un ángulo de contacto de veintidós grados y medio, el diseño es obtuso, con figuras anchas y redondeadas que se tocan por las puntas.
+
+A esas tres familias se añade la de dos puntos que acabamos de ver. Cada sistema de mosaicos tiene sus cuatro familias, con los ángulos propios de su número de lados: en los diseños de cinco y de diez, por ejemplo, los cruces son de treinta y seis, setenta y dos y ciento ocho grados.
+
+Lo importante es que las cuatro familias salen del mismo mosaico: un artesano que dominara un solo mosaico tenía a su alcance, cambiando el ángulo o separando los puntos, cuatro diseños emparentados pero distintos.
+
+@@ e22 | capitulo | {"n": "Cuarta parte", "t": "Lo que se sabe y lo que no"}
+Llegados aquí, conviene preguntarse qué hay de cierto en todo esto. ¿Es así como trabajaban de verdad los artesanos, o es una manera moderna de explicar unos dibujos que se hicieron de otro modo?
+
+@@ e23 | rotulo | {"t": "Las pruebas", "s": "rollos de patrones con sus líneas de construcción"}
+La prueba más sólida son los rollos de patrones que se han conservado, como el rollo de Topkapi, que se guarda en Estambul y que probablemente se hizo en Irán a finales del siglo quince. Lo estudió a fondo la historiadora Gülru Necipoglu en un libro de mil novecientos noventa y cinco. Algunos de sus dibujos llevan, por debajo del trazo en tinta negra, líneas finas marcadas con punta seca y contornos de puntos rojos que dibujan precisamente polígonos como los girih. Es decir, el artesano trazaba primero el mosaico y después la lacería, tal como suponía Hankin. El rollo mide cerca de treinta metros y nunca lleva medidas ni explicaciones escritas: solo dibujos, pensados para alguien que ya sabía leerlos. Era, probablemente, el cuaderno de referencia de un taller, del que un maestro sacaba los trazados para pasarlos a escala real.
+
+@@ e24 | rotulo | {"t": "Pero no todo se explica así", "s": "otras construcciones: circunferencias, radios, lados prolongados"}
+Pero no todo se explica así. Hay diseños, sobre todo los de rosetas de muchas puntas o los de cintas con ganchos, que se construyen mejor de otras maneras: dividiendo la circunferencia en muchas partes y prolongando los lados de polígonos regulares, o trazando circunferencias y radios alrededor de cada centro, como hicimos en los primeros episodios. Es muy probable que los maestros combinaran varias técnicas, y que eligieran la que mejor servía a cada diseño. Los propios defensores del método poligonal lo reconocen: es una herramienta poderosa, no una llave universal.
+
+@@ e25 | rotulo | {"t": "Una prueba con las láminas de Bourgoin", "s": "las estrellas sí; el resto, de otra manera"}
+El proyecto de redibujar con exactitud las láminas de Jules Bourgoin, el francés que publicó en mil ochocientos setenta y nueve ciento noventa láminas de lacería, hizo una prueba con seis de ellas. Se intentó obtener cada lámina entera con el método de los polígonos en contacto, probando más de cuarenta mosaicos y todos los ángulos posibles. Ninguna salió entera. Las estrellas centrales sí aparecían, exactas, pero el resto del dibujo pedía polígonos irregulares hechos a medida, o era otra cosa: lados prolongados de polígonos que no se dibujan, o una rejilla de circunferencias y radios. Lo veremos con calma en la próxima temporada, dedicada precisamente a leer esas láminas.
+
+@@ e26 | rotulo | {"t": "Para probar en casa", "s": "un mosaico, un ángulo y un lápiz"}
+Si alguien quiere probarlo, basta con papel cuadriculado. Se toma el suelo de cuadrados que ya viene impreso, se marcan los centros de los lados y, desde cada uno, se trazan las dos diagonales que van a los centros de los lados vecinos. Sale la cuadrícula girada. Si en cambio se trazan líneas más empinadas, que crucen el cuadrado y lleguen más allá, aparecen las estrellas de cuatro puntas. Con papel de triángulos, que también se vende, se puede hacer lo mismo con hexágonos y estrellas de seis: se agrupan los triángulos de seis en seis para formar hexágonos, se marcan los centros de sus lados y se unen saltando de dos en dos. Y quien quiera la estrella de ocho puede dibujar primero los octógonos con el compás, recortando las esquinas de los cuadrados como hemos visto, y unir luego los puntos medios de tres en tres. En pocos minutos se entiende, con la mano, lo que a Hankin le costó años ver en los muros.
+
+@@ e26b | rotulo | {"t": "Una gramática escondida", "s": "el mosaico, el ángulo y la familia"}
+Visto en conjunto, el método se parece a una gramática. El mosaico es el vocabulario: decide qué estrellas habrá y dónde estarán sus centros. El ángulo es el estilo: decide si las estrellas serán finas o gruesas, agudas u obtusas. Y la variante de dos puntos es una especie de figura retórica, que abre los cruces y deja respirar al dibujo. Con pocos elementos se obtiene una variedad casi infinita, y todo lo que sale es correcto por construcción, porque hereda las propiedades del mosaico. Quizá por eso la lacería pudo extenderse durante siglos desde Asia central hasta al Ándalus: no hacía falta copiar los dibujos uno a uno, bastaba con transmitir el método y un repertorio de mosaicos. Un aprendiz que dominara el gesto podía reconstruir un diseño que solo hubiera visto una vez, y también inventar otros nuevos.
+
+@@ e27 | lista | {"t": "Lo que hemos aprendido", "items": ["Hankin, 1925: polígonos en contacto", "dos rayos desde el centro de cada lado", "ángulo = 180 × salto : lados", "cualquier mosaico, también irregular", "girih, dos puntos y las familias de Bonner"], "S": [0, 1, 2, 3, 4]}
+Recapitulemos. Ernest Hankin, un bacteriólogo inglés en la India, propuso en mil novecientos veinticinco que muchos diseños de lacería nacen de una red escondida de polígonos en contacto. El método consiste en trazar dos rayos desde el centro de cada lado y prolongarlos hasta que se corten. El ángulo que da una estrella regular es ciento ochenta por el salto, dividido por el número de lados, y cualquier otro ángulo da variantes igual de exactas. Funciona con cualquier mosaico, regular o irregular, y por eso el artesano elegía el mosaico pensando en la estrella que quería. Y las piezas girih, los diseños de dos puntos y las cuatro familias de Bonner muestran cuánto da de sí un único gesto.
+
+@@ e28 | cinta | {"final": true}
+Ya tenemos las estrellas y las líneas que las enlazan. Lo que les falta para ser lacería de verdad es el tejido: que cada línea sea una cinta que pasa alternativamente por encima y por debajo de las que encuentra a su paso. Eso es lo que veremos en el próximo episodio, el último de esta temporada, y descubriremos que esa alternancia, que parece una decisión del artista, en realidad siempre es posible.
+
+@@ e29 | fin | {"t": "Próximos episodios", "items": ["Por encima y por debajo", "Un francés que dibujaba lazos", "Espejos, giros y deslizamientos"], "desde": 10}
+Gracias por acompañarnos.

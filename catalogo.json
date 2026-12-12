@@ -649,10 +649,69 @@
             {
               "id": "gi09",
               "titulo": "De los polígonos a las estrellas",
-              "descripcion": "El método de los polígonos en contacto: desde el centro de cada lado salen dos rayos, se prolongan hasta cortarse y aparecen las estrellas; cómo un solo ángulo cambia por completo el diseño.",
-              "estado": "pendiente",
+              "descripcion": "El método de los polígonos en contacto, que propuso en 1925 el bacteriólogo Ernest Hankin desde Agra: desde el centro de cada lado salen dos rayos, se prolongan hasta cortarse y aparecen las estrellas. El cuadrado paso a paso; cómo un solo ángulo transforma los mosaicos de cuadrados, hexágonos y octógonos; la regla 180 × salto : lados (el ángulo tangente-cuerda) y los 67,5 grados con dos bisectrices; el mosaico 4.8.8 con el compás desde una cuadrícula; la simetría heredada; otros mosaicos, también irregulares; las piezas girih (Lu y Steinhardt, 2007); los diseños de dos puntos y las cuatro familias de Bonner; el rollo de Topkapi y los límites del método.",
+              "estado": "publicado",
               "formato": "video",
-              "estilo": "animado"
+              "estilo": "animado",
+              "archivo": "https://caducidad.github.io/EPISODIOS_2/media/gi09-de-los-poligonos-a-las-estrellas.mp4",
+              "audio": "https://caducidad.github.io/EPISODIOS_2/media/gi09-de-los-poligonos-a-las-estrellas.m4a",
+              "guion": "guiones/gi09-de-los-poligonos-a-las-estrellas.txt",
+              "duracion": "30 min",
+              "fecha": "2026-12-12",
+              "fuentes": [
+                {
+                  "titulo": "Ernest Hanbury Hankin (Wikipedia)",
+                  "url": "https://en.wikipedia.org/wiki/Ernest_Hanbury_Hankin"
+                },
+                {
+                  "titulo": "E. H. Hankin, bacteriólogo (The Victorian Web)",
+                  "url": "https://victorianweb.org/victorian/science/biology/bacteriology/hankin.html"
+                },
+                {
+                  "titulo": "C. S. Kaplan, Islamic Star Patterns from Polygons in Contact (Graphics Interface 2005)",
+                  "url": "https://cs.uwaterloo.ca/~csk/publications/Papers/kaplan_2005.pdf"
+                },
+                {
+                  "titulo": "Graphics Interface 2005: ficha del artículo de Kaplan",
+                  "url": "https://graphicsinterface.org/proceedings/gi2005/gi2005-22"
+                },
+                {
+                  "titulo": "C. S. Kaplan, tesis sobre patrones de estrellas islámicos",
+                  "url": "https://cs.uwaterloo.ca/~csk/other/phd/kaplan_diss_starpatterns_print.pdf"
+                },
+                {
+                  "titulo": "J. Bonner, Islamic Geometric Patterns (Springer, 2017)",
+                  "url": "https://link.springer.com/book/10.1007/978-1-4419-0217-7"
+                },
+                {
+                  "titulo": "Hankin: polígonos en contacto (GeoGebra)",
+                  "url": "https://www.geogebra.org/m/p5phabrn"
+                },
+                {
+                  "titulo": "Lu y Steinhardt, Decagonal and Quasi-crystalline Tilings in Medieval Islamic Architecture (Science, 2007)",
+                  "url": "https://www.science.org/doi/10.1126/science.1135491"
+                },
+                {
+                  "titulo": "Girih tiles (Wikipedia)",
+                  "url": "https://en.wikipedia.org/wiki/Girih_tiles"
+                },
+                {
+                  "titulo": "Topkapı Scroll (Wikipedia)",
+                  "url": "https://en.wikipedia.org/wiki/Topkap%C4%B1_Scroll"
+                },
+                {
+                  "titulo": "Islamic geometric patterns (Wikipedia)",
+                  "url": "https://en.wikipedia.org/wiki/Islamic_geometric_patterns"
+                },
+                {
+                  "titulo": "Inscribed angle y ángulo tangente-cuerda (Wikipedia)",
+                  "url": "https://en.wikipedia.org/wiki/Inscribed_angle"
+                },
+                {
+                  "titulo": "Fatehpur Sikri (Wikipedia)",
+                  "url": "https://en.wikipedia.org/wiki/Fatehpur_Sikri"
+                }
+              ]
             },
             {
               "id": "gi10",
