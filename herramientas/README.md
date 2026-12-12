@@ -27,7 +27,8 @@ python3 musica.py trabajo/musica.wav
 python3 mezclar.py trabajo/narracion.wav trabajo/musica.wav <id>-<slug>.m4a
 ```
 
-Todos los episodios son vídeo, con su audio aparte para el botón "Solo escuchar". El guion lleva escenas
+Todos los episodios son vídeo, sin audio aparte (desde el 12-12-2026): el `.m4a` de `mezclar.py` es solo la pista de
+sonido del vídeo y no se publica. El guion lleva escenas
 (`@@ id | tipo | {json}`, tipos en la cabecera de `video_ligero.py`); `narrar.py` deja `escenas.json` con sus duraciones:
 
 ```bash

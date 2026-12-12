@@ -58,11 +58,6 @@
   .ep.pendiente h4 { color: var(--muted); font-weight: 500; }
   .player { margin-top: 10px; }
   .player audio, .player video { width: 100%; border-radius: 10px; }
-  .segs { display: inline-flex; border: 1px solid var(--line); border-radius: 10px; overflow: hidden; margin-bottom: 8px; }
-  .seg { font-size: .88rem; padding: 7px 14px; border: 0; background: var(--card); color: var(--ink); cursor: pointer; }
-  .seg + .seg { border-left: 1px solid var(--line); }
-  .seg[aria-pressed="true"] { background: var(--accent); color: #fff; }
-  .nota-oir { font-size: .8rem; color: var(--muted); margin: 6px 0 0; }
   .actions { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 8px; }
   .btn { font-size: .88rem; padding: 7px 12px; border-radius: 10px; border: 1px solid var(--line); background: var(--card);
     color: var(--ink); text-decoration: none; cursor: pointer; }
@@ -193,8 +188,7 @@
   }
 
   function medio(ep, tipo, autoplay) {
-    var src = (tipo === "audio" && ep.audio) ? ep.audio : ep.archivo;
-    var m = el(tipo, { controls: "", preload: autoplay ? "auto" : "none", src: src });
+    var m = el(tipo, { controls: "", preload: autoplay ? "auto" : "none", src: ep.archivo });
     if (tipo === "video") m.setAttribute("playsinline", "");
     var ultimo = 0;
     m.addEventListener("loadedmetadata", function () {
@@ -221,30 +215,7 @@
 
   function reproductor(ep) {
     var caja = el("div", { class: "player" });
-    if (ep.formato !== "video") { caja.appendChild(medio(ep, "audio", false)); return caja; }
-    var modo = leer(KEY_MODO, "video");
-    var bVer = el("button", { class: "seg", type: "button", text: "Ver vídeo" });
-    var bOir = el("button", { class: "seg", type: "button", text: "Solo escuchar" });
-    var hueco = el("div");
-    caja.appendChild(el("div", { class: "segs" }, [bVer, bOir]));
-    caja.appendChild(hueco);
-    function poner(nuevo, desdeClic) {
-      var actual = hueco.firstChild, sonando = false;
-      if (actual) {
-        sonando = !actual.paused;
-        guardar(KEY_POS + ep.id, actual.currentTime);
-        actual.pause(); actual.removeAttribute("src"); actual.load();
-      }
-      modo = nuevo; if (desdeClic) guardar(KEY_MODO, modo);
-      bVer.setAttribute("aria-pressed", String(modo === "video"));
-      bOir.setAttribute("aria-pressed", String(modo === "audio"));
-      hueco.innerHTML = "";
-      hueco.appendChild(medio(ep, modo, sonando));
-      if (modo === "audio") hueco.appendChild(el("p", { class: "nota-oir", text: "Modo solo escuchar: sigue sonando con la pantalla apagada." }));
-    }
-    bVer.addEventListener("click", function () { if (modo !== "video") poner("video", true); });
-    bOir.addEventListener("click", function () { if (modo !== "audio") poner("audio", true); });
-    poner(modo, false);
+    caja.appendChild(medio(ep, ep.formato === "video" ? "video" : "audio", false));
     return caja;
   }
 
@@ -274,8 +245,7 @@
       });
       var acciones = el("div", { class: "actions" }, [
         marcar,
-        el("a", { class: "btn", href: ep.archivo, download: "", text: ep.audio ? "Descargar vídeo" : "Descargar" }),
-        ep.audio ? el("a", { class: "btn", href: ep.audio, download: "", text: "Descargar audio" }) : null,
+        el("a", { class: "btn", href: ep.archivo, download: "", text: "Descargar" }),
         ep.guion ? el("a", { class: "btn", href: "leer.html?id=" + encodeURIComponent(ep.id), text: "Transcripción" }) : null
       ]);
       hijos.push(acciones);
