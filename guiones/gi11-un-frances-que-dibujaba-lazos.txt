@@ -1,0 +1,217 @@
+@@ e01 | titulo | {"t": "Un francés que dibujaba lazos", "s": "Geometría islámica · Temporada dos · Episodio once"}
+Un francés que dibujaba lazos.
+
+@@ e02 | rotulo | {"t": "Un libro de dibujos", "s": "ciento noventa láminas publicadas en París en mil ochocientos setenta y nueve"}
+Empezamos una temporada nueva, y con ella cambiamos de manera de trabajar. Hasta ahora hemos construido los dibujos desde cero: el compás, la regla, la red, los polígonos escondidos y las cintas que pasan por encima y por debajo. A partir de hoy vamos a hacer algo distinto, que se parece más al trabajo de un detective que al de un dibujante: vamos a leer dibujos que hizo otra persona hace casi siglo y medio, y a averiguar cómo se construyeron.
+
+Esos dibujos están en un libro publicado en París en mil ochocientos setenta y nueve. Se titula Los elementos del arte árabe, con un subtítulo que lo dice todo: el trazado de los entrelazados. Tiene muy poco texto y ciento noventa láminas, cada una con uno o dos patrones de lacería dibujados con una precisión admirable, y muchas de ellas con unas líneas de puntos muy finas que dejan ver por dónde empezó el dibujante.
+
+Su autor fue un arquitecto francés llamado Jules Bourgoin. Hoy vamos a conocerlo: quién era, qué vio en sus viajes, por qué dedicó media vida a dibujar ornamentos ajenos y para quién hizo este libro. Y en la segunda mitad del episodio aprenderemos a mirar una lámina como la miraría un constructor: dónde está la pieza que se repite, dónde están los centros, qué hay debajo de las líneas de puntos.
+
+@@ e03 | capitulo | {"n": "Primera parte", "t": "Un arquitecto en Oriente"}
+Empecemos por el hombre, porque su biografía explica en buena parte cómo es su libro.
+
+@@ e04 | persona | {"n": "Jules Bourgoin", "r": "arquitecto, dibujante y teórico del ornamento", "a": "Joigny, 1838 · Saint-Julien-du-Sault, 1908"}
+Jules Bourgoin nació el doce de diciembre de mil ochocientos treinta y ocho en Joigny, una pequeña ciudad de Borgoña, a orillas del río Yonne, unos ciento cincuenta kilómetros al sureste de París. Se formó como arquitecto en la Escuela de Bellas Artes de París, la gran escuela oficial de la época, donde los alumnos aprendían a dibujar copiando los órdenes clásicos, las columnas y los capiteles de los templos griegos y romanos.
+
+Para un joven arquitecto de mediados del siglo diecinueve, lo normal habría sido viajar a Italia y a Grecia para estudiar esas ruinas de cerca. Bourgoin también lo hizo, y años después dedicaría páginas enteras al ornamento clásico. Pero el viaje que le cambió la vida fue otro.
+
+En mil ochocientos sesenta y tres, con veinticuatro años, lo enviaron a Alejandría para vigilar las obras del consulado de Francia. Las fuentes no coinciden del todo en cuánto tiempo pasó allí en aquel primer viaje, pero la mayoría habla de unos tres años, hasta mil ochocientos sesenta y seis, con estancias en El Cairo y viajes por Palestina.
+
+@@ e05 | mapa | {"vista": "todo", "puntos": [["Joigny", 3.4, 48.0, 0, "d"], ["Alejandría", 29.9, 31.2, 1, "i"], ["El Cairo", 31.2, 30.0, 2, "b"], ["Damasco", 36.3, 33.5, 5, "d"]], "rutas": [[0, 1, 1], [1, 2, 2], [0, 3, 5]], "pie": "Los viajes de Bourgoin"}
+Para hacerse una idea de lo que suponía aquel viaje, conviene mirar el mapa. De Borgoña a Marsella en tren, y de Marsella a Alejandría en barco de vapor, una travesía de casi una semana por el Mediterráneo.
+
+En El Cairo, Bourgoin encontró algo que no había visto en ninguna academia: una ciudad llena de mezquitas, madrasas y fuentes públicas de los siglos trece, catorce y quince, con puertas de madera taraceada, púlpitos de cedro, celosías, pavimentos de mármol y techos pintados, todo cubierto de lazos geométricos.
+
+Lo que más le llamó la atención no fue la grandeza de los edificios, sino el ornamento, y en particular esos entrelazados de cintas que se repiten sin fin. Llenó una docena de cuadernos de croquis y muchas hojas sueltas con dibujos tomados del natural: detalles de puertas, de paneles, de suelos, de ventanas.
+
+Años después volvería a Oriente dos veces más. Entre mil ochocientos setenta y cuatro y mil ochocientos setenta y cinco estuvo en Damasco, y entre mil ochocientos ochenta y mil ochocientos ochenta y cuatro, otra vez en El Cairo, en una etapa de la que hablaremos enseguida.
+
+@@ e06 | tiempo | {"desde": 1830, "hasta": 1910, "hitos": [[1838, "nace en Joigny", 0, 1], [1863, "Alejandría", 1, -1], [1873, "Los artes árabes", 2, 1], [1875, "Damasco", 4, -2], [1879, "las 190 láminas", 5, 2], [1880, "El Cairo", 6, -1], [1892, "Compendio", 8, 1], [1908, "muere", 9, -1]]}
+Vamos a ordenar su vida en una línea del tiempo, porque cada etapa deja un libro.
+
+Al volver de su primer viaje, Bourgoin preparó una obra grande, publicada por entregas a partir de mil ochocientos sesenta y ocho y terminada en mil ochocientos setenta y tres, titulada Los artes árabes. Son unas noventa láminas, muchas en color, sobre arquitectura, carpintería, bronces, techos, mármoles, pavimentos y vidrieras de El Cairo, con un prólogo del arquitecto Eugène Viollet le Duc, una de las figuras más influyentes de la arquitectura francesa de su tiempo.
+
+Ese mismo año, mil ochocientos setenta y tres, publicó un libro de otro tipo, una Teoría del ornamento, donde intentaba explicar el ornamento de todas las épocas a partir de unos pocos elementos geométricos, casi como un gramático que busca las reglas de una lengua.
+
+Después pidió volver a Oriente. Tuvo que insistir: según los estudiosos de su obra, no consiguió la misión que buscaba hasta la tercera solicitud, y por fin, entre mil ochocientos setenta y cuatro y mil ochocientos setenta y cinco, pudo trabajar en Damasco.
+
+En mil ochocientos setenta y nueve publicó el libro que nos interesa, Los elementos del arte árabe, con sus ciento noventa láminas de entrelazados, y al año siguiente una Gramática elemental del ornamento, pensada para la enseñanza.
+
+Entre mil ochocientos ochenta y mil ochocientos ochenta y cuatro vivió de nuevo en El Cairo. Allí participó en la puesta en marcha de la Misión arqueológica francesa que dirigía el egiptólogo Gaston Maspero, de la que fue durante un tiempo subdirector, y formó parte del comité creado para conservar los monumentos de arte islámico de la ciudad.
+
+De esa etapa sale su última gran obra sobre el mundo islámico, el Compendio del arte árabe, publicado en cuatro volúmenes entre mil ochocientos ochenta y nueve y mil ochocientos noventa y dos, con unas trescientas láminas de levantamientos y detalles.
+
+Bourgoin pasó sus últimos años retirado en Saint Julien du Sault, muy cerca de su ciudad natal, y murió allí el cuatro de febrero de mil novecientos ocho. Entre mil ochocientos noventa y uno y mil ochocientos noventa y tres había vendido buena parte de sus dibujos a la Biblioteca Nacional de Francia y al Ministerio de Bellas Artes. Gracias a esas ventas, esos dibujos se conservan hoy.
+
+@@ e07 | rotulo | {"t": "Copiar a los artesanos", "s": "en Damasco dibujó las construcciones que usaban los artesanos de su tiempo"}
+De todas esas etapas, la de Damasco tiene un detalle que nos importa mucho. Según los historiadores que han estudiado sus papeles, muchos de los dibujos que trajo de allí no son levantamientos arqueológicos de monumentos antiguos, sino copias de las construcciones geométricas que usaban los artesanos damascenos de su propio tiempo, en pleno siglo diecinueve.
+
+Es decir, Bourgoin no solo miraba los muros: también miraba cómo trabajaban los carpinteros y los canteros vivos, qué trazaban primero, de qué red partían, dónde apoyaban el compás. Esa curiosidad por el método, más que por el monumento, es lo que distingue su libro de láminas de los álbumes de ornamento que se publicaban por entonces en toda Europa.
+
+Porque en aquella época el ornamento islámico estaba de moda. Los diseñadores de papel pintado, de azulejos, de tejidos y de muebles buscaban motivos exóticos, y se publicaban colecciones lujosas de dibujos copiados de la Alhambra, de El Cairo o de Estambul. Casi todas enseñaban el resultado: el dibujo terminado, a menudo en color, para copiarlo tal cual.
+
+Bourgoin quería otra cosa. Quería enseñar cómo se trazan esos dibujos, por qué son como son y qué reglas los sostienen, de modo que quien aprendiera el método pudiera hacer dibujos nuevos, y no solo copiar los viejos.
+
+@@ e08 | capitulo | {"n": "Segunda parte", "t": "El trazado de los entrelazados"}
+Vamos ahora con el libro.
+
+@@ e09 | fecha | {"a": "1879", "t": "Los elementos del arte árabe", "s": "el trazado de los entrelazados · Firmin Didot, París · 190 láminas"}
+Lo publicó en mil ochocientos setenta y nueve la casa Firmin Didot de París, una de las grandes editoriales e imprentas de Francia, especializada en libros cuidados. El volumen tiene una introducción breve, de unas cuarenta y siete páginas, y después las láminas, numeradas de la una a la ciento noventa.
+
+Por esos años Bourgoin daba clases sobre la historia y la teoría del ornamento en la Escuela de Bellas Artes de París, y el libro tiene algo de manual para esas clases. Pero no es un manual al uso. El texto es más bien una reflexión teórica sobre los estilos del ornamento, y las láminas apenas llevan explicaciones: un número en una esquina y el dibujo.
+
+Las láminas están ordenadas por familias. Primero vienen los patrones más sencillos, de estrellas de seis puntas y hexágonos, sobre una red de triángulos; luego los de estrellas de ocho, sobre una red de cuadrados; después los de doce, los de diez y los más complicados, con rosetas de muchas puntas, arcos y laberintos. Es un orden pensado para aprender, de lo simple a lo difícil.
+
+Muchas láminas tienen una sola figura que ocupa todo el marco, pero algunas tienen dos, una encima de otra, y a veces la segunda es una variación de la primera: el mismo trazado con otras líneas, o con arcos donde antes había rectas.
+
+Y en un buen número de ellas, Bourgoin dejó a la vista, en una esquina o por debajo del dibujo, unas líneas de puntos muy tenues. Son las líneas de construcción: la red de la que parte el dibujo, los espejos, alguna circunferencia, y a veces una pequeña cruz en cada punto donde hay que apoyar la aguja del compás. Son, por así decirlo, el andamio que el arquitecto no quitó del todo.
+
+@@ e10 | rotulo | {"t": "Un libro que sigue vivo", "s": "reeditado en Nueva York en mil novecientos setenta y tres"}
+El libro tuvo una vida curiosa. En Francia, las clases de Bourgoin se recibieron con reservas: a algunos contemporáneos les parecían demasiado abstractas, y él respondía que no buscaba ninguna aplicación inmediata, sino entender. Su ambición teórica, la de encontrar una especie de gramática universal del ornamento, despertó más escepticismo que entusiasmo.
+
+Pero las láminas sobrevivieron a la teoría. En mil novecientos setenta y tres, una editorial de Nueva York especializada en reediciones baratas de libros antiguos publicó todas las láminas en un volumen de bolsillo, con un título en inglés que se puede traducir como patrones y diseños geométricos árabes. Esa edición, que todavía se vende, ha pasado por las manos de miles de diseñadores, artistas, matemáticos y aficionados de todo el mundo.
+
+Hoy las láminas de Bourgoin son una especie de lengua común. En una gran base de datos de patrones islámicos que mantiene en internet el investigador británico Brian Wichmann, con fotografías de David Wade, muchos patrones se citan directamente por su número de lámina: el patrón de la lámina ciento dieciocho, el de la lámina treinta. Su propio manual reconoce que llamar a un patrón por su lámina de Bourgoin quizá sea la mejor manera de nombrarlo.
+
+Y hay un misterio que sigue abierto: de dónde sale cada lámina. Bourgoin no indicó casi nunca el monumento del que tomaba cada dibujo, y muchos se han quedado sin origen conocido. Para algunos se han encontrado parientes muy cercanos en El Cairo: en esa misma base de datos, un patrón de la lámina ciento sesenta y nueve aparece fotografiado en la mezquita de al Muayyad, y otro de la ciento doce, en la puerta de un púlpito del mausoleo del imán al Shafií. Pero para otras láminas no se conoce ningún original, y es posible que algunas sean variaciones del propio Bourgoin o copias de trazados de taller.
+
+En dos mil quince, un grupo de historiadoras del arte francesas publicó un libro colectivo dedicado a él, con un título que resume bien su recorrido: de Oriente a la matemática del ornamento.
+
+@@ e11 | capitulo | {"n": "Tercera parte", "t": "Cómo se mira una lámina"}
+Ahora, lo práctico. Vamos a aprender a mirar una lámina como la mira alguien que quiere reconstruirla, y para eso usaremos la primera del libro.
+
+@@ e12 | lamina | {"S": [0, 3, 4, 6]}
+Una lámina de Bourgoin es una hoja grande, más alta que ancha, con un marco de doble línea alrededor y el número arriba, en la esquina derecha. Dentro del marco, el dibujo ocupa todo el espacio y se corta en los bordes, como si fuera una ventana abierta sobre un muro infinito.
+
+Ese corte en los bordes es la primera lección. Lo que vemos no es una composición cerrada, como un cuadro, sino un trozo de un dibujo que podría seguir para siempre en todas direcciones.
+
+La figura de arriba de la lámina uno es esta: hexágonos regulares que se tocan por las puntas y, entre ellos, estrellas de seis puntas. Las líneas son rectas largas que atraviesan el dibujo de lado a lado.
+
+Si nos fijamos bien, por debajo del dibujo se adivina algo más: una red de triángulos trazada con puntos, muy tenue. Es la red de construcción, y enseguida veremos para qué sirve.
+
+Antes de tocar nada, lo primero es mirar qué se repite.
+
+@@ e13 | celdab | {"S": [0, 2, 4, 6]}
+Elegimos una estrella cualquiera y buscamos la estrella más próxima que esté exactamente en la misma posición, con las puntas orientadas igual. Desde la primera hasta la segunda hay un desplazamiento, una flecha, y ese desplazamiento lleva todo el dibujo sobre sí mismo: cada línea cae encima de otra línea.
+
+Buscamos ahora otra flecha en otra dirección que haga lo mismo. Con esas dos flechas se forma un paralelogramo, en este caso un rombo de ángulos de sesenta y ciento veinte grados, que llamaremos la celda.
+
+La celda es la pieza mínima del dibujo: todo el patrón se obtiene copiando lo que hay dentro de ella y desplazándolo una y otra vez, como baldosas iguales que cubren el suelo sin dejar huecos.
+
+Aquí la celda es pequeña y contiene solo una estrella y un par de hexágonos, pero en otras láminas es mucho más grande y encierra docenas de piezas. Encontrarla bien es el primer paso de cualquier lectura, y equivocarse es muy fácil: si elegimos dos flechas demasiado largas, la celda sale doble, y todo lo que hagamos después saldrá torcido o con piezas de más.
+
+Hay un truco sencillo para comprobarla: la celda buena tiene siempre el área más pequeña posible. Si dentro de nuestro rombo encontramos dos estrellas en la misma posición, la celda es demasiado grande.
+
+Si tenemos el libro a mano, hay una manera muy práctica de hacerlo. Ponemos encima de la lámina un papel de calco, marcamos con un punto el centro de una estrella y repasamos unas pocas líneas a su alrededor. Luego deslizamos el calco, sin girarlo, hasta que el punto caiga sobre el centro de otra estrella y las líneas repasadas coincidan otra vez con la lámina. El camino que ha recorrido el punto es una de las flechas de la celda.
+
+@@ e14 | centrosb | {"S": [0, 1, 4, 6, 7]}
+El segundo paso es buscar los centros de giro, los puntos alrededor de los cuales podemos girar el dibujo sin que cambie.
+
+El más evidente es el centro de cada estrella. Si clavamos allí un alfiler y giramos el dibujo un sexto de vuelta, sesenta grados, todas las líneas vuelven a caer sobre líneas. Decimos que es un centro de orden seis, porque con seis giros iguales damos la vuelta completa.
+
+Pero hay más. En el centro de cada hexágono, el dibujo se puede girar un tercio de vuelta, ciento veinte grados, y coincide consigo mismo: es un centro de orden tres. Y en el punto donde se tocan dos hexágonos, a medio camino entre dos centros de orden tres, el dibujo coincide consigo mismo con media vuelta: es un centro de orden dos.
+
+Estos tres tipos de centros están siempre en el mismo sitio de la celda: los de orden seis en las esquinas del rombo, los de orden tres en los centros de sus dos triángulos y los de orden dos en los puntos medios de sus lados.
+
+Esta es la red de seis, la que ya conocemos de la primera temporada, la de las circunferencias iguales que se cortan en sus centros. Casi todas las láminas de estrellas de seis y de doce puntas viven sobre ella.
+
+Con el calco también se encuentran los centros de giro: clavamos un alfiler en el punto que sospechamos y giramos el papel. Si las líneas repasadas vuelven a coincidir con la lámina antes de dar la vuelta completa, el punto es un centro, y el número de veces que coinciden en una vuelta es su orden.
+
+@@ e15 | espejob | {"S": [1, 3, 5]}
+El tercer paso son los espejos. Una recta es un espejo del dibujo si, al doblar el papel por ella, cada línea cae exactamente sobre otra.
+
+En esta lámina hay espejos por todas partes: las rectas que unen dos centros de orden seis, y también las que van de un centro de orden seis al centro de orden tres más próximo. Por cada centro de orden seis pasan seis espejos, separados por ángulos de treinta grados.
+
+Con los espejos ocurre algo muy útil para quien quiere reconstruir el dibujo. Los espejos parten la celda en triángulos pequeños, todos iguales, y basta con conocer lo que hay dentro de uno solo de ellos: el resto del dibujo sale reflejando ese trocito una y otra vez.
+
+En esta lámina, ese triángulo mínimo tiene un ángulo de treinta grados, otro de sesenta y otro de noventa, y dentro de él solo hay dos o tres trozos de recta. Así, un dibujo que parecía complicado se reduce a muy poca información: dos o tres segmentos y unas reglas de copia. En el próximo episodio hablaremos con calma de los distintos tipos de simetría, porque no todas las láminas tienen espejos, y algunas engañan.
+
+@@ e16 | punteada | {"S": [1, 4, 6, 8, 10]}
+Ahora sí, las líneas de puntos. En esta lámina, Bourgoin dibujó debajo del patrón la red de triángulos equiláteros, la misma que hemos encontrado buscando los centros: sus vértices son los centros de orden seis.
+
+¿Cómo se pasa de esa red al dibujo? La respuesta, que el proyecto que está redibujando las láminas de Bourgoin ha comprobado con una precisión de milésimas, es sorprendentemente sencilla.
+
+Tomamos el centro de un triángulo, que es un centro de orden tres. Abrimos el compás hasta la mitad de la distancia que lo separa del centro del triángulo vecino, y trazamos una circunferencia.
+
+En esa circunferencia inscribimos un hexágono regular, con tres de sus vértices justo en los puntos medios de los lados del triángulo, que son los centros de orden dos, y los otros tres a medio camino hacia los vértices de la red. Como el lado de un hexágono regular es igual al radio de su circunferencia, basta con llevar esa abertura de compás seis veces alrededor.
+
+Repetimos lo mismo en el centro de cada triángulo. Los hexágonos vecinos se tocan exactamente por las puntas, en los centros de orden dos, y allí sus lados se cruzan y siguen en línea recta. Alrededor de cada vértice de la red, los seis hexágonos que lo rodean dejan un hueco con forma de estrella de seis puntas.
+
+Y eso es todo: la estrella no se dibuja, aparece sola. Ningún número, ninguna medida tomada con la regla graduada: solo la red, los centros y una abertura de compás que sale de la propia red. Todas las líneas del dibujo miden exactamente lo mismo, la mitad de la distancia entre dos centros de orden tres.
+
+Esta es la manera de pensar que Bourgoin quería enseñar, y es la que vamos a usar toda la temporada: buscar la red, los centros y los espejos, y después preguntarse qué circunferencias y qué rectas, apoyadas en esos puntos, generan el dibujo.
+
+@@ e16b | red6b | {"S": [1, 3, 5]}
+Merece la pena detenerse un momento en cómo se traza esa red de triángulos sobre una hoja en blanco, o sobre un muro, porque es el punto de partida de muchísimas láminas.
+
+Se empieza con una recta horizontal y un punto sobre ella. Con el compás abierto a la medida que queramos para el lado de la red, apoyamos la aguja en el punto y marcamos un segundo punto sobre la recta, y luego un tercero, y un cuarto, siempre con la misma abertura.
+
+Desde dos puntos consecutivos trazamos dos arcos con esa misma abertura: se cortan por encima de la recta en un punto que forma con ellos un triángulo equilátero, porque sus tres lados miden lo mismo, la abertura del compás. Repitiendo el paso con cada pareja de puntos obtenemos una segunda fila de puntos, desplazada media medida, y desde ella una tercera, y así hasta cubrir la superficie.
+
+Al unir los puntos con la regla en las tres direcciones aparece la red completa. Es la misma construcción que vimos en la primera temporada con las circunferencias iguales, y no exige más que un compás que no se mueva: si la abertura cambia un poco a mitad de camino, el error se acumula fila tras fila, y por eso los artesanos usaban compases de punta fija o plantillas.
+
+@@ e17 | lam42 | {"S": [1, 3, 4, 6, 8, 10]}
+Veamos un segundo ejemplo, de otra familia. La lámina cuarenta y dos es un patrón de estrellas de ocho puntas sobre una red de cuadrados, y también deja ver por debajo una construcción de puntos, esta vez con circunferencias.
+
+Aquí la celda es un cuadrado. En sus esquinas y en su centro hay centros de orden cuatro, donde el dibujo coincide consigo mismo con un cuarto de vuelta, y en los puntos medios de sus lados, centros de orden dos.
+
+Con la aguja en un centro de orden cuatro trazamos una circunferencia que pase por los cuatro centros de orden dos más cercanos. Su radio es exactamente la mitad del lado de la celda.
+
+Dividimos esa circunferencia en ocho partes iguales, empezando por los centros de orden dos, lo que con regla y compás es fácil: basta con trazar las diagonales del cuadrado. Las diagonales cortan la circunferencia en cuatro puntos más, a medio camino entre los centros de orden dos, y entre unos y otros la dividen en ocho arcos iguales de cuarenta y cinco grados. Y ahora unimos cada uno de esos ocho puntos con el que está tres lugares más allá, saltando dos.
+
+Sale una estrella de ocho puntas muy afilada, la que en los libros de geometría se llama estrella de ocho de salto tres. Hacemos lo mismo en el centro de cada cuadrado y después, como Bourgoin, borramos unos tramos de las estrellas y prolongamos otros hasta los de las vecinas, de modo que en las esquinas de la red aparecen figuras nuevas.
+
+Otra vez, ninguna medida: todo sale de la red. El proyecto que reconstruye las láminas comprobó que esta construcción coincide con la tinta de la lámina en prácticamente el cien por cien de su superficie.
+
+Fijémonos en que las dos láminas de hoy, tan distintas a primera vista, se construyen con la misma idea: una red, un círculo alrededor de cada centro con un radio que dicta la propia red, y unas rectas apoyadas en puntos de ese círculo. No todas las láminas son tan amables, y en los próximos episodios veremos casos en que el radio no sale de ninguna construcción conocida, o en que el dibujo esconde polígonos que nunca se trazaron. Pero el camino para leerlas es siempre el mismo.
+
+@@ e18 | capitulo | {"n": "Cuarta parte", "t": "Siglo y medio después"}
+¿Por qué un libro de dibujos de hace siglo y medio sigue siendo la colección de referencia? Y ¿qué significa reconstruir una lámina hoy?
+
+@@ e19 | escaneo | {"lam": [1, 42], "S": [0, 7]}
+Así es la lámina uno tal y como se imprimió en mil ochocientos setenta y nueve. Las dos figuras, una encima de otra: la de hexágonos y estrellas que acabamos de construir y, debajo, una de estrellas de seis puntas con lados de arco, que veremos más adelante en la temporada.
+
+Si nos acercamos, se distinguen las líneas de puntos de la red de triángulos, muy tenues, por debajo de las líneas firmes del dibujo. Al pie de la lámina, en letra pequeña, aparece el nombre del taller que la imprimió.
+
+Las láminas se grabaron y se imprimieron en papel, y el papel, con el tiempo y con la humedad, se estira un poco, unas décimas por ciento, y no siempre igual en todas las direcciones. Además, al escanear el libro, cada hoja queda ligeramente girada o deformada. Por eso, leer una lámina no es tan simple como medir con una regla sobre la imagen: hay que saber corregir esas pequeñas deformaciones.
+
+Y aquí está la lámina cuarenta y dos, la de las estrellas de ocho. Con buena vista se adivinan las circunferencias de puntos alrededor de algunos centros.
+
+@@ e20 | rotulo | {"t": "Ciento catorce reglas", "s": "cada lámina convertida en una construcción exacta y comprobada"}
+Desde hace unas semanas, el proyecto que ya hemos mencionado otras veces, el que está redibujando las láminas de Bourgoin con su propio taller digital, trabaja cada noche sobre los escaneos de las ciento noventa láminas. Cada hoja está escaneada en escala de grises con unos cuatro mil setecientos por siete mil píxeles, de modo que un trazo de la lámina ocupa varios píxeles de ancho.
+
+El objetivo es convertir cada patrón en lo que el proyecto llama una regla: una descripción geométrica exacta, con la celda, la simetría y las rectas o circunferencias que generan el dibujo, de modo que el patrón se pueda redibujar a cualquier tamaño, sin manchas ni deformaciones.
+
+A día de hoy hay ciento catorce reglas, y ciento trece están comprobadas. Para cada una se miden dos cosas sobre la parte central de la lámina. La primera, qué parte de la tinta de Bourgoin queda cubierta por la regla: si la regla se deja líneas sin explicar, esa cifra baja. La segunda, qué parte de la regla cae sobre tinta: si la regla se inventa líneas que no están, es esta la que baja. Una regla buena tiene las dos cerca del cien por cien.
+
+La única que sigue pendiente es la de unas cintas dobles paralelas que el método todavía no sabe leer. Y algunas reglas son exactas, como las dos que hemos construido hoy, mientras que otras tienen todavía una medida tomada de la lámina, sin construcción conocida con regla y compás, que hay que decidir con cuidado.
+
+@@ e21 | rotulo | {"t": "Por qué Bourgoin", "s": "precisión, método y una colección casi completa"}
+¿Por qué Bourgoin, y no otra colección? Por tres razones.
+
+La primera es la precisión. Bourgoin era arquitecto, acostumbrado a dibujar con regla, escuadra y compás, y sus láminas son exactas hasta un punto asombroso para la época. Cuando se superpone una regla bien hecha sobre la lámina, las líneas coinciden en casi toda la hoja con un error de un par de píxeles en una imagen de siete mil.
+
+La segunda es el método. Las líneas de puntos que dejó a la vista son una pista que casi ninguna otra colección ofrece: nos dicen por dónde empezó el dibujo.
+
+La tercera es la variedad. Ciento noventa láminas recorren casi todas las familias de la lacería clásica: estrellas de seis, de ocho, de doce y de diez, rosetas, arcos, laberintos sobre rejillas finas, y hasta estrellas de nueve puntas que no se pueden construir con regla y compás. Es una enciclopedia en dibujos.
+
+Y tiene también sus límites, que conviene decir. Bourgoin redibujaba: a veces regularizaba lo que veía, otras veces combinaba ideas o inventaba variantes. Sus láminas no son fotografías de monumentos, sino interpretaciones de un arquitecto del siglo diecinueve, y por eso, cuando se puede, hay que contrastarlas con los edificios reales.
+
+Además, Bourgoin dibujó líneas, no cintas. Sus láminas son el esqueleto del lazo, sin anchura y sin cruces por encima y por debajo, y dejan al artesano decisiones como el ancho de la cinta, el entrelazado y el color. Eso, que podría parecer una carencia, es justo lo que las hace tan útiles para nosotros: son el trazado puro, lo que vimos en el episodio anterior que había que hacer antes de pensar en las cintas.
+
+@@ e22 | lista | {"t": "Qué mirar en una lámina", "items": ["el trozo de un dibujo infinito", "la celda: la pieza que se repite", "los centros de giro: de orden 6, 4, 3 y 2", "los espejos", "las líneas de puntos: la red y el compás"], "S": [1, 2, 3, 4, 5]}
+Antes de terminar, recapitulemos qué hay que mirar en una lámina. Primero, que es un trozo de un dibujo infinito, cortado por el marco.
+
+Segundo, la celda, la pieza mínima que se repite por desplazamiento, con cuidado de no tomarla doble.
+
+Tercero, los centros de giro y su orden: seis, cuatro, tres o dos, según cuántas veces haya que girar para dar la vuelta completa.
+
+Cuarto, los espejos, que reducen todo el dibujo a un triángulo pequeño con muy pocas líneas.
+
+Y quinto, si Bourgoin las dejó, las líneas de puntos, que delatan la red y los puntos donde se apoyó el compás.
+
+Con estas cinco cosas, un dibujo que parecía un laberinto se convierte en una construcción que se puede repetir con regla y compás, sobre el papel o sobre un muro, a cualquier tamaño.
+
+@@ e23 | fin | {"t": "Próximos episodios", "items": ["Espejos, giros y deslizamientos", "Leer una lámina", "Polígonos que no se ven"], "desde": 12}
+En el próximo episodio nos detendremos en la simetría: los espejos, los giros y un movimiento menos conocido, el reflejo con desplazamiento, y aprenderemos a distinguir a simple vista los tipos de repetición que aparecen en las láminas, incluidos los que engañan. Después veremos cómo se pasa, paso a paso, de un dibujo impreso a una regla exacta, y descubriremos que muchas estrellas de Bourgoin esconden polígonos que nunca llegó a dibujar. Gracias por acompañarnos, y hasta el próximo episodio.

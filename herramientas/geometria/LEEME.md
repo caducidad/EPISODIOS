@@ -56,6 +56,12 @@ y el **compás** dibujado en azul tenue. Las construcciones se dibujan mientras 
   `relieve`, `colorear` (dos colores por vecindad, por tipo de pieza, cintas de colores) y `astillas`. Su función
   `tejer` entrelaza cualquier conjunto de polilíneas con esa regla.
   `rayos_poli(v, ángulo, delta)` da los caminos de cualquier polígono, también con dos puntos de contacto.
+- `animar_gi11.py`: tipos de gi11 (Jules Bourgoin y cómo se mira una lámina): `lamina` (la hoja con marco y número,
+  el trozo de un dibujo infinito), `celdab` (flechas de traslación y celda doble), `centrosb` (centros de orden 6, 3 y
+  2), `espejob` (espejos y triángulo mínimo), `punteada` (la regla exacta de b001a: hexágonos de radio a/(2√3) en los
+  centros de orden 3), `red6b` (la red de triángulos con compás), `lam42` (la regla exacta de b042: estrella {8/3} de
+  radio 1/2 y sus aristas por simetría p4m) y `escaneo` (una lámina escaneada como papel, con zoom lento; carpeta en
+  `LAMINAS_BOURGOIN`).
 - `teselados.py`: los once teselados de Kepler, el de ladrillos y sus duales, calculados desde los vértices (las
   aristas son los pares a distancia 1 y las caras salen recorriendo el grafo plano).
 - `tiempos.py`: después de `narrar.py`, da el instante en que empieza cada frase, para sincronizar.

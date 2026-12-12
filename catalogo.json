@@ -771,9 +771,43 @@
               "id": "gi11",
               "titulo": "Un francés que dibujaba lazos",
               "descripcion": "Jules Bourgoin (1838–1908) y Les Éléments de l'Art Arabe: le trait des entrelacs (1879): quién era, qué vio y midió en sus viajes, cómo y para quién publicó sus 190 láminas, y por qué un libro de dibujos de hace siglo y medio sigue siendo la colección de referencia. Qué es una lámina y qué hay que mirar en ella: la celda, los centros y la retícula punteada de construcción.",
-              "estado": "pendiente",
+              "estado": "publicado",
               "formato": "video",
-              "estilo": "animado"
+              "estilo": "animado",
+              "archivo": "https://caducidad.github.io/EPISODIOS_2/media/gi11-un-frances-que-dibujaba-lazos.mp4",
+              "guion": "guiones/gi11-un-frances-que-dibujaba-lazos.txt",
+              "duracion": "30 min",
+              "fecha": "2026-12-12",
+              "fuentes": [
+                {
+                  "titulo": "Jules Bourgoin (Wikipedia en francés)",
+                  "url": "https://fr.wikipedia.org/wiki/Jules_Bourgoin"
+                },
+                {
+                  "titulo": "Jules Bourgoin, estudios del Instituto Nacional de Historia del Arte (INHA, OpenEdition)",
+                  "url": "https://books.openedition.org/inha/7030"
+                },
+                {
+                  "titulo": "Jules Bourgoin y el Précis de l'art arabe (INHA, OpenEdition)",
+                  "url": "https://books.openedition.org/inha/4600"
+                },
+                {
+                  "titulo": "Les Arts arabes de Jules Bourgoin (INHA, OpenEdition)",
+                  "url": "https://books.openedition.org/inha/4586"
+                },
+                {
+                  "titulo": "J. Bourgoin, Arabic Geometrical Pattern and Design (Dover, 1973)",
+                  "url": "https://store.doverpublications.com/products/9780486229249"
+                },
+                {
+                  "titulo": "Tiling Search: manual (B. Wichmann y D. Wade)",
+                  "url": "https://tilingsearch.mit.edu/manual.pdf"
+                },
+                {
+                  "titulo": "Tiling Search: la colección de Brian Wichmann",
+                  "url": "https://tilingsearch.mit.edu/Wichmann.html"
+                }
+              ]
             },
             {
               "id": "gi12",
