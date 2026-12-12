@@ -50,6 +50,11 @@ y el **compás** dibujado en azul tenue. Las construcciones se dibujan mientras 
   que se mueve, los vecinos y las equis), `angulo` (un teselado con varios ángulos que cambian sin saltos), `regla`
   (180 × salto : lados con el ángulo tangente-cuerda), `compas` (67,5 grados con dos bisectrices), `octogono` (4.8.8
   desde una cuadrícula), `borrar`, `galeria`, `dospuntos` y `familias` (aguda, media, obtusa y de dos puntos).
+- `animar_gi10.py`: tipos de gi10 (la cinta y el entrelazado): `ancho` (paralelas con compás, inglete sobre la
+  bisectriz), `cruce`, `alternar`, `ajedrez` (regiones de dos colores por paridad y la regla «encima, la que lleva lo
+  oscuro a su derecha»), `ocho`, `negativo`, `tres` (tres líneas por un punto), `nudos` (trébol, nudo en ocho),
+  `relieve`, `colorear` (dos colores por vecindad, por tipo de pieza, cintas de colores) y `astillas`. Su función
+  `tejer` entrelaza cualquier conjunto de polilíneas con esa regla.
   `rayos_poli(v, ángulo, delta)` da los caminos de cualquier polígono, también con dos puntos de contacto.
 - `teselados.py`: los once teselados de Kepler, el de ladrillos y sus duales, calculados desde los vértices (las
   aristas son los pares a distancia 1 y las caras salen recorriendo el grafo plano).

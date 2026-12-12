@@ -1,0 +1,173 @@
+@@ e01 | titulo | {"t": "La cinta que pasa por encima y por debajo", "s": "Geometría islámica · Episodio diez"}
+La cinta que pasa por encima y por debajo.
+
+@@ e02 | rotulo | {"t": "De la línea a la cinta", "s": "lo que le falta a un dibujo de estrellas para ser lacería"}
+En el episodio anterior vimos cómo nacen las estrellas: un mosaico escondido, dos rayos desde el centro de cada lado y un único ángulo que lo decide todo. Al final nos quedaba un dibujo de líneas finas que se cruzan, exacto y armonioso, pero todavía plano, como un esquema en un cuaderno de geometría.
+
+Lo que convierte ese esquema en lacería es una idea sencilla y antiquísima: cada línea se ensancha hasta ser una cinta, y en cada cruce una cinta pasa por encima de la otra. Si además, al recorrer cualquier cinta, los cruces van alternando, encima, debajo, encima, debajo, el dibujo parece un tejido, como una cestería o un encaje. El ojo deja de ver un enjambre de líneas y empieza a seguir caminos, a descubrir anillos que se enlazan y cintas que viajan de una estrella a otra, y el dibujo gana una profundidad que no tenía.
+
+Hoy vamos a ver cómo se dibuja una cinta con regla y compás, cómo se decide quién pasa por encima en cada cruce, y por qué esa alternancia perfecta, que parece fruto de la paciencia del artesano, en realidad está garantizada por un argumento geométrico de una belleza sorprendente. Veremos también cuándo falla, y qué hacían los maestros para dar relieve y color a sus lazos.
+
+@@ e03 | capitulo | {"n": "Primera parte", "t": "Dibujar una cinta"}
+Empecemos por lo más elemental: cómo se pasa de una línea, que no tiene grosor, a una cinta, que sí lo tiene.
+
+@@ e04 | ancho | {"S": [0, 3, 5, 7, 11]}
+Partimos de una línea quebrada, como las que salen del método de los polígonos en contacto: tramos rectos que cambian de dirección en ciertos puntos. Esa línea será el eje de la cinta, su línea central.
+
+Para darle anchura, trazamos a cada lado una paralela a la misma distancia, como los dos bordes de una carretera a ambos lados de la línea discontinua. Con regla y compás se hace así: desde dos puntos del eje levantamos perpendiculares, marcamos sobre ellas con el compás la misma medida, y unimos las marcas. La recta que pasa por las dos marcas es paralela al eje.
+
+El problema aparece en los recodos. Allí, las paralelas de un tramo y las del tramo siguiente se cortan, y hay que decidir dónde termina un borde y empieza el otro. La solución es dejar que cada borde se prolongue hasta encontrarse con el borde del tramo siguiente, como hacen los marcos de los cuadros en sus esquinas.
+
+Ese punto de encuentro está siempre sobre la bisectriz del recodo, la recta que parte el ángulo en dos mitades iguales. Por eso la cinta conserva la misma anchura antes y después de doblar, y la esquina queda limpia, sin muescas ni engrosamientos. Que la anchura sea constante no es un capricho: si una cinta engordara en los recodos, el ojo la leería como dos piezas distintas, y el efecto de tejido se perdería.
+
+Y si el recodo es muy cerrado, como en las puntas de una estrella aguda, el encuentro de los bordes exteriores se aleja mucho del eje, y la punta de la cinta se vuelve larga y afilada. Los artesanos lo sabían, y por eso las cintas de las estrellas muy agudas suelen ser más estrechas.
+
+Hay además una manera más rápida de trazar los bordes, que se usaba mucho en la práctica. Con el compás abierto a la mitad de la anchura de la cinta, se trazan pequeños arcos con centro en varios puntos del eje, y luego se apoya la regla tangente a esos arcos por un lado y por el otro. Las dos rectas que tocan los arcos son los bordes. Es el mismo principio que usa un carpintero cuando desliza un gramil a lo largo de una tabla para marcar una línea paralela al canto.
+
+@@ e05 | cruce | {"S": [0, 1, 3, 5, 8]}
+Ahora, el cruce. Cuando dos líneas se cortan y las convertimos en cintas, sus cuatro bordes se cruzan entre sí y dibujan en el centro un pequeño rombo, la zona que las dos cintas comparten.
+
+Si dejamos todos los bordes dibujados, el cruce parece una red plana, como dos caminos pintados en el suelo que se superponen. Para que una cinta pase por encima de la otra, hay que borrar algo.
+
+Lo que se borra son los dos bordes de la cinta de abajo, justo en el tramo en que atraviesan a la de arriba. La cinta de arriba queda entera, con sus dos orillas continuas, y la de abajo parece meterse por debajo y salir por el otro lado.
+
+Hay dos maneras de hacerlo en cada cruce: puede pasar por encima una cinta o la otra. En un cruce aislado, la elección es libre y da igual. Pero en un dibujo de lacería hay cientos de cruces, y las cintas pasan de uno a otro, de modo que las elecciones dejan de ser independientes.
+
+En la práctica, el artesano dejaba un pequeño hueco a cada lado de la cinta de arriba, de modo que la de abajo se interrumpía un poco antes de tocarla. Ese hueco, de apenas un trazo, es lo que hace que el ojo lea las dos cintas como objetos distintos, uno sobre otro. Sin él, aunque los bordes estén bien borrados, el cruce parece una cinta que se pega a la otra.
+
+@@ e05b | rotulo | {"t": "Primero todo, luego borrar", "s": "cómo se dibuja un cruce a mano"}
+En el papel, el orden de trabajo era casi siempre el mismo. Primero se trazaban todas las cintas completas, con sus dos bordes, como si ninguna pasara por encima de otra. El dibujo quedaba entonces lleno de pequeños rombos en los cruces. Después se recorría cada cinta y, en cada cruce, se decidía cuál quedaba arriba y se borraban los dos tramos de borde de la otra. Al final se repasaba con tinta lo que había quedado. Era un trabajo lento pero mecánico, y lo único que exigía era no equivocarse en la regla que vamos a ver ahora.
+
+@@ e06 | capitulo | {"n": "Segunda parte", "t": "Encima, debajo, encima"}
+Llegamos al corazón del episodio: la regla de la alternancia, y la pregunta de si siempre se puede cumplir.
+
+@@ e07 | alternar | {"S": [0, 2, 3, 8, 10, 12]}
+La regla que siguen casi todos los lazos del mundo islámico, y también los celtas y los de muchas otras tradiciones, es esta: si recorremos una cinta, los cruces se suceden alternando, una vez por encima, la siguiente por debajo, y así sin excepción.
+
+Podemos comprobarlo en el lazo de estrellas de ocho que ya conocemos. Seguimos una cinta con la vista: pasa sobre la primera que encuentra, por debajo de la segunda, otra vez por encima de la tercera, y así hasta que vuelve al punto de partida o sale del cuadro.
+
+El efecto es el de un tejido. Ninguna cinta queda siempre arriba ni siempre abajo, y el conjunto se sostiene, al menos para la vista, como si estuviera trenzado de verdad. De hecho, la palabra lazo, y la persa girih, que significa nudo, aluden a esa misma idea de algo atado y entretejido. Un cesto de mimbre real se sostiene precisamente porque sus fibras alternan, y si una pasara dos veces seguidas por encima, quedaría suelta.
+
+Pero aquí surge una duda razonable. Cada cruce afecta a dos cintas a la vez. Si en un cruce decido que la cinta dorada pasa por encima, eso obliga a que la azul pase por debajo, y esa decisión se propaga por la azul hasta su siguiente cruce, que a su vez afecta a una tercera cinta, y así sucesivamente por todo el dibujo.
+
+¿No podría ocurrir que, después de dar la vuelta a medio dibujo, una cinta llegara a un cruce donde ya se ha decidido lo contrario de lo que su alternancia exige? Sería un callejón sin salida, y obligaría a romper la regla en algún sitio.
+
+La respuesta es que, si el dibujo está hecho de líneas que se cruzan de dos en dos, nunca ocurre. La alternancia siempre es posible, en cualquier dibujo, por enrevesado que sea. Y la razón cabe en un tablero de ajedrez.
+
+@@ e08 | ajedrez | {"S": [0, 3, 5, 8, 10, 11]}
+Fijémonos primero en las regiones que dejan las líneas entre sí, los huecos del dibujo. Vamos a colorearlas con solo dos colores, claro y oscuro, de modo que dos regiones que comparten un borde tengan siempre colores distintos, como las casillas de un tablero de ajedrez.
+
+Para un dibujo cualquiera, eso parece difícil, pero hay un truco infalible. Desde cada región, trazamos un camino hasta muy lejos, fuera del dibujo, y contamos cuántas líneas atraviesa. Si atraviesa un número par, la región es clara; si es impar, oscura.
+
+El número exacto depende del camino elegido, pero su paridad no: cualquier otro camino desde la misma región atraviesa un número de líneas con la misma paridad, porque dos caminos que salen de la misma región forman juntos un circuito cerrado, y un circuito cerrado atraviesa cada línea un número par de veces. Y dos regiones vecinas, separadas por una línea, difieren exactamente en un cruce, de modo que tienen colores distintos.
+
+Ahora viene la regla del entrelazado. En cada cruce se juntan cuatro regiones, dos claras y dos oscuras, en esquinas opuestas. Decidimos que pasa por encima la cinta que, al llegar al cruce, lleva una región oscura a su derecha.
+
+Es fácil comprobar que en cada cruce solo una de las dos cintas cumple esa condición, y que no importa en qué sentido la recorramos: si la recorremos al revés, la región que queda a la derecha es la de la esquina opuesta, que tiene el mismo color.
+
+Y ahora lo decisivo. Al avanzar por una cinta, cada vez que atraviesa un cruce, cruza otra línea, y la región que lleva a su derecha cambia de color. Así que en el cruce siguiente llega con una región clara a la derecha, y pasa por debajo. En el siguiente, otra vez oscura, y por encima. La alternancia sale sola, para todas las cintas a la vez, sin que haya que decidir nada más.
+
+@@ e08b | ocho | {"S": [1, 4, 7]}
+El argumento funciona incluso cuando una cinta se cruza consigo misma. Pensemos en una línea cerrada con forma de ocho, que se corta a sí misma en un único punto. Al recorrerla, pasamos dos veces por ese cruce: la primera vez vamos por encima, y la segunda, cuando volvemos, por debajo. La alternancia se cumple, porque cada cruce cuenta dos veces, una por cada paso.
+
+De aquí sale una consecuencia curiosa, que se puede comprobar en cualquier lazo bien hecho: si una cinta se cierra sobre sí misma formando un anillo, el número de cruces que encuentra en su vuelta es siempre par. Si fuera impar, al volver al punto de partida le tocaría pasar por encima y por debajo a la vez.
+
+Y hay otra consecuencia, muy útil para el artesano. Si dos ayudantes empiezan a entrelazar el mismo panel desde extremos opuestos, cada uno siguiendo la regla de alternar, cuando sus trabajos se encuentren en el centro encajarán, siempre que hayan empezado con la misma elección. El tablero de dos colores es el mismo para los dos, aunque ninguno lo haya dibujado.
+
+@@ e09 | rotulo | {"t": "Siempre es posible", "s": "basta un tablero de dos colores"}
+Este argumento tiene una consecuencia notable: para cualquier dibujo de líneas que se cruzan de dos en dos si es de una sola pieza, hay exactamente dos maneras de entrelazarlo de forma alterna, que son la una el negativo de la otra. Basta cambiar en todos los cruces quién va encima. El artesano no tenía que pensar: le bastaba con decidir el primer cruce y seguir la regla de encima, debajo, encima, porque el propio dibujo garantiza que todo encaja al final. Lo que parecía una hazaña de paciencia es, en realidad, una propiedad de la geometría del plano.
+
+@@ e09b | negativo | {"S": [2, 4]}
+Podemos verlo en el lazo de estrellas de ocho. Este es el entrelazado que sale de la regla con la región oscura a la derecha. Y este otro es el que sale al cambiar los colores del tablero, o, lo que es lo mismo, al poner encima la cinta que lleva la región clara a su derecha.
+
+Los dos son perfectamente alternos, y a primera vista parecen idénticos. Solo si nos fijamos en un cruce concreto vemos que en uno pasa por encima la cinta que en el otro pasa por debajo. En un dibujo con mucha simetría, a menudo uno es la imagen en un espejo del otro, y el artesano podía elegir cualquiera de los dos sin que el conjunto cambiara de carácter.
+
+@@ e09c | rotulo | {"t": "Como un interruptor", "s": "cada línea que se cruza cambia el color"}
+Si el argumento del tablero parece abstracto, se puede pensar en algo cotidiano. Imaginemos que cada línea del dibujo es la puerta de una habitación con un interruptor, y que cada vez que la atravesamos la luz cambia: encendida, apagada, encendida. Al recorrer una cinta, cada cruce es el paso por una puerta, y la luz que llevamos a la derecha cambia en cada uno. Por eso la cinta pasa una vez por encima y otra por debajo: lo que alterna no es una decisión, sino la luz de las habitaciones que va dejando atrás. Y como el estado de cada habitación no depende del camino por el que se llega, todas las cintas se ponen de acuerdo sin necesidad de hablar entre ellas.
+
+@@ e10 | tres | {"S": [1, 3, 6, 8]}
+Pero el argumento tiene una condición, y conviene no pasarla por alto: las líneas tienen que cruzarse de dos en dos. ¿Qué pasa si tres líneas pasan por un mismo punto?
+
+En ese punto se encuentran seis cintas, o mejor dicho, tres cintas que entran y salen. Ninguna de ellas puede pasar a la vez por encima de una y por debajo de otra en un mismo punto sin que el dibujo se vuelva confuso, y la alternancia se rompe.
+
+Esto no es una rareza teórica. En el método de los polígonos en contacto, basta que un ángulo concreto haga coincidir los rayos de tres piezas en el mismo punto para que aparezca un punto triple. Y en el taller digital con el que se redibujan las láminas de Bourgoin, este problema apareció de verdad. En algunas láminas, el dibujo exacto tiene puntos donde se cruzan tres líneas, y el programa avisa de que ahí el entrelazado no puede alternar: esos cruces se quedan planos, sin cinta de arriba ni de abajo.
+
+La solución práctica es separar un poco las tres líneas, de modo que el punto triple se abra en un pequeño triángulo con tres cruces normales de dos en dos. Así el tablero de ajedrez vuelve a funcionar y la alternancia es posible otra vez, a costa de alterar ligeramente el dibujo exacto.
+
+@@ e11 | nudos | {"S": [1, 5, 6, 9, 10]}
+Hay una rama entera de las matemáticas que se ocupa de las cintas que pasan por encima y por debajo: la teoría de nudos. Nació en el siglo diecinueve de una idea curiosa del físico escocés William Thomson, más tarde lord Kelvin, que en mil ochocientos sesenta y siete propuso que los átomos podían ser nudos en el éter, una sustancia que entonces se creía que llenaba el espacio.
+
+La idea se le ocurrió al ver los anillos de humo que su amigo Peter Guthrie Tait, también físico, producía con una caja agujereada en su laboratorio de Edimburgo: anillos que chocaban, rebotaban y vibraban sin deshacerse, como si fueran objetos sólidos. Tait se tomó la idea en serio y dedicó años a clasificar los nudos según su número de cruces. Con la ayuda de dos aficionados, el clérigo Thomas Kirkman y el profesor estadounidense Charles Little, dibujó tablas con cientos de ellos, y se dio cuenta de que los más sencillos se podían dibujar siempre de forma alterna, como los lazos. El nudo más sencillo de todos, el de trébol, tiene tres cruces y se dibuja como una cinta que da tres vueltas alrededor de un centro, pasando encima, debajo, encima. El siguiente, el nudo en forma de ocho, tiene cuatro cruces, y también alterna. Son los dos primeros de cualquier tabla de nudos, y cualquier marinero los conoce.
+
+La teoría de los átomos como nudos se abandonó pronto, pero las tablas de Tait quedaron, y con ellas tres conjeturas sobre los nudos alternos que tardaron un siglo en demostrarse. La primera, que un nudo alterno bien dibujado no se puede dibujar con menos cruces, la probaron en mil novecientos ochenta y siete, de manera independiente, tres matemáticos: Louis Kauffman, Kunio Murasugi y Morwen Thistlethwaite.
+
+El argumento del tablero de ajedrez que hemos visto es uno de los primeros que aprende cualquier estudiante de esta disciplina: cualquier dibujo de un nudo, por complicado que sea, se puede convertir en alterno cambiando algunos cruces.
+
+Los lazos islámicos, con sus cintas infinitas que se repiten por toda una pared, son un caso particular de este mundo, solo que no están hechos de un único nudo cerrado, sino de muchas cintas que se repiten, y que a veces se cierran en anillos y a veces se pierden en el borde del panel.
+
+@@ e12 | capitulo | {"n": "Tercera parte", "t": "Lazos de muchas tradiciones"}
+La alternancia no es exclusiva del arte islámico. Aparece en tradiciones muy distintas, separadas por miles de kilómetros, lo que sugiere que responde a algo muy profundo de cómo vemos.
+
+@@ e13 | tiempo | {"desde": 100, "hasta": 2000, "hitos": [[200, "mosaicos romanos", 0, 1], [709, "Damasco", 1, -1], [715, "Lindisfarne", 2, 2], [800, "Kells", 2, -2], [1000, "Ibn al Bawwab", 3, 1], [1183, "Alepo", 5, 2], [1633, "López de Arenas", 6, 1], [1951, "George Bain", 7, -1]]}
+Los mosaicos romanos de los siglos segundo y tercero ya tienen trenzas y nudos de cintas que alternan, a menudo en las cenefas que rodean las escenas figuradas, hechas con teselas de tres o cuatro colores que dan a cada cinta un aire redondeado, y algunos estudiosos ven en los nudos de los mosaicos romanos de Siria uno de los antecedentes de la lacería islámica. Las celosías de las ventanas de la gran mezquita de Damasco, construida entre setecientos nueve y setecientos quince, ya tienen cintas entrelazadas que forman estrellas de seis puntas.
+
+En el otro extremo de Europa, los monjes de Irlanda y del norte de Inglaterra llenaron sus manuscritos de nudos de cintas que pasan por encima y por debajo con una regularidad asombrosa: los Evangelios de Lindisfarne, de hacia setecientos quince, y el Libro de Kells, de hacia el año ochocientos, son los ejemplos más célebres.
+
+En el mundo islámico, uno de los primeros manuscritos con lacería geométrica es el Corán que copió el calígrafo Ibn al Bawwab en Bagdad en el año mil, que se conserva en Dublín y tiene una página de octógonos entrelazados. Ibn al Bawwab, que murió en mil veintidós, fue uno de los calígrafos más admirados de su tiempo, y su manuscrito muestra que la geometría entrelazada ya formaba parte del arte del libro hace mil años. En el siglo doce, en Alepo, los canteros llegaron a entrelazar piezas de piedra cortadas y encajadas, de modo que una cinta parece pasar de verdad bajo la otra.
+
+En la península ibérica, los carpinteros de lo blanco trazaban sus lazos de madera con cartabones, unas plantillas de ángulo fijo, y el sevillano Diego López de Arenas puso por escrito parte de ese saber en un tratado de mil seiscientos treinta y tres. Y ya en el siglo veinte, el escocés George Bain publicó en mil novecientos cincuenta y uno un libro sobre los métodos de construcción del arte celta, que devolvió la vida a los nudos de cintas en todo el mundo.
+
+El método que Bain reconstruyó a partir de los manuscritos tiene un parecido notable con el de los polígonos en contacto. Se parte de una cuadrícula de puntos, se trazan diagonales entre ellos como si fueran los hilos de un cesto, y luego se cortan y se unen algunas para formar los nudos. La alternancia, de nuevo, sale sola, porque la cuadrícula de diagonales es un tablero de ajedrez inclinado. Es otro camino, desde otra tradición, hacia el mismo tejido.
+
+En la Alhambra conviven las dos maneras de entender el lazo: en los zócalos de alicatado, las líneas entre piezas de colores; en las techumbres de madera, como la del salón de Comares, las cintas de lacería que se cruzan por encima y por debajo sobre un fondo oscuro, formando ruedas de estrellas que parecen girar.
+
+@@ e14 | rotulo | {"t": "Casi siempre alternan", "s": "Grünbaum y Shephard, sobre los lazos islámicos y mudéjares"}
+Los matemáticos Branko Grünbaum y Geoffrey Shephard, que estudiaron a principios de los años noventa los lazos islámicos y mudéjares desde el punto de vista de la simetría, observaron que en la inmensa mayoría de los ejemplos reales las cintas pasan alternativamente por encima y por debajo. Las excepciones existen, pero son raras. La alternancia es, por tanto, una regla casi universal, y no una preferencia de una escuela concreta.
+
+@@ e15 | rotulo | {"t": "No todo lazo es tejido", "s": "a veces la línea es solo una junta entre piezas"}
+Conviene añadir una precisión. No todos los dibujos geométricos islámicos se entrelazan. En los alicatados de cerámica, por ejemplo, el dibujo está hecho de piezas de colores recortadas y encajadas, y la línea es solo la junta entre ellas, sin cinta ni cruces. En otros casos, como muchas celosías de yeso, las cintas se dibujan, pero sin indicar quién va encima. El entrelazado es una opción del artista, que se elige según el material y el efecto que se busca. Allí donde se elige, la regla es casi siempre la misma. El taller digital de las láminas de Bourgoin ofrece precisamente esas dos opciones, el estilo de líneas, exacto y sin cruces, y el de cintas entrelazadas, porque cada una sirve para algo distinto: la primera para estudiar la construcción, la segunda para disfrutar del tejido.
+
+@@ e16 | capitulo | {"n": "Cuarta parte", "t": "Relieve y color"}
+Una vez decidido quién pasa por encima, quedan dos herramientas para que el entrelazado se vea con claridad: el relieve y el color.
+
+@@ e17 | relieve | {"S": [0, 1, 2, 4, 7]}
+El relieve más sencillo es el que ya hemos visto: el pequeño hueco a cada lado de la cinta de arriba. Pero se puede reforzar. Una línea fina por el centro de cada cinta, un recurso muy frecuente en la madera y el yeso, o incluso dos líneas que dividen la cinta en tres bandas, hace que la cinta parezca una tira con dos caras, y que el cruce se lea mejor de lejos.
+
+Otro recurso es la sombra. Si la cinta de abajo se oscurece un poco justo al llegar al cruce, como si la de arriba le diera sombra, el ojo percibe enseguida la profundidad, aunque el dibujo sea plano. Para que funcione, la sombra tiene que ser coherente en todo el panel, como si una sola luz viniera siempre del mismo lado.
+
+En la talla de madera y de yeso, el relieve es real: la cinta de arriba se deja más alta y la de abajo se suele rebajar con la gubia justo antes de pasar por debajo. Así, la luz rasante que entra por una ventana marca las diferencias de altura y el tejido se ve sin necesidad de color.
+
+Y, por último, la anchura de la cinta es una decisión estética de primer orden. Una cinta estrecha deja ver mucho fondo y el dibujo parece ligero, como un encaje. Una cinta ancha ocupa casi todo, y los huecos se convierten en pequeñas piezas de color entre las cintas.
+
+@@ e18 | colorear | {"S": [1, 7, 11, 12]}
+Y aquí reaparece, de manera inesperada, el tablero de ajedrez. Las regiones que quedan entre las cintas se pueden colorear con dos colores de modo que dos vecinas nunca se repitan, y esa coloración es exactamente la misma que garantiza la alternancia del entrelazado. Los dos problemas, el del tejido y el del color, son en el fondo el mismo.
+
+Esto contrasta con un problema famoso. Para colorear un mapa cualquiera, con países de formas arbitrarias, de modo que dos países vecinos nunca compartan color, hacen falta en general cuatro colores, y que siempre bastan cuatro se demostró en mil novecientos setenta y seis con ayuda de un ordenador, después de más de un siglo de intentos. Pero los mapas que forman unas líneas que se cruzan, como los de la lacería, son un caso especial: con dos colores basta siempre, y la demostración cabe en una frase, la de contar cuántas líneas hay que cruzar para salir.
+
+Los artesanos, sin embargo, rara vez se limitaban a dos colores. Preferían dar un color a cada tipo de pieza: todas las estrellas de un color, todos los pequeños cuadrados de otro, y las piezas intermedias de un tercero. Así, el color ayuda a leer la estructura del mosaico escondido, porque las piezas que ocupan el mismo lugar en la celda llevan el mismo color. Si el dibujo tiene un giro de un octavo de vuelta alrededor de cada estrella, el color también lo tiene, y la simetría del conjunto queda intacta. A veces, en cambio, el artista reparte los colores de manera que rompen a propósito una parte de la simetría, por ejemplo alternando dos colores en estrellas idénticas, y el dibujo gana un ritmo nuevo, más lento, como una melodía que se repite cada dos compases en lugar de cada uno.
+
+En los alicatados más elaborados se llegan a usar seis o siete colores distintos, con el blanco, el negro, el verde, el azul y el melado entre los más habituales, y el reparto de colores respeta siempre la simetría del dibujo.
+
+Hay una última posibilidad: colorear las propias cintas. Si cada cinta cerrada lleva su color, se ve cómo los anillos se enlazan unos con otros, como eslabones de una cadena. Es un recurso muy celta, y también aparece en algunos lazos islámicos, sobre todo en los de piedra de dos colores.
+
+@@ e19 | astillas | {"S": [1, 2, 3]}
+Hay un detalle práctico que el proyecto de redibujar las láminas de Bourgoin ha tenido que resolver para un libro de colorear. Al convertir las líneas en cintas, algunos huecos entre ellas se quedan diminutos, como astillas, demasiado pequeños para colorearlos con un lápiz.
+
+La solución que se adoptó es la que habría elegido cualquier artesano: ensanchar la cinta hasta que esas astillas desaparezcan bajo ella. La anchura de la cinta no la fija la geometría, sino el uso, y cada material, cada escala y cada técnica pide la suya. En una celosía de madera, la cinta tiene que ser lo bastante gruesa para no partirse; en un azulejo, lo bastante fina para que el color de las piezas respire; en un manuscrito, el pincel del iluminador marca su propio límite.
+
+Es un buen recordatorio de que la lacería siempre ha vivido entre dos mundos: el de la geometría exacta, que decide dónde van las líneas, y el del oficio, que decide cómo se hacen visibles, con qué grosor, con qué relieve y con qué colores.
+
+@@ e20 | rotulo | {"t": "Para probar en casa", "s": "dos lápices, un dibujo y una regla de tres palabras"}
+Si alguien quiere comprobarlo con sus propias manos, basta con dibujar unas cuantas líneas rectas y unas circunferencias que se crucen al azar en una hoja, procurando que nunca pasen tres por el mismo punto. Primero se colorean las regiones como un tablero, contando desde fuera cuántas líneas hay que atravesar. Después, en cada cruce, se pone encima la línea que lleva la región oscura a su derecha. Al terminar, se recorre cada línea con el dedo y se comprueba que alterna sin una sola excepción. Es un pequeño milagro geométrico que se hace en diez minutos.
+
+@@ e20b | rotulo | {"t": "Cómo mirar un lazo", "s": "seguir una cinta con la vista"}
+Con todo esto, mirar un lazo real se convierte en un pequeño juego. Se elige una cinta en un borde del panel y se sigue con la vista, contando: encima, debajo, encima. Si alguna vez la cuenta falla, merece la pena mirar con atención: puede ser un punto triple, una reparación posterior o una decisión deliberada del artista. Después se puede buscar la estrella principal y adivinar el mosaico escondido: dónde estaban los centros de los lados, qué ángulo se usó y qué piezas de relleno hicieron falta. Poco a poco, el dibujo deja de ser un enjambre de líneas y se convierte en una construcción que se puede leer, paso a paso, como una frase bien escrita. Eso es exactamente lo que haremos en la próxima temporada con las láminas de Bourgoin.
+
+@@ e21 | lista | {"t": "Lo que hemos aprendido", "items": ["la cinta: dos paralelas al eje", "los recodos, sobre la bisectriz", "en cada cruce se borran los bordes de abajo", "el tablero de dos colores garantiza la alternancia", "los puntos triples la rompen"], "S": [0, 1, 2, 3, 4]}
+Recapitulemos. Una cinta se dibuja con dos paralelas al eje, y en cada recodo los bordes se encuentran sobre la bisectriz, de modo que la anchura no cambia. En cada cruce, para que una cinta pase por encima, se borran los bordes de la de abajo. La alternancia, encima, debajo, encima, siempre es posible cuando las líneas se cruzan de dos en dos, porque las regiones del dibujo se pueden colorear como un tablero de ajedrez, y la regla de la región oscura a la derecha da la alternancia para todas las cintas a la vez. Y cuando tres líneas pasan por un mismo punto, la alternancia se rompe, y hay que separarlas un poco.
+
+@@ e22 | cinta | {"final": true}
+Con este episodio termina la primera temporada. Hemos aprendido a dividir la circunferencia, a cubrir el plano, a hacer nacer las estrellas de un mosaico escondido y a tejerlas con cintas que pasan por encima y por debajo. En la segunda temporada vamos a usar todo eso para leer, una a una, las láminas de un libro extraordinario: el que publicó en mil ochocientos setenta y nueve un arquitecto francés llamado Jules Bourgoin, con ciento noventa láminas de lacería. Descubriremos cómo se construye cada una con regla y compás, y qué secretos esconden sus líneas: polígonos que no se ven pero mandan, puntos donde se cruzan tres rectas que fijan las medidas, y rejillas de circunferencias que nadie dibuja en la lámina terminada. Será una temporada más práctica, con el compás en la mano.
+
+@@ e23 | fin | {"t": "Temporada dos", "items": ["Un francés que dibujaba lazos", "Espejos, giros y deslizamientos", "Leer una lámina"], "desde": 11}
+Gracias por acompañarnos.

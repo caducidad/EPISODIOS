@@ -707,10 +707,60 @@
             {
               "id": "gi10",
               "titulo": "La cinta que pasa por encima y por debajo",
-              "descripcion": "De la línea a la cinta: el entrelazado alterno, por qué siempre se puede alternar en un cruce de dos líneas, el relieve y el color.",
-              "estado": "pendiente",
+              "descripcion": "De la línea a la cinta con regla y compás: anchura constante e inglete sobre la bisectriz; el cruce y los bordes que se borran; la regla de alternar encima y debajo; por qué siempre es posible (el tablero de ajedrez de dos colores) y cuándo no (tres líneas por un punto); los nudos de Kelvin y Tait y el teorema de 1987; lazos romanos, celtas, de Damasco, Alepo y la carpintería de lo blanco; relieve, color y astillas.",
+              "estado": "publicado",
               "formato": "video",
-              "estilo": "animado"
+              "estilo": "animado",
+              "archivo": "https://caducidad.github.io/EPISODIOS_2/media/gi10-la-cinta-que-pasa-por-encima-y-por-debajo.mp4",
+              "guion": "guiones/gi10-la-cinta-que-pasa-por-encima-y-por-debajo.txt",
+              "duracion": "29 min",
+              "fecha": "2026-12-12",
+              "fuentes": [
+                {
+                  "titulo": "Tait conjectures (Wikipedia)",
+                  "url": "https://en.wikipedia.org/wiki/Tait_conjectures"
+                },
+                {
+                  "titulo": "Tait's Knot Conjectures (MathWorld)",
+                  "url": "https://mathworld.wolfram.com/TaitsKnotConjectures.html"
+                },
+                {
+                  "titulo": "Alternating knot (Wikipedia)",
+                  "url": "https://en.wikipedia.org/wiki/Alternating_knot"
+                },
+                {
+                  "titulo": "Diagramas coloreables como tablero de ajedrez (arXiv 1901.07406)",
+                  "url": "https://arxiv.org/pdf/1901.07406"
+                },
+                {
+                  "titulo": "B. Grünbaum y G. C. Shephard, Interlace patterns in Islamic and Moorish art",
+                  "url": "https://faculty.washington.edu/moishe/branko/BG187%20Interlace%20patterns.pdf"
+                },
+                {
+                  "titulo": "Diego López de Arenas, Breve compendio de la carpintería de lo blanco (Biblioteca Virtual Miguel de Cervantes)",
+                  "url": "https://www.cervantesvirtual.com/obra/breve-compendio-de-la-carpinteria-de-lo-blanco-y-tratado-de-alarifes-con-la-conclusion-de-la-regla-de-nicolas-tartaglia-y-otras-cosas-tocantes-a-la-geometria-y-puntas-del-compas/"
+                },
+                {
+                  "titulo": "George Bain, Celtic Art: The Methods of Construction (V&A)",
+                  "url": "https://collections.vam.ac.uk/item/O1333184/the-methods-of-construction-of-book-bain-george/"
+                },
+                {
+                  "titulo": "Geometric interlace: stereotomic strapwork in Rum Seljuq Anatolia (Anatolian Studies)",
+                  "url": "https://resolve.cambridge.org/core/journals/anatolian-studies/article/geometric-interlace-a-study-of-the-rise-fall-and-meaning-of-stereotomic-strapwork-in-the-architecture-of-rum-seljuq-anatolia/E0A1C311D845C2ADB75EBAB94FA92C2B"
+                },
+                {
+                  "titulo": "Girih (Wikipedia)",
+                  "url": "https://en.wikipedia.org/wiki/Girih"
+                },
+                {
+                  "titulo": "Strapwork (Wikipedia)",
+                  "url": "https://en.wikipedia.org/wiki/Strapwork"
+                },
+                {
+                  "titulo": "Interlace (art) (Wikipedia)",
+                  "url": "https://en.wikipedia.org/wiki/Interlace_(art)"
+                }
+              ]
             }
           ]
         },
