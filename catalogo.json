@@ -813,9 +813,59 @@
               "id": "gi12",
               "titulo": "Espejos, giros y deslizamientos",
               "descripcion": "La simetría contada sin fórmulas: espejos, giros de media vuelta, de un tercio, de un cuarto y de un sexto, y reflejos con desplazamiento. Cómo se reconoce cada tipo de repetición en una lámina (p6m, p4m, cmm, pmm, p6, p4, p4g) y por qué a veces engaña: rectas largas que fingen un giro de seis o una lámina que parecía rectangular y resultó hexagonal.",
-              "estado": "pendiente",
+              "estado": "publicado",
               "formato": "video",
-              "estilo": "animado"
+              "estilo": "animado",
+              "archivo": "https://caducidad.github.io/EPISODIOS_2/media/gi12-espejos-giros-y-deslizamientos.mp4",
+              "guion": "guiones/gi12-espejos-giros-y-deslizamientos.txt",
+              "duracion": "32 min",
+              "fecha": "2026-12-13",
+              "fuentes": [
+                {
+                  "titulo": "Wallpaper group (Wikipedia)",
+                  "url": "https://en.wikipedia.org/wiki/Wallpaper_group"
+                },
+                {
+                  "titulo": "Crystallographic restriction theorem (Wikipedia)",
+                  "url": "https://en.wikipedia.org/wiki/Crystallographic_restriction_theorem"
+                },
+                {
+                  "titulo": "Evgraf Fedorov (Wikipedia)",
+                  "url": "https://en.wikipedia.org/wiki/Evgraf_Fedorov"
+                },
+                {
+                  "titulo": "D. Joyce, History of the wallpaper groups (Clark University)",
+                  "url": "https://nku.edu/~longa/classes/mat115/days/www2.clarku.edu/~djoyce/wallpaper/history.html"
+                },
+                {
+                  "titulo": "Escher and Tessellation: Islamic Mosaics Are His Alhambra Muse (AramcoWorld, 2023)",
+                  "url": "https://www.aramcoworld.com/articles/2023/escher-alhambra-infinity"
+                },
+                {
+                  "titulo": "Edith Alice Müller (Wikipedia)",
+                  "url": "https://en.wikipedia.org/wiki/Edith_Alice_M%C3%BCller"
+                },
+                {
+                  "titulo": "R. Pérez Gómez, The four regular mosaics missing in the Alhambra (1987)",
+                  "url": "https://sites.uwm.edu/ancel/files/2017/04/Perez-Gomez.Four-regular-mosaics-missing-in-the-Alhambra-1987-2hzk7vy.pdf"
+                },
+                {
+                  "titulo": "B. Grünbaum, What symmetry groups are present in the Alhambra? (Notices of the AMS, 2006)",
+                  "url": "https://faculty.washington.edu/moishe/branko/BG262.Alhambra.pdf"
+                },
+                {
+                  "titulo": "B. L. Bodner, The Planar Crystallographic Groups Represented at the Alhambra (Bridges 2013)",
+                  "url": "https://archive.bridgesmathart.org/2013/bridges2013-225.html"
+                },
+                {
+                  "titulo": "B. Wichmann, The symmetry groups of Islamic patterns (Tiling Search)",
+                  "url": "https://tilingsearch.mit.edu/islamgrp.pdf"
+                },
+                {
+                  "titulo": "Premio Nobel de Química 2011: Dan Shechtman",
+                  "url": "https://www.nobelprize.org/prizes/chemistry/2011/summary/"
+                }
+              ]
             },
             {
               "id": "gi13",

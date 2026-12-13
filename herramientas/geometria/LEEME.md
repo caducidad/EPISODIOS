@@ -62,6 +62,13 @@ y el **compás** dibujado en azul tenue. Las construcciones se dibujan mientras 
   centros de orden 3), `red6b` (la red de triángulos con compás), `lam42` (la regla exacta de b042: estrella {8/3} de
   radio 1/2 y sus aristas por simetría p4m) y `escaneo` (una lámina escaneada como papel, con zoom lento; carpeta en
   `LAMINAS_BOURGOIN`).
+- `animar_gi12.py`: tipos de gi12 (la simetría): `mover` (los cuatro movimientos con una bandera; huellas para el
+  deslizamiento), `ordenes` (molinillos de orden 2, 3, 4 y 6 sobre su red), `cinco` (la restricción cristalográfica con
+  la flecha más corta), `recuento` (barras) y `simetria`, que dibuja cualquier regla exacta de GEOMISLAM y prueba sobre
+  ella giros, espejos y deslizamientos con una copia dorada; lo que no coincide sale en rojo.
+- `reglas_gi.py`: lee las reglas de GEOMISLAM (`REGLAS_GEOMISLAM`), las tiende en pantalla y mide qué parte de su tinta
+  coincide consigo misma tras un movimiento. `simetria_regla.py b027` busca con él los centros de giro, los espejos y
+  los deslizamientos de una regla (lento con celdas giradas: entonces, probar solo los ángulos de su red).
 - `teselados.py`: los once teselados de Kepler, el de ladrillos y sus duales, calculados desde los vértices (las
   aristas son los pares a distancia 1 y las caras salen recorriendo el grafo plano).
 - `tiempos.py`: después de `narrar.py`, da el instante en que empieza cada frase, para sincronizar.

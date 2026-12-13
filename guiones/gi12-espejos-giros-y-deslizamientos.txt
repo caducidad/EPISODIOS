@@ -1,0 +1,235 @@
+@@ e01 | titulo | {"t": "Espejos, giros y deslizamientos", "s": "Geometría islámica · Temporada dos · Episodio doce"}
+Espejos, giros y deslizamientos.
+
+@@ e02 | rotulo | {"t": "Mover sin cambiar", "s": "la simetría, contada sin fórmulas"}
+En el episodio anterior aprendimos a mirar una lámina de Bourgoin con un papel de calco y un alfiler. Deslizábamos el calco hasta que las líneas repasadas volvían a caer sobre la lámina, clavábamos el alfiler y girábamos, y doblábamos el papel por una recta para ver si una mitad cubría la otra. Hoy vamos a ordenar todo eso, porque detrás de esos tres gestos hay una de las ideas más bonitas de la geometría.
+
+La idea es sencilla de decir. Una simetría de un dibujo es un movimiento que lo deja igual: después de moverlo, cada línea cae exactamente donde había otra línea, y si no supiéramos que lo hemos movido, no lo notaríamos. Lo sorprendente es que esos movimientos son muy pocos y que solo se pueden combinar de unas pocas maneras. Esas maneras, además, se pueden contar: para los dibujos que se repiten en todas direcciones sobre un plano, como los de la lacería, son exactamente diecisiete.
+
+En este episodio vamos a ver cuáles son los movimientos y por qué los giros solo pueden ser de media vuelta, de un tercio, de un cuarto o de un sexto. Después veremos quién contó las diecisiete maneras y cómo se reconocen en las láminas de Bourgoin. Y terminaremos con dos láminas que engañan, porque la simetría, a veces, también miente.
+
+@@ e03 | capitulo | {"n": "Primera parte", "t": "Cuatro movimientos"}
+Para ver bien los movimientos necesitamos un dibujo que no tenga ninguna simetría propia. Vamos a usar una pequeña bandera: un mástil con un banderín triangular a un lado y un pie corto al otro.
+
+@@ e04 | mover | {"fase": "a", "S": [0, 2, 4, 8, 10]}
+La bandera sola no se parece a sí misma después de ningún movimiento, salvo el de no moverla, y eso es justo lo que necesitamos para ver con claridad qué hace cada uno.
+
+El primer movimiento es el más sencillo: la traslación. Desplazamos la bandera en línea recta, sin girarla, una cierta distancia, y la dejamos allí. Si repetimos el desplazamiento una y otra vez obtenemos una fila de banderas iguales, todas mirando hacia el mismo lado. Con dos traslaciones en direcciones distintas, la fila se convierte en una red que cubre el plano entero. Eso es lo que tienen en común todos los patrones de la lacería: la celda y sus dos flechas.
+
+El segundo movimiento es el giro. Clavamos un alfiler en un punto, que puede estar dentro o fuera de la bandera, y la hacemos girar alrededor de él. Si giramos media vuelta, la bandera queda cabeza abajo; si repetimos el giro, vuelve a su sitio. Decimos entonces que ese punto es un centro de orden dos, porque con dos giros iguales se completa la vuelta.
+
+Si giramos un tercio de vuelta, ciento veinte grados, necesitamos tres copias para cerrar el círculo, y el punto es un centro de orden tres. Con un cuarto de vuelta salen cuatro banderas, como las aspas de un molinillo, y con un sexto de vuelta salen seis. Fijémonos en un detalle: todas las banderas del molinillo tienen el banderín del mismo lado. Un giro nunca cambia la orientación de un dibujo: si la bandera apuntaba en el sentido de las agujas del reloj, sus copias giradas también apuntan así.
+
+@@ e05 | mover | {"fase": "b", "S": [1, 3, 7, 10]}
+El tercer movimiento es el espejo, que en geometría se llama reflexión. Trazamos una recta y doblamos el papel por ella: la bandera cae al otro lado, pero dada la vuelta, con el banderín hacia el lado contrario. Esa es la gran diferencia con el giro. Por mucho que giremos una bandera sobre la mesa, nunca la convertiremos en su reflejo. Para eso habría que levantarla y darle la vuelta en el aire, como se da la vuelta a una hoja.
+
+El cuarto movimiento es el menos conocido, y es la combinación de los dos anteriores: reflejamos la bandera en una recta y, a continuación, la desplazamos a lo largo de esa misma recta. Se llama reflexión con deslizamiento, o simplemente deslizamiento. Parece un movimiento rebuscado, pero lo hemos visto miles de veces: son las huellas que dejamos al caminar por la arena. Cada pisada es el reflejo de la anterior, el pie izquierdo frente al derecho, y además está un paso más adelante.
+
+Lo interesante de las huellas es que no tienen ningún espejo. Si doblamos el papel por la línea central del camino, el pie izquierdo cae en el hueco entre dos pies derechos, no encima de uno. Solo si, además de doblar, deslizamos medio paso, cada huella cae sobre otra. Por eso el deslizamiento es un movimiento propio y no se puede sustituir por los demás.
+
+@@ e06 | rotulo | {"t": "Solo hay cuatro", "s": "traslación, giro, espejo y deslizamiento"}
+Hay un teorema clásico que dice que no hay más. Cualquier movimiento del plano que conserve las distancias, es decir, que no estire ni encoja nada, es una traslación, un giro, un espejo o un deslizamiento. No existe un quinto tipo. Cuando movemos un calco sobre una lámina, hagamos lo que hagamos, al final del gesto el calco ha hecho una de esas cuatro cosas.
+
+Este teorema tiene una consecuencia práctica muy útil para quien estudia ornamentos: para describir la simetría de un dibujo basta con decir qué traslaciones, qué giros, qué espejos y qué deslizamientos lo dejan igual. Y esos movimientos no se pueden combinar de cualquier manera, porque al hacer uno detrás de otro sale siempre un tercero que también tiene que dejar el dibujo igual.
+
+Por ejemplo, dos espejos que se cortan forman un giro. Si doblamos el papel por una recta y después por otra que la corta con un ángulo de treinta grados, el resultado es un giro de sesenta grados alrededor del punto de corte. Por eso, en las láminas de Bourgoin, donde se cortan seis espejos siempre hay un centro de orden seis. Y dos espejos paralelos forman una traslación del doble de la distancia entre ellos. Todo está trabado con todo, y esa trabazón es la que deja tan pocas posibilidades.
+
+@@ e07 | capitulo | {"n": "Segunda parte", "t": "Dos, tres, cuatro y seis"}
+Antes de contar esas posibilidades, hay una pregunta que se hace casi todo el mundo la primera vez que mira estos dibujos con atención.
+
+@@ e08 | ordenes | {"S": [0, 3, 4, 5, 6]}
+En la lacería hay estrellas de cinco, de siete, de diez y hasta de dieciséis puntas. Sin embargo, los centros de giro de los dibujos que se repiten solo son de orden dos, tres, cuatro o seis. ¿Por qué?
+
+Los cuatro que sí existen se reconocen enseguida. Con un giro de media vuelta, las banderas forman parejas, cabeza con pie. Con un tercio de vuelta forman tríos, como en los centros de los triángulos de una red. Con un cuarto de vuelta, molinillos de cuatro aspas, como en los cuadrados de un tablero. Y con un sexto de vuelta, molinillos de seis, como en los hexágonos de un panal.
+
+Conviene notar que estos órdenes se contienen unos a otros. Un centro de orden seis es también un centro de orden tres y de orden dos, porque dos sextos de vuelta hacen un tercio y tres sextos hacen media vuelta. Cuando hablamos del orden de un centro, nos referimos siempre al mayor.
+
+Una estrella de cinco puntas, en cambio, puede aparecer en un dibujo que se repite, pero el dibujo entero nunca coincide consigo mismo al girarlo un quinto de vuelta alrededor de su centro. Las estrellas de cinco o de diez puntas de los muros siempre están rodeadas de piezas que rompen ese giro. Esto no es una costumbre de los artesanos: es una imposibilidad geométrica, y su demostración es tan corta que vale la pena verla.
+
+@@ e09 | cinco | {"S": [0, 3, 6, 10, 14, 17]}
+Tomemos un dibujo que se repite y fijémonos en todas las copias de un mismo punto, por ejemplo el centro de una estrella. Esas copias forman una red, y entre todas sus flechas hay una que es la más corta posible. Ninguna traslación del dibujo puede ser más corta que esa, porque entonces la flecha más corta sería otra.
+
+Supongamos ahora que el dibujo tuviera un centro de orden cinco. Al girar el dibujo un quinto de vuelta, la flecha más corta tiene que convertirse en otra flecha del dibujo, también traslación, de la misma longitud y girada setenta y dos grados. Girando más veces obtenemos cinco flechas iguales, repartidas como los radios de una estrella de cinco puntas.
+
+Ahora sumamos dos de esas flechas que no sean vecinas, las que forman un ángulo de ciento cuarenta y cuatro grados. La suma de dos traslaciones es otra traslación del dibujo: primero un desplazamiento y luego el otro. Pero como esas dos flechas apuntan casi en direcciones contrarias, la suma es una flecha cortita, de algo más de seis décimas de la flecha original. Hemos encontrado una traslación más corta que la más corta, lo cual es imposible, y por tanto el centro de orden cinco no puede existir.
+
+Con los órdenes mayores que seis el argumento es todavía más directo. Si el giro es de menos de sesenta grados, dos flechas vecinas están muy juntas. La flecha que va de la punta de una a la punta de la otra es entonces más corta que ellas. Otra vez una traslación más corta que la más corta.
+
+Con el giro de un sexto, en cambio, la flecha que une las puntas de dos flechas vecinas mide exactamente lo mismo que ellas, porque forman un triángulo equilátero, y no hay contradicción. Con un cuarto de vuelta, la diagonal es más larga, y con media vuelta las dos flechas están en la misma recta.
+
+Y con dos, tres, cuatro y seis no pasa nada de esto: las sumas y las diferencias de las flechas giradas nunca salen más cortas que la original. Este razonamiento se conoce como la restricción cristalográfica, y una de sus demostraciones más elegantes se atribuye al cristalógrafo inglés William Barlow, a finales del siglo diecinueve.
+
+El nombre viene de los cristales, porque los átomos de un cristal también forman una red que se repite. Por eso, durante mucho tiempo se dio por hecho que ningún cristal podía tener simetría de cinco.
+
+@@ e10 | rotulo | {"t": "Ni cinco ni siete", "s": "un dibujo que se repite solo gira media vuelta, un tercio, un cuarto o un sexto"}
+En mil novecientos ochenta y dos, el químico israelí Dan Shechtman observó en el microscopio una aleación con una simetría de diez, que según la restricción no debía existir. Tardó años en convencer a sus colegas, y en dos mil once recibió el Premio Nobel de Química. Lo que había encontrado no contradecía el teorema: era un cuasicristal, un material ordenado pero que no se repite nunca de manera exacta.
+
+Volveremos a esta idea al final de la temporada, porque algunos dibujos persas con estrellas de diez puntas se han comparado con esos cuasicristales. De momento, nos quedamos con la regla: si un dibujo se repite en todas direcciones, sus giros solo pueden ser de orden dos, tres, cuatro o seis.
+
+Y esto explica algo que habíamos visto sin explicarlo en la primera temporada. Las rosetas de diez, de doce o de dieciséis puntas de los muros nunca son centros de giro del dibujo entero con todas sus puntas. La roseta de doce, por ejemplo, vive en un centro de orden seis, y la de dieciséis en uno de orden cuatro. La roseta tiene más simetría que el patrón que la rodea.
+
+@@ e11 | capitulo | {"n": "Tercera parte", "t": "Diecisiete maneras"}
+Con cuatro movimientos y solo cuatro órdenes de giro posibles, la pregunta siguiente es inevitable: ¿de cuántas maneras distintas se pueden combinar para formar un dibujo que cubra el plano?
+
+@@ e12 | tiempo | {"desde": 1880, "hasta": 2010, "hitos": [[1891, "Fedorov: los diecisiete", 0, 1], [1922, "Escher en la Alhambra", 2, -1], [1924, "Pólya", 3, 1], [1936, "Escher vuelve", 4, -2], [1944, "Müller", 6, 1], [1987, "Pérez Gómez", 8, -1], [2006, "Grünbaum", 9, 1]]}
+La respuesta la dio en mil ochocientos noventa y uno el cristalógrafo ruso Evgraf Fedorov. Estaba trabajando en un problema mucho más difícil: las maneras en que se pueden repetir los átomos en el espacio de tres dimensiones, que resultaron ser doscientas treinta. Como paso previo, Fedorov demostró que en el plano hay exactamente diecisiete. Ni una más ni una menos.
+
+El resultado se quedó durante décadas en las revistas de cristalografía. En mil novecientos veinticuatro, el matemático húngaro George Pólya volvió a demostrarlo por su cuenta, en un artículo sobre la analogía de la simetría de los cristales en el plano, y lo ilustró con diecisiete ejemplos de mosaicos.
+
+Ese artículo tuvo un lector inesperado. El artista holandés Maurits Cornelis Escher había visitado la Alhambra en mil novecientos veintidós y había copiado con cuidado algunos alicatados. Años después, su hermano, que era geólogo, le recomendó el artículo de Pólya. Escher copió sus ilustraciones en un cuaderno y volvió a Granada en mil novecientos treinta y seis con su mujer, Jetta, para dibujar muchos más alicatados. Pasó los años siguientes llenando cuadernos con sus propios mosaicos de pájaros, peces y lagartos, organizados según esas mismas reglas.
+
+La relación entre la Alhambra y los diecisiete grupos tiene su propia historia, y es una buena lección de prudencia. En mil novecientos cuarenta y cuatro, la suiza Edith Müller presentó en la Universidad de Zúrich una tesis doctoral sobre los ornamentos de la Alhambra, dirigida por el matemático Andreas Speiser. Encontró once de los diecisiete grupos, o doce según cómo se cuenten.
+
+En las décadas siguientes se repitió muchas veces, en libros y en folletos, que en la Alhambra estaban los diecisiete. En mil novecientos ochenta y siete, Rafael Pérez Gómez estudió los mosaicos que parecían faltar, y otros autores publicaron fotografías de un ejemplo de cada grupo.
+
+En dos mil seis, el geómetra Branko Grünbaum, que había dedicado años a estos ornamentos, puso la afirmación en duda en un artículo titulado precisamente así: qué grupos de simetría hay en la Alhambra. Su objeción era razonable. Algunos de los supuestos ejemplos eran trozos muy pequeños o muy deteriorados, y nadie había dicho cuánto ornamento hace falta para asegurar que un dibujo tiene una simetría y no otra.
+
+@@ e13 | lista | {"t": "Cómo se lee el nombre", "items": ["p: celda simple · c: celda centrada", "el número: el giro de orden mayor", "m: espejo", "g: deslizamiento"], "S": [6, 10, 11, 12]}
+Grünbaum añadía otra objeción que nos interesa mucho en esta serie. Si se tienen en cuenta los colores, o el por encima y por debajo de las cintas, la simetría cambia. Un espejo que pasa por un cruce de dos cintas las intercambia, y la que iba por encima pasa a ir por debajo. Por eso, una lacería entrelazada tiene menos simetría que su dibujo de líneas. En esta temporada hablaremos siempre del dibujo de líneas, como hace Bourgoin.
+
+Para hablar de los diecisiete grupos, los cristalógrafos usan unos nombres cortos que parecen claves, pero que se leen con facilidad. Empiezan por una pe o por una ce. La pe quiere decir que la celda más sencilla del dibujo ya muestra toda su simetría.
+
+La ce quiere decir que conviene dibujar una celda rectangular con una copia de más en el centro, como una caja con un punto en medio. A eso se le llama una celda centrada, y aparece cuando los espejos van en dos direcciones perpendiculares pero las copias están al tresbolillo, como las baldosas de una acera.
+
+Después viene un número, que es el orden del giro mayor: seis, cuatro, tres, dos o uno, que quiere decir que no hay giros. Detrás puede venir una eme, de mirror, espejo en inglés, si hay espejos, y una ge, de glide, deslizar, si hay deslizamientos sin espejo en esa dirección.
+
+Así, pe seis eme es un dibujo con giros de un sexto de vuelta y espejos, y pe seis, el mismo giro sin ningún espejo. Pe cuatro eme tiene giros de un cuarto con espejos, y pe cuatro ge, giros de un cuarto con espejos que no pasan por los centros de cuatro, además de deslizamientos. Pe eme eme tiene espejos en dos direcciones sin más giros que la media vuelta, y ce eme eme es lo mismo con la celda centrada.
+
+Si los ordenamos por el giro mayor, el reparto de los diecisiete es muy desigual. Hay cuatro grupos sin ningún giro, solo con traslaciones, espejos o deslizamientos. Hay cinco cuyo giro mayor es la media vuelta, tres con giros de un tercio, tres con giros de un cuarto y solo dos con giros de un sexto: pe seis y pe seis eme. Cuanto más alto es el orden del giro, menos libertad queda para todo lo demás.
+
+@@ e14 | rotulo | {"t": "¿Están todos en la Alhambra?", "s": "once, doce o diecisiete, según cómo se cuente"}
+La pregunta de la Alhambra no tiene una respuesta cerrada, y quizá tampoco la necesita. Lo que sí está claro es algo que se repite en todos los estudios de ornamento islámico, desde los de Syed Jan Abas y Amer Shaker Salman en los años noventa hasta los catálogos de hoy. Dos grupos dominan sobre todos los demás. Son pe seis eme y pe cuatro eme, los de los giros de un sexto y de un cuarto con espejos.
+
+No es raro que sea así. Los artesanos trazaban sus dibujos con compás sobre una red, y las redes de triángulos y de cuadrados, con sus espejos, son las más fáciles de construir. Además, los espejos reducen el trabajo: basta con diseñar un triángulo pequeño y reflejarlo una y otra vez, como vimos en el episodio anterior.
+
+Veamos ahora si en las láminas de Bourgoin pasa lo mismo.
+
+@@ e15 | capitulo | {"n": "Cuarta parte", "t": "Los grupos de Bourgoin"}
+Para eso tenemos una herramienta que en tiempos de Bourgoin no existía. Es el proyecto que está redibujando sus láminas una a una, del que hablamos en el episodio anterior, y que anota la simetría de cada regla.
+
+@@ e16 | recuento | {"barras": [["p6m", 65], ["p4m", 30], ["cmm", 6], ["p6", 5], ["pmm", 5], ["p4g", 3], ["otros", 5]], "S": [1, 3, 4]}
+A día de hoy, el proyecto tiene ciento diecinueve reglas exactas, cada una el dibujo de una lámina o de una de sus figuras, y ciento dieciocho de ellas están verificadas sobre los escaneos. De esas ciento diecinueve, sesenta y cinco son pe seis eme y treinta son pe cuatro eme. Entre las dos suman cuatro de cada cinco.
+
+Después vienen seis de ce eme eme, cinco de pe seis sin espejos, cinco de pe eme eme y tres de pe cuatro ge, y quedan unas pocas dudosas o pendientes de revisar. Ninguna de las reglas es pe cuatro, el giro de un cuarto sin espejos, aunque es un grupo perfectamente posible.
+
+Para esta serie hemos repetido la comprobación con las reglas que vamos a ver: cada una se gira y se refleja sobre sí misma, y se mira qué parte de sus líneas vuelve a caer sobre líneas. Así se encuentran, sin opinar, todos los centros, todos los espejos y todos los deslizamientos.
+
+Hay que decir que esto no es un recuento del arte islámico, sino del libro de Bourgoin, que eligió y ordenó lo que quiso dibujar. Pero coincide con lo que dicen los estudios: la lacería prefiere los espejos. Vamos a ver uno a uno los grupos que aparecen, con el dibujo exacto de cada lámina.
+
+@@ e17 | simetria | {"regla": "b001a", "lam": 1, "grupo": "p6m", "esc": 150, "c": [0.773, 0.2983], "pasos": ["dibujar", "girar6", "espejos", "centros"], "centros": [[0.773, 0.2983, 6], [0.4396, 0.6316, 3], [0.1063, 0.965, 3], [0.273, 0.2983, 2], [0.273, 0.7983, 2], [0.773, 0.7983, 2]], "espejos": [[0, 0.1238, 0.5], [30, -0.1966, 0.866], [60, 0.0356, 0.5], [90, 0.2583, 0.866], [120, 0.4118, 0.5], [150, 0.455, 0.866]], "S": [0, 1, 3, 4]}
+Empezamos por un viejo conocido, la figura de arriba de la lámina uno, con sus hexágonos que se tocan por las puntas y sus estrellas de seis.
+
+Clavamos el alfiler en el centro de una estrella y giramos un sexto de vuelta: cada línea cae sobre otra. Es un centro de orden seis.
+
+Por ese mismo centro pasan seis espejos, separados treinta grados. Y si buscamos el resto, encontramos centros de orden tres en los centros de los hexágonos y centros de orden dos donde se tocan sus puntas.
+
+Este es el grupo pe seis eme, el más rico de todos: tiene giros de todos los órdenes que admite una red de triángulos, y espejos por todos ellos. Su triángulo mínimo, el de treinta, sesenta y noventa grados, es el más pequeño posible, y por eso es el grupo que menos dibujo propio necesita.
+
+@@ e18 | simetria | {"regla": "b042", "lam": 42, "grupo": "p4m", "esc": 300, "c": [0, 0], "pasos": ["dibujar", "girar4", "espejos", "centros"], "centros": [[0, 0, 4], [0.5, 0.5, 4], [0, 0.5, 2], [0.5, 0, 2]], "espejos": [[0, 0, 0.5], [90, 0, 0.5], [45, 0, 0.7071], [135, 0, 0.7071]], "S": [0, 1, 2, 3]}
+La lámina cuarenta y dos, la de las estrellas de ocho que construimos en el episodio anterior, es el ejemplo de pe cuatro eme. En el centro de cada estrella, un cuarto de vuelta deja el dibujo igual.
+
+Por ese centro pasan cuatro espejos, a cuarenta y cinco grados unos de otros: los dos de la red cuadrada y las dos diagonales.
+
+Hay otros centros de orden cuatro entre las estrellas, centros de orden dos a medio camino entre unos y otros, y espejos por todos ellos. El triángulo mínimo es aquí la octava parte del cuadrado, un triángulo con ángulos de cuarenta y cinco, cuarenta y cinco y noventa grados.
+
+Fijémonos en que la estrella tiene ocho puntas, pero el giro del dibujo es de orden cuatro. Si giramos solo un octavo de vuelta, la estrella coincide consigo misma, pero lo que hay entre las estrellas no.
+
+@@ e19 | simetria | {"regla": "b009", "lam": 9, "grupo": "p6", "esc": 300, "c": [0, 0], "pasos": ["dibujar", "girar6", "doblar", "centros"], "doblar": 83.34, "centros": [[0, 0, 6], [0.3333, 0.3333, 3], [0.6667, 0.6667, 3], [0, 0.5, 2], [0.5, 0, 2], [0.5, 0.5, 2]], "S": [0, 2, 3, 5]}
+La lámina nueve es otra cosa. Está hecha con estrellas de seis puntas y unas cintas en zigzag con pequeñas muescas, y a primera vista se parece mucho a las anteriores.
+
+Si clavamos el alfiler en el centro de una estrella y giramos un sexto de vuelta, todo encaja: es un centro de orden seis.
+
+Pero si intentamos doblar el papel por una recta que pase por ese centro, la mitad doblada no cae sobre la otra. Las muescas y los zigzags van todos en el mismo sentido, como las aspas de un molinillo, y su reflejo gira al revés.
+
+Es el grupo pe seis, el giro de un sexto sin ningún espejo. A este tipo de dibujos se les llama quirales, de la palabra griega que significa mano, porque, como las manos, no coinciden con su imagen en el espejo.
+
+En los dibujos quirales el triángulo mínimo no sirve: no hay espejos que lo repitan, y la pieza que hay que diseñar es el doble de grande.
+
+Además, el dibujo tiene un gemelo, su imagen en el espejo, que es otra lámina distinta. Bourgoin dibuja muy pocos dibujos así, y casi todos se reconocen por algo que gira: ganchos, muescas o cintas que se tuercen siempre hacia el mismo lado.
+
+@@ e20 | simetria | {"regla": "b027", "lam": 27, "grupo": "p4g", "esc": 340, "c": [0, 0], "pasos": ["dibujar", "girar4", "doblar", "espejos", "deslizar"], "doblar": 0, "centros": [[0, 0, 4], [0.5, 0.5, 4], [0, 0.5, 2], [0.5, 0, 2]], "espejos": [[0, 0.3536, 0.7071], [90, 0.3536, 0.7071]], "desliz": [45, 0.25, 0.5, 0.5], "S": [0, 2, 4, 6, 8]}
+La lámina veintisiete es más sorprendente. Tiene hexágonos y estrellas de seis puntas, que parecerían pedir una red de triángulos, pero la red en la que se repite es cuadrada.
+
+Hay centros donde un cuarto de vuelta deja el dibujo igual, así que el giro mayor es de orden cuatro.
+
+Y, sin embargo, por esos centros de cuatro no pasa ningún espejo. Si doblamos por una recta que pase por uno de ellos, en cualquier dirección, el dibujo no coincide.
+
+Los espejos están en otro sitio. Hay espejos horizontales y verticales que pasan entre los centros de orden cuatro, y donde se cortan dos de ellos hay un centro de orden dos. Por eso, los hexágonos aparecen en dos orientaciones, unos tumbados y otros de pie.
+
+Y a lo largo de las diagonales hay deslizamientos: si reflejamos el dibujo en una diagonal y lo desplazamos media celda a lo largo de ella, cada hexágono cae sobre otro hexágono. Este es el grupo pe cuatro ge, y es uno de los que más engaña a los programas. El proyecto de las láminas cuenta que uno de sus programas buscaba los espejos solo por los centros de orden cuatro, y en esta lámina no los encontraba.
+
+@@ e21 | simetria | {"regla": "b050", "lam": 50, "grupo": "pmm", "esc": 300, "c": [0, 0.5], "pasos": ["dibujar", "girar2", "espejos", "girar4mal"], "centros": [[0, 0, 2], [0, 0.5, 2], [0.5, 0, 2], [0.5, 0.5, 2]], "espejos": [[0, 0, 0.7071], [90, 0, 0.5]], "S": [0, 2, 3, 5]}
+La lámina cincuenta tiene octógonos y estrellas de ocho puntas, y uno esperaría encontrar en ella el grupo pe cuatro eme, como en la cuarenta y dos. No es así.
+
+El dibujo se repite sobre una red rectangular cuyos lados están en proporción raíz de dos, y en un rectángulo así ningún cuarto de vuelta puede dejar la red igual. Los únicos giros son de media vuelta.
+
+Los espejos van en dos direcciones, horizontales y verticales, y donde se cortan está un centro de orden dos. Es el grupo pe eme eme, el de los espejos perpendiculares sin más giros.
+
+Si giramos un cuarto de vuelta alrededor del centro de una estrella, la estrella coincide consigo misma, pero lo que la rodea no. En un rectángulo de proporción raíz de dos, lo que hay arriba y abajo no puede ser igual que lo que hay a los lados. Otra vez, la estrella tiene más simetría que el dibujo.
+
+Esta lámina enseña algo que conviene recordar: no es la estrella la que decide el grupo, sino la red sobre la que se repite y lo que hay entre las estrellas.
+
+@@ e22 | simetria | {"regla": "b034", "lam": 34, "grupo": "cmm", "esc": 340, "c": [0, 0], "pasos": ["dibujar", "girar2", "espejos", "celdac"], "centros": [[0, 0, 2], [0.5, 0, 2], [0, 0.5, 2], [0.5, 0.5, 2]], "espejos": [[90, 0, 0.5], [0, 0, 0.5]], "celdac": [[1, 0], [-1, 2]], "c_celdac": [0, 0], "nota_celdac": "celda centrada: una copia de más en el centro", "S": [0, 2, 3, 5]}
+La lámina treinta y cuatro tiene anillos de seis hexágonos con octógonos entre ellos. Todos los anillos están orientados de la misma manera.
+
+Los giros solo son de media vuelta, y hay espejos horizontales y verticales. Hasta aquí, se parece a la lámina cincuenta.
+
+La diferencia está en cómo se colocan las copias: los anillos de una fila están a medio camino entre los de la fila de arriba, al tresbolillo. Si dibujamos una celda rectangular con los espejos por los lados, aparece una copia de más en el centro: es una celda centrada, y el grupo se llama ce eme eme.
+
+Esa copia del centro tiene una consecuencia curiosa: entre los espejos aparecen deslizamientos, y centros de orden dos que no están sobre ningún espejo. Con eso, el proyecto tuvo un problema muy concreto: su programa puso el centro del dibujo en uno de esos centros sin espejos, y la primera reconstrucción salió desplazada un cuarto de celda.
+
+@@ e23 | capitulo | {"n": "Quinta parte", "t": "Cuando la simetría engaña"}
+Reconocer la simetría parece cuestión de mirar con atención, pero hay dibujos que engañan incluso a un ojo entrenado, y también a los programas que miden las láminas.
+
+@@ e24 | simetria | {"regla": "p05", "lam": 11, "grupo": "cmm", "esc": 330, "c": [0, 0], "pasos": ["dibujar", "rectas", "girar6casi", "espejos"], "rectas_ang": [30, 90, 150], "centros": [[0, 0, 2], [0.5, 0, 2], [0, 0.5, 2], [0.5, 0.5, 2]], "espejos": [[0.115, 0, 0.5], [90.115, 0, 0.2887]], "S": [0, 1, 7, 11]}
+La lámina once tiene rectángulos, triángulos y pentágonos atravesados por rectas largas en tres direcciones, a sesenta grados unas de otras.
+
+Esas rectas largas cruzan toda la lámina y son lo primero que ve el ojo. Forman una red de triángulos casi perfecta, y la red de triángulos pide a gritos un giro de un sexto de vuelta.
+
+El programa que midió la lámina comparó el dibujo con una copia girada sesenta grados, y la coincidencia salió altísima, de noventa y siete centésimas sobre uno. Con esa simetría, la reconstrucción se quedó en un setenta y ocho por ciento de la tinta. Algo fallaba.
+
+Esa coincidencia se mide de una manera muy sencilla: se superpone la lámina escaneada con su copia girada y se cuenta qué parte de la tinta cae sobre tinta. Es lo mismo que hace el calco, pero con todos los puntos a la vez, y por eso una zona muy llamativa del dibujo puede pesar más de la cuenta.
+
+Si superponemos el dibujo exacto con su copia girada un sexto de vuelta, casi todo coincide: las rectas largas y también la mayor parte de las piezas, porque sus lados caen sobre otras rectas. Lo que no coincide son unos pocos detalles pequeños, menos de una centésima de la tinta, y por eso el ojo y el programa se dejan llevar.
+
+Pero casi no es lo mismo que sí. Al obligar a esos detalles a girar, la reconstrucción los promediaba con sus copias giradas y los estropeaba, y por eso se quedaba tan lejos de la lámina.
+
+El grupo verdadero es ce eme eme, con espejos en dos direcciones y solo medias vueltas, sobre una red que, eso sí, es hexagonal. Al repetir la reconstrucción con esa simetría, salió exacta: noventa y nueve coma nueve por ciento de la tinta.
+
+La lección que el proyecto apuntó es muy útil para cualquiera: las rectas largas dominan la vista y la medida, pero la simetría la deciden los detalles. Antes de aceptar un giro, hay que comprobar que coinciden todas las piezas, también las más pequeñas.
+
+@@ e25 | simetria | {"regla": "b069", "lam": 69, "grupo": "p6m", "esc": 330, "c": [0.5, 0], "pasos": ["dibujar", "rectangulo", "girar6", "centros"], "rectangulo": [[1, 0], [-1, 2]], "c_rectangulo": [0.5, -1], "nota_rectangulo": "parecía una celda rectangular: ce eme eme", "centros": [[0.5, 0, 6], [0.1667, 0.6667, 3], [0.8333, 0.3333, 3], [0, 0, 2], [0, 0.5, 2], [0.5, 0.5, 2]], "nota_centros": "las estrellas de ocho están en centros de orden dos", "S": [0, 3, 8, 9]}
+La lámina sesenta y nueve engañó al revés. Tiene estrellas de ocho puntas, hexágonos y unas piezas en forma de escuadra, y todas sus rectas van a treinta y sesenta grados.
+
+Una estrella de ocho puntas no puede ser un centro de orden seis, y en una red rectangular no hay giros de seis. Por eso la lámina se analizó como ce eme eme, con una celda rectangular en la proporción de raíz de tres.
+
+La regla que salió dibujaba la lámina casi perfectamente, con casi el noventa y nueve por ciento de la tinta, así que nadie sospechó nada.
+
+Unos días después se corrigió un error en uno de los programas, el que buscaba los giros de orden seis. Al volver a pasar la lámina sesenta y nueve, apareció un giro de un sexto de vuelta con una coincidencia muy alta.
+
+¿Dónde estaba? No en las estrellas de ocho, sino en otros puntos de la lámina, entre ellas. Si clavamos el alfiler en uno de esos puntos y giramos un sexto de vuelta, cada estrella de ocho cae sobre otra estrella de ocho, que en la lámina está girada sesenta grados. Las estrellas de ocho están en los centros de orden dos, y aparecen en tres orientaciones distintas.
+
+La lámina era pe seis eme. Lo curioso es que la regla ya lo era sin que nadie lo supiera. Sus medidas exactas se habían fijado con cruces de rectas por los centros de giro, y esas medidas arrastraban la simetría completa. Bastó con comprobarlo sobre la propia regla y cambiar la etiqueta.
+
+@@ e26 | rotulo | {"t": "Comprobar en toda la lámina", "s": "las rectas largas engañan; deciden los detalles"}
+Las dos láminas cuentan la misma historia desde lados opuestos. En la once, unas rectas largas fingían un giro que no existía; en la sesenta y nueve, una estrella de ocho escondía un giro que sí existía. En las dos, la solución fue la misma: no fiarse de una zona del dibujo ni de una sola medida, sino comprobar el movimiento sobre la lámina entera, pieza por pieza.
+
+Es lo mismo que haría un artesano con su calco. Clavar el alfiler, girar, y mirar no solo las líneas más gruesas, sino cada muesca, cada punta y cada pieza pequeña, en el centro y en los bordes.
+
+Y hay una lección más general. La simetría que vemos depende de lo que miramos: una estrella suelta puede tener ocho espejos, y el dibujo que la rodea, solo dos. Para saber qué simetría tiene un dibujo hay que preguntarse por el dibujo entero, no por sus piezas más llamativas.
+
+@@ e27 | lista | {"t": "Cómo reconocer la simetría", "items": ["la red: ¿de triángulos, de cuadrados o rectangular?", "el giro más pequeño que deja el dibujo igual", "los espejos, y si pasan por los centros de giro", "los deslizamientos", "comprobar pieza por pieza, en toda la lámina"], "S": [1, 2, 3, 4, 5]}
+Recapitulemos cómo se reconoce la simetría de una lámina.
+
+Primero, la red: si las copias forman triángulos, cuadrados o rectángulos, porque eso ya limita los giros posibles.
+
+Segundo, el giro más pequeño que deja el dibujo igual, buscado en los centros de las estrellas, de los polígonos y en los puntos donde se tocan dos piezas.
+
+Tercero, los espejos: si los hay, en qué direcciones van y si pasan por todos los centros de giro o solo por algunos.
+
+Cuarto, los deslizamientos, que se descubren cuando un reflejo deja el dibujo casi igual, pero corrido medio paso.
+
+Y quinto, comprobar siempre sobre la lámina entera, pieza por pieza, porque las rectas largas y las estrellas grandes engañan.
+
+@@ e28 | fin | {"t": "Próximos episodios", "items": ["Leer una lámina", "Polígonos que no se ven", "Donde se cruzan tres"], "desde": 13}
+En el próximo episodio pondremos todo esto en práctica. Veremos, paso a paso, cómo se pasa de un dibujo impreso a una regla exacta: la periodicidad, la simetría, las rectas, los vértices y la comprobación final. Gracias por acompañarnos, y hasta el próximo episodio.
