@@ -871,9 +871,55 @@
               "id": "gi13",
               "titulo": "Leer una lámina",
               "descripcion": "Cómo se pasa de un dibujo impreso a una regla exacta: la periodicidad da precisión (promediar todas las copias de la celda), la simetría da exactitud, primero las rectas y después los vértices, y comprobar siempre sobre la lámina entera. El papel estirado unas décimas por ciento, la tinta tenue y cómo se mide si una regla encaja: cobertura y precisión.",
-              "estado": "pendiente",
+              "estado": "publicado",
               "formato": "video",
-              "estilo": "animado"
+              "estilo": "animado",
+              "archivo": "https://caducidad.github.io/EPISODIOS_2/media/gi13-leer-una-lamina.mp4",
+              "guion": "guiones/gi13-leer-una-lamina.txt",
+              "duracion": "31 min",
+              "fecha": "2026-12-14",
+              "fuentes": [
+                {
+                  "titulo": "Les Éléments de l'art arabe: le trait des entrelacs, ficha de la Biblioteca del Met (Thomas J. Watson Library)",
+                  "url": "https://www.metmuseum.org/art/collection/search/368303"
+                },
+                {
+                  "titulo": "Bourgoin, Les éléments de l'art arabe, descripción de catálogo: 190 láminas al trazo y 10 cromolitografías (Drouot)",
+                  "url": "https://drouot.com/en/l/16165739-bourgoin-juleselements-of-arab"
+                },
+                {
+                  "titulo": "A. L. Patterson, A Fourier Series Method for the Determination of the Components of Interatomic Distances in Crystals (Physical Review, 1934)",
+                  "url": "https://link.aps.org/doi/10.1103/PhysRev.46.372"
+                },
+                {
+                  "titulo": "Patterson function (Wikipedia)",
+                  "url": "https://en.wikipedia.org/wiki/Patterson_function"
+                },
+                {
+                  "titulo": "Galton and composite photography (UCL Culture)",
+                  "url": "https://www.ucl.ac.uk/culture/galton-collection/galton-and-composite-photography"
+                },
+                {
+                  "titulo": "Signal averaging (Wikipedia)",
+                  "url": "https://en.wikipedia.org/wiki/Signal_averaging"
+                },
+                {
+                  "titulo": "Factors affecting the hygroexpansion of paper (Journal of Materials Science, 2017)",
+                  "url": "https://link.springer.com/10.1007/s10853-017-1358-1"
+                },
+                {
+                  "titulo": "The Douglas–Peucker line simplification algorithm (Lancaster University)",
+                  "url": "https://eprints.lancs.ac.uk/id/eprint/135036"
+                },
+                {
+                  "titulo": "Hough transform (Wikipedia)",
+                  "url": "https://en.wikipedia.org/wiki/Hough_transform"
+                },
+                {
+                  "titulo": "Paul van Campen Hough, necrológica (Physics Today)",
+                  "url": "https://physicstoday.aip.org/obituaries/paul-van-campen-hough"
+                }
+              ]
             },
             {
               "id": "gi14",

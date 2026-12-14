@@ -69,6 +69,14 @@ y el **compás** dibujado en azul tenue. Las construcciones se dibujan mientras 
 - `reglas_gi.py`: lee las reglas de GEOMISLAM (`REGLAS_GEOMISLAM`), las tiende en pantalla y mide qué parte de su tinta
   coincide consigo misma tras un movimiento. `simetria_regla.py b027` busca con él los centros de giro, los espejos y
   los deslizamientos de una regla (lento con celdas giradas: entonces, probar solo los ángulos de su red).
+- `animar_gi13.py`: tipos de gi13 (leer una lámina): `papel` (un escaneo con acercamientos y, si se pide, la regla en
+  rojo encima; cambia de la copia cruda a la enderezada), `autocorr` (la copia que se desliza, el medidor y el mapa de
+  autocorrelación), `medio` (la celda doble y la mitad; la lámina 58 promediada con su periodo y con la mitad),
+  `promedio` (copias de la celda y su media acumulada, con la raíz cuadrada), `estirado` (red medida frente a la ideal,
+  el compás y las fibras del papel), `simetrizar`, `rectas`, `perfil`, `reticula` (p14 sobre su retícula de paso √3/14),
+  `cobertura` y `lista6`. Las imágenes salen de `datos_gi13.py`, que repite en pequeño lo que hacen las herramientas de
+  GEOMISLAM (autocorrelación, celda media, simetrización, perfiles) sobre las copias de trabajo de las láminas 20 y 58
+  (las de `recortar.py`, y la 20 también enderezada con `enderezar.py`); deja un `.npz` (`DATOS_GI13`).
 - `teselados.py`: los once teselados de Kepler, el de ladrillos y sus duales, calculados desde los vértices (las
   aristas son los pares a distancia 1 y las caras salen recorriendo el grafo plano).
 - `tiempos.py`: después de `narrar.py`, da el instante en que empieza cada frase, para sincronizar.

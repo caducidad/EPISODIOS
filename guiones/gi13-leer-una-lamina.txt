@@ -1,0 +1,304 @@
+@@ e01 | titulo | {"t": "Leer una lámina", "s": "Geometría islámica · Temporada dos · Episodio trece"}
+Leer una lámina.
+
+@@ e02 | rotulo | {"t": "Del papel a la regla", "s": "un dibujo impreso hace siglo y medio, convertido en geometría exacta"}
+En los dos episodios anteriores miramos las láminas de Jules Bourgoin con un papel de calco, un alfiler y mucha paciencia. Aprendimos a encontrar la celda que se repite, los centros de giro y los espejos, y vimos que a veces las rectas largas engañan a la vista.
+
+Hoy damos el paso siguiente, que es el más delicado de todo el trabajo. Vamos a ver cómo se pasa de un dibujo impreso, con sus manchas, sus trazos desiguales y su papel deformado, a una regla geométrica exacta, que dice dónde está cada vértice con tantos decimales como se quiera.
+
+Lo haremos con una sola lámina de principio a fin, la número veinte, con estrellas pequeñas de seis puntas y hexágonos. Y empezaremos por un dato que resume el problema. Si se pone la regla exacta de esta lámina encima del escaneo tal como sale de la página, solo coincide con un tercio de la tinta. Si antes se endereza el escaneo, que está estirado menos de un uno por ciento, coincide con toda.
+
+@@ e03 | capitulo | {"n": "Primera parte", "t": "Lo que hay en el papel"}
+Empecemos por mirar con calma qué es exactamente lo que tenemos delante.
+
+@@ e04 | papel | {"fuente": "lam20", "vistas": [[0.5, 0.5, 1.0], [0.5, 0.5, 1.0], [0.82, 0.12, 0.22], [0.12, 0.14, 0.3], [0.5, 0.5, 1.0]], "rotulos": [["lámina 20", "Bourgoin, 1879"], ["lámina 20", "Bourgoin, 1879"], ["el número", "arriba, a la derecha"], ["el dibujo, girado", "dentro del marco"], ["lámina 20", "escaneo en grises"]], "S": [0, 7, 8, 11, 14]}
+Bourgoin publicó «Los elementos del arte árabe» en París, en mil ochocientos setenta y nueve, en la casa Firmin-Didot. El libro tiene cuarenta y siete páginas de texto, ciento noventa láminas de dibujo a línea y diez láminas en color.
+
+En francés, las láminas a línea se llaman «au trait», que es la palabra que da subtítulo al libro: el trazado de los lazos. Bourgoin no las pensó como cuadros, sino como planos, para que arquitectos, artesanos y estudiantes pudieran entender y reproducir la estructura de estos patrones. Pero en las láminas no hay ni una sola cifra. No dicen cuánto mide nada ni dónde está el centro de nada. Dan el dibujo, y las medidas las tenemos que sacar nosotros.
+
+Las láminas a línea son las que nos interesan. Cada una es una página grande con un marco doble, el número de la lámina arriba y, dentro, el dibujo de un patrón que se repite hasta tocar los bordes.
+
+Lo que tenemos no es el libro, sino una fotografía de cada página, un escaneo en escala de grises. La lámina veinte mide unos cuatro mil setecientos píxeles de ancho por algo más de siete mil de alto.
+
+Antes de medir nada conviene fijarse en un detalle que a simple vista pasa desapercibido. El dibujo no está perfectamente recto dentro del marco: está girado un grado y medio. Es poco, pero a lo largo de toda la lámina basta para que los extremos se desplacen varias veces el grueso de un trazo.
+
+Para trabajar se hace una copia reducida a un tercio, recortada por dentro del marco. Es la copia de trabajo, y sobre ella se hacen todas las medidas que vamos a ver.
+
+@@ e05 | papel | {"fuente": "lam20", "caja": [60, 40, 840, 620], "vistas": [[0.45, 0.45, 0.4], [0.42, 0.43, 0.14], [0.415, 0.432, 0.06], [0.45, 0.45, 0.4]], "rotulos": [["de cerca", ""], ["el trazo", "no es una línea"], ["un cruce", "la tinta se acumula"], ["", ""]], "S": [0, 1, 4, 8]}
+Acerquémonos mucho a un trozo de la lámina, como si la miráramos con una lupa.
+
+Lo primero que se ve es que una línea dibujada no es una línea geométrica. Una recta de Euclides no tiene grosor, y aquí cada trazo es una franja de tinta de unos siete u ocho píxeles del escaneo, con los bordes irregulares.
+
+El grueso cambia de un sitio a otro, y en algunos tramos la tinta se aclara tanto que el trazo casi se corta.
+
+En los cruces la tinta se acumula y forma una mancha más gruesa. Y aquí y allá hay puntos sueltos, motas del papel o del grabado, que no pertenecen al dibujo.
+
+Nada de esto es un defecto del artista. Es lo normal en cualquier dibujo impreso: la plancha, la tinta y el papel ponen cada uno su parte de imprecisión.
+
+El problema es que nosotros queremos otra cosa. Queremos saber dónde estaba la línea que el dibujante quería trazar, la que pasa por el centro de esa franja, y queremos saberlo con mucha más precisión que el grueso del trazo.
+
+@@ e06 | rotulo | {"t": "Una lámina no es una regla", "s": "la regla dice qué se dibuja, a cualquier tamaño y sin una sola mancha"}
+Conviene recordar qué es una regla. Una regla es una descripción geométrica completa del patrón: la celda que se repite, dada por dos vectores; los vértices dentro de la celda, con sus coordenadas; y las aristas, que dicen qué vértices se unen con una recta.
+
+Con eso basta para dibujar el patrón a cualquier tamaño, sin una sola mancha, en un azulejo, en una pared o en un cuaderno.
+
+Y una regla buena tiene que ser exacta. Si el patrón tiene giros y espejos, la regla los tiene que tener sin error ninguno, porque cualquier desviación, por pequeña que sea, se acumula al repetir la celda y acaba viéndose.
+
+La lámina, en cambio, solo es una muestra imperfecta de esa regla. El trabajo consiste en recuperar la regla a partir de la muestra. Para eso hay cuatro ideas, y las vamos a ver una por una.
+
+@@ e07 | capitulo | {"n": "Segunda parte", "t": "La repetición da precisión"}
+La primera idea es aprovechar que el patrón se repite.
+
+@@ e08 | autocorr | {"S": [0, 3, 4, 5, 6, 8, 10, 15]}
+Antes de nada hay que encontrar la celda, es decir, cuánto hay que desplazar el dibujo para que vuelva a coincidir consigo mismo.
+
+Con el papel de calco lo hacíamos a mano: deslizábamos la copia hasta que las líneas volvían a caer sobre las líneas. Un ordenador hace lo mismo, pero con todos los desplazamientos posibles a la vez.
+
+Para cada desplazamiento, mide cuánta tinta de la copia cae sobre tinta de la lámina. Con un desplazamiento cualquiera, la coincidencia es pequeña, la que se da por casualidad.
+
+Pero cuando el desplazamiento es justo el de la celda, toda la copia cae encima y la coincidencia se dispara.
+
+Si se pinta esa coincidencia para cada desplazamiento, sale un mapa con manchas brillantes. Se llama autocorrelación, porque compara la imagen consigo misma.
+
+En la lámina veinte las manchas forman una red de triángulos, y la más cercana al centro está a unos doscientos treinta y ocho píxeles de la copia de trabajo. Ese es el lado de la celda.
+
+El mapa dice además qué clase de red tenemos antes de mirar el dibujo. Si las manchas más cercanas son seis, iguales y repartidas a sesenta grados, la red es de triángulos. Si son cuatro, a noventa grados y a la misma distancia, es de cuadrados. Y si están a noventa grados pero a distancias distintas, es rectangular.
+
+Esta idea tiene una historia curiosa. En mil novecientos treinta y cuatro, el cristalógrafo Arthur Lindo Patterson propuso una función que hace exactamente esto con la densidad de electrones de un cristal, que también es un patrón que se repite.
+
+El mapa de Patterson no dice dónde está cada átomo, pero sí qué distancias hay entre ellos, y durante décadas fue una de las herramientas principales para descifrar estructuras cristalinas.
+
+Con la lámina pasa lo mismo: el mapa no dice todavía qué hay dentro de la celda, pero sí cómo se repite, y además lo dice con precisión de fracciones de píxel, porque la posición de cada mancha se puede afinar ajustando una curva a su cumbre.
+
+@@ e09 | medio | {"S": [0, 2, 4, 6, 8]}
+Aquí aparece la primera trampa. El mapa tiene manchas en la celda, pero también en el doble de la celda, en el triple, y en todas las combinaciones. Y a veces la mancha más fuerte no es la de la celda verdadera.
+
+Puede pasar al revés: que una parte llamativa del dibujo se repita con medio periodo y la otra no. Entonces el ordenador elige una celda demasiado pequeña.
+
+Le pasó al proyecto con la lámina cincuenta y ocho, de estrellas de ocho puntas y unos ganchos pequeños entre ellas. Las estrellas se repiten cada medio periodo; los ganchos, no.
+
+Si se toma la celda pequeña, todo parece funcionar, pero las copias que se juntan no son iguales. Las estrellas se refuerzan y los ganchos, que caen cada vez en un sitio distinto, se borran o se desdoblan en fantasmas.
+
+La señal de alarma es esa: si al juntar las copias una parte sale nítida y otra borrosa o doble, la celda está mal y hay que probar la de doble tamaño. En la lámina cincuenta y ocho, la celda buena mide quinientos noventa y dos píxeles y medio de la copia de trabajo, y la falsa, la mitad.
+
+@@ e10 | promedio | {"S": [0, 1, 4, 5, 7, 10, 13]}
+Con la celda bien elegida llega la primera idea fuerte. La lámina veinte no tiene una celda, sino casi cuarenta copias de la misma celda, y en la parte central hay veinticuatro enteras.
+
+Cada copia tiene sus propias imperfecciones: aquí un trazo más gordo, allá una mota, más allá un tramo pálido. Pero esas imperfecciones son distintas en cada copia, mientras que el dibujo es el mismo.
+
+Si se superponen todas las copias y se hace la media, píxel a píxel, lo que es común se queda y lo que es casual se diluye.
+
+Es la misma idea que usó Francis Galton en mil ochocientos setenta y ocho, el año antes de que se publicara el libro de Bourgoin, cuando superpuso en una sola placa fotográfica los retratos de muchas personas, dando a cada uno una fracción del tiempo de exposición.
+
+Hay una regla sencilla para saber cuánto se gana. Si las imperfecciones son independientes, al promediar un número de copias el ruido baja como la raíz cuadrada de ese número.
+
+Con cuatro copias, el ruido se queda en la mitad; con dieciséis, en la cuarta parte. Lo hemos medido en la lámina veinte: con dieciséis copias, la diferencia con la celda media completa baja de siete centésimas a menos de dos, muy cerca de lo que predice la regla.
+
+El resultado es la celda media: una imagen limpia de la celda, sin motas, con los trazos de grosor uniforme y la tinta pálida recuperada.
+
+Fijaos en que hemos ganado precisión sin inventar nada. Todo lo que hay en la celda media estaba en la lámina; solo hemos dejado que cada copia corrija a las demás.
+
+Si quisierais hacerlo a mano, el procedimiento sería parecido: calcar la misma celda en muchos sitios de la lámina y comparar los calcos. Donde todos coinciden, está el dibujo; donde uno se aparta, hay un error de ese calco.
+
+@@ e10b | rotulo | {"t": "Tinta pálida", "s": "cuando el trazo casi desaparece, se compara con el papel de alrededor"}
+El promedio tiene un límite: necesita que la tinta se vea, aunque sea un poco. Y en algunas láminas apenas se ve.
+
+La lámina cuarenta y uno es la más difícil en este sentido. Está tan pálida, o tan borrada en algunas zonas, que las herramientas automáticas no encontraban en ella ninguna simetría, y la regla salía casi vacía.
+
+La solución fue cambiar la pregunta. En vez de preguntar si un píxel es oscuro, se pregunta si es más oscuro que el papel que lo rodea. Se compara cada punto con el valor típico de su entorno, unos treinta píxeles a la redonda, y así un trazo pálido destaca aunque el papel también esté manchado o amarillento.
+
+Y cuando una zona de la lámina no tiene remedio, se deja fuera y se trabaja solo con la parte nítida. Como el patrón se repite, perder una zona no es perder información: lo que falta allí está repetido en otra parte.
+
+Algo parecido pasa con la retícula punteada de construcción que vimos en el episodio once. Sus puntos son tan tenues que quedan por debajo del umbral de la tinta y no estorban. Y si en alguna lámina están muy marcados, se mide en una zona donde no los haya.
+
+@@ e11 | capitulo | {"n": "Tercera parte", "t": "El papel estirado"}
+Pero antes de promediar hay un obstáculo que no se ve a simple vista y que lo estropea todo si no se corrige.
+
+@@ e12 | estirado | {"S": [0, 1, 2, 4, 5, 9, 10, 13, 16]}
+La lámina veinte tiene una red de triángulos equiláteros: sus dos vectores deberían medir exactamente lo mismo y formar sesenta grados.
+
+En la copia de trabajo, uno mide doscientos treinta y ocho píxeles y tres cuartos, y el otro, doscientos treinta y siete y medio. El ángulo es de cincuenta y nueve grados y ochenta y ocho centésimas.
+
+Las diferencias son de algo más de un píxel por celda, menos que el grueso de un trazo. Pero se acumulan: cinco celdas más allá ya son seis píxeles, y la regla deja de caer encima de la tinta.
+
+Si tuvierais la lámina delante, podríais comprobarlo con un compás. Se abre el compás de una estrella a otra, cinco estrellas más allá en horizontal, y después se lleva esa misma abertura en la dirección inclinada. Si la red fuera perfecta, la punta caería exactamente en otra estrella. En la lámina veinte se pasa un poco, y la diferencia se ve.
+
+La herramienta del proyecto que lo corrige busca la transformación más sencilla que lleva la red medida a una red ideal, con lados iguales y ángulos exactos. En la lámina veinte, la corrección es un estiramiento del sesenta y nueve centésimas por ciento y un giro de un grado y medio.
+
+Después de aplicarla, el error que queda es de dos centésimas de píxel.
+
+¿De dónde sale la deformación? En parte, del escaneo: una página que no está del todo plana, o un libro abierto que tira del papel. Pero también del propio papel, que cambia de tamaño con la humedad.
+
+El papel está hecho de fibras, y cada fibra se hincha con la humedad mucho más a lo ancho que a lo largo, entre veinte y cuarenta veces más según los estudios. Como en una hoja de papel fabricado las fibras tienden a ir en una misma dirección, la hoja crece mucho más en un sentido que en el otro.
+
+Por eso las deformaciones de las láminas casi nunca son iguales en las dos direcciones. Una red de triángulos se convierte en una red ligeramente aplastada, y una red de cuadrados, en una de rectángulos.
+
+Y un siglo y medio de estantería, de humedades y de sequedades, tiene tiempo de sobra para hacer su trabajo.
+
+@@ e13 | papel | {"fuente": "cruda", "regla": "p14", "vistas": [[0.4, 0.49, 0.28], [0.4, 0.49, 0.28], [0.12, 0.12, 0.28], [0.85, 0.88, 0.28], [0.4, 0.49, 0.28]], "rotulos": [["sin enderezar", "la regla, en rojo"], ["cerca del origen", "encaja"], ["lejos", "se separa"], ["en la otra esquina", "va por los huecos"], ["enderezada", "encaja en todas partes"]], "enderezar_desde": 4, "S": [1, 2, 3, 4, 6]}
+Veamos qué pasa si no se corrige. Ponemos la regla exacta de la lámina veinte, en rojo, encima de la copia de trabajo tal como sale del recorte.
+
+Cerca del punto donde la hemos colocado, la regla cae sobre la tinta.
+
+Pero si nos alejamos hacia una esquina, las líneas rojas empiezan a separarse de los trazos.
+
+Y en la esquina opuesta, la regla va por los huecos del dibujo, entre trazo y trazo. Medida en toda la lámina, solo coincide con un tercio de la tinta, el treinta y tres por ciento.
+
+Ahora enderezamos la copia con la transformación que hemos visto y volvemos a poner la misma regla, sin cambiar nada en ella.
+
+Coincide en todas partes. La regla cubre el cien por cien de la tinta, y el noventa y nueve coma ochenta y cinco por ciento de la regla va sobre tinta.
+
+Esta lámina guarda además una pequeña lección. En una versión antigua del proyecto, su regla tenía la celda girada un grado y medio para encajar en un escaneo estirado. Encajaba bastante bien, pero era una regla falsa: copiaba el defecto del papel. Hasta que no se enderezó la lámina, no se vio el error.
+
+@@ e14 | lista | {"t": "Papeles deformados", "items": ["lámina 20: estirada 0,69 % y girada 1,5°", "lámina 50: aplastada en vertical, un 0,5 %", "lámina 38: estirada en una sola dirección", "lámina 81: torcida de forma desigual"], "S": [2, 3, 5, 6]}
+La lámina veinte no es una excepción. En casi todas las láminas analizadas aparece alguna deformación, y conviene conocer las formas que toma.
+
+La más común es la de la lámina veinte: un estiramiento pequeño y un giro, que se corrigen de una vez para toda la lámina.
+
+En la lámina cincuenta, de red rectangular, el escaneo está aplastado en vertical algo más de medio por ciento. La proporción de la celda salía uno coma cuatro cero seis en lugar de la raíz de dos, uno coma cuatro uno cuatro, y la diferencia era justo ese aplastamiento.
+
+En la lámina treinta y ocho, la red hexagonal tenía dos lados de longitud distinta: el papel se había estirado solo en una dirección, y hubo que encogerlo en esa dirección antes de medir.
+
+Y la peor es la lámina ochenta y uno, donde la deformación no es igual en toda la página: la red se tuerce de arriba abajo, como un papel que se ha secado de forma desigual. Ahí una corrección única no basta, y hay que medir por zonas y quedarse con la parte más limpia.
+
+@@ e15 | capitulo | {"n": "Cuarta parte", "t": "La simetría da exactitud"}
+Con la lámina enderezada y la celda media en la mano, llega la segunda idea fuerte.
+
+@@ e16 | simetrizar | {"S": [0, 1, 3, 6, 8]}
+La celda media es limpia, pero todavía no es exacta. Si la giramos un sexto de vuelta alrededor del centro de una estrella, debería coincidir consigo misma, y casi lo hace, pero no del todo.
+
+Las diferencias son pequeñas: restos del ruido que no se ha ido del todo, y pequeños errores de la red que el enderezado no ha corregido.
+
+La solución es aplicar la misma idea del promedio, pero ahora con los giros y los espejos. El patrón de la lámina veinte tiene doce simetrías alrededor del centro de cada estrella: seis giros y seis espejos.
+
+Si es cierto que el patrón tiene esas simetrías, la celda girada y la celda reflejada son también copias válidas de la celda. Así que se promedian todas.
+
+Con veinticuatro copias por traslación y doce por simetría, cada trazo de la celda simétrica es la media de casi trescientos trozos de tinta de la lámina.
+
+El resultado es una celda exactamente simétrica, porque está hecha así. Si se compara la celda media con su copia girada un sexto de vuelta, la diferencia media, píxel a píxel, es de algo más de una centésima: pequeña, pero no nula. La celda simétrica la reduce a cero por construcción. Y es más limpia todavía que la celda media, porque cada trazo se ha reforzado con sus copias giradas y reflejadas.
+
+Pero hay que tener cuidado con un detalle importante. Para promediar con las simetrías, primero hay que saber cuáles son.
+
+@@ e17 | rotulo | {"t": "La simetría también engaña", "s": "antes de imponer una simetría, hay que comprobarla pieza por pieza"}
+En el episodio anterior vimos el caso de la lámina once, que tiene rectas largas en tres direcciones a sesenta grados. La imagen coincide consigo misma girada un sexto de vuelta en un noventa y ocho por ciento, y la herramienta automática creyó ver un giro de orden seis.
+
+Pero los rectángulos que hay entre las rectas no giran: están todos en la misma dirección. Si se promedia con un giro que no existe, esos rectángulos se emborronan con sus copias giradas y la regla sale mal. En la lámina once, la regla hecha con la simetría equivocada solo cubría el setenta y ocho por ciento de la tinta.
+
+La lección es que la simetría se impone solo después de comprobarla, y se comprueba con las piezas pequeñas, no con las rectas largas, que son las que más tinta tienen y las que más fácilmente engañan.
+
+@@ e18 | capitulo | {"n": "Quinta parte", "t": "Primero las rectas"}
+Ya tenemos una imagen limpia y simétrica de la celda. Ahora hay que convertirla en geometría.
+
+@@ e19 | rectas | {"S": [0, 3, 6, 8, 10, 12, 15, 18, 20]}
+La forma más directa sería buscar los vértices: las puntas de las estrellas, las esquinas de los hexágonos, los cruces. Pero es mala idea, porque un vértice es justo el sitio donde la tinta peor se comporta: en las esquinas se redondea y en los cruces se amontona.
+
+La tercera idea del método es hacerlo al revés. Primero las rectas, y después los vértices.
+
+Si se mira la lámina veinte con atención, cada trazo es un trozo de una recta larga que atraviesa el dibujo. Los lados de las estrellas se prolongan en lados de hexágonos, y estos en lados de otras estrellas.
+
+Y esas rectas solo van en tres direcciones: horizontal y a sesenta grados a un lado y a otro, las mismas de la red.
+
+Una recta larga se mide muchísimo mejor que un vértice: se apoya en cientos de píxeles de tinta, en vez de en unos pocos, y los errores de un tramo se compensan con los del siguiente.
+
+En el ordenador, la tinta se adelgaza hasta quedar en una línea de un píxel, un esqueleto, y ese esqueleto se recorre y se parte en tramos rectos con un algoritmo que publicaron David Douglas y Thomas Peucker en mil novecientos setenta y tres para simplificar las costas de los mapas.
+
+La idea de buscar rectas en una imagen tiene un origen todavía más curioso. En mil novecientos cincuenta y nueve, el físico Paul Hough pidió la patente de un método para encontrar las trayectorias rectas de las partículas en las fotografías de las cámaras de burbujas, porque había tantas fotos que nadie podía medirlas a mano.
+
+Con la lámina en la mano se puede comprobar de una forma muy sencilla. Se apoya una regla a lo largo de un lado de una estrella y se mira hacia dónde apunta. La regla toca, uno detrás de otro, un lado de un hexágono, otro de una estrella vecina y otro de un hexágono más allá. Lo que parecían piezas sueltas eran tramos de una misma recta.
+
+Una vez encontradas las rectas, se agrupan por dirección y se exige que el conjunto sea simétrico. Si una dirección medida está a menos de seis décimas de grado de una dirección de la red, se toma la exacta. Y además, si hay una recta a cierta distancia del centro de una estrella, tiene que haber otras cinco a la misma distancia, giradas un sexto de vuelta.
+
+Y entonces los vértices ya no hay que medirlos. Salen solos, como cruces de las rectas.
+
+Así, los ángulos son exactos por construcción. Una punta de estrella no tiene un ángulo de sesenta grados más o menos, sino de sesenta grados exactos, porque es el cruce de dos rectas que forman sesenta grados exactos.
+
+@@ e20 | perfil | {"S": [0, 1, 3, 6, 8, 9]}
+Queda medir a qué distancia del centro pasa cada recta, y aquí es donde la celda simétrica da todo su fruto.
+
+Se traza un segmento que atraviese los trazos y se mira cuánta tinta hay en cada punto del segmento. Es lo que se llama un perfil. Donde el segmento cruza un trazo, el perfil hace una montaña.
+
+El centro de la montaña es el centro del trazo, y se puede localizar con mucha más precisión que un píxel, ajustando una curva a la cumbre, igual que con las manchas de la autocorrelación.
+
+Lo hemos hecho en la lámina veinte. Tomando la longitud de la celda como unidad, los lados de la estrella de seis puntas pasan a cero coma doce trescientos setenta y dos del centro.
+
+Y ese número no es cualquiera. La distancia entre una fila de estrellas y la siguiente es la raíz de tres partida por dos, y si esa distancia se divide en siete partes iguales, cada parte mide cero coma doce trescientos setenta y dos. Coinciden las cinco cifras.
+
+La siguiente recta, la que rodea la estrella, pasa a tres de esas partes. La medida da cero coma tres siete cero ocho cinco, y tres séptimos de la raíz de tres partida por dos son cero coma tres siete uno uno cinco. La diferencia es de tres diezmilésimas de la celda, menos de una décima de píxel.
+
+@@ e21 | reticula | {"S": [0, 1, 2, 4, 7]}
+Con esas dos medidas aparece la estructura escondida de la lámina veinte. Casi todo el dibujo está trazado sobre una retícula de triángulos muy fina, cuyo paso es la séptima parte de la distancia entre filas de estrellas.
+
+Las estrellas, los hexágonos y las rectas que los rodean caen sobre las líneas de esa retícula fina. Por eso la regla de esta lámina se puede escribir con valores exactos, como fracciones de la raíz de tres, en lugar de con números medidos.
+
+Hay una sola excepción: los lados horizontales de los hexágonos alargados. Pasan a cero coma dos cero cinco siete del centro, y no caen en la retícula. Cinco tercios del paso darían cero coma dos cero seis dos, muy cerca, pero no hay ninguna construcción que lo pida, así que el proyecto lo deja como medida.
+
+Esta distinción es importante, y la veremos con calma en dos episodios. Una medida exacta es la que sale de una construcción, de un cruce o de una división. Una medida libre es la que el dibujante pudo elegir a ojo, y que solo podemos medir, sin saber si responde a una idea.
+
+@@ e22 | capitulo | {"n": "Sexta parte", "t": "Comprobar en toda la lámina"}
+Ya tenemos una regla. Falta la cuarta idea, que es la que decide si está bien.
+
+@@ e23 | papel | {"fuente": "recta", "regla": "p14", "vistas": [[0.5, 0.5, 1.0], [0.1, 0.1, 0.25], [0.9, 0.9, 0.25], [0.5, 0.5, 1.0], [0.5, 0.5, 1.0]], "rotulos": [["la regla sobre la lámina", ""], ["una esquina", "encaja"], ["la otra", "encaja"], ["el 80 % central", "donde se mide"], ["lámina 20", "100 % · 99,85 %"]], "marco80": 1, "S": [0, 1, 2, 3, 4]}
+La regla se dibuja encima de la lámina entera, no solo en la zona que se usó para medirla. Si coincide en todas partes, también en las esquinas, es correcta. Si se aparta en algún sitio, hay algo mal, aunque en el centro encaje.
+
+Para que la comprobación no dependa de los bordes, donde el papel suele estar peor y el dibujo se corta, se mide en el ochenta por ciento central de la lámina.
+
+Y se mide de dos maneras distintas, porque hay dos maneras distintas de equivocarse.
+
+@@ e24 | cobertura | {"S": [0, 1, 3, 4, 5, 7, 10, 13]}
+La primera manera de equivocarse es que a la regla le falte algo: que haya trazos en la lámina que la regla no dibuja.
+
+Para detectarlo se mide la cobertura: qué parte de la tinta de la lámina queda debajo de la regla, a menos de dos píxeles y medio de alguna de sus líneas. Dos píxeles y medio de la copia de trabajo son unos siete del escaneo: más o menos el grueso de un trazo.
+
+La segunda manera de equivocarse es que a la regla le sobre algo: líneas que la regla dibuja y que en la lámina no están.
+
+Para eso se mide la precisión: qué parte de las líneas de la regla va sobre tinta.
+
+Las dos medidas se necesitan. Una regla que dibujara rectas por todas partes cubriría toda la tinta, pero tendría una precisión malísima. Y una regla con una sola línea bien puesta tendría una precisión perfecta y una cobertura ridícula.
+
+En el proyecto, una regla se da por verificada si la cobertura pasa del ochenta y cinco por ciento, la precisión pasa del noventa, y la simetría de la regla coincide con la que se ve en la imagen.
+
+Son mínimos generosos, porque hay láminas muy difíciles. En la lámina treinta y nueve, por ejemplo, la regla cubre el noventa y nueve coma siete por ciento de la tinta, pero su precisión se queda en el noventa y siete: según el proyecto, la limitan los trazos del propio grabado, que se desvían un poco de su sitio, y ninguna regla simétrica puede seguirlos. Pero la mayoría de las reglas están muy por encima: la de la lámina veinte cubre el cien por cien de la tinta, y su precisión es del noventa y nueve coma ochenta y cinco por ciento.
+
+Además de los números, hay que mirar. La superposición, con la regla en color sobre la lámina, enseña cosas que los números esconden: una pieza pequeña que falta, un gancho que sobra, una recta que se aparta poco a poco.
+
+Hoy, de las ciento veintiuna reglas del proyecto, ciento veinte están verificadas así.
+
+@@ e25 | comparar | {"izq": ["Lo medido", "rectas a 0,4105", "99,95 % de cobertura"], "der": ["Lo exacto", "rectas a 0,4082", "99,65 % de cobertura"], "S": [0, 0, 3]}
+Y a veces la comprobación plantea una pregunta de fondo. ¿Qué queremos, la regla que mejor encaja con la lámina o la regla exacta?
+
+En la lámina noventa y ocho, unas rectas pasan, según la construcción, a cero coma cuatro cero ocho dos del centro: un valor exacto, que sale de un cruce de tres rectas. Pero Bourgoin las dibujó un poco más afuera, a cero coma cuatro uno cero cinco, en las dos figuras de la lámina.
+
+La diferencia es de un píxel de la copia de trabajo. Con el valor medido, la regla encaja algo mejor; con el exacto, la cobertura baja del noventa y nueve coma noventa y cinco al noventa y nueve coma sesenta y cinco por ciento.
+
+El proyecto prefiere la exacta. La lámina es un testimonio valiosísimo, pero también es la obra de una mano y de una plancha, con su pequeño margen de error. La regla quiere recoger la idea geométrica del patrón, no el desliz de la plumilla.
+
+Es el mismo criterio que seguiría un buen artesano al copiar un dibujo antiguo: no reproducir sus errores, sino entender su construcción y trazarla bien.
+
+@@ e26 | rotulo | {"t": "Precisión sin inventar", "s": "todo sale de la lámina; la geometría solo ordena lo que ya estaba"}
+Merece la pena volver un momento sobre el camino completo, porque tiene una lógica muy bonita.
+
+En ningún paso se ha inventado nada. La repetición permitió que las copias de la celda se corrigieran unas a otras. La simetría, una vez comprobada, permitió que cada trazo se corrigiera con sus copias giradas y reflejadas. Las rectas largas permitieron que cada vértice saliera de cientos de píxeles de tinta, en lugar de unos pocos.
+
+Y al final, la comparación con la lámina entera, esquina por esquina, nos dice si todo eso ha funcionado.
+
+El resultado es una precisión que el propio dibujo no tiene. Ningún trazo de la lámina veinte está tan bien puesto como la regla que hemos sacado de ella. Y sin embargo, la regla no es una opinión: es lo que dicen todas las copias de la lámina a la vez.
+
+Con esa regla, el Taller de Lacería del proyecto puede redibujar la lámina veinte a cualquier tamaño, con cintas, con colores o con su retícula de construcción. Y como sabemos de dónde sale cada recta, también podemos enseñar a trazarla con regla y compás, que es lo que haremos en los próximos episodios.
+
+@@ e27 | lista6 | {"t": "Leer una lámina", "items": ["encontrar la celda, y desconfiar de la mitad y del doble", "enderezar la red", "promediar las copias", "comprobar la simetría y promediar con ella", "primero las rectas, después los vértices", "comprobar sobre la lámina entera"], "S": [1, 2, 3, 4, 5, 6]}
+Resumamos el procedimiento en seis pasos, que sirven para casi cualquier lámina de patrón repetido.
+
+Primero, encontrar la celda con la autocorrelación, desconfiando de la mitad y del doble.
+
+Segundo, comprobar que la red es la ideal y, si no lo es, enderezar la lámina.
+
+Tercero, juntar todas las copias de la celda en una celda media.
+
+Cuarto, comprobar la simetría con las piezas pequeñas y, solo entonces, promediar también con ella.
+
+Quinto, buscar las rectas largas y medir su distancia a los centros, y sacar los vértices de los cruces.
+
+Y sexto, dibujar la regla sobre la lámina entera y medir su cobertura y su precisión.
+
+@@ e28 | fin | {"t": "Próximos episodios", "items": ["Polígonos que no se ven", "Donde se cruzan tres", "Lazos de arcos"], "desde": 14}
+En el próximo episodio usaremos estas herramientas para descubrir algo que no se ve en ninguna lámina: polígonos enteros que Bourgoin nunca dibujó, pero cuyos lados prolongados forman muchas de sus estrellas. Gracias por acompañarnos, y hasta el próximo episodio.
