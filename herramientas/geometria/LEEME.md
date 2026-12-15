@@ -77,6 +77,12 @@ y el **compás** dibujado en azul tenue. Las construcciones se dibujan mientras 
   `cobertura` y `lista6`. Las imágenes salen de `datos_gi13.py`, que repite en pequeño lo que hacen las herramientas de
   GEOMISLAM (autocorrelación, celda media, simetrización, perfiles) sobre las copias de trabajo de las láminas 20 y 58
   (las de `recortar.py`, y la 20 también enderezada con `enderezar.py`); deja un `.npz` (`DATOS_GI13`).
+- `animar_gi14.py`: tipos de gi14 (polígonos que no se ven): `contacto` (el método de los polígonos en contacto de
+  Hankin sobre cuadrados, hexágonos u octógonos y cuadrados, con barrido del ángulo de contacto), `prolongar` (un
+  polígono regular con los lados prolongados y las estrellas de sus cruces), `regla` (una regla de GEOMISLAM con
+  polígonos regulares escondidos encima, repetidos con la red; con «marcar» pinta en dorado los tramos que son lados
+  de esos polígonos y en rojo los demás), `ejer_a` y `ejer_b` (la lámina 85 con regla y compás: dos estrellas de seis
+  por los puntos medios dan el dodecágono de apotema un cuarto; sus lados en todos los centros y la regla b085).
 - `teselados.py`: los once teselados de Kepler, el de ladrillos y sus duales, calculados desde los vértices (las
   aristas son los pares a distancia 1 y las caras salen recorriendo el grafo plano).
 - `tiempos.py`: después de `narrar.py`, da el instante en que empieza cada frase, para sincronizar.

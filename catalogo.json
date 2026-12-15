@@ -925,9 +925,67 @@
               "id": "gi14",
               "titulo": "Polígonos que no se ven",
               "descripcion": "El hallazgo más repetido del análisis: muchas estrellas de doce y de ocho son los lados prolongados de dodecágonos u octógonos regulares, a veces varios concéntricos, que nunca se dibujan, y rectas que parecían sueltas son lados de un polígono invisible en otro centro (lámina 52). Por qué casi ninguna lámina sale entera con el método de polígonos en contacto. Ejercicio con regla y compás: la lámina 85 (o la 89), un dodecágono regular de apotema un cuarto de la red con los lados prolongados, exacta y sin una sola medida.",
-              "estado": "pendiente",
+              "estado": "publicado",
               "formato": "video",
-              "estilo": "animado"
+              "estilo": "animado",
+              "archivo": "https://caducidad.github.io/EPISODIOS_2/media/gi14-poligonos-que-no-se-ven.mp4",
+              "guion": "guiones/gi14-poligonos-que-no-se-ven.txt",
+              "duracion": "31 min",
+              "fecha": "2026-12-15",
+              "fuentes": [
+                {
+                  "titulo": "Ernest Hanbury Hankin (Wikipedia)",
+                  "url": "https://en.wikipedia.org/wiki/Ernest_Hanbury_Hankin"
+                },
+                {
+                  "titulo": "Ernest Hanbury Hankin (The Victorian Web)",
+                  "url": "https://victorianweb.org/science/biology/bacteriology/hankin.html"
+                },
+                {
+                  "titulo": "Craig S. Kaplan, Islamic Star Patterns from Polygons in Contact (Graphics Interface, 2005)",
+                  "url": "https://cs.uwaterloo.ca/~csk/publications/Papers/kaplan_2005.pdf"
+                },
+                {
+                  "titulo": "Craig S. Kaplan y David H. Salesin, Islamic Star Patterns in Absolute Geometry (ACM Transactions on Graphics, 2004)",
+                  "url": "https://cs.uwaterloo.ca/~csk/publications/Papers/kaplan_salesin_2004_b.pdf"
+                },
+                {
+                  "titulo": "Craig S. Kaplan, Islamic Star Patterns (página del autor)",
+                  "url": "https://cs.uwaterloo.ca/~csk/other/starpatterns/"
+                },
+                {
+                  "titulo": "E. H. Hankin, The Drawing of Geometric Patterns in Saracenic Art (Calcuta, 1925), ficha del British Museum",
+                  "url": "https://library.britishmuseum.org/bib/208894"
+                },
+                {
+                  "titulo": "Hankin's 'Polygons in Contact' Grid Method for Recreating a Decagonal Star Polygon Design (Bridges, 2008)",
+                  "url": "https://archive.bridgesmathart.org/2008/bridges2008-21.html"
+                },
+                {
+                  "titulo": "Jay Bonner, Islamic Geometric Patterns: Their Historical Development and Traditional Methods of Construction (Springer, 2017)",
+                  "url": "https://link.springer.com/book/10.1007/978-1-4419-0217-7"
+                },
+                {
+                  "titulo": "Reseña de Islamic Geometric Patterns de Jay Bonner (Acta Crystallographica A, 2019)",
+                  "url": "https://journals.iucr.org/a/issues/2019/06/00/xo0124/"
+                },
+                {
+                  "titulo": "Gülru Necipoğlu, The Topkapı Scroll: Geometry and Ornament in Islamic Architecture (Getty, 1995)",
+                  "url": "https://www.getty.edu/publications/virtuallibrary/9780892363353.html"
+                },
+                {
+                  "titulo": "The Topkapi Scrolls (Pattern in Islamic Art)",
+                  "url": "https://patterninislamicart.com/n/topkapi-scrolls"
+                },
+                {
+                  "titulo": "Constructible polygon (Wikipedia)",
+                  "url": "https://en.wikipedia.org/wiki/Constructible_polygon"
+                },
+                {
+                  "titulo": "Les Éléments de l'art arabe: le trait des entrelacs, ficha de la Biblioteca del Met",
+                  "url": "https://www.metmuseum.org/art/collection/search/368303"
+                }
+              ]
             },
             {
               "id": "gi15",

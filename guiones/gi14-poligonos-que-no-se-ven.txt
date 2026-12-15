@@ -1,0 +1,258 @@
+@@ e01 | titulo | {"t": "Polígonos que no se ven", "s": "Geometría islámica · Temporada dos · Episodio catorce"}
+Polígonos que no se ven.
+
+@@ e02 | rotulo | {"t": "Rectas sin dueño", "s": "en la lámina 52, la mitad de las líneas no encajaba con nada de lo que se veía"}
+En el episodio anterior aprendimos a leer una lámina de Jules Bourgoin: encontrar la celda que se repite, enderezar el papel, promediar las copias y buscar primero las rectas largas. Hoy vamos a ver qué aparece cuando se hace eso con muchas láminas seguidas, porque hay un hallazgo que se repite tanto que acaba pareciendo una regla del oficio.
+
+La primera vez que lo vimos con claridad fue en la lámina cincuenta y dos. Es un dibujo de octógonos entrelazados, con unas cruces en zigzag entre ellos, y se parece mucho a la lámina anterior, la cincuenta y uno, que ya estaba resuelta. Se probó lo obvio: tomar los octógonos de la cincuenta y uno y ver cuánto de la cincuenta y dos explicaban. Explicaban la mitad. La otra mitad eran rectas que no pertenecían a ningún octógono visible, rectas sin dueño.
+
+La solución fue buscar un dueño que no está. Esas rectas resultaron ser los lados prolongados de otros octógonos, exactamente iguales a los visibles, colocados en puntos donde Bourgoin no dibujó ningún octógono. El polígono no aparece en la lámina, pero sus lados sí, alargados, y son ellos los que forman las cruces en zigzag. De esto va el episodio: de los polígonos que no se ven y que, sin embargo, sostienen el dibujo.
+
+@@ e03 | capitulo | {"n": "Primera parte", "t": "Polígonos en contacto"}
+Antes de llegar ahí conviene conocer la idea más famosa sobre polígonos escondidos en la lacería, que es casi un siglo anterior a nuestro análisis.
+
+@@ e04 | persona | {"n": "Ernest Hanbury Hankin", "r": "bacteriólogo británico en la India y estudioso del ornamento", "a": "1865 · 1939"}
+Ernest Hanbury Hankin fue un bacteriólogo británico que pasó buena parte de su vida en la India, en la ciudad de Agra. Se le recuerda en microbiología porque en mil ochocientos noventa y seis describió que el agua de los ríos Ganges y Yamuna tenía algo que mataba la bacteria del cólera, una observación que hoy se cuenta entre los antecedentes del descubrimiento de los virus que atacan a las bacterias.
+
+Pero Hankin tenía otra afición, mucho menos conocida: miraba las celosías y los techos de los edificios del norte de la India y se preguntaba cómo se habían trazado. En mil novecientos veinticinco publicó en las memorias del servicio arqueológico de la India un trabajo breve titulado, en inglés, «El dibujo de los patrones geométricos en el arte sarraceno». Allí propuso que debajo de muchas estrellas hay una red de polígonos que no se ve en la obra terminada, y la llamó, con una expresión que ha hecho fortuna, polígonos en contacto.
+
+@@ e05 | contacto | {"teselado": "cuadrados", "theta": 67.5, "S": [0, 1, 2, 4, 6, 7]}
+La receta es sencilla. Se empieza con un mosaico de polígonos que cubre el plano, por ejemplo una cuadrícula de cuadrados iguales. Se marca el punto medio de cada lado, que es justamente el punto donde un cuadrado toca a su vecino.
+
+Desde cada punto medio salen dos rectas, una hacia cada lado, formando una equis, con el mismo ángulo respecto al lado; Hankin lo describía así, como dos trazos que se cruzan igual que una letra equis. Cada recta se prolonga hasta que se encuentra con otra que sale de un punto medio vecino, y ahí se detiene.
+
+Cuando se hace en todos los lados a la vez, dentro de cada cuadrado aparece una estrella de cuatro puntas, con las puntas en los puntos de contacto, y alrededor de cada esquina, donde se juntan cuatro cuadrados, un octógono. El ángulo de contacto, el que forman las rectas con el lado, es lo único que se elige.
+
+Si el ángulo cambia, cambia el dibujo entero: con ángulos pequeños las estrellas engordan hasta parecerse al propio cuadrado; con ángulos grandes las rectas se cierran hacia el centro y las estrellas se afinan. Al final se borra la cuadrícula, que solo era un andamio, y queda la lacería.
+
+@@ e06 | contacto | {"teselado": "488", "theta": 67.5, "S": [0, 2, 3, 4, 6, 7]}
+El método da mucho más juego si el mosaico de partida mezcla polígonos distintos. Este es el mosaico de octógonos y cuadrados que ya vimos en la primera temporada. Los puntos medios de los lados vuelven a ser los puntos de contacto.
+
+Desde cada uno salen las dos rectas en equis. Dentro de cada octógono se forma una estrella de ocho puntas, dentro de cada cuadrado una estrella de cuatro, y entre ellas quedan unos pentágonos irregulares.
+
+Como cada trazo de la equis es una sola recta que atraviesa el punto de contacto, lo que empieza en un octógono sigue en el cuadrado vecino, y el trazado se convierte en cintas que recorren todo el dibujo.
+
+Moviendo el ángulo aparece toda una familia de patrones a partir del mismo mosaico.
+
+Y al quitar el mosaico, lo que queda ya no recuerda a octógonos y cuadrados, sino a estrellas de ocho puntas enlazadas.
+
+@@ e07 | rotulo | {"t": "Un mosaico y un ángulo", "s": "la idea de Hankin, convertida en programa por Craig Kaplan en 2005"}
+La idea de Hankin quedó durante décadas como una curiosidad para aficionados, hasta que en los años noventa y dos mil la recuperaron algunos geómetras e informáticos. El más influyente fue Craig Kaplan, de la Universidad de Waterloo, en Canadá, que en dos mil cinco publicó un artículo titulado «Patrones de estrellas islámicos a partir de polígonos en contacto». Kaplan convirtió la receta en un programa: le das un mosaico y un ángulo, y el ordenador dibuja la lacería.
+
+Su conclusión fue que, con un catálogo razonable de mosaicos y un solo número por cada tipo de polígono, se reproduce una cantidad sorprendente de estrellas tradicionales. Antes, con David Salesin, había llevado la misma idea a la esfera y al plano hiperbólico, para dibujar lacerías en superficies curvas.
+
+Años después, en dos mil diecisiete, el diseñador Jay Bonner publicó un tratado enorme sobre los patrones geométricos islámicos en el que defiende que la técnica poligonal, una versión elaborada de esta misma idea, fue el método principal de los maestros antiguos. Bonner reconoce que las fuentes escritas medievales son escasas y que casi todo se deduce mirando las obras; por eso habla de reconstrucción, no de documentos.
+
+Bonner lo contrapone a otro procedimiento, que llama de unir puntos: se divide una circunferencia o una cuadrícula en puntos y se unen según una receta fija. Ese segundo método aparece en algunos textos medievales y sirve muy bien para copiar un patrón conocido; el poligonal, según él, se presta mucho más a inventar patrones nuevos.
+
+@@ e08 | cita | {"q": "Las líneas cruzan como una letra equis y siguen hasta encontrarse con otras del mismo origen", "a": "E. H. Hankin, 1925 (paráfrasis)"}
+Hay algún indicio antiguo de que algo así se hacía. En algunos rollos de dibujos de artesanos que se conservan, junto al patrón terminado aparecen, en líneas de puntos o trazadas con punta seca casi invisible, las líneas de construcción: circunferencias, radios y a veces una red de polígonos sobre la que se apoyan las estrellas. No son una prueba de que todos trabajaran así, pero muestran que debajo del dibujo había un andamio.
+
+@@ e09 | capitulo | {"n": "Segunda parte", "t": "La prueba: cero de seis"}
+Con todo esto, la pregunta era inevitable cuando empezamos a convertir las láminas de Bourgoin en reglas exactas. Si el método de los polígonos en contacto es tan potente, ¿salen de él las láminas?
+
+@@ e10 | lista | {"t": "La prueba", "items": ["44 mosaicos de polígonos", "un ángulo por tipo de polígono, de 5° a 89,5°", "seis reglas de Bourgoin", "cobertura y precisión de cada intento"], "S": [0, 1, 2, 3]}
+Se hizo una prueba seria. Se tomaron cuarenta y cuatro mosaicos de polígonos, entre regulares, semirregulares y algunos más elaborados, y se colocaron sobre las reglas con la misma red y los mismos centros de giro. Para cada tipo de polígono se probaron ángulos de contacto desde cinco grados hasta ochenta y nueve y medio, y después se afinaron los mejores candidatos con más detalle.
+
+Se eligieron seis reglas: cinco que todavía tenían medidas sin explicar y una de control, la lámina cincuenta y ocho, que es de estrellas de ocho. De cada intento se midieron las dos cosas de siempre: qué parte de la regla explica lo que dibuja el método, la cobertura, y qué parte de lo que dibuja cae de verdad sobre la regla, la precisión.
+
+@@ e11 | comparar | {"izq": ["Lo que salió", "estrellas sueltas", "una familia de rectas"], "der": ["Lo que no", "ninguna lámina entera", "el mejor: 45 % de cobertura"], "S": [0, 0, 2]}
+El resultado fue claro y un poco decepcionante: ninguna de las seis láminas salía entera. Salían trozos. En dos de ellas, la estrella central de seis puntas aparecía exacta, pero no lo que la rodeaba; en otra, una familia completa de rectas largas salía perfecta, pasando por los puntos medios de los lados de unos triángulos, y el resto no.
+
+El mejor intento explicaba menos de la mitad de su lámina. Y el control, la cincuenta y ocho, tampoco salía: sus ganchos rompen el método, y su estrella de ocho no es la que da el ángulo clásico.
+
+@@ e12 | rotulo | {"t": "Estrellas sí, láminas no", "s": "el método explica las estrellas sueltas, no los patrones enteros de estas láminas"}
+La lección no es que Hankin estuviera equivocado. Su método explica muy bien las estrellas sueltas, y probablemente describe cómo se trazaron muchas obras. Lo que no hace es explicar estas láminas enteras con mosaicos de polígonos regulares. Para que salieran harían falta polígonos irregulares, hechos a medida de cada lámina, o un trabajo al revés: deducir el mosaico a partir del dibujo, buscando los cruces en equis.
+
+Y había otra pista, que vimos en la lámina treinta y dos. Debajo de los trazos gruesos, Bourgoin dejó una retícula punteada muy tenue. Realzada con el ordenador, no es una red de polígonos en contacto: son circunferencias concéntricas y radios alrededor de los centros de giro. Una construcción por división del círculo, como la de los geómetras de siempre.
+
+Así que, si había polígonos escondidos, tenían que ser de otra clase. Y los encontramos, pero no donde Hankin los buscaba.
+
+@@ e13 | capitulo | {"n": "Tercera parte", "t": "Un polígono que no se dibuja"}
+Empecemos por lo más sencillo, un solo polígono regular, para ver qué pasa cuando se alargan sus lados. Es una idea que conoce cualquiera que haya dibujado una estrella de cinco puntas: los lados de un pentágono regular, alargados, se cortan justo en las puntas de la estrella.
+
+@@ e14 | prolongar | {"n": 12, "S": [0, 2, 3, 4, 8, 9]}
+Aquí tenemos un dodecágono regular, un polígono de doce lados iguales con doce ángulos iguales. Todos sus lados están a la misma distancia del centro; esa distancia, la que va del centro al punto medio de cada lado, se llama apotema, y es lo único que hace falta para fijar su tamaño.
+
+Tomemos un lado y prolonguémoslo por los dos extremos, como si fuera una recta infinita. Hagamos lo mismo con los otros once.
+
+Cada lado se corta con su vecino en un vértice del dodecágono, eso ya lo sabíamos. Pero también se corta con el lado que está dos puestos más allá, un poco más afuera, y con el que está tres puestos más allá, todavía más lejos.
+
+Esos cruces forman estrellas de doce puntas, una dentro de otra. La de los lados que se saltan uno tiene puntas romas, de ciento veinte grados; la de los que se saltan dos, puntas en ángulo recto; la de los que se saltan tres, puntas de sesenta grados, y la de los que se saltan cuatro, puntas finísimas de treinta grados, muy lejos del centro.
+
+Ahora borramos el dodecágono. Lo que queda es una estrella de doce puntas perfecta, y nadie que la mire adivinaría que la sostiene un polígono que ya no está.
+
+Esta es la primera idea del episodio: muchas estrellas de las láminas no se dibujaron punta a punta; son los lados alargados de un polígono regular que nunca se trazó.
+
+@@ e14b | prolongar | {"n": 8, "S": [0, 1, 2, 3, 5, 6]}
+Veamos el octógono con algo más de calma, porque será protagonista al final del episodio. Sus ocho lados están, como antes, a la misma distancia del centro, y esa distancia es su apotema.
+
+Cada lado se corta con su vecino en un vértice del octógono, formando un ángulo de ciento treinta y cinco grados.
+
+El lado que está dos puestos más allá es perpendicular al nuestro, y los cruces de esos lados forman puntas en ángulo recto: una estrella de ocho puntas que es como dos cuadrados superpuestos, uno girado cuarenta y cinco grados respecto al otro.
+
+El que está tres puestos más allá forma puntas de cuarenta y cinco grados, mucho más afiladas y bastante más lejos del centro.
+
+Si borramos el octógono, quedan esas estrellas de ocho, una dentro de otra, que se reconocen en muchísimas lacerías.
+
+Y otra vez, para fijarlas todas basta con una sola distancia, la apotema; las puntas aparecen solas donde se cruzan las rectas.
+
+@@ e15 | rotulo | {"t": "La apotema basta", "s": "la distancia del centro a los lados fija toda la estrella; las puntas salen solas"}
+Hay algo muy elegante en esto. Para dibujar una estrella de doce puntas a mano, punta a punta, hay que calcular dónde va cada punta y cada entrante, y cualquier error se nota. Con el polígono escondido solo hay que decidir una cosa, la apotema, y trazar doce rectas. Las puntas no se calculan: aparecen donde las rectas se cruzan, y por eso salen perfectas.
+
+Además, la distancia a la que caen las puntas tiene una regla sencilla. Si dos lados forman entre sí cierto ángulo, su cruce está más lejos del centro cuanto más abiertos estén, en una proporción que depende solo de ese ángulo. Para los lados que se saltan tres, los de las puntas de sesenta grados, el cruce queda exactamente al doble de la apotema. Recuerden este doble, porque va a ser la clave del ejercicio.
+
+@@ e16 | regla | {"rid": "b085", "esc": 420, "lam": "85", "pol": [{"n": 12, "ap": 0.25, "c": [[0, 0]], "col": "oro"}], "ver": [[], [0], [0], []], "notas": ["lámina 85: la regla exacta", "un dodecágono regular en cada centro", "sus lados, prolongados", "el dodecágono no se dibuja"], "S": [0, 4, 5, 6], "lados": [2]}
+Ahora miremos la lámina ochenta y cinco ya convertida en regla exacta. Es una red hexagonal: los centros de giro de orden seis forman triángulos equiláteros, y la distancia entre dos vecinos será nuestra unidad.
+
+Al analizarla salió que todas sus rectas, sin excepción, van en direcciones múltiplos de treinta grados. Y cuando se midió a qué distancia pasaba cada una del centro más cercano, salieron dos números casi iguales para las dos clases de direcciones: un cuarto casi perfecto en unas, y doscientas cincuenta milésimas y una diezmilésima en las otras.
+
+Dos clases de rectas a la misma distancia del centro, con direcciones separadas treinta grados: eso es un dodecágono regular. Toda la lámina son los lados prolongados de un dodecágono regular de apotema un cuarto alrededor de cada centro.
+
+Y el dodecágono, como en el dibujo anterior, no aparece. El hueco del centro tiene su forma, pero sus lados se han borrado; lo que vemos son las prolongaciones, que salen hacia fuera y se cruzan con las de los vecinos.
+
+@@ e17 | regla | {"rid": "b085", "esc": 420, "lam": "85", "pol": [{"n": 12, "ap": 0.25, "c": [[0, 0]], "col": "oro"}], "ver": [[0], [0], [0], []], "pmedios": [1, 2, 3], "notas": ["un detalle", "seis lados pasan por los puntos medios", "las puntas vecinas se tocan", "un cuarto exacto, obligado por la red"], "S": [0, 1, 2, 4], "lados": [1, 2]}
+Hay un detalle que convirtió la medida en certeza. Seis de esas rectas, las que van a treinta, noventa y ciento cincuenta grados, pasan exactamente por los puntos medios entre centros vecinos, que son los centros de giro de orden dos.
+
+Eso es justo el doble que acabamos de ver: el punto medio está a medio de unidad del centro, el doble de un cuarto, y ahí se cruzan los lados que se saltan tres. Las puntas de sesenta grados de la estrella de cada centro tocan a las puntas de la estrella vecina en el punto medio.
+
+Así que el cuarto no es una medida: está obligado por la red. Si la apotema fuera algo más grande o algo más pequeña, esas rectas dejarían de pasar por los centros de orden dos, y la lámina dejaría de tener la simetría que tiene. La regla sale exacta, con una coincidencia con el escaneo de más del noventa y nueve coma nueve por ciento, y sin un solo número medido.
+
+@@ e18 | regla | {"rid": "b089", "esc": 400, "lam": "89", "pol": [{"n": 12, "ap": 0.25, "c": [[0, 0]], "col": "oro"}], "ver": [[], [0], [0], []], "notas": ["lámina 89", "el mismo dodecágono", "otra manera de cortar", "100 % · 100 %"], "S": [0, 2, 3, 6]}
+La lámina ochenta y nueve parece distinta: dodecágonos bien visibles, con rectas largas que se cruzan por todas partes. En la mitad de abajo de la lámina, Bourgoin rellena algunos dodecágonos con figuras diferentes, así que se analizó solo la mitad de arriba, que se repite con regularidad.
+
+Al enderezarla y analizarla salió exactamente el mismo dodecágono, de apotema un cuarto de la red, con los lados prolongados hasta cruzarse con los de los vecinos.
+
+La diferencia con la ochenta y cinco está solo en qué trozos de las rectas se conservan: allí se borraba el dodecágono y se dejaban las prolongaciones; aquí se conservan los lados del dodecágono y las rectas siguen largas, cruzándose por todas partes. La misma construcción escondida da dos láminas que, a primera vista, nadie relacionaría. Y no son las únicas: la lámina ochenta y seis lleva también, entre otras familias de rectas, ese mismo dodecágono de apotema un cuarto, como si fuera una pieza de repertorio que se combina con otras. La coincidencia, en este caso, fue del cien por cien en las dos medidas, sin ninguna medida en la regla.
+
+@@ e19 | capitulo | {"n": "Cuarta parte", "t": "Varios a la vez"}
+Hasta aquí, un polígono por centro. Pero algunas láminas esconden más de uno, y entonces el truco es saber reconocerlos.
+
+@@ e20 | regla | {"rid": "b084", "esc": 420, "lam": "84", "pol": [{"n": 12, "ap": 0.167, "c": [[0, 0]], "col": "oro"}, {"n": 6, "ap": 0.167, "c": [[0, 0]], "rot": 30, "col": "azul"}, {"n": 6, "ap": 0.167, "c": [[0, 0]], "rot": 0, "col": "verde"}], "ver": [[], [], [1, 2], [0]], "notas": ["lámina 84", "dos familias de rectas", "¿dos hexágonos?", "un solo dodecágono"], "S": [0, 2, 4, 5]}
+En la lámina ochenta y cuatro hay estrellas de seis puntas, hexágonos y rectángulos, con rectas largas. Todas sus rectas van, otra vez, en direcciones múltiplos de treinta grados.
+
+Al medir sus distancias al centro aparecieron dos familias. Unas iban en las direcciones de los lados de la red, cero, sesenta y ciento veinte grados; otras, en las direcciones intermedias, a treinta, noventa y ciento cincuenta. Mirando el dibujo, lo natural era pensar en dos hexágonos girados uno respecto al otro, uno para cada familia.
+
+Pero las dos familias estaban a la misma distancia del centro, alrededor de un sexto de la unidad, y dos hexágonos girados treinta grados con la misma apotema no son dos hexágonos: son un dodecágono regular.
+
+Es un error de lectura que se repite. La vista agrupa las rectas por su dirección y ve hexágonos o triángulos; la medida dice que todas pertenecen al mismo polígono de doce lados.
+
+@@ e21 | regla | {"rid": "b096", "esc": 560, "lam": "96", "pol": [{"n": 12, "ap": 0.067, "c": [[0, 0]], "col": "oro"}, {"n": 12, "ap": 0.2005, "c": [[0, 0]], "col": "azul"}, {"n": 12, "ap": 0.2995, "c": [[0, 0]], "col": "verde"}, {"n": 12, "ap": 0.433, "c": [[0, 0]], "col": "rojo"}], "ver": [[], [0, 1, 2, 3], [0], [0, 1, 2], [0, 1, 2, 3], []], "notas": ["lámina 96", "cuatro dodecágonos concéntricos", "el menor: un cruce de tres rectas", "el segundo y el tercero suman 0,5", "el mayor: por los puntos medios", "un solo número medido"], "S": [0, 3, 5, 6, 8, 9]}
+La lámina noventa y seis es el caso extremo. Tiene estrellas de doce puntas grandes, rodeadas de estrellas pequeñas con los bordes dentados, y a primera vista parece un trazado lleno de piezas independientes.
+
+Al medir las rectas salieron cuatro distancias distintas al centro de la estrella, y cada una se repetía en las dos clases de direcciones. Cuatro distancias, cada una con sus doce rectas: cuatro dodecágonos regulares concéntricos. La pista fue la misma que en la ochenta y cuatro: cada distancia aparecía dos veces, en las rectas paralelas a los lados de la red y en las intermedias.
+
+El más pequeño tiene una apotema que se escribe con una fórmula: medio menos la raíz de tres partida por cuatro, unas sesenta y siete milésimas, y la fija un cruce de tres rectas.
+
+El segundo y el tercero están ligados entre sí: sus apotemas suman exactamente medio. Solo la del segundo, unas doscientas milésimas, tuvo que medirse en la lámina.
+
+El cuarto, el más grande, tiene la apotema que pasa por los puntos medios entre centros vecinos, y por eso es exacto.
+
+Así que lo que parecía una lámina con docenas de medidas se reduce a cuatro polígonos invisibles y un solo número libre. De ella salió otra de las lecciones del análisis: cuando todas las distancias de las rectas se repiten en las dos clases de direcciones, el trazado es un juego de dodecágonos concéntricos.
+
+@@ e22 | rotulo | {"t": "Lados del vecino", "s": "rectas que parecían de otra familia eran lados del dodecágono de la estrella de al lado"}
+Hay una variante más sutil, que apareció en la figura de arriba de la lámina noventa y ocho. Allí cada centro tiene doce rayos y un dodecágono girado quince grados, cuya apotema la fija un cruce de tres rectas. Pero había además unas rectas que no encajaban con ese dodecágono, a otra distancia del centro.
+
+Al medirlas con cuidado resultó que no eran de ese centro: eran los lados del dodecágono de la estrella vecina, prolongados hasta atravesar la nuestra. Una recta que parece pertenecer a un sitio puede ser, en realidad, un lado que viene de otro.
+
+@@ e23 | capitulo | {"n": "Quinta parte", "t": "El centro invisible"}
+Con todo esto ya podemos volver a la lámina del principio, la cincuenta y dos, y entender qué pasaba con sus rectas sin dueño.
+
+@@ e24 | regla | {"rid": "b051", "esc": 330, "lam": "51", "pol": [{"n": 8, "ap": 0.19134, "c": [[0.5, -0.70711]], "rot": 22.5, "col": "oro"}], "ver": [[], [0], [0]], "notas": ["lámina 51", "octógonos con los lados prolongados", "estrellas de ocho en los cruces de espejos"], "S": [0, 2, 3]}
+Primero la cincuenta y uno, su hermana. Su red no es cuadrada ni hexagonal: es una red rómbica en la que la celda rectangular mide uno por uno más la raíz de dos, la proporción que ya vimos con los octógonos en la primera temporada.
+
+En ella hay octógonos regulares con los lados prolongados, que forman estrellas de ocho puntas a su alrededor. Y en los puntos donde se cruzan los espejos hay otras estrellas de ocho, más pequeñas, dibujadas con rectas a cierta distancia de ese cruce.
+
+Esa distancia se midió, y no hubo manera de deducirla de ningún cruce de la lámina: sigue siendo una medida, la única de la regla.
+
+@@ e25 | regla | {"rid": "b052", "esc": 330, "lam": "52", "pol": [{"n": 8, "ap": 0.19134, "c": [[0, -0.70711], [0, 0.70711]], "rot": 22.5, "col": "oro"}, {"n": 8, "ap": 0.19134, "c": [[0, 0]], "rot": 22.5, "col": "rojo"}], "ver": [[], [0], [0], [0, 1], [0, 1], [1]], "notas": ["lámina 52", "los octógonos de la 51", "explican la mitad", "octógonos en los cruces de espejos", "sus lados: las cruces en zigzag", "el octógono invisible"], "S": [0, 1, 2, 4, 6, 8], "marcar": {"2": [0], "4": [0, 1]}}
+En la cincuenta y dos, la red es la misma y los octógonos visibles también, del mismo tamaño, con los lados prolongados.
+
+Pero esos octógonos, con sus prolongaciones, solo explicaban la mitad de las rectas. Las cruces en zigzag que hay entre ellos no salían.
+
+Se probó entonces una idea sencilla: para cada recta que sobraba, comprobar si estaba a la distancia justa, la apotema del octógono, de alguno de los puntos especiales de la red.
+
+Y en los cruces de espejos, donde la cincuenta y uno tenía sus estrellas pequeñas, apareció la respuesta: allí hay octógonos exactamente iguales a los visibles, con la misma apotema, que Bourgoin no dibujó.
+
+Todas las rectas sobrantes pasaban a menos de seis milésimas de la unidad de los lados de esos octógonos invisibles. Sus lados prolongados son los que forman las cruces en zigzag, y cada vértice de la lámina es el cruce exacto de dos de esas rectas.
+
+El resultado es una regla sin un solo parámetro libre, que coincide con el escaneo en el cien por cien de cobertura y casi el noventa y nueve de precisión. La lección quedó apuntada así: los motivos que parecen nuevos pueden ser lados de polígonos que no se dibujan; hay que buscar centros invisibles en los centros de simetría.
+
+@@ e26 | rotulo | {"t": "Buscar en los centros de simetría", "s": "un polígono invisible se esconde donde la lámina tiene un centro de giro o un cruce de espejos"}
+Esta regla práctica tiene una explicación. Un polígono regular colocado en un sitio cualquiera rompería la simetría de la lámina: sus copias no coincidirían con él. Solo puede ir donde la simetría lo deja en paz, es decir, en un centro de giro del orden adecuado o en un cruce de espejos.
+
+Por eso, cuando una recta no tiene dueño, la lista de candidatos es corta: los centros de orden seis, de orden tres y de orden dos, y los cruces de espejos. Se prueba cada uno con su distancia, y casi siempre uno de ellos es el bueno.
+
+@@ e26b | rotulo | {"t": "Doce y ocho", "s": "rectas cada 30°: dodecágonos; rectas cada 45°: octógonos"}
+Esto explica también por qué los polígonos escondidos son casi siempre dodecágonos y octógonos. Un polígono colocado en un centro de giro tiene que quedar igual cuando se gira alrededor de ese centro. En un centro de orden seis, el giro es de sesenta grados, y solo encajan polígonos regulares cuyo número de lados sea múltiplo de seis: hexágonos, dodecágonos y otros mayores que ya no se usan. De ellos, el dodecágono es el que da estrellas más ricas, con puntas de treinta, sesenta, noventa y ciento veinte grados.
+
+En las redes cuadradas, y en los cruces de espejos de las redes rómbicas como la de la cincuenta y dos, las direcciones van de cuarenta y cinco en cuarenta y cinco grados, y el candidato natural es el octógono. Por eso, en cuanto una lámina tiene todas sus rectas en direcciones múltiplos de treinta grados, conviene probar dodecágonos; y si van de cuarenta y cinco en cuarenta y cinco, octógonos.
+
+@@ e27 | capitulo | {"n": "Sexta parte", "t": "Con regla y compás"}
+Y ahora, como en otros episodios, vamos a hacerlo nosotros. Vamos a construir la lámina ochenta y cinco con regla y compás, sin medir nada, y vamos a ver por qué sale exacta.
+
+@@ e28 | ejer_a | {"S": [0, 3, 5, 7, 9, 11, 12, 13, 14, 16]}
+Empezamos con la red de centros. Ya sabemos hacerla de otros episodios: una fila de puntos a distancias iguales con el compás y, desde cada pareja, dos arcos que se cortan en el punto de la fila siguiente. Así salen triángulos equiláteros, y la distancia entre dos puntos vecinos es nuestra unidad.
+
+Elegimos un centro, y con el compás abierto a media unidad trazamos una circunferencia a su alrededor. Para abrir el compás a media unidad no hace falta medir: se traza la mediatriz entre nuestro centro y un vecino, y donde corta a la recta que los une está el punto medio; de ahí se toma la abertura.
+
+Esa circunferencia pasa por los seis puntos medios entre nuestro centro y sus seis vecinos, porque cada vecino está a una unidad y el punto medio, a media. Los marcamos: son los centros de giro de orden dos.
+
+Ahora unimos cada punto medio con el que está dos puestos más allá, saltándonos uno. Salen tres rectas que forman un triángulo equilátero.
+
+Con los otros tres puntos medios sale un segundo triángulo, girado, y los dos juntos forman una estrella de seis puntas.
+
+¿A qué distancia del centro quedan sus lados? A un cuarto exacto. En un triángulo equilátero, el centro está a doble distancia de los vértices que de los lados, así que si los vértices están a medio, los lados están a un cuarto.
+
+Necesitamos las otras seis direcciones. Partimos por la mitad cada arco entre dos puntos medios seguidos, con dos arcos iguales desde sus extremos y una recta por el centro, y obtenemos seis puntos nuevos sobre la misma circunferencia.
+
+Uniéndolos también saltándonos uno, salen otros dos triángulos y una segunda estrella de seis, girada treinta grados respecto a la primera, con los lados igualmente a un cuarto.
+
+Ya tenemos doce rectas, todas a un cuarto del centro, en doce direcciones separadas treinta grados. Son los lados de un dodecágono regular de apotema un cuarto. Lo vemos en dorado un momento, y ahora lo dejamos sin dibujar.
+
+@@ e29 | ejer_b | {"S": [0, 2, 3, 5, 7]}
+Hacemos lo mismo alrededor de cada centro de la red. Las rectas son largas y se cruzan muchísimo; de momento es una maraña.
+
+Pero fíjense en los puntos medios: en cada uno se cruzan rectas que vienen de los dos centros vecinos, y lo hacen exactamente, sin ajustar nada, porque los dos triángulos de cada lado pasan por ese mismo punto.
+
+Ahora se elige qué trozos se conservan. En la lámina ochenta y cinco, el interior de cada dodecágono queda vacío, y cada recta se detiene en un cruce con las de los vecinos, de modo que alrededor de cada punto medio queda una figura alargada atravesada por dos rectas que se cruzan justo en él.
+
+Por último, Bourgoin traza unos pequeños segmentos verticales por los puntos medios, que son espejos del dibujo. Con eso, la lámina está completa.
+
+Puesta encima del escaneo, esta construcción coincide en el noventa y nueve coma noventa y ocho por ciento de la tinta, y casi todo lo que dibuja cae sobre la tinta. No hemos medido ni un número: solo hemos abierto el compás a media unidad, hemos unido puntos y hemos partido arcos por la mitad.
+
+@@ e30 | rotulo | {"t": "Una regla, dos láminas", "s": "si en vez de borrar los dodecágonos se conservan, y las rectas atraviesan enteras, sale la lámina 89"}
+Si con las mismas doce rectas por centro se eligen otros trozos, conservando los lados de los dodecágonos y dejando las rectas largas, sale la lámina ochenta y nueve. Y si se mueve la apotema, sin respetar el cuarto, salen dibujos parecidos en los que las estrellas vecinas ya no se tocan en los puntos medios.
+
+Este es el sentido de la palabra exacta en nuestro análisis. No significa que la regla se parezca mucho a la lámina; significa que cada recta sale de una construcción que no admite otra posición, y que, aun así, coincide con lo que imprimió Bourgoin.
+
+@@ e31 | capitulo | {"n": "Séptima parte", "t": "Dos clases de andamio"}
+Queda una pregunta de fondo. Si Hankin tenía razón con sus polígonos en contacto, ¿cómo encajan estos otros polígonos escondidos?
+
+@@ e32 | comparar | {"izq": ["Polígonos en contacto", "un mosaico en el plano", "rayos en los contactos"], "der": ["Polígonos invisibles", "uno por centro", "sus lados, prolongados"], "S": [0, 0, 2]}
+Los dos son andamios, pero de clase distinta. El de Hankin es un mosaico que cubre todo el plano: los polígonos se tocan, y las rectas nacen en sus puntos de contacto con un ángulo que se elige.
+
+El que hemos encontrado en las láminas de Bourgoin es más escueto: un polígono regular en cada centro de simetría, a veces varios concéntricos, que no se tocan entre sí, y cuyos lados se prolongan hasta cruzarse con los de los vecinos. No hay ángulo que elegir; solo una distancia, y muchas veces la distancia la impone la red.
+
+Puede que en el fondo sean dos caras de lo mismo, porque los lados prolongados de un polígono también acaban formando una red de polígonos entre los centros. Pero como método de lectura, el segundo funcionó donde el primero no: de las láminas analizadas, muchas de las que se resistían salieron exactas al buscar el polígono escondido.
+
+@@ e33 | rotulo | {"t": "Lo que no sabemos", "s": "las láminas son de 1879; cómo trazaba cada artesano, siglos antes, no lo dicen"}
+Conviene terminar con una cautela. Las láminas que analizamos las dibujó Bourgoin en el siglo diecinueve, y lo que reconstruimos es una manera de trazarlas que reproduce exactamente lo que imprimió. No sabemos si los artesanos que hicieron las obras originales pensaban en dodecágonos invisibles, en mosaicos de Hankin o en circunferencias y radios, como sugiere la retícula punteada de la lámina treinta y dos.
+
+Las láminas, por sí solas, no dicen cómo se trazaron: la construcción hay que deducirla del dibujo, que es lo que hemos hecho, con la ventaja de poder comprobarla después sobre el escaneo. Lo más probable es que convivieran varias maneras, y que cada taller tuviera las suyas. Lo que sí podemos decir es que la geometría está ahí: cuando una regla sale exacta, con todas sus rectas obligadas por la red, es difícil pensar que su autor no conociera, de una forma u otra, la construcción que la sostiene.
+
+@@ e34 | lista6 | {"t": "Polígonos que no se ven", "items": ["Hankin: un mosaico y un ángulo", "la prueba: ninguna lámina entera", "lados prolongados de un polígono regular", "dodecágonos de apotema un cuarto", "varios a la vez: la 96", "centros invisibles: la 52"], "S": [0, 1, 2, 3, 4, 5]}
+Recapitulemos. Hankin propuso que debajo de las estrellas hay un mosaico de polígonos en contacto y un ángulo.
+
+Probado con cuarenta y cuatro mosaicos, el método explicaba estrellas sueltas, pero ninguna lámina entera.
+
+Lo que sí funcionó fue otra idea: muchas estrellas son los lados prolongados de un polígono regular que no se dibuja.
+
+En las láminas ochenta y cinco y ochenta y nueve es un dodecágono de apotema un cuarto, obligado por los puntos medios de la red.
+
+A veces hay varios concéntricos, como los cuatro dodecágonos de la noventa y seis.
+
+Y a veces el polígono está en un centro donde no se ve nada, como los octógonos invisibles de la cincuenta y dos.
+
+@@ e35 | fin | {"t": "Próximos episodios", "items": ["Donde se cruzan tres", "Lazos de arcos", "La rejilla fina"], "desde": 15}
+En el próximo episodio miraremos los puntos donde se cruzan tres rectas a la vez, que en estas láminas no son casualidad: son la manera más fina de fijar una medida sin medirla, y veremos cómo un cruce de tres rectas puede convertir un número medido en una construcción con regla y compás. Gracias por acompañarme, y hasta la próxima.
