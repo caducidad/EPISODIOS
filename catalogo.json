@@ -991,9 +991,47 @@
               "id": "gi15",
               "titulo": "Donde se cruzan tres",
               "descripcion": "Medida o construcción: cuando tres rectas pasan por un mismo punto, la medida deja de ser libre y se vuelve exacta. Láminas que salen enteras de la red sin una sola medida, y otras con un radio que no sale de ninguna construcción conocida y hay que decidir (raíz de dos partido por ocho). Ejercicio con regla y compás: la lámina 64, estrellas de ocho y octógonos con dos octógonos regulares iguales de apotema seno de veintidós grados y medio partido por dos, fijados por los puntos triples de los centros de orden dos.",
-              "estado": "pendiente",
+              "estado": "publicado",
               "formato": "video",
-              "estilo": "animado"
+              "estilo": "animado",
+              "archivo": "https://caducidad.github.io/EPISODIOS_2/media/gi15-donde-se-cruzan-tres.mp4",
+              "guion": "guiones/gi15-donde-se-cruzan-tres.txt",
+              "duracion": "31 min",
+              "fecha": "2026-12-16",
+              "fuentes": [
+                {
+                  "titulo": "Abu Sahl al-Kuhi, Dictionary of Scientific Biography (MacTutor)",
+                  "url": "https://mathshistory.st-andrews.ac.uk/DSB/Al-Quhi.pdf"
+                },
+                {
+                  "titulo": "Abu Sahl Vijan b. Rostam al-Kuhi (Encyclopaedia Iranica)",
+                  "url": "https://www.iranicaonline.org/articles/abu-sahl-vijan-b"
+                },
+                {
+                  "titulo": "Mowaffaq Hajja y Horst Martini, Concurrency of the altitudes of a triangle (Mathematische Semesterberichte, 2013)",
+                  "url": "https://link.springer.com/article/10.1007/s00591-013-0123-z"
+                },
+                {
+                  "titulo": "Euclides, Elementos, libro IV, proposición 4 (edición de D. E. Joyce)",
+                  "url": "https://mathcs.clarku.edu/~djoyce/elements/bookIV/propIV4.html"
+                },
+                {
+                  "titulo": "George Markowsky, Misconceptions about the Golden Ratio (The College Mathematics Journal, 1992)",
+                  "url": "https://webarchive.lib.cuhk.edu.hk/20210329125916mp_/http://www.math.cuhk.edu.hk/~pschan/uged1533/markowsky.pdf"
+                },
+                {
+                  "titulo": "Straightedge and compass construction (Wikipedia)",
+                  "url": "https://en.wikipedia.org/wiki/Straightedge_and_compass_construction"
+                },
+                {
+                  "titulo": "Constructible polygon (Wikipedia)",
+                  "url": "https://en.wikipedia.org/wiki/Constructible_polygon"
+                },
+                {
+                  "titulo": "Les Éléments de l'art arabe: le trait des entrelacs, ficha de la Biblioteca del Met",
+                  "url": "https://www.metmuseum.org/art/collection/search/368303"
+                }
+              ]
             },
             {
               "id": "gi16",

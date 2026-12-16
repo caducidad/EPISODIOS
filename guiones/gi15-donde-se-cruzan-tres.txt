@@ -1,0 +1,254 @@
+@@ e01 | titulo | {"t": "Donde se cruzan tres", "s": "Geometría islámica · Temporada dos · Episodio quince"}
+Donde se cruzan tres.
+
+@@ e02 | rotulo | {"t": "0,1766 o 0,17678", "s": "dos números que se diferencian en menos de un píxel, y una decisión"}
+En una de las reglas que sacamos de las láminas de Jules Bourgoin hay unas circunferencias grandes cuyo radio se midió con todo el cuidado posible: ciento sesenta y dos circunferencias del escaneo a resolución completa, ajustadas una por una, dieron un radio de mil setecientas sesenta y seis diezmilésimas de la celda. Hay un número sencillo, la raíz de dos partida por ocho, que vale mil setecientas sesenta y siete diezmilésimas y pico. La diferencia es menor que un píxel del escaneo.
+
+¿Cuál es el bueno? La lámina no puede decirlo: a esa escala, el papel, la tinta y la imprenta pesan más que la diferencia. Y sin embargo hay que escribir un número en la regla. Al final lo decidió el autor del proyecto, y eligió la raíz de dos partida por ocho, sabiendo que es una elección.
+
+De esto va el episodio: de la frontera entre una medida y una construcción. Veremos que muchas veces la frontera la marca algo muy concreto, un punto por el que pasan tres rectas a la vez. Cuando aparece, la medida deja de ser libre y se vuelve exacta. Cuando no aparece, hay que medir, y a veces decidir.
+
+@@ e03 | capitulo | {"n": "Primera parte", "t": "Tres rectas por un punto"}
+Empecemos por algo que parece obvio y no lo es.
+
+@@ e04 | triple | {"S": [0, 2, 4, 6, 7, 9]}
+Dos rectas que no son paralelas se cortan siempre en un punto. Eso no tiene mérito: es lo que hacen dos rectas.
+
+Pongamos ahora una tercera recta, y movámosla sin girarla, paralela a sí misma. En general corta a las otras dos en dos puntos distintos, y entre las tres encierran un pequeño triángulo.
+
+Al moverla, el triángulo cambia de tamaño. Se hace más pequeño a medida que la tercera recta se acerca al cruce de las otras dos.
+
+Y en una sola posición, exactamente una, el triángulo desaparece: las tres rectas pasan por el mismo punto. Eso es un punto triple.
+
+Si seguimos moviendo la recta, el triángulo vuelve a aparecer, pero dado la vuelta. La forma del dibujo ha cambiado: lo que antes estaba a un lado del cruce ahora está al otro.
+
+Por eso un punto triple nunca es un accidente sin importancia. O es una casualidad muy improbable, o hay una razón que obliga a la tercera recta a estar justo ahí. Y si hay una razón, la posición de esa recta ya no es un número que se mide: es un número que se deduce. Los geómetras llaman concurrentes a las rectas que pasan por un mismo punto, y buena parte de la geometría del triángulo consiste precisamente en descubrir rectas concurrentes y explicar por qué lo son.
+
+@@ e05 | incentro | {"S": [0, 1, 2, 4, 5, 7]}
+El ejemplo más antiguo de una razón así está en los Elementos de Euclides, en la cuarta proposición del libro cuarto, que enseña a inscribir una circunferencia en un triángulo.
+
+Euclides parte por la mitad dos de los ángulos del triángulo, y las dos rectas que salen, las bisectrices, se cortan en un punto.
+
+Desde ese punto traza perpendiculares a los tres lados y demuestra que son iguales. Cada bisectriz está formada por los puntos que están a la misma distancia de los dos lados de su ángulo, así que el punto de cruce está a la misma distancia de los tres lados.
+
+Con eso basta para trazar la circunferencia que toca los tres lados, que es lo que Euclides buscaba.
+
+Pero de paso queda probado algo más: la tercera bisectriz, la que no se ha trazado, tiene que pasar por el mismo punto, porque ese punto también está a igual distancia de sus dos lados. Tres rectas por un punto, y no por casualidad.
+
+Esa es la lógica que vamos a usar con las láminas: si una recta tiene que pasar por un cruce por la manera en que está construido el dibujo, entonces su posición está decidida.
+
+@@ e06 | persona | {"n": "Abu Sahl al Kuhi", "r": "geómetra y astrónomo en Bagdad", "a": "hacia 940 · hacia 1000"}
+Hay casos en que la razón tarda siglos en aparecer. Las tres alturas de un triángulo, las rectas que bajan de cada vértice perpendiculares al lado opuesto, también se cortan en un punto. Euclides no lo dice en ninguna parte, y su silencio ha intrigado a los historiadores.
+
+La demostración más antigua que se conserva está en los escritos de Abu Sahl al Kuhi, un geómetra nacido hacia el año novecientos cuarenta en las montañas del norte de Irán, que trabajó en Bagdad al servicio de los emires de la dinastía buyí y dirigió allí un observatorio a finales del siglo diez. Era un geómetra muy dado a las construcciones difíciles: escribió sobre un compás perfecto, un instrumento para trazar cónicas de un solo gesto, y dio una construcción del heptágono regular con ayuda de esas curvas, precisamente porque con regla y compás no se puede.
+
+Siglos después dieron sus propias demostraciones Isaac Newton y Carl Friedrich Gauss. El hecho de que tres alturas pasen siempre por un punto parecía evidente a quien lo dibujara, pero hacía falta encontrar la razón para poder decir que no era una casualidad del dibujo.
+
+@@ e07 | rotulo | {"t": "Casualidad o razón", "s": "en un dibujo, tres rectas casi por un punto pueden ser las dos cosas; la geometría tiene que decidir cuál"}
+Con las láminas de Bourgoin nos pasa lo mismo, al revés. Lo que tenemos es el dibujo, y en él vemos rectas que parecen cruzarse de tres en tres. Algunas lo hacen porque la construcción las obliga, y entonces la lámina nos regala una medida exacta. Otras se cruzan casi en el mismo punto, a una distancia tan pequeña que el escaneo no la distingue, y no hay ninguna razón detrás.
+
+Distinguir unas de otras es el trabajo de este episodio. Pero antes hay que entender por qué no basta con medir mejor.
+
+@@ e08 | capitulo | {"n": "Segunda parte", "t": "Medir no basta"}
+La tentación es pensar que, con un escaneo bueno y un ordenador paciente, cualquier número se puede medir con tanta precisión como se quiera. No es así. Lo vimos hace dos episodios: el papel de la lámina está estirado o encogido, a veces casi un uno por ciento, y no por igual en todas direcciones; el trazo de tinta tiene un grosor de varios píxeles incluso en el escaneo a resolución completa; y la plancha de imprenta tampoco era perfecta. Enderezar y promediar copias ayuda mucho, pero deja siempre un pequeño margen de duda.
+
+@@ e09 | meseta | {"S": [0, 2, 3, 4, 7, 9]}
+Cuando una regla tiene una medida libre, se puede probar con muchos valores y puntuar cada uno sobre el escaneo: qué parte de la tinta cubre la regla y qué parte de la regla cae sobre la tinta. El resultado se puede dibujar como una curva: en horizontal, el valor probado; en vertical, la puntuación.
+
+Si la lámina distinguiera bien los valores, la curva tendría un pico afilado, y el mejor valor estaría en su punta.
+
+Así es en la lámina sesenta y cuatro, la de nuestro ejercicio: la puntuación llega al noventa y nueve coma cincuenta y siete por ciento en un valor concreto y baja a noventa y nueve coma treinta y dos si nos apartamos algo más de una milésima hacia abajo, y a noventa y nueve coma veintitrés si nos apartamos lo mismo hacia arriba.
+
+Pero muchas veces la curva no tiene pico, sino una meseta. En la lámina cincuenta y uno, la distancia de las rectas de unas estrellas de ocho puntas da la misma puntuación desde mil trescientas cinco diezmilésimas hasta mil trescientas veinte. Cualquier valor de ese tramo es igual de bueno para la lámina.
+
+Esa meseta tiene una anchura de unas siete diezmilésimas a cada lado. En el papel, eso son unas pocas centésimas de milímetro, mucho menos que el grosor de un trazo de pluma.
+
+Dentro de la meseta, el escaneo ya no tiene nada más que decir.
+
+@@ e10 | rotulo | {"t": "Casi cualquier fórmula cabe", "s": "en una meseta de ±0,0007, siempre aparece alguna combinación de raíces que da un valor dentro"}
+Y aquí aparece la trampa. Con una meseta así, es muy fácil encontrar una fórmula que caiga dentro. Para la lámina cincuenta y uno se buscó a fondo una construcción de esa distancia: cruces de todas las rectas exactas de la lámina, unas trescientas cuarenta, con todas las combinaciones razonables. Ninguna daba un valor dentro de la meseta.
+
+Pero apareció una expresión con la raíz de dos y el coseno de veintidós grados y medio que vale trece mil ciento treinta y dos cienmilésimas, justo en medio. El análisis la descartó con una frase que conviene recordar: sin un significado geométrico, eso es numerología. Con un margen de siete diezmilésimas, casi cualquier combinación sencilla de raíces encuentra un valor dentro.
+
+Así que la distancia de la lámina cincuenta y uno se quedó como lo que es, una medida. Probablemente Bourgoin la eligió a ojo, o con una construcción que no dejó ver. Y la regla lo dice así, con su meseta: quien la use sabe que ese número podría moverse unas diezmilésimas sin que la lámina protestara.
+
+@@ e11 | rotulo | {"t": "La proporción áurea en todas partes", "s": "George Markowsky, 1992: medir con generosidad y encontrar el número que se buscaba"}
+El peligro no es nuevo. En mil novecientos noventa y dos, el matemático George Markowsky publicó un artículo titulado «Ideas equivocadas sobre la proporción áurea», en el que revisaba afirmaciones muy repetidas: que el Partenón o la gran pirámide se construyeron siguiendo ese número.
+
+Mostró que, para encontrarlo, había que elegir con mucha generosidad qué se medía y desde dónde, y que con otras medidas igual de razonables salían proporciones bastante distintas. Cuando uno busca un número concreto en un objeto real, con las tolerancias suficientes, casi siempre lo encuentra.
+
+En nuestras láminas el riesgo es el mismo, solo que a escala de milésimas. La defensa también es la misma: una fórmula no vale por dar el número correcto, sino por tener una razón geométrica detrás. Y la mejor razón posible es un punto triple.
+
+@@ e12 | capitulo | {"n": "Tercera parte", "t": "Cuando la lámina decide"}
+Veamos ahora los casos en que el dibujo decide por nosotros. En todos ellos el camino es el mismo: se mide primero, se busca después qué rectas pasan por el vértice que fija esa medida, y se escribe la condición como una ecuación. Si la ecuación sale sencilla y su solución cae en la meseta, la medida desaparece de la regla.
+
+@@ e13 | regla | {"rid": "b033", "esc": 300, "lam": "33", "notas": ["lámina 33", "la punta de la estrella", "el vértice del rombo, en la misma vertical", "t = 2/9"], "S": [0, 4, 5, 7]}
+La lámina treinta y tres tiene estrellas de seis puntas, hexágonos con un rombo dentro y pentágonos. Al medirla salió que el vértice interior de la estrella estaba a unas dos novenas partes de la unidad del centro. Dos novenos es un número raro para una red hexagonal, y durante un tiempo se dejó como una medida con buena pinta.
+
+Cuando se intentó darle un deslizador, es decir, permitir que esa distancia cambiara, salió la razón. Hay una recta vertical que sale de la punta de la estrella y que, prolongada, pasa justo por un vértice del rombo del espejo.
+
+Si llamamos te a esa distancia, en horizontal la punta queda a tres medios de te del centro, y el vértice del rombo, a uno menos tres veces te.
+
+Que estén en la misma vertical significa que esas dos cantidades son iguales.
+
+Tres medios de te igual a uno menos tres te: la ecuación más sencilla que uno se puede imaginar, y su solución es te igual a dos novenos.
+
+Así que el dos novenos no era una casualidad ni una manía de Bourgoin: es lo que hace falta para que la recta de la punta acabe exactamente en el vértice del rombo. La medida se convirtió en una construcción.
+
+@@ e14 | regla | {"rid": "b055", "esc": 380, "lam": "55", "notas": ["lámina 55", "solo rectas a 0°, 45° y 90°", "los remates, todos a la misma distancia h", "h la fija un punto triple"], "S": [0, 1, 3, 5]}
+La lámina cincuenta y cinco es de cruces, octógonos y piezas en forma de flecha, sobre una red cuadrada. Todas sus rectas van en horizontal, en vertical o a cuarenta y cinco grados.
+
+Casi todas caen en valores con la raíz de dos, como corresponde a una lámina de familia octogonal. Pero los remates cortos de las piezas estaban todos a una misma distancia, pequeña, de un espejo o de un centro: unas sesenta y dos milésimas.
+
+Esos remates son de tres clases: unos horizontales, otros verticales y otros en diagonal. Y la diagonal tiene que pasar por el vértice donde acaba uno de los horizontales.
+
+Ese punto triple da una ecuación: la distancia por uno más la raíz de dos tiene que ser igual a dos menos la raíz de dos, partido por cuatro. Despejando, sale un valor exacto, de unas sesenta milésimas y siete diezmilésimas.
+
+Más adelante veremos que esta lámina guardaba todavía una sorpresa, porque la meseta de la puntuación era tan ancha que admitía otro número muy distinto en su forma.
+
+@@ e15 | abrir | {"S": [0, 4, 6, 7, 9]}
+El caso más limpio es la lámina sesenta y cuatro, la del ejercicio. Tiene estrellas de ocho puntas alrededor de unos centros de giro de orden cuatro, octógonos alrededor de otros, y cruces con muescas entre ellos.
+
+Sus rectas son de dos familias: los lados del octógono y las rectas de la estrella. Las dos van en direcciones múltiplos impares de veintidós grados y medio.
+
+Ahora miremos de cerca uno de los puntos donde se cruzan dos espejos, que es un centro de giro de orden dos. Por él pasan, a la vez, dos rectas que son lados de los octógonos de arriba y de abajo, otras dos que son rectas de las estrellas de la izquierda y de la derecha, y los dos espejos.
+
+Si cambiamos un poco la apotema del octógono, ese cruce múltiple se abre: los lados se cortan un poco por encima o por debajo del espejo, y en el sitio del punto aparece una pequeña figura de rombos. Solo con un valor exacto se cierra.
+
+Ese valor es el seno de veintidós grados y medio partido por dos, unas ciento noventa y una milésimas de la unidad. Y lo más bonito es que la estrella sale con el mismo valor: es un octógono igual al dibujado, colocado en el otro centro y con los lados prolongados. La regla queda exacta, con más de un noventa y nueve coma seis por ciento de cobertura, casi un cien de precisión y ningún número medido.
+
+@@ e15b | rotulo | {"t": "Una fórmula con sentido", "s": "sen 22,5° / 2: la distancia del centro a una recta que pasa por el punto medio a 22,5° del espejo"}
+Fíjense en la diferencia con la fórmula descartada de la cincuenta y uno. El seno de veintidós grados y medio partido por dos no es una combinación de raíces que da el número por casualidad. Tiene una lectura geométrica directa: es la distancia desde el centro del octógono hasta una recta que pasa por el punto medio vecino, que está a media unidad, inclinada veintidós grados y medio respecto al espejo.
+
+Es decir, la fórmula dice lo mismo que el dibujo: los lados del octógono pasan por los centros de orden dos. Por eso se adopta sin dudar, mientras que la otra, que daba un número igual de bueno, se queda fuera.
+
+@@ e16 | lista | {"t": "Otros puntos triples", "items": ["lámina 96: el dodecágono menor", "lámina 98: un dodecágono girado 15°", "lámina 86: una recta a una distancia sumada", "lámina 43: arcos por un mismo cruce"], "S": [0, 1, 2, 3]}
+No son casos aislados. En la lámina noventa y seis, que vimos en el episodio anterior, el más pequeño de sus cuatro dodecágonos concéntricos tiene la apotema que fija un cruce de tres rectas.
+
+En la figura de arriba de la noventa y ocho, la apotema de un dodecágono girado quince grados sale de un cruce de sus lados con los rayos y los espejos.
+
+En la ochenta y seis, una recta inclinada pasa por el cruce de una horizontal con otra recta que viene del centro de orden tres, y eso fija su distancia como una suma de dos cantidades.
+
+Y en la cuarenta y tres, que está hecha solo de arcos, un cuadrifolio pasa por el punto donde se cortan dos circunferencias de una roseta. El punto triple funciona igual con curvas que con rectas.
+
+@@ e16b | rotulo | {"t": "Puntos triples que no dicen nada", "s": "si tres rectas se cruzan para cualquier valor, el cruce no fija ninguno"}
+Para encontrarlos se usa una pequeña herramienta que recorre todos los vértices de una regla y dice en cuáles se cruzan tres o más rectas o circunferencias. Pero hay que mirar cada resultado con cuidado, porque no todos los puntos triples sirven.
+
+En la búsqueda de la distancia de la lámina cincuenta y uno aparecieron soluciones que parecían caer justo dentro de la meseta. Eran falsas: la punta de una estrella de ocho de esa clase está siempre en la recta de veintidós grados y medio que pasa por su centro, sea cual sea la distancia. Ese cruce se da para cualquier valor, así que no fija ninguno. Un punto triple solo decide una medida si al mover la medida se rompe.
+
+@@ e17 | capitulo | {"n": "Cuarta parte", "t": "Deslizadores"}
+Hay una manera muy práctica de saber si una medida es libre o está atada: intentar moverla.
+
+@@ e18 | rotulo | {"t": "Reglas con deslizadores", "s": "cada recta depende de un parámetro; el dibujo sigue siendo simétrico para cualquier valor de su margen"}
+El autor del proyecto pidió que las reglas pudieran tener deslizadores, como las retículas clásicas del taller de dibujo: mover un número y ver cómo cambia el patrón sin que deje de ser simétrico. Para eso se escribió una herramienta que guarda la regla como su construcción: rectas en direcciones fijas a cierta distancia de un centro, y circunferencias con su centro y su radio.
+
+Cada vértice es el cruce de dos de esas rectas o circunferencias, y como cada una es simétrica por sí misma, el dibujo regenerado es simétrico para cualquier valor. La herramienta calcula además el margen: hasta dónde se puede mover el número sin que cambie la forma del dibujo, sin que una arista se reduzca a nada o se abra un cruce.
+
+Y aquí está lo interesante. En muchas reglas, el margen sale vacío. No se puede mover el número ni una milésima sin que se rompa algo. Eso significa que no era un número libre: estaba atado por un punto triple.
+
+@@ e19 | comparar | {"izq": ["Con deslizador", "medidas a ojo", "o en una meseta"], "der": ["Sin parámetro libre", "construcciones cerradas", "atadas por cruces"], "S": [0, 0, 3]}
+En la primera tanda de pruebas, con diez reglas, salieron con deslizador cuatro. En la segunda, tres de doce. Las que sí se dejaban mover tenían una medida elegida a ojo o en medio de una meseta, como la lámina cincuenta y uno, o una figura que se podía desplazar sin tropezar con nada.
+
+Las demás eran construcciones cerradas. La treinta y tres, con su dos novenos. La cincuenta y cinco, con sus remates. La cuarenta y dos, cuyas rectas son todas de una estrella de ocho puntas que pasa por los centros de orden dos, donde se tocan las estrellas vecinas.
+
+La lección quedó apuntada así: las reglas exactas por construcción cerrada casi nunca tienen parámetro libre. Si en el análisis una medida salió de un cruce triple, no merece la pena buscarle deslizador.
+
+@@ e20 | rotulo | {"t": "Una trampa: de dónde sale cada recta", "s": "en la lámina 46, dos estrellas coinciden solo para un valor: hay que generarlas desde un solo centro"}
+La herramienta también enseñó algo sobre cómo describir una lámina. En la cuarenta y seis hay estrellas de ocho puntas grandes y pequeñas, y la descripción decía que sus rectas estaban a la misma distancia de cada centro de orden cuatro.
+
+Al generar las rectas desde los dos centros y mover la distancia, el dibujo se rompía al instante: las rectas de la estrella pequeña solo coincidían con las de la grande para ese valor concreto. En cambio, generadas solo desde un centro, la estrella pequeña salía de las mismas rectas para cualquier valor. Era otra forma de punto triple escondido: dos familias que parecían independientes eran la misma.
+
+@@ e20b | rotulo | {"t": "Parámetros que no existen", "s": "un número cuyo margen sale enorme, o que no mueve ningún vértice, no es un número de la lámina"}
+Y también enseñó lo contrario. En la lámina ochenta y seis, la lectura automática había partido unas rectas largas en dos tramos con un codo muy pequeño, y se probó a describir esos tramos con un número propio. La herramienta le daba un margen absurdo, desde valores negativos hasta más de media unidad, y al moverlo no cambiaba ningún vértice del dibujo.
+
+Mirando la celda muy ampliada, resultó que las rectas no se doblaban: cruzaban ese vértice en línea recta. El codo era un error de la lectura, y el número, un parámetro que no existía. La lección quedó apuntada junto a la otra: un parámetro cuyo margen sale enorme, o que no mueve ningún vértice, no existe.
+
+@@ e21 | capitulo | {"n": "Quinta parte", "t": "Cuando hay que decidir"}
+Queda el caso más incómodo: cuando la lámina admite dos números y ninguna construcción visible elige entre ellos.
+
+@@ e22 | comparar | {"izq": ["h con raíz de dos", "0,0607", "el punto triple"], "der": ["h = 1/16", "0,0625", "la media de las medidas"], "S": [0, 0, 3]}
+Volvamos a la cincuenta y cinco. Su distancia pequeña, la de los remates, salía de un punto triple con raíces de dos: unas sesenta milésimas y siete diezmilésimas. Pero al barrer la puntuación apareció una meseta ancha, de sesenta milésimas y siete diezmilésimas hasta sesenta y dos y media, toda con el mismo resultado.
+
+Y en el borde de la meseta estaba un número mucho más sencillo: un dieciseisavo, sesenta y dos milésimas y media. La media de todas las medidas sueltas favorecía incluso un poco ese valor.
+
+La lámina no distingue entre los dos. Se eligió el valor con la raíz de dos por coherencia: con él, todos los remates están a una sola distancia y la diagonal pasa por su vértice, y además encaja con el resto de la lámina, que es de familia octogonal. Pero la regla lo dice claramente: el valor está elegido por coherencia, no medido.
+
+@@ e23 | comparar | {"izq": ["Medido", "0,1766", "162 circunferencias"], "der": ["Construido", "0,17678", "raíz de 2 entre 8"], "S": [0, 0, 5]}
+Y está el caso del principio, el de las circunferencias grandes. Son de una regla hexagonal, sobre la lámina veinticuatro, con rectas a un cuarto de cada centro y unos círculos pequeños que tocan a los grandes.
+
+Se buscó una construcción del radio grande por todos los caminos: algún cruce de rectas o espejos a esa distancia, alguna recta tangente, alguna pareja de puntos notables separados justo ese radio para llevarlo con el compás. No salió nada. El círculo pequeño sí tenía razón: su radio sale de la tangencia con los grandes.
+
+La medida dio mil setecientas sesenta y seis diezmilésimas, con un error típico de una diezmilésima. La raíz de dos partida por ocho, que es el radio de la circunferencia que pasa por las esquinas de un cuadrado de lado un cuarto, está a menos de dos diezmilésimas. Es un número construible, sencillo y relacionado con el cuarto de las rectas, aunque no tenga nada que ver con una red hexagonal.
+
+El análisis no se atrevió a cambiarlo por su cuenta y lo dejó al autor, que decidió adoptar la raíz de dos partida por ocho. Con eso, ya no queda ninguna medida en esa regla: todo sale de la red, de las rectas a un cuarto y de ese radio.
+
+@@ e24 | lista | {"t": "Cómo se decide", "items": ["¿hay un punto triple? entonces no hay nada que decidir", "¿cabe en la meseta? si no, se descarta", "¿tiene razón geométrica? si no, es numerología", "si se elige, se dice que se eligió"], "S": [1, 2, 3, 5]}
+De todo esto sale una pequeña regla de conducta. Primero se busca un punto triple: si lo hay, la medida está decidida y no hay nada más que discutir.
+
+Si no lo hay, se mide, y cualquier número candidato tiene que caer dentro de la meseta; si cae fuera, se descarta, por bonito que sea.
+
+Dentro de la meseta, solo se adopta una fórmula si tiene una razón geométrica: que sea la distancia entre dos puntos que la lámina ya tiene, o el radio de una figura que tiene sentido allí. Una fórmula que solo acierta el número es numerología.
+
+Y si al final hay que elegir, porque la lámina admite dos valores razonables, se elige con un criterio explícito, la coherencia con el resto del dibujo o la sencillez, y se deja escrito que fue una elección. Esa última parte es la más importante: la regla tiene que decir qué sabe y qué decidió.
+
+@@ e24b | rotulo | {"t": "Números que se pueden construir", "s": "con regla y compás se suman, se multiplican, se dividen y se sacan raíces cuadradas; nada más"}
+Hay un criterio más que pesa en estas decisiones: que el número se pueda construir con regla y compás. Con esas dos herramientas se pueden sumar y restar longitudes, multiplicarlas y dividirlas con triángulos semejantes, y sacar raíces cuadradas con una semicircunferencia. Nada más. Por eso la raíz de dos partida por ocho, el dos novenos o el seno de veintidós grados y medio partido por dos son construibles: salen de la unidad con unas cuantas de esas operaciones.
+
+En cambio, un número cualquiera sacado de la medida, como mil trescientas trece diezmilésimas, no tiene por qué serlo, y otros famosos, como la raíz cúbica de dos, se sabe desde el siglo diecinueve que no lo son. Que un candidato sea construible no prueba que sea el bueno, pero que no lo sea es una buena razón para sospechar que no era lo que tenía en la cabeza quien dibujó con regla y compás.
+
+@@ e25 | capitulo | {"n": "Sexta parte", "t": "Con regla y compás: la lámina 64"}
+Vamos ahora a construir la lámina sesenta y cuatro con regla y compás. Veremos que toda ella sale de una idea: cuatro rectas por cada centro de orden dos.
+
+@@ e26 | ejer64a | {"S": [0, 2, 5, 7, 9, 12, 15, 18]}
+Empezamos con una cuadrícula. Trazamos un cuadrado, como hemos hecho otras veces, y lo repetimos en filas y columnas; la longitud del lado será nuestra unidad. Las esquinas de los cuadrados son centros de giro de orden cuatro.
+
+Trazamos también las diagonales de cada cuadrado. Donde se cruzan está su centro, que es otro centro de giro de orden cuatro, de la otra clase. Alrededor de unos irán las estrellas, y alrededor de los otros, los octógonos.
+
+Marcamos ahora el punto medio de cada lado, con la mediatriz de siempre. Esos puntos medios son los centros de giro de orden dos, y por cada uno pasan dos espejos: el lado del cuadrado y la recta que va al centro del cuadrado.
+
+Elegimos uno de esos puntos medios. Desde él salen la recta vertical hacia el centro del cuadrado y, a cuarenta y cinco grados, la recta que va al punto medio del lado vecino.
+
+Partimos ese ángulo de cuarenta y cinco grados por la mitad. Con el compás pinchado en el punto medio trazamos un arco que corta las dos rectas, y desde esos dos cortes, dos arcos iguales que se cruzan. La recta que une el punto medio con ese cruce forma veintidós grados y medio con la vertical.
+
+Esa es la recta clave. Su reflejo en el espejo vertical da otra a veintidós grados y medio por el otro lado. Partiendo igual el ángulo entre la diagonal y el lado del cuadrado sale una tercera, a veintidós grados y medio de la horizontal, y su reflejo da la cuarta. Cuatro rectas por el punto medio.
+
+¿A qué distancia del centro del cuadrado queda la primera? El centro está a media unidad, en vertical, y la recta se aparta veintidós grados y medio de esa vertical; su distancia es media unidad por el seno de ese ángulo. Justo el seno de veintidós grados y medio partido por dos.
+
+Hacemos lo mismo en los cuatro puntos medios que rodean el centro del cuadrado. Las ocho rectas que llegan a él están todas a esa distancia y en ocho direcciones separadas cuarenta y cinco grados: son los lados de un octógono regular.
+
+@@ e27 | ejer64b | {"S": [0, 1, 3, 7, 9]}
+Si hacemos lo mismo en todos los puntos medios de la cuadrícula, cada centro de cuadrado queda rodeado por su octógono. Y alrededor de cada esquina aparece otra figura: las rectas que forman veintidós grados y medio con la horizontal están, respecto a la esquina, exactamente a la misma distancia. Son los lados de un octógono igual, que allí no se dibuja y cuyos lados prolongados forman una estrella de ocho puntas.
+
+Ahora se eligen los trozos que se conservan. Alrededor del centro del cuadrado, el octógono se dibuja entero.
+
+Alrededor de la esquina, se borra el octógono y quedan sus lados prolongados, que forman la estrella. Y entre unos y otros, los trozos de las mismas rectas dibujan las cruces con muescas.
+
+Si pintamos en dorado todo lo que es lado de alguno de los dos octógonos, la lámina entera se vuelve dorada. No queda ni un tramo que venga de otra parte.
+
+Sobre el escaneo, esta construcción coincide en el noventa y nueve coma seis por ciento de la tinta, y casi todo lo que dibuja cae sobre ella. No hemos medido nada: solo hemos partido un ángulo recto por la mitad dos veces y hemos trazado cuatro rectas por cada punto medio.
+
+@@ e28 | rotulo | {"t": "Un punto donde se cruzan seis", "s": "dos espejos y cuatro rectas: por eso la apotema no se puede mover"}
+Fíjense en lo que pasa en cada punto medio. Allí se cruzan los dos espejos y las cuatro rectas: seis líneas por un mismo punto. Es un punto triple con creces, y por eso la apotema no tiene margen. Si se moviera, las rectas de los octógonos y las de las estrellas dejarían de cruzarse en el punto medio y aparecería esa pequeña figura de rombos que vimos antes.
+
+Desde el punto de vista de quien dibuja, esto es una comodidad enorme. No hay que calcular ningún seno ni transportar ninguna medida: basta con saber dónde están los centros de orden dos y en qué direcciones salen las rectas. La exactitud viene sola, porque la construcción no deja otra posibilidad. Y es la misma idea del episodio anterior vista desde otro lado: el octógono que no se dibuja alrededor de la esquina es igual al que sí se dibuja alrededor del centro del cuadrado, y los dos quedan atados en los puntos medios.
+
+@@ e29 | rotulo | {"t": "Lo que sabemos y lo que suponemos", "s": "un punto triple prueba que la regla es exacta, no cómo la trazó Bourgoin"}
+Conviene cerrar con una cautela parecida a la del episodio anterior. Que una regla salga exacta por un punto triple prueba que el dibujo es coherente con esa construcción, y que reproduce la lámina mejor que cualquier medida. No prueba que Bourgoin trazara las rectas en ese orden, ni que pensara en centros de orden dos.
+
+Pero hay algo que sí podemos decir: cuando una lámina está llena de cruces de tres o más rectas, es casi imposible que se dibujara a ojo. Alguien, en algún momento, sabía dónde tenían que cruzarse las líneas, y lo sabía por una razón. Para quien quiera dibujar estas láminas hoy, la consecuencia práctica es sencilla: antes de medir nada, conviene buscar los puntos por los que pasan muchas rectas a la vez, porque casi siempre son la llave de toda la construcción.
+
+@@ e30 | lista6 | {"t": "Donde se cruzan tres", "items": ["dos rectas siempre se cortan; tres, solo por una razón", "las mesetas: medir tiene un límite", "una fórmula sin razón es numerología", "un punto triple convierte una medida en construcción", "margen vacío: no había número libre", "si hay que elegir, se dice"], "S": [0, 1, 2, 3, 4, 5]}
+Recapitulemos. Dos rectas se cortan siempre; que pase una tercera por el mismo punto solo ocurre por casualidad o por una razón.
+
+Medir tiene un límite: cuando la puntuación forma una meseta, el escaneo no distingue entre los valores que caben en ella.
+
+Dentro de esa meseta, una fórmula que solo acierta el número es numerología.
+
+En cambio, un punto triple convierte una medida en una construcción, como el dos novenos de la treinta y tres o la apotema de la sesenta y cuatro.
+
+Cuando una regla no admite deslizador, es que no tenía ningún número libre.
+
+Y cuando la lámina admite dos valores, se elige con un criterio y se deja escrito.
+
+@@ e31 | fin | {"t": "Próximos episodios", "items": ["Lazos de arcos", "La rejilla fina", "Una regla, muchos dibujos"], "desde": 16}
+En el próximo episodio dejamos las rectas y pasamos a la lacería curva: estrellas con lados de arco, circunferencias que se tocan y anillos entrelazados, y veremos cómo se encuentra una circunferencia de la que solo se ve un trozo. Gracias por acompañarme, y hasta la próxima.

@@ -83,6 +83,12 @@ y el **compás** dibujado en azul tenue. Las construcciones se dibujan mientras 
   polígonos regulares escondidos encima, repetidos con la red; con «marcar» pinta en dorado los tramos que son lados
   de esos polígonos y en rojo los demás), `ejer_a` y `ejer_b` (la lámina 85 con regla y compás: dos estrellas de seis
   por los puntos medios dan el dodecágono de apotema un cuarto; sus lados en todos los centros y la regla b085).
+- `animar_gi15.py`: tipos de gi15 (donde se cruzan tres): `triple` (dos rectas fijas y una tercera que se desliza
+  hasta pasar por su cruce), `incentro` (las tres bisectrices de Euclides IV.4), `meseta` (la puntuación frente al
+  parámetro: un pico en la lámina 64 y una meseta plana en la 51), `abrir` (acercamiento a un centro de orden dos
+  con lupa: seis rectas que se separan si el apotema se aparta de sen 22,5°/2), `ejer64a` y `ejer64b` (la lámina 64
+  con regla y compás: cuatro rectas por cada centro de orden dos a 22,5° de los espejos, los dos octógonos y la regla
+  b064 marcada).
 - `teselados.py`: los once teselados de Kepler, el de ladrillos y sus duales, calculados desde los vértices (las
   aristas son los pares a distancia 1 y las caras salen recorriendo el grafo plano).
 - `tiempos.py`: después de `narrar.py`, da el instante en que empieza cada frase, para sincronizar.
