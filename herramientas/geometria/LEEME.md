@@ -89,6 +89,14 @@ y el **compás** dibujado en azul tenue. Las construcciones se dibujan mientras 
   con lupa: seis rectas que se separan si el apotema se aparta de sen 22,5°/2), `ejer64a` y `ejer64b` (la lámina 64
   con regla y compás: cuatro rectas por cada centro de orden dos a 22,5° de los espejos, los dos octógonos y la regla
   b064 marcada).
+- `animar_gi16.py`: tipos de gi16 (lazos de arcos), con las reglas de arcos de GEOMISLAM (aristas con `{"r", "barrido"}`,
+  arco SVG pequeño): `curvar` (la lámina 78 se curva en la 79 con las flechas de esta: mismos cruces), `flecha` (cuerda,
+  flecha y la flecha a ¼ y ¾ frente a una ese y un pico), `trespuntos` (Euclides III, 1: dos mediatrices dan el centro),
+  `reglaa` (cualquier regla con arcos; `completar` dibuja las circunferencias enteras, `cruces` sus centros y `oro` los
+  arcos por los centros de orden 2 o de un radio), `tangentes` (la recta de los centros por el contacto y la ese),
+  `ejer1a`/`ejer1b` (la lámina 1 de abajo con una sola abertura R: red de lado R, estrellas en un panal de lado 2R,
+  arcos desde el nudo de fuera; comparada con r0) y `ejer24a`/`ejer24b` (la lámina 24: rectas a ¼, cruces en equis,
+  R = √2/8 como diagonal del cuadrado de lado 1/8, círculos pequeños por tangencia y la regla p18).
 - `teselados.py`: los once teselados de Kepler, el de ladrillos y sus duales, calculados desde los vértices (las
   aristas son los pares a distancia 1 y las caras salen recorriendo el grafo plano).
 - `tiempos.py`: después de `narrar.py`, da el instante en que empieza cada frase, para sincronizar.

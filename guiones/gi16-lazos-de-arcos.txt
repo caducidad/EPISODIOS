@@ -1,0 +1,251 @@
+@@ e01 | titulo | {"t": "Lazos de arcos", "s": "Geometría islámica · Temporada dos · Episodio dieciséis"}
+Lazos de arcos.
+
+@@ e02 | rotulo | {"t": "Una sola abertura de compás", "s": "la figura de abajo de la lámina 1 se dibuja entera sin cerrar ni abrir el compás"}
+La primera lámina del libro de Jules Bourgoin tiene dos figuras. La de arriba es de rectas: hexágonos que se cruzan por los vértices y estrellas de seis puntas. La de abajo es de curvas: estrellas de seis puntas cuyos lados son arcos, que se enlazan unas con otras como si fueran de cuerda.
+
+La de abajo tiene una propiedad sorprendente. Se puede dibujar entera con una sola abertura de compás. Se abre una vez, se traza la red, se colocan las estrellas y se dibujan todos los arcos sin tocar la abertura ni una sola vez.
+
+Hasta ahora, en esta temporada, casi todo han sido rectas: rectas prolongadas, rectas a veintidós grados y medio, rectas que se cruzan de tres en tres. Hoy toca la otra mitad de la lacería, la de los arcos. Veremos que muchas láminas de arcos son láminas de rectas con los tramos curvados, cómo se encuentra el centro de una circunferencia de la que solo se ve un trozo, por qué dos arcos que se tocan forman una ese, y al final construiremos dos láminas con regla y compás: la primera y la veinticuatro.
+
+@@ e03 | capitulo | {"n": "Primera parte", "t": "Rectas que se curvan"}
+Empecemos por una pareja de láminas que parecen distintas y no lo son.
+
+@@ e04 | curvar | {"a": "b078", "b": "b079", "esc": 520, "S": [0, 3, 5, 7]}
+La lámina setenta y ocho es de rectas. Hay estrellas de doce puntas en los centros de orden seis, pentágonos alrededor y una maraña de rectas que salen de las puntas y se cruzan entre las estrellas. En el episodio de los polígonos que no se ven vimos que las rectas de estas estrellas suelen ser lados prolongados de polígonos que nadie dibuja.
+
+La lámina setenta y nueve, a primera vista, es otra cosa: todo son curvas, las estrellas tienen los lados combados y las puntas afiladas como espinas, y los pentágonos parecen pétalos.
+
+Pero si se superponen las dos con cuidado, aparece la sorpresa. Los cruces están exactamente en los mismos sitios. Cada punta de estrella, cada vértice de pentágono, cada punto donde dos líneas se cortan coincide con uno de la setenta y ocho.
+
+Lo único que cambia es el camino entre dos cruces. Donde la setenta y ocho va en línea recta, la setenta y nueve va por un arco de circunferencia que sale del mismo punto y llega al mismo punto. Es la misma lámina con las rectas curvadas, como si alguien hubiera doblado cada tramo un poco hacia un lado.
+
+En el proyecto de reconstrucción esto se notó porque la herramienta que busca circunferencias en la lámina fracasaba: solo explicaba un tercio de la tinta. No hay unas pocas circunferencias grandes que se repiten, sino un arco distinto en cada tramo. En cuanto se comparó la posición de los cruces con la regla de la setenta y ocho, el problema se resolvió en minutos.
+
+@@ e05 | flecha | {"S": [0, 1, 3, 5, 8, 10]}
+Para describir un arco que va de un cruce a otro basta un número: cuánto se separa de la recta. A esa separación, medida en el centro, se le llama flecha, por la imagen del arco de tirar, donde la cuerda es la recta y la flecha va del centro de la cuerda al arco.
+
+Con la cuerda y la flecha el arco queda fijado. Por tres puntos que no estén en línea recta pasa una sola circunferencia, y los dos extremos y el punto más alto ya son tres puntos.
+
+En la lámina setenta y nueve se midió la flecha de cada tramo en la celda media, que es el promedio de todas las copias del dibujo. Y no solo en el centro, también a un cuarto y a tres cuartos del tramo. En uno de ellos salieron unas doce milésimas de la celda a un cuarto, dieciséis en el centro y algo menos de doce a tres cuartos.
+
+Esos tres números dicen qué clase de curva es. En un arco de circunferencia poco combado, la separación a un cuarto del camino es casi exactamente tres cuartas partes de la del centro. Doce entre dieciséis es eso, tres cuartos. Si fuera una ese, la separación en el centro sería cero y a los lados tendría signos contrarios. Si fuera un pico, crecería en línea recta hasta el centro.
+
+Así que cada tramo es un arco de circunferencia, y la regla de la setenta y nueve se escribe con los vértices exactos de la setenta y ocho y una flecha para cada uno de los doce tramos distintos. La simetría de la lámina reparte esos doce arcos por todo el dibujo. Con eso, la regla cubre más del noventa y nueve y medio por ciento de la tinta.
+
+@@ e06 | rotulo | {"t": "Un mismo ángulo no basta", "s": "si todos los arcos se curvaran igual, la regla bajaría del 99,7 al 99,2 %: las flechas se dejan medidas"}
+Sería bonito que todos los arcos se curvaran igual, por ejemplo que todos abarcaran el mismo ángulo, y que la lámina setenta y nueve saliera de la setenta y ocho con una sola instrucción: curva cada tramo cincuenta grados.
+
+Se probó. Con un mismo ángulo para todos los arcos, la regla baja del noventa y nueve coma siete al noventa y nueve coma dos por ciento, y con sesenta grados se hunde al noventa y dos. Medio punto puede parecer poco, pero en una regla que ya encaja trazo a trazo se ve a simple vista en la superposición: unos arcos se quedan cortos y otros se pasan.
+
+Las flechas reales van de algo menos de una décima a casi una octava parte de la longitud del tramo, y no siguen ninguna regla sencilla que hayamos encontrado. Así que se dejan medidas, y se dice que están medidas. Los cruces son exactos; las curvas, no sabemos de dónde salen.
+
+@@ e07 | rotulo | {"t": "Con rectas y con arcos", "s": "láminas 78 y 79, y también 129 y 130: el arco se apoya en los mismos cruces que la recta"}
+No es un caso aislado. Jay Bonner, en su gran libro sobre los patrones geométricos islámicos, cuenta entre las maneras tradicionales de variar un diseño la de sustituir sus rectas por curvas, conservando la estructura de debajo.
+
+En las láminas de Bourgoin aparece varias veces. La última que se ha analizado en el proyecto, la ciento treinta, es la ciento veintinueve con la estrella de dieciséis puntas hecha de arcos y rodeada de una corona de óvalos entrelazados, mientras el otro nudo de la lámina sigue siendo de rectas.
+
+La lección práctica es sencilla. Si una lámina de arcos se parece a una de rectas que ya está resuelta, lo primero es comparar sus cruces. Si coinciden, la construcción de rectas hace casi todo el trabajo, y los arcos solo añaden una flecha a cada tramo.
+
+@@ e08 | capitulo | {"n": "Segunda parte", "t": "Una circunferencia de la que solo se ve un trozo"}
+Pero hay láminas de arcos que no vienen de ninguna de rectas. En ellas hay que encontrar las circunferencias, y casi nunca se ven enteras.
+
+@@ e09 | trespuntos | {"S": [0, 4, 5, 7, 11, 12, 13]}
+Imaginemos un trozo de arco, un fragmento de una circunferencia que no se dibujó entera. ¿Dónde está su centro, y cuánto mide su radio?
+
+El tercer libro de los Elementos de Euclides empieza justo con este problema: encontrar el centro de una circunferencia dada. Y la solución usa una idea que ya conocemos.
+
+Se eligen tres puntos sobre el arco, separados entre sí. Se unen el primero con el segundo y el segundo con el tercero. Esas dos rectas son cuerdas de la circunferencia.
+
+Ahora se traza la mediatriz de cada cuerda, la recta perpendicular que la corta por la mitad. Con el compás es fácil: dos arcos iguales desde los extremos de la cuerda se cortan en dos puntos, y la recta que los une es la mediatriz.
+
+¿Por qué sirve? Porque todos los puntos de la mediatriz están a la misma distancia de los dos extremos de la cuerda. El centro de la circunferencia está a la misma distancia de todos sus puntos, así que tiene que estar en las dos mediatrices a la vez.
+
+Las dos mediatrices se cortan en un único punto, y ese es el centro. Con la punta del compás en él y la abertura hasta cualquiera de los tres puntos, se dibuja la circunferencia entera, y el arco que teníamos cae justo encima. Si trazáramos la mediatriz de la tercera cuerda, la que une el primer punto con el tercero, pasaría por el mismo sitio: otro punto triple, como en el episodio anterior, y no por casualidad.
+
+@@ e10 | rotulo | {"t": "El radio, desde la cuerda y la flecha", "s": "radio = (media cuerda² + flecha²) / (2 · flecha)"}
+Hay otra manera de llegar al radio, sin compás, que es la que se usa cuando se mide sobre un escaneo. Si se conoce la cuerda de un arco y su flecha, el radio sale de una cuenta.
+
+Se toma la mitad de la cuerda y se eleva al cuadrado, se le suma el cuadrado de la flecha y el resultado se divide entre dos veces la flecha. Es el teorema de Pitágoras aplicado al triángulo que forman el centro, el punto medio de la cuerda y uno de sus extremos.
+
+La fórmula tiene una trampa que conviene conocer. Cuando el arco es casi recto, la flecha es muy pequeña y está en el denominador, así que un error de medio píxel en la flecha cambia mucho el radio. Los arcos poco combados son los más difíciles de medir, justo al revés de lo que parece.
+
+@@ e11 | reglaa | {"rid": "b037", "esc": 330, "completar": 1, "cruces": 3, "notas": ["lámina 37", "cada circunferencia, dibujada a trozos", "menos de la mitad de su vuelta", "las cruces de Bourgoin: los centros del compás"], "S": [0, 2, 6, 9]}
+La lámina treinta y siete es un buen ejemplo de lo difícil que es ver una circunferencia. Son rosetas de seis pétalos y circunferencias entrelazadas, todo arcos, sin una sola recta.
+
+Ninguna de sus circunferencias está dibujada entera. Cada una aparece a trozos: un arco aquí, otro allá, y el resto de la vuelta queda por debajo de otras líneas o simplemente no se traza.
+
+La herramienta automática del proyecto exigía, para aceptar una circunferencia, que estuviera dibujada al menos en la mitad de su recorrido. Era una precaución razonable, porque sin ella aparecían circunferencias falsas que pasaban por trozos de varias líneas. Pero en esta lámina lo descartó todo: las circunferencias de verdad tienen tinta en menos de la mitad de la vuelta, una se queda en cuarenta y nueve centésimas de la vuelta, otra en cuarenta y tres y otra en un tercio.
+
+Bajando la exigencia aparecieron cinco familias de circunferencias, de las que dos eran falsas y una tercera solo casi coincidía con copias de las otras. La pista para saber cuáles sobraban fue práctica: una familia de más deja cientos de arquitos diminutos en la regla, en los sitios donde casi pasa por los cruces de las demás.
+
+Y Bourgoin, en una esquina de la lámina, dejó una ayuda: la construcción punteada, con una pequeña cruz en cada centro de compás. Seis alrededor de cada roseta y dos junto a cada centro de orden dos. Son exactamente los centros que acabó encontrando la reconstrucción.
+
+@@ e12 | rotulo | {"t": "Dos familias, una abertura", "s": "lámina 37: radios de 0,2868 y 0,2871; no es 0,2887 (la mitad de la distancia al centro de orden 3), que daría el 95,3 %"}
+Al final, toda la lámina treinta y siete sale de solo dos familias de circunferencias, y las dos tienen el mismo radio: veintiocho centésimas y siete milésimas de la celda. Es decir, la misma abertura de compás, puesta en dos clases de centros.
+
+Ese radio está muy cerca de un número notable, la mitad de la distancia entre los centros de orden seis y los de orden tres. Se probó, y la nota bajó al noventa y cinco por ciento. Así que no es ese.
+
+Los centros de una de las familias están a una quinta parte de la celda, casi exacta, pero el radio y la posición de la otra familia no se reconocen como ningún número construible sencillo. Se quedan medidos, con la construcción exacta pendiente. Es la honradez que pedíamos en el episodio anterior: una cifra que encaja con la lámina no es todavía una construcción.
+
+@@ e13 | reglaa | {"rid": "b038", "esc": 300, "completar": 2, "notas": ["lámina 38", "arcos tan grandes que parecen rectas", "una sola familia de circunferencias"], "S": [0, 1, 5]}
+La lámina treinta y ocho tiene el problema contrario. Sus estrellas de seis puntas están hechas de arcos tan grandes y tan poco combados que, a la escala de cada tramo, parecen rectas.
+
+La herramienta automática, de hecho, los leyó como rectas cortas, decenas de ellas, y se quedó en un setenta y tantos por ciento. Es lo que anunciaba la fórmula de la flecha: en un arco casi recto, la curvatura casi no se ve.
+
+La solución fue buscar circunferencias sobre el esqueleto de la celda promediada, probando primero la hipótesis más sencilla, una sola familia con todas sus copias. Y bastó una: circunferencias con el centro en el espejo de treinta grados y un radio de casi cuatro décimas de la celda. Todas las estrellas, grandes y pequeñas, salen de ella. Una sola abertura y una sola clase de centros dibujan la lámina entera.
+
+@@ e14 | capitulo | {"n": "Tercera parte", "t": "Arcos que se tocan"}
+Hasta aquí, arcos que se cortan. Pero en la lacería de arcos hay otra relación igual de importante: arcos que se tocan sin cortarse.
+
+@@ e15 | tangentes | {"S": [0, 1, 3, 4, 6, 8, 10, 14]}
+Dos circunferencias pueden cortarse en dos puntos, no tocarse, o tocarse en uno solo. En ese caso se dice que son tangentes, y en el punto donde se tocan tienen la misma dirección: ninguna atraviesa a la otra.
+
+Euclides demuestra en el libro tercero algo muy útil para el que dibuja. Si dos circunferencias se tocan, la recta que une sus centros pasa por el punto de contacto. Da igual que se toquen por fuera, una al lado de la otra, o por dentro, una metida en la otra.
+
+Eso convierte la tangencia en una construcción. Si tenemos una circunferencia y queremos otra, con centro en un punto dado, que la toque, basta unir los dos centros con una recta. Donde esa recta corta a la primera circunferencia está el punto de contacto, y la distancia del nuevo centro a ese punto es el radio que hay que tomar con el compás.
+
+Ahora la curva en ese. Tomemos dos circunferencias tangentes por fuera y quedémonos solo con un arco de cada una, el que llega al punto de contacto. Como en ese punto las dos llevan la misma dirección, el paso de un arco al otro no tiene esquina: la línea sigue suave.
+
+Pero los dos centros están a lados opuestos de la línea. El primer arco se curva hacia un lado y el segundo hacia el otro. El resultado es una ese, o la curva que en arquitectura se llama talón o gola. La misma idea sirve para el arco conopial y para las molduras: dos arcos tangentes con los centros a lados opuestos.
+
+Y la condición para que la ese salga sin quiebro es siempre la misma: el punto de unión tiene que estar en la recta que une los dos centros. Si no, la curva hace un pico.
+
+@@ e16 | persona | {"n": "Apolonio de Perga", "r": "geómetra griego: el libro perdido de las tangencias", "a": "hacia 262 · hacia 190 antes de Cristo"}
+Las tangencias tienen una historia antigua. Apolonio de Perga, el geómetra griego de las cónicas, escribió un libro entero sobre ellas, las Tangencias, en el que resolvía, entre otros, el problema de dibujar una circunferencia que toque a otras tres dadas.
+
+El libro se perdió. Lo conocemos por el resumen que hizo Papo de Alejandría unos quinientos años después. En mil seiscientos, el matemático francés François Viète publicó una reconstrucción con regla y compás, con el título de Apolonio galo, el Apolonio francés.
+
+No hace falta llegar tan lejos para la lacería. Pero conviene saber que la pregunta de cómo hacer que una circunferencia toque a otras es tan vieja como la geometría de los griegos, y que tiene respuesta con las mismas herramientas de siempre.
+
+@@ e17 | reglaa | {"rid": "b049", "esc": 330, "notas": ["lámina 49", "arcos por el centro de orden 2", "con su copia girada media vuelta: una ese", "siete familias de circunferencias"], "S": [0, 2, 4, 9], "oro": {"paso": 1, "por": "h"}}
+En las láminas de Bourgoin las eses aparecen a menudo, y la cuarenta y nueve es el ejemplo más claro. Son estrellas de ocho y de cuatro puntas, todas de arcos, entrelazadas sobre una red cuadrada.
+
+Entre las familias de circunferencias de esta lámina hay una que pasa justo por los centros de orden dos, los puntos alrededor de los cuales el dibujo coincide consigo mismo al darle media vuelta.
+
+Al girar media vuelta alrededor de ese punto, el arco se convierte en otro arco que pasa por el mismo punto, con el centro al lado contrario y la misma dirección. Los dos son tangentes allí, y juntos forman una ese perfecta. La simetría hace sola la tangencia: no hay que ajustar nada.
+
+Esa ese dio problemas en la reconstrucción. Como los dos arcos se tocan sin cortarse, durante un trecho van tan juntos que la votación por tinta dibujaba los dos a la vez, y aparecían vértices raros y arquitos sueltos. Hizo falta una herramienta nueva para fundir los cruces casi triples y unir los arcos que siguen una misma circunferencia.
+
+La regla final tiene siete familias de circunferencias medidas, cuarenta y dos vértices y cincuenta y seis arcos por celda, y cubre el noventa y nueve y medio por ciento de la tinta. Las medidas no tienen todavía construcción exacta. Pero la ese sí: la fija el centro de orden dos.
+
+@@ e18 | rotulo | {"t": "Tangencia o cruce", "s": "en una ese, los dos centros y el punto de unión están en una recta; si no, la curva hace un pico"}
+Esta distinción entre tocarse y cortarse es la que separa dos clases de puntas en la lacería de arcos.
+
+Una punta afilada, como las de las estrellas de la lámina setenta y nueve, es un cruce: dos arcos llegan al mismo punto con direcciones distintas, y queda un ángulo. Una unión suave, como la de las eses de la cuarenta y nueve, es una tangencia: los dos arcos llegan con la misma dirección.
+
+Para el que dibuja, la diferencia importa mucho. En un cruce, un pequeño error de posición se nota poco, porque las líneas se cortan igual. En una tangencia, un pequeño error convierte la curva suave en un quiebro o en dos líneas que no llegan a tocarse. Por eso las tangencias se construyen, no se buscan a ojo.
+
+@@ e19 | capitulo | {"n": "Cuarta parte", "t": "Un compás que no se abre"}
+Volvamos a la idea del principio, la de dibujar con una sola abertura.
+
+@@ e20 | persona | {"n": "Abu al Wafa al Buzjani", "r": "matemático y astrónomo en Bagdad", "a": "940 · hacia 998"}
+Abu al Wafa al Buzjani fue un matemático y astrónomo persa que trabajó en Bagdad en la segunda mitad del siglo décimo. Hacia el año novecientos noventa escribió un libro sobre las construcciones geométricas que necesitan los artesanos.
+
+En él estudia, de forma sistemática, qué se puede construir con una regla y un compás de abertura fija, al que a veces se llama compás oxidado porque no se puede cerrar ni abrir. Construye con él pentágonos, octógonos y decágonos, y muchas otras figuras.
+
+Su argumento era práctico: para el que trabaja sobre un muro o sobre una tabla, cambiar la abertura del compás es una fuente de errores. Con una abertura fija, los resultados son más exactos. Y el libro contiene mucho material sobre cómo componer los dibujos con que se cubren las superficies.
+
+No sabemos si los artesanos que trazaban lacerías leían a Abu al Wafa. Pero la lámina treinta y siete, con dos familias del mismo radio, la treinta y ocho, con una sola, y la primera lámina, con una sola abertura para todo, muestran que la idea encaja con la manera de trabajar del oficio.
+
+@@ e21 | reglaa | {"rid": "b043", "esc": 300, "cruces": 1, "notas": ["lámina 43", "las cruces de Bourgoin", "rosetas de ocho circunferencias", "el cuadrifolio, por el punto triple"], "S": [0, 1, 2, 6], "cruces_r": [0.36, 0.38], "completar": 2, "oro": {"paso": 3, "r": [0.14, 0.16]}}
+La lámina cuarenta y tres es una red cuadrada de rosetas de ocho lóbulos y cuadrifolios, también todo arcos. Aquí Bourgoin vuelve a marcar con crucecitas los ocho centros de compás de cada roseta.
+
+Cada roseta sale de ocho circunferencias iguales con el centro a un cuarto de la celda del centro de la roseta, en las ocho direcciones de la estrella. Y su radio no es libre: es el que hace pasar cada circunferencia por los puntos que están a media celda del centro de la roseta, a cuarenta y cinco grados a un lado y a otro. Sale un número con raíces, unas treinta y siete centésimas, que se construye con regla y compás.
+
+Los cuadrifolios, en cambio, tienen una medida que la lámina no fija del todo. Sus circunferencias tienen que pasar por un punto triple, el cruce de dos circunferencias de la roseta sobre la diagonal, pero su centro se puede mover un poco sin que la nota cambie: es una meseta, como las del episodio anterior.
+
+Dentro de esa meseta se eligió la construcción más sencilla, y la única que no deja cruces casi coincidentes, y se dice que es una elección. Lo que fija el punto triple está fijado; lo que no, se elige a la vista de todos.
+
+@@ e22 | rotulo | {"t": "Lo que marca Bourgoin", "s": "cruces en los centros del compás (láminas 37 y 43), retícula punteada (lámina 1): pistas de cómo se trazó"}
+Merece la pena fijarse en esas marcas. Bourgoin no se limitó a dibujar los diseños acabados: en algunas láminas dejó las huellas de la construcción, las crucecitas en los centros del compás, la retícula punteada debajo del dibujo, las líneas auxiliares que se borran al terminar.
+
+Para la reconstrucción son pistas de primer orden, porque dicen dónde se puso la punta del compás. Y nos recuerdan que estas láminas no son solo catálogos de formas, sino también lecciones de trazado. Con esa idea vamos a los dos ejercicios.
+
+@@ e23 | capitulo | {"n": "Quinta parte", "t": "Con regla y compás: la lámina 1"}
+El primero es la figura de abajo de la lámina uno, las estrellas de seis puntas con lados de arco.
+
+@@ e24 | ejer1a | {"S": [0, 3, 5, 8, 9, 10, 12, 13, 14, 16]}
+Abrimos el compás con una abertura cualquiera, a la que llamaremos ere, y no la vamos a tocar en todo el ejercicio. Esa abertura será el lado de una red de triángulos pequeños.
+
+Para trazar la red se empieza por un punto. Con la punta del compás en él, se dibuja una circunferencia, y sobre ella se van marcando seis puntos, cada uno a una abertura del anterior. Es la vieja construcción del hexágono: el radio cabe seis veces justas en la vuelta.
+
+Repitiendo desde cada punto nuevo, la red se extiende por todo el papel. Cada punto queda rodeado por otros seis, todos a distancia ere. Es una red de triángulos equiláteros.
+
+Ahora se colocan las estrellas. Sus centros son nudos de la red separados por dos aberturas, colocados como los vértices de un panal de abejas: cada estrella tiene tres vecinas a dos aberturas de distancia, y en el centro de cada celdilla del panal queda un hueco.
+
+Las seis puntas de cada estrella son los seis nudos que rodean su centro, a una abertura. Así, cuando dos estrellas son vecinas, se tocan punta con punta en el nudo que está entre las dos.
+
+Falta el lado de la estrella, el arco que va de una punta a la siguiente. Dos puntas seguidas y un tercer nudo, el que queda por fuera, forman un triángulo equilátero de la red. Con la punta del compás en ese nudo de fuera, y la misma abertura de siempre, el arco pasa justo por las dos puntas y se comba hacia el centro de la estrella.
+
+Seis arcos, desde los seis nudos de fuera, y la estrella está completa. Todos con la misma abertura que sirvió para trazar la red.
+
+Un consejo práctico para el que lo dibuje de verdad. Como todos los centros del compás son nudos de la red, conviene marcar los nudos con un pinchazo fino y no con un punto gordo de lápiz: la punta del compás encuentra sola el agujero, y los arcos pasan exactamente por las puntas. Y conviene trazar la red muy suave, porque al final se borra y solo quedan los arcos.
+
+@@ e25 | ejer1b | {"S": [0, 2, 4, 6, 8, 10]}
+Se repite en todas las estrellas del panal. Las líneas empiezan a enlazarse: los arcos de una estrella cruzan los de las estrellas de alrededor, y entre ellas aparecen formas nuevas que nadie ha dibujado a propósito.
+
+Miremos ahora un punto donde se tocan dos estrellas. Llegan cuatro arcos, dos de cada estrella. El arco de abajo de una y el de arriba de la otra tienen sus centros en la misma recta que el punto de contacto, a lados opuestos. Son tangentes, y juntos forman una ese que atraviesa el punto sin quiebro.
+
+Así que la ese de la que hablábamos antes aparece aquí sola, sin buscarla. Las estrellas parecen tejidas con un cordón continuo que pasa de una a otra, y es eso lo que da a la figura su aspecto de lazo.
+
+Ahora pongamos encima la regla de la lámina en dorado, la que se escribió en el proyecto a partir de la construcción, sin medir nada sobre el escaneo. Coincide arco por arco con lo que acabamos de trazar.
+
+Una red, un panal y una abertura de compás. No hay ninguna medida, ningún número que decidir. Es una de las pocas reglas de arcos del proyecto que no tiene ningún parámetro libre: cada cruce interior es el corte de tres familias de circunferencias, y cada punta que toca a otra estrella es una tangencia.
+
+@@ e26 | rotulo | {"t": "Ninguna medida", "s": "en la lámina 1, la abertura del compás fija la red, las estrellas y todos los arcos"}
+Hay algo casi pedagógico en que Bourgoin abra su libro con esta figura. Antes de los dibujos complicados, enseña que con muy poco se llega lejos: una abertura, una red de triángulos y la regla de poner el compás siempre en un nudo.
+
+Y debajo de la figura de arriba de la misma lámina, la de rectas, Bourgoin dejó punteada la retícula de triángulos con que se construye. Rectas y arcos, en la primera página del libro, y en las dos, la red a la vista.
+
+@@ e27 | capitulo | {"n": "Sexta parte", "t": "La lámina 24: círculos que se tocan"}
+El segundo ejercicio es la lámina veinticuatro, la de los círculos y arcos, que ya apareció en el episodio anterior por su radio discutido.
+
+@@ e28 | ejer24a | {"S": [0, 1, 3, 4, 5, 6, 9, 12]}
+Empezamos por la red: centros de orden seis colocados como los vértices de una red de triángulos de lado uno, que será la unidad de todo el ejercicio. Entre cada dos centros vecinos, en el punto medio, está un centro de orden dos.
+
+Las rectas de la lámina van en las tres direcciones de la red, y cada una pasa a un cuarto de la unidad de una fila de centros. Para llevar ese cuarto se parte el lado en dos con la mediatriz, y una de las mitades otra vez en dos.
+
+Con ese cuarto se trazan, a un lado y a otro de cada fila de centros, dos rectas paralelas a la fila. Se hace lo mismo en las otras dos direcciones, y aparece alrededor de cada centro una estrella de seis puntas formada por rectas largas.
+
+Ahora miremos dónde se cortan esas rectas en equis, cerca de cada centro. Dos rectas de direcciones distintas, cada una a un cuarto del centro, se cortan sobre la línea que va del centro a sus vecinos, a algo menos de tres décimas. Exactamente, a la mitad de lo que separa un centro de orden seis de uno de orden tres.
+
+Esos cruces en equis son los centros de las circunferencias grandes. Hay seis alrededor de cada centro, uno en cada dirección de la red. Y no hace falta medir nada para encontrarlos: los dan las rectas.
+
+Y cada uno de esos cruces está en la recta que une el centro de orden seis con el centro de orden dos que tiene delante. Lo vamos a necesitar enseguida.
+
+@@ e29 | ejer24b | {"S": [0, 2, 3, 5, 10, 12, 14, 18]}
+Falta el radio de las circunferencias grandes, y aquí está la decisión del episodio anterior. La medida dio mil setecientas sesenta y seis diezmilésimas, y el autor del proyecto eligió la raíz de dos partida por ocho, que solo se diferencia en una diezmilésima.
+
+Ese número se construye así. Se parte la unidad en dos, otra vez en dos y otra vez en dos, hasta tener un octavo. Sobre ese octavo se levanta un cuadrado, con dos perpendiculares. Su diagonal mide exactamente la raíz de dos partida por ocho.
+
+Con esa diagonal en el compás se dibujan las circunferencias grandes, con el centro en cada cruce en equis. Alrededor de cada centro de orden seis forman una corona de seis círculos que se cortan entre sí.
+
+Quedan los círculos pequeños de los centros de orden dos. Cada uno toca a las dos circunferencias grandes que tiene a los lados, sin cortarlas. Y aquí usamos a Euclides: la recta que une los centros pasa por el punto de contacto.
+
+El centro de orden dos y el centro de la circunferencia grande están en la misma recta, la que va del centro de orden seis al de orden dos. Donde esa recta corta a la circunferencia grande, está el punto de contacto. Se pone la punta del compás en el centro de orden dos, se abre hasta ese punto y se traza el círculo pequeño. Toca a las dos circunferencias grandes a la vez, porque la figura es simétrica.
+
+El radio pequeño no hay que medirlo: es lo que le falta al grande para llegar al centro de orden dos. Si alguien prefiere otro radio grande, el pequeño se ajusta solo, y siguen tocándose. Con el radio medido, mil setecientas sesenta y seis diezmilésimas, el círculo pequeño sale de unas treinta y cinco milésimas; con la raíz de dos partida por ocho, dos diezmilésimas menos. Ninguna de las dos diferencias se ve en el papel.
+
+Por último, se borra lo que sobra. La regla de la lámina en dorado dice qué trozos de rectas y de arcos se conservan: las rectas largas se quedan entre círculo y círculo, y de las circunferencias grandes se ven los arcos que asoman entre las rectas.
+
+@@ e30 | rotulo | {"t": "Construido, salvo una elección", "s": "rectas a 1/4, centros en los cruces, círculos pequeños por tangencia; el radio grande, raíz de 2 entre 8, se eligió"}
+Así queda la lámina veinticuatro: todo construido desde la red, salvo un número que se eligió dentro de lo que la lámina permite medir. Y gracias a la tangencia, esa elección no se propaga como un error: el círculo pequeño se adapta y el dibujo sigue cerrado.
+
+Es una buena manera de terminar los ejercicios de hoy. En la primera lámina no hay que decidir nada. En la veinticuatro hay una decisión, y la construcción la absorbe.
+
+@@ e31 | lista6 | {"t": "Lazos de arcos", "items": ["muchas láminas de arcos son láminas de rectas curvadas", "la flecha a un cuarto: tres cuartos de la del centro", "tres puntos y dos mediatrices dan el centro", "tangentes: los centros, en línea con el contacto", "dos arcos tangentes a lados opuestos: una ese", "lámina 1: una sola abertura de compás"], "S": [0, 1, 2, 3, 4, 5]}
+Recapitulemos. Muchas láminas de arcos son láminas de rectas con los tramos curvados, como la setenta y nueve, que tiene los mismos cruces que la setenta y ocho.
+
+Un arco de circunferencia se reconoce por su flecha: a un cuarto del camino, se separa tres cuartas partes de lo que se separa en el centro.
+
+Para encontrar el centro de una circunferencia de la que solo se ve un trozo, bastan tres puntos y dos mediatrices, como enseña Euclides al empezar su libro tercero.
+
+Cuando dos circunferencias se tocan, sus centros están en línea con el punto de contacto, y eso convierte la tangencia en una construcción.
+
+Dos arcos tangentes con los centros a lados opuestos forman una ese, y la simetría de giro de media vuelta las produce solas.
+
+Y la primera lámina de Bourgoin se dibuja entera con una sola abertura de compás, como habría querido Abu al Wafa.
+
+@@ e32 | fin | {"t": "Próximos episodios", "items": ["La rejilla fina", "Una regla, muchos dibujos", "Doce, diez y nueve puntas"], "desde": 17}
+En el próximo episodio cambiamos de escala: patrones dibujados enteros sobre una retícula de triángulos muy fina, laberintos de espirales y ganchos donde no hay nada que medir, solo saber qué lados llevan tinta. Gracias por escuchar.

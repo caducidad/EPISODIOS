@@ -1037,9 +1037,59 @@
               "id": "gi16",
               "titulo": "Lazos de arcos",
               "descripcion": "La lacería curva: estrellas con lados de arco, circunferencias tangentes y anillos entrelazados. Láminas que son el mismo trazado de rectas con arcos (la 78 y la 79), cómo se encuentra una circunferencia de la que solo se ve un trozo y por qué las curvas en S salen de dos arcos tangentes. Ejercicio con regla y compás: las estrellas de seis con lados de arco (lámina 1) y los círculos tangentes de la lámina 24.",
-              "estado": "pendiente",
+              "estado": "publicado",
               "formato": "video",
-              "estilo": "animado"
+              "estilo": "animado",
+              "archivo": "https://caducidad.github.io/EPISODIOS_2/media/gi16-lazos-de-arcos.mp4",
+              "guion": "guiones/gi16-lazos-de-arcos.txt",
+              "duracion": "31 min",
+              "fecha": "2026-12-17",
+              "fuentes": [
+                {
+                  "titulo": "Euclides, Elementos, libro III, proposición 1: encontrar el centro de una circunferencia (edición de D. E. Joyce)",
+                  "url": "https://mathcs.clarku.edu/~djoyce/elements/bookIII/propIII1.html"
+                },
+                {
+                  "titulo": "Euclides, Elementos, libro III, proposición 11: circunferencias tangentes (edición de D. E. Joyce)",
+                  "url": "https://mathcs.clarku.edu/~djoyce/elements/bookIII/propIII11.html"
+                },
+                {
+                  "titulo": "Euclid's Elements, libro III: enunciados (Cut the Knot)",
+                  "url": "https://www.cut-the-knot.org/pythagoras/EuclidRef_III.shtml"
+                },
+                {
+                  "titulo": "Problem of Apollonius (Wikipedia)",
+                  "url": "https://en.wikipedia.org/wiki/Problem_of_Apollonius"
+                },
+                {
+                  "titulo": "Abu'l-Wafa al-Buzjani (MacTutor History of Mathematics)",
+                  "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Abul-Wafa/"
+                },
+                {
+                  "titulo": "Reverse or ogee curve (Engineering Training, TPub)",
+                  "url": "https://engineeringtraining.tpub.com/14069/css/Reverse-Or-Ogee-Curve-150.htm"
+                },
+                {
+                  "titulo": "J. E. Armengaud, curvas de moldura con arcos tangentes (1855), Biblioteca de la Universidad de Heidelberg",
+                  "url": "https://digi.ub.uni-heidelberg.de/diglit/armengaud1855/0051"
+                },
+                {
+                  "titulo": "Jay Bonner, Islamic Geometric Patterns: Their Historical Development and Traditional Methods of Construction (Springer, 2017)",
+                  "url": "https://link.springer.com/book/10.1007/978-1-4419-0217-7"
+                },
+                {
+                  "titulo": "Reseña de Islamic Geometric Patterns de Jay Bonner (Acta Crystallographica A, 2019)",
+                  "url": "https://journals.iucr.org/a/issues/2019/06/00/xo0124/"
+                },
+                {
+                  "titulo": "Geometric Patterns in Islamic Art (The Metropolitan Museum of Art)",
+                  "url": "https://www.metmuseum.org/essays/geometric-patterns-in-islamic-art"
+                },
+                {
+                  "titulo": "Les Éléments de l'art arabe: le trait des entrelacs, ficha de la Biblioteca del Met",
+                  "url": "https://www.metmuseum.org/art/collection/search/368303"
+                }
+              ]
             },
             {
               "id": "gi17",
