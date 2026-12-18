@@ -1095,9 +1095,55 @@
               "id": "gi17",
               "titulo": "La rejilla fina",
               "descripcion": "Patrones dibujados enteros sobre una retícula triangular muy fina, como un papel cuadriculado de triángulos: laberintos de espirales, ganchos y muescas en Y donde no hay nada que medir, solo saber qué lados llevan tinta. Ejercicio práctico: dividir el lado de la red para trazar la rejilla con regla y compás y dibujar sobre ella el laberinto de la lámina 101.",
-              "estado": "pendiente",
+              "estado": "publicado",
               "formato": "video",
-              "estilo": "animado"
+              "estilo": "animado",
+              "archivo": "https://caducidad.github.io/EPISODIOS_2/media/gi17-la-rejilla-fina.mp4",
+              "guion": "guiones/gi17-la-rejilla-fina.txt",
+              "duracion": "31 min",
+              "fecha": "2026-12-18",
+              "fuentes": [
+                {
+                  "titulo": "Euclides, Elementos, libro VI, proposición 9: cortar una parte dada de una recta (edición de D. E. Joyce)",
+                  "url": "https://mathcs.clarku.edu/~djoyce/elements/bookVI/propVI9.html"
+                },
+                {
+                  "titulo": "Hazarbaf, el ladrillo decorativo persa (Wikipedia)",
+                  "url": "https://en.wikipedia.org/wiki/Hazarbaf"
+                },
+                {
+                  "titulo": "Heirloom Tech: Ancient Pixels, banna'i brickwork (Make:)",
+                  "url": "https://makezine.com/article/craft/heirloom-tech-ancient-pixels-bannai-brickwork/"
+                },
+                {
+                  "titulo": "Meander (art) (Wikipedia)",
+                  "url": "https://en.wikipedia.org/wiki/Meander_(art)"
+                },
+                {
+                  "titulo": "Key pattern (Wikipedia)",
+                  "url": "https://en.wikipedia.org/wiki/Key_pattern"
+                },
+                {
+                  "titulo": "J. Kappraff y otros, Meanders, knots, labyrinths and mazes (Universidad de Illinois en Chicago)",
+                  "url": "https://homepages.math.uic.edu/~kauffman/Meander.pdf"
+                },
+                {
+                  "titulo": "The Topkapi Scroll (Pattern in Islamic Art)",
+                  "url": "https://patterninislamicart.com/n/topkapi-scrolls"
+                },
+                {
+                  "titulo": "Gülru Necipoğlu, The Topkapı Scroll: Geometry and Ornament in Islamic Architecture (Getty, edición digital)",
+                  "url": "https://www.getty.edu/publications/virtuallibrary/9780892363353.html"
+                },
+                {
+                  "titulo": "Topkapı Scroll (Wikipedia)",
+                  "url": "https://en.wikipedia.org/wiki/Topkapi_Scroll"
+                },
+                {
+                  "titulo": "Les Éléments de l'art arabe: le trait des entrelacs, ficha de la Biblioteca del Met",
+                  "url": "https://www.metmuseum.org/art/collection/search/368303"
+                }
+              ]
             },
             {
               "id": "gi18",

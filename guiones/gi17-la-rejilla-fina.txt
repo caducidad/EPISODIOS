@@ -1,0 +1,247 @@
+@@ e01 | titulo | {"t": "La rejilla fina", "s": "Geometría islámica · Temporada dos · Episodio diecisiete"}
+La rejilla fina.
+
+@@ e02 | rotulo | {"t": "Sesenta y tres lados", "s": "lámina 101: ninguna medida; solo saber qué lados de una retícula de triángulos llevan tinta"}
+En la lámina ciento uno de Jules Bourgoin hay espirales hexagonales que se enroscan alrededor de cada centro de la red, y entre ellas, ganchos que se encajan unos en otros como las piezas de un rompecabezas. A primera vista parece el dibujo más difícil de reconstruir de todo el libro: decenas de tramos rectos de longitudes distintas, quiebros a cada paso y ni una sola estrella reconocible.
+
+Y, sin embargo, es uno de los pocos dibujos del libro donde no hay absolutamente nada que medir. Todos sus trazos son lados de una retícula de triángulos muy pequeños, como un papel cuadriculado, pero de triángulos en vez de cuadrados. Para reconstruirla basta saber qué lados de ese papel llevan tinta y cuáles no. Son sesenta y tres en el trozo mínimo del dibujo, y la simetría hace el resto.
+
+En episodios anteriores hemos buscado distancias exactas, puntos triples, radios que había que decidir. Hoy el problema es otro: no cuánto mide una línea, sino por dónde pasa en una rejilla que ya está dada. Veremos cómo se reconoce que un dibujo está hecho así, cómo se averigua el tamaño de la rejilla, qué pasa cuando la rejilla está girada respecto a la red, como en la lámina nueve, y al final trazaremos la rejilla con regla y compás y dibujaremos sobre ella el laberinto de la ciento uno.
+
+@@ e03 | capitulo | {"n": "Primera parte", "t": "Un papel de triángulos"}
+Empecemos por ver la rejilla y el dibujo juntos.
+
+@@ e04 | rejfina | {"rid": "b101", "esc": 900, "n": 32, "notas": ["lámina 101", "una retícula de triángulos pequeños", "cada trazo, un lado de la retícula", "espirales y ganchos, sin una sola medida"], "S": [0, 1, 3, 8]}
+Esta es la regla de la lámina ciento uno, la versión exacta que se escribió en el proyecto, vista de cerca alrededor del centro de una espiral.
+
+Pongamos debajo una retícula de triángulos equiláteros, todos iguales, con un vértice justo en el centro de la espiral. Es la retícula que vimos en el primer ejercicio del episodio anterior, pero mucho más fina: en el lado de la red de la lámina caben treinta y dos alturas de estos triangulitos.
+
+Ahora encendamos los lados que llevan tinta. Cada tramo de la espiral, cada brazo de cada gancho, cada esquina, coincide con un lado de la retícula. No hay ni un trazo que corte un triángulo por la mitad ni que se quede a medio camino entre dos nudos.
+
+La espiral da varias vueltas alrededor del centro, separadas siempre por el mismo número de pasos. Entre espiral y espiral, los ganchos rellenan el hueco, y sus puntas se achaflanan con un tramo corto, como si alguien hubiera recortado la esquina.
+
+Lo importante es que en todo esto no hay ningún número que medir. La forma entera está en una lista: este lado sí, este no. Es más parecido a un bordado de punto de cruz que a una construcción con compás. El que lo dibuja no calcula; cuenta.
+
+@@ e05 | rotulo | {"t": "Contar, no medir", "s": "como en el punto de cruz o en el papel cuadriculado: la rejilla está dada y el dibujo es una lista de lados"}
+Esta manera de dibujar es muy antigua y está en muchas artes. En el bordado de punto de cruz, la tela ya trae la rejilla: el dibujo consiste en decidir qué cuadrito lleva puntada. En el ganchillo y en los tejidos de telar pasa algo parecido, y también en los mosaicos de teselas cuadradas.
+
+En geometría hay una diferencia de fondo entre las dos maneras. Una construcción con regla y compás produce longitudes exactas, pero cada una hay que obtenerla con un procedimiento. Un dibujo sobre rejilla solo produce longitudes que son múltiplos del paso de la rejilla, pero a cambio no hay que obtener ninguna: basta contar nudos.
+
+Hay también una diferencia en lo que se puede dibujar. Sobre una rejilla de triángulos solo caben direcciones múltiplos de sesenta grados, si se usan sus lados, o de treinta, si se usan también las alturas. No hay estrellas de ocho ni de diez: la rejilla elige la familia de formas antes de que empiece el dibujo.
+
+Por eso los dibujos sobre rejilla son tan robustos. Un error al medir un radio se arrastra por todo el dibujo. Un error al contar se ve enseguida, porque la línea deja de caer sobre la rejilla o choca con otra donde no debía.
+
+@@ e06 | rotulo | {"t": "Ladrillos como píxeles", "s": "el bannai persa: ladrillos vidriados y sin vidriar forman dibujos y letras sobre la rejilla del muro"}
+En la arquitectura islámica hay un ejemplo muy claro de dibujo sobre rejilla: la técnica que en persa se llama bannai, que quiere decir algo así como lo propio del albañil.
+
+Consiste en alternar en el muro ladrillos vidriados, de color, con ladrillos sin vidriar. Como todos los ladrillos son iguales, el muro es una rejilla, y el dibujo se hace eligiendo qué ladrillo lleva color. Con ella se componen figuras geométricas y también letras.
+
+De esa técnica parece haber nacido el cúfico cuadrado, una escritura de trazos rectos y ángulos rectos que se lee como un laberinto. En la mezquita del viernes de Isfahán, por ejemplo, hay superficies de ladrillo con letras cúficas encerradas en cuadrados y polígonos. Sobre la fecha exacta de su origen las fuentes no se ponen de acuerdo.
+
+Las láminas de hoy no son de ladrillo, sino de líneas. Pero la idea es la misma: la rejilla está dada, y el arte está en elegir.
+
+@@ e07 | rotulo | {"t": "Grecas y espirales", "s": "el meandro griego va sobre una rejilla de cuadrados; las espirales de la lámina 101, sobre una de triángulos"}
+El pariente más conocido de la lámina ciento uno es la greca, el meandro griego, esa cinta que se quiebra en ángulo recto y se enrosca sobre sí misma. Se dibuja sobre una rejilla de cuadrados, y por eso todos sus tramos son horizontales o verticales y todos miden un número entero de pasos.
+
+Motivos de ese tipo aparecen en culturas muy alejadas: en la cerámica griega, pero también en los bronces chinos de la dinastía Shang, de hace más de tres mil años. Que una forma tan sencilla se repita en lugares sin contacto conocido no es tan raro: es lo que sale casi solo cuando se dibuja con una línea continua sobre una rejilla.
+
+La espiral de Bourgoin es la versión hexagonal de la greca. En vez de quebrarse noventa grados, se quiebra sesenta, porque va sobre una rejilla de triángulos. Y en vez de una cinta en una sola dirección, llena el plano entero girando alrededor de cada centro de orden seis.
+
+@@ e07b | rotulo | {"t": "Rejillas con punta de metal", "s": "rollo de Topkapı (finales del siglo XV o principios del XVI): rejillas, arcos y radios marcados sin tinta"}
+Sabemos que los artesanos trabajaban sobre rejillas por un documento excepcional, el rollo de Topkapı, que se conserva en Estambul. Es un rollo de papel de casi treinta metros con ciento catorce dibujos geométricos para muros y bóvedas, hecho probablemente en Irán a finales del siglo quince o a principios del dieciséis.
+
+Lo interesante para nosotros es lo que no está entintado. Debajo de muchos dibujos hay rejillas, arcos y radios marcados con una punta de metal, que apenas se ven si la luz no da de lado. Son las líneas de construcción: la rejilla sobre la que luego se trazó, con tinta, el dibujo que había que conservar.
+
+La historiadora Gülru Necipoğlu, en su estudio del rollo publicado en mil novecientos noventa y cinco, recogió esas líneas ciegas en calcos superpuestos a cada dibujo. Gracias a ellos se ve que muchos diseños distintos salen de unas pocas rejillas parecidas. Es justo lo que intentamos hacer con las láminas de Bourgoin: encontrar la rejilla que no se ve.
+
+@@ e08 | capitulo | {"n": "Segunda parte", "t": "Cómo se reconoce una rejilla"}
+Saber que un dibujo va sobre una rejilla es fácil cuando se mira con la rejilla dibujada debajo. El problema real es el contrario: descubrirla cuando no se ve.
+
+@@ e09 | rotulo | {"t": "Picos cortos e iguales", "s": "en la autocorrelación de la lámina 101: tramos de 28,7 px en las direcciones de 30°, 90° y 150°"}
+La primera pista apareció en la herramienta que busca la red. Esa herramienta desliza una copia de la lámina sobre sí misma y anota cuánto coinciden las dos en cada desplazamiento. Los desplazamientos con mucha coincidencia son los periodos del dibujo.
+
+En la lámina ciento uno salieron, además de la red de trescientos noventa y seis píxeles, unos picos muy cortos, de unos veintinueve píxeles, en tres direcciones a treinta, noventa y ciento cincuenta grados. Esos picos no son periodos del dibujo entero. Dicen que hay muchos tramos paralelos separados siempre por la misma distancia.
+
+Veintinueve píxeles es exactamente el lado de una retícula de triángulos que cabe casi catorce veces en el lado de la red, ocho veces la raíz de tres. Ahí estaba la rejilla, delatada por su propio paso.
+
+La herramienta de siempre, la que busca vértices y aristas, se quedó en el cuarenta y cinco por ciento: aceptaba muy pocas aristas, porque eran muy cortas y muy parecidas entre sí. Lo que en otras láminas es una ventaja, aquí era un estorbo. Hacía falta otra manera de mirar.
+
+@@ e10 | pasos | {"rid": "b101", "esc": 1200, "S": [0, 2, 4, 6, 9]}
+La manera fue mirar la celda simetrizada, que es el promedio de todas las copias del dibujo, giradas y trasladadas hasta coincidir. En ella el ruido del grabado desaparece y las líneas quedan nítidas.
+
+Sobre esa imagen se midió a qué distancia del centro de la espiral está cada recta vertical. Salieron un octavo, tres dieciseisavos, un cuarto, cinco dieciseisavos, tres octavos. Todas son múltiplos de un dieciseisavo de la red.
+
+Y lo mismo en las otras dos direcciones, las inclinadas sesenta grados. Tres familias de rectas paralelas, cada una con paso de un dieciseisavo: eso es exactamente una retícula de triángulos.
+
+Conviene fijarse en un detalle: las medidas no se toman sobre un trazo suelto del escaneo, que puede estar deformado por el papel o la imprenta, sino sobre el promedio de cientos de copias. Una distancia que en un trazo aislado podría ser un dieciseisavo o un diecisieteavo, en el promedio sale nítida.
+
+Así se encuentra el tamaño de la rejilla: no midiendo un trazo, sino viendo que todas las distancias son múltiplos de una misma. El paso es el máximo común divisor de lo que se ve, como cuando uno adivina el tamaño de una baldosa contando juntas en el suelo.
+
+@@ e11 | rotulo | {"t": "Una votación por cada lado", "s": "nueve puntos por lado, entre el 20 y el 80 % de su longitud; con tinta: 0,32 a 0,59; sin tinta: 0,00 a 0,01"}
+Con la rejilla conocida, el resto es una votación. Para cada lado de la retícula que cae en el trozo mínimo del dibujo, la herramienta mide la tinta de la celda simetrizada en nueve puntos repartidos entre el veinte y el ochenta por ciento de su longitud, dejando fuera los extremos, que comparten tinta con los lados vecinos.
+
+Si la mediana de esos nueve valores pasa de un umbral, el lado lleva tinta. Y aquí viene lo bonito: no hace falta afinar el umbral. En la lámina ciento uno, los lados con tinta dan entre treinta y dos y cincuenta y nueve centésimas, y los demás entre cero y una centésima. Entre unos y otros hay un hueco enorme.
+
+Cuando una decisión sale así de clara, es señal de que la rejilla es la buena. Si la rejilla estuviera mal, muchos lados quedarían a medias, rozando la tinta, y los valores se repartirían sin salto.
+
+@@ e12 | chaflan | {"S": [0, 3, 5, 7, 8]}
+Hubo, con todo, una sorpresa. La primera rejilla que se probó tenía triángulos del doble de tamaño, con paso de un dieciseisavo de altura. Con ella salieron treinta y dos lados con tinta y una regla que cubría el noventa y nueve por ciento de la lámina.
+
+Pero en la superposición algo no encajaba. Las puntas de los ganchos quedaban como triangulitos enteros, con un pico afilado que en la lámina no estaba.
+
+Mirando el escaneo a resolución completa se vio por qué. En la lámina, las puntas de los ganchos están achaflanadas: la esquina se corta con un tramo más corto, justo de medio lado de la rejilla. Esos tramos no caben en una rejilla de triángulos grandes.
+
+La solución fue partir la rejilla en dos: triángulos de la mitad de lado, con paso de un treinta y dosavo. Con ella salieron sesenta y tres lados con tinta, y la precisión subió del noventa y tres coma ocho al noventa y seis por ciento, con la cobertura en el noventa y nueve coma nueve. Lo que queda son zonas del escaneo un poco desplazadas, no errores de la regla.
+
+La lección es práctica. Si sobre una rejilla quedan esquinas que no encajan, hay que probar la rejilla de medio paso antes de pensar que el dibujo no va sobre rejilla.
+
+@@ e13 | capitulo | {"n": "Tercera parte", "t": "Una rejilla girada: la lámina 9"}
+La lámina ciento uno tiene su rejilla alineada con la red. La lámina nueve guarda una sorpresa más curiosa.
+
+@@ e14 | girada | {"S": [0, 2, 3, 4, 5, 7, 9]}
+La lámina nueve tiene estrellas de seis puntas y cintas en zigzag con unas muescas en forma de i griega. Cuando se analizó, todo salía raro: las rectas largas se reconocían bien, pero los tramos cortos no, y la red de traslaciones formaba con las rectas un ángulo de veintitrés grados y cuatro décimas, un número que no es ninguno de los ángulos habituales.
+
+Ese ángulo fue la pista. Imaginemos una retícula de triángulos pequeños. Desde un nudo, demos tres pasos en una dirección de la retícula y luego dos pasos en la dirección que está a sesenta grados de la primera. Llegamos a otro nudo.
+
+La flecha que va del primer nudo al último forma con la retícula exactamente ese ángulo raro, veintitrés grados y cuatro décimas. Y si tomamos esa flecha como lado de la red grande, y la giramos sesenta grados una y otra vez, obtenemos una red hexagonal cuyos centros caen todos en nudos de la retícula pequeña.
+
+Es decir, la red de la lámina está dibujada en diagonal sobre una retícula fina, como si en un papel cuadriculado alguien tomara como unidad la diagonal de tres cuadritos por dos.
+
+Cuando se dibujó esa retícula fina sobre el escaneo a resolución completa, encajó entera. Las estrellas y las orillas de las cintas son lados de la retícula, y las cintas tienen exactamente un paso de ancho.
+
+Y las muescas en forma de i griega son otra cosa: tres brazos que van del centro de un triangulito a sus tres vértices. Ese centro, además, es justo un centro de giro de orden tres de la red grande. Con eso, la regla quedó exacta, con veinte vértices y veinticuatro aristas por celda, y cubre el noventa y nueve coma siete por ciento de la lámina.
+
+@@ e15 | rotulo | {"t": "3² + 3·2 + 2² = 19", "s": "la flecha de tres pasos y dos pasos a 60° mide raíz de 19 pasos; la tangente de su ángulo vale 2 · raíz de 3 / 8"}
+Hay una cuenta sencilla detrás. En una retícula de triángulos, una flecha de eme pasos en una dirección y ene pasos en la dirección girada sesenta grados mide la raíz cuadrada de eme al cuadrado, más eme por ene, más ene al cuadrado. Es el teorema del coseno con un ángulo de ciento veinte grados en el triángulo de los pasos.
+
+Con tres y dos sale nueve más seis más cuatro, diecinueve. Así que el lado de la red de la lámina nueve mide raíz de diecinueve pasos de la retícula fina, y el paso de la retícula es el lado de la red dividido por raíz de diecinueve.
+
+El ángulo sale de una cuenta parecida: su tangente es ene por raíz de tres, dividido entre dos eme más ene. Con tres y dos da veintitrés grados y cuatro décimas, el ángulo que había aparecido en la lámina. Cuando una medida rara coincide con una cuenta tan limpia, deja de ser rara.
+
+Para el que dibuja, la conclusión es que la red no se traza primero. Se traza la retícula fina, se eligen dos nudos separados por tres pasos y dos pasos, y esa es la red.
+
+@@ e15b | lista | {"t": "Otras redes giradas", "items": ["1 y 1: raíz de 3 pasos, 30°", "2 y 1: raíz de 7 pasos, 19,1°", "3 y 1: raíz de 13 pasos, 13,9°", "3 y 2: raíz de 19 pasos, 23,4°", "4 y 1: raíz de 21 pasos, 10,9°"], "S": [2, 3, 4, 5, 6]}
+La lámina nueve usa tres pasos y dos pasos, pero hay muchas otras maneras de colocar una red grande en diagonal sobre una rejilla de triángulos. Cada pareja de números da un tamaño y un ángulo.
+
+Con un paso y un paso, la red mide raíz de tres pasos y está girada treinta grados: es la misma rejilla vista de otra manera, y en ese caso sí hay espejos comunes.
+
+Con dos y uno, mide raíz de siete y gira diecinueve grados y una décima.
+
+Con tres y uno, raíz de trece, y casi catorce grados.
+
+Con tres y dos, la de la lámina nueve, raíz de diecinueve y veintitrés grados y cuatro décimas.
+
+Y con cuatro y uno, raíz de veintiuno, y casi once grados. Cuando en una lámina aparece un ángulo raro entre la red y las rectas, conviene mirar esta lista antes de pensar en una construcción complicada: puede que la red esté simplemente puesta en diagonal sobre una rejilla.
+
+@@ e16 | rotulo | {"t": "Sin espejos", "s": "láminas 9 y 101: grupo p6, solo giros; la red girada no comparte espejos con la retícula fina"}
+Las dos láminas de hoy tienen algo más en común: ninguna tiene espejos. Tienen centros de giro de orden seis, tres y dos, pero no hay ninguna recta que las refleje en sí mismas. Las espirales de la ciento uno giran todas en el mismo sentido, y los zigzags de la nueve, también.
+
+En la lámina nueve hay una razón geométrica casi obligada. Un espejo del dibujo tendría que serlo a la vez de la retícula fina y de la red grande. Los espejos de la retícula van en múltiplos de treinta grados; los de la red, girados veintitrés grados y cuatro décimas respecto a ellos. No coinciden nunca. Al girar la red dentro de la retícula, el dibujo pierde sus espejos.
+
+En la ciento uno, en cambio, la red y la retícula están alineadas y comparten espejos. Allí la quiralidad viene del dibujo: de qué lados se eligen. Una espiral que gira a la izquierda no es igual a su imagen en un espejo.
+
+En la clasificación que vimos en el episodio de la simetría, este grupo se llama pe seis: seis giros y ningún espejo. Es menos frecuente en Bourgoin que el de los seis giros con espejos, y suele aparecer en dibujos de ganchos, espirales o cintas que se persiguen.
+
+@@ e16b | rotulo | {"t": "Cuatro lados bastan", "s": "lámina 9: en el trozo mínimo, solo cuatro lados y brazos llevan tinta (0,37 a 0,38 frente a 0,00 a 0,04)"}
+La lámina nueve es todavía más económica que la ciento uno. En su trozo mínimo, la cometa del dominio fundamental, solo hay cuatro trazos con tinta: tres lados de la rejilla y un brazo de muesca. Al medir la tinta de todos los lados y brazos de la cometa, esos cuatro dieron treinta y siete o treinta y ocho centésimas, y todos los demás, entre cero y cuatro centésimas.
+
+Cuatro trazos, girados seis veces y repetidos en cada celda de la red, dibujan las estrellas, los zigzags y las muescas de toda la lámina. Es difícil imaginar una descripción más corta de un dibujo tan complicado a la vista.
+
+Cuando más tarde se escribió la herramienta general para leer rejillas, la primera prueba fue precisamente esta lámina: la herramienta tenía que encontrar sola los mismos cuatro trazos que se habían encontrado a mano. Los encontró, y rehízo la regla con los mismos veinte vértices y veinticuatro aristas. Es la manera de comprobar que una herramienta nueva no se ha inventado nada: que repita lo que ya se sabía.
+
+@@ e17 | capitulo | {"n": "Cuarta parte", "t": "Dividir el lado"}
+Para dibujar sobre una rejilla, primero hay que trazarla. Y para eso hay que dividir el lado de la red en partes iguales.
+
+@@ e18 | dividir | {"S": [0, 1, 2, 3, 5, 7, 8, 12]}
+Si el número de partes es una potencia de dos, como dieciséis o treinta y dos, basta partir por la mitad una y otra vez. Cada mitad se obtiene con la mediatriz: dos arcos iguales desde los extremos y la recta que une sus cruces. Cuatro veces seguidas dan dieciséis partes; cinco, treinta y dos.
+
+Para cualquier otro número, Euclides tiene un procedimiento en el libro sexto de los Elementos, en la proposición nueve: cortar de una recta dada una parte prescrita. Lo explica con una tercera parte, pero sirve igual para cualquier número.
+
+Desde un extremo del segmento se traza una semirrecta auxiliar, en cualquier dirección. Sobre ella, con el compás abierto a una medida cualquiera, se llevan tantos pasos iguales como partes queremos: cinco, por ejemplo.
+
+Se une el último de esos puntos con el otro extremo del segmento. Y por cada uno de los puntos intermedios se traza una paralela a esa recta de unión.
+
+Las paralelas cortan el segmento en cinco partes exactamente iguales. Es el teorema que en España llamamos de Tales: rectas paralelas cortan a dos secantes en segmentos proporcionales. Como los pasos de la semirrecta son iguales, los del segmento también.
+
+El geómetra al Nayrizi, que trabajó en Bagdad hacia el año novecientos y comentó a Euclides, propuso otra construcción más corta con dos perpendiculares iguales en los extremos. Pero la idea es la misma, y cualquiera de las dos sirve para la rejilla.
+
+@@ e19 | rotulo | {"t": "Paralelas con compás", "s": "una paralela por un punto: un rombo de cuatro lados iguales; con el compás fijo, sin escuadra"}
+Hay un detalle práctico. Para la rejilla hacen falta muchas paralelas, y trazarlas bien es lo difícil. Con regla y compás, la forma más segura es el rombo.
+
+Para trazar por un punto la paralela a una recta, se elige en la recta un punto cualquiera y, con el compás abierto a la distancia entre los dos, se marcan los otros dos vértices de un rombo: uno sobre la recta y otro a la altura del punto. Los lados opuestos de un rombo son paralelos, así que el lado nuevo es la paralela buscada.
+
+En una rejilla de triángulos hay un atajo todavía mejor. Una vez trazada una fila de nudos con su paso, cada nudo de la fila siguiente es el tercer vértice de un triángulo equilátero sobre dos nudos vecinos: dos arcos con la abertura del paso, y donde se cortan está el nudo. Es el procedimiento del episodio anterior, el de la red de la lámina uno, y no necesita ninguna paralela.
+
+@@ e20 | capitulo | {"n": "Quinta parte", "t": "Con regla y compás: la lámina 101"}
+Vamos con el ejercicio. Dibujaremos la rejilla de la lámina ciento uno y, sobre ella, su laberinto de espirales y ganchos.
+
+@@ e21 | ejer101a | {"S": [0, 1, 2, 4, 5, 8, 10, 12]}
+Empezamos por la red: centros de orden seis colocados como los vértices de una red de triángulos de lado uno. Tomamos uno de esos centros, el de la espiral que vamos a dibujar, y el lado que va hacia su vecino de la derecha.
+
+Partimos ese lado por la mitad con la mediatriz. Luego cada mitad otra vez, y otra, y otra. Al cabo de cuatro veces tenemos dieciséis partes iguales, y con una quinta, treinta y dos.
+
+Por cada una de esas marcas trazamos la perpendicular al lado. Son rectas verticales, separadas un treinta y dosavo de la red. Es la primera familia de la rejilla.
+
+Las otras dos familias son las mismas rectas giradas sesenta grados a un lado y al otro alrededor del centro. Se trazan igual, partiendo los otros dos lados que salen del centro, o con el atajo de los triángulos equiláteros sobre la primera familia.
+
+Las tres familias juntas forman la retícula de triángulos, con un nudo justo en el centro de la espiral. Su lado es un dieciseisavo de la red dividido por raíz de tres, unos tres centésimas y media: en una lámina con una red de doce centímetros, poco más de cuatro milímetros.
+
+Una comprobación útil antes de seguir: con el compás abierto a una abertura de dieciséis lados de la rejilla, desde el centro, hay que caer exactamente en los nudos que están a esa distancia en las seis direcciones. Si alguno queda fuera de un nudo, alguna familia de rectas se ha torcido, y es mejor corregirla ahora que descubrirlo con el laberinto a medias.
+
+Conviene trazarla muy suave, a lápiz duro o con una punta seca que apenas marque, porque al final se borra o queda debajo, como las líneas de construcción que se borran al acabar un dibujo.
+
+@@ e22 | ejer101b | {"S": [0, 2, 5, 7, 9, 11, 14]}
+Ahora el dibujo. No hace falta copiar todo el laberinto lado a lado. Basta con el trozo mínimo, el dominio fundamental de la simetría: una cometa con un vértice en el centro de la espiral, otro en el centro de orden dos que está a media red, otro en el centro de orden tres y otro en el centro de orden dos siguiente.
+
+Dentro de esa cometa hay sesenta y tres lados de la rejilla con tinta. Se repasan uno a uno, contando nudos: tantos pasos hacia arriba, un quiebro de sesenta grados, tantos pasos en la nueva dirección. Es la parte que se parece al punto de cruz.
+
+¿Por qué una cometa? Porque en este grupo, el de los seis giros sin espejos, el trozo que se repite tiene que ser la sexta parte de un hexágono de la red, y la cometa entre el centro de orden seis, los dos centros de orden dos y el centro de orden tres es exactamente eso. Si el dibujo tuviera espejos, bastaría la mitad de la cometa, un triángulo; como no los tiene, hace falta la cometa entera.
+
+Después, el giro. La cometa ocupa la sexta parte de la vuelta alrededor del centro. Girando su dibujo sesenta grados, cinco veces, se completa la espiral entera y los seis ganchos que la rodean.
+
+Y por último, las traslaciones. Se copia el hexágono completo en cada centro de la red. Los ganchos de una espiral encajan con los de las vecinas sin dejar huecos, y aparece el laberinto.
+
+Pongamos encima la regla de la lámina, en dorado. Coincide lado por lado con lo que acabamos de construir. Y si miramos el resultado, es fácil perder de vista que no se ha medido nada: solo se ha partido un lado por la mitad cinco veces y se ha contado.
+
+Un consejo final para el que lo dibuje. Conviene empezar siempre por el centro de cada espiral y seguir la línea hacia fuera, contando en voz alta los pasos de cada tramo. Un tramo con un paso de más se nota enseguida, porque la vuelta siguiente choca con la anterior.
+
+@@ e23 | rotulo | {"t": "Los mismos pasos que un tejido", "s": "rejilla suave, centro de cada espiral, contar pasos en voz alta: el error de un paso se ve enseguida"}
+Este ejercicio tiene algo distinto de los anteriores. En las láminas de estrellas, el reto es geométrico: encontrar el cruce que fija una medida, la circunferencia que pasa por un punto. Aquí el reto es de atención: no perder la cuenta.
+
+Por eso estos dibujos se prestan tan bien a los oficios que trabajan por pasos: el albañil que coloca ladrillos, el tejedor que pasa hilos, el carpintero que encaja listones de una celosía. En todos ellos la rejilla la pone el material, y el diseño es una lista de decisiones.
+
+Y por eso también son tan exactos. En la lámina ciento uno, la regla reconstruida no tiene ningún parámetro libre ni ninguna medida aproximada. Es exacta por construcción, como un bordado que se puede repetir puntada por puntada.
+
+Hay un último detalle que muestra lo bien pensada que está la rejilla. Las espirales y los cuerpos de los ganchos podrían dibujarse sobre una retícula del doble de tamaño, con la mitad de rectas. Solo las puntas achaflanadas piden la retícula fina. Es decir, el dibujante eligió la rejilla más gruesa que le permitía hacer esos cortes en las esquinas, y ni una línea más fina de las necesarias.
+
+Quien quiera copiar la lámina con lápiz puede aprovecharlo. Primero se traza la retícula gruesa, que es más rápida y se lee mejor, y se dibujan sobre ella las espirales y los ganchos. Después, solo alrededor de cada punta, se añaden las rectas intermedias que hacen falta para el chaflán. El resultado es el mismo y el papel queda mucho más limpio.
+
+@@ e24 | rotulo | {"t": "Rejillas que no se ven", "s": "lámina 20: retícula de paso raíz de 3 entre 14; lámina 36: ganchos sobre paralelas a los espejos"}
+Las láminas nueve y ciento uno no son las únicas. En el episodio de cómo se lee una lámina vimos la veinte, cuyas estrellas pequeñas y hexágonos caen sobre una retícula de paso fijo, la distancia entre filas de estrellas partida en siete.
+
+Y en la lámina treinta y seis, la de las estrellas de doce entre ganchos en laberinto, los ganchos y los galones van sobre rectas paralelas a los espejos, con un paso exacto en una dirección y otro medido en la otra, mientras las estrellas salen de doce rectas tangentes a una circunferencia. Es una lámina mixta: rejilla para los ganchos y compás para las estrellas.
+
+Muchas veces la rejilla no se ve en el dibujo acabado, porque solo se conservan unos pocos de sus lados. Pero cuando las distancias de un dibujo resultan ser todas múltiplos de una misma, la rejilla está ahí, debajo, aunque Bourgoin no la haya dejado punteada.
+
+@@ e24b | rotulo | {"t": "Lo que no sabemos", "s": "que el dibujo encaje entero en una rejilla prueba que se puede trazar así, no que Bourgoin lo trazara así"}
+Hay que decir con claridad qué demuestra todo esto y qué no. Que las láminas nueve y ciento uno encajen enteras, trazo a trazo, sobre una rejilla de triángulos prueba que se pueden dibujar así, de forma exacta y sin medir nada. No prueba que Bourgoin las dibujara así, ni que los artesanos cuyos diseños copió lo hicieran.
+
+En la lámina uno, Bourgoin dejó punteada la retícula de triángulos debajo de la figura. En las láminas nueve y ciento uno no dejó nada. Puede que trazara la rejilla y la borrara, puede que copiara de un modelo que ya estaba hecho sobre rejilla, o puede que llegara al mismo dibujo por otro camino.
+
+Lo que sí podemos decir es que la rejilla es la explicación más sencilla, la que no necesita ningún número arbitrario. Y en geometría, como en tantas otras cosas, la explicación más sencilla que encaja con todo suele ser la buena, mientras no aparezca algo que la contradiga.
+
+@@ e25 | lista6 | {"t": "La rejilla fina", "items": ["sobre una rejilla no se mide: se cuenta", "picos cortos e iguales delatan el paso", "todas las distancias, múltiplos de una", "esquinas que no encajan: medio paso", "lámina 9: red girada, raíz de 19 pasos", "partir en dos, o el teorema de Tales"], "S": [0, 1, 2, 3, 4, 5]}
+Recapitulemos. Hay dibujos que no se construyen midiendo, sino contando lados sobre una rejilla que ya está dada, como un bordado o un muro de ladrillo.
+
+Su rejilla se delata por los picos cortos e iguales de la autocorrelación, que dicen que hay muchas paralelas con el mismo paso.
+
+El tamaño de la rejilla se encuentra viendo que todas las distancias del dibujo son múltiplos de una misma, y la decisión de qué lados llevan tinta sale con un salto clarísimo.
+
+Si quedan esquinas que no encajan, hay que probar la rejilla de medio paso, como en las puntas achaflanadas de la lámina ciento uno.
+
+En la lámina nueve, la red está girada sobre la rejilla, con un lado de tres pasos y dos pasos, que mide raíz de diecinueve; por eso el dibujo no tiene espejos.
+
+Y para trazar la rejilla basta partir un lado por la mitad varias veces o, para cualquier número de partes, usar el procedimiento de Euclides con paralelas.
+
+@@ e26 | fin | {"t": "Próximos episodios", "items": ["Una regla, muchos dibujos", "Doce, diez y nueve puntas", "Cinco piezas y una estrella de diez"], "desde": 18}
+En el próximo episodio volvemos a las medidas, pero para moverlas: qué pasa cuando se cambia un número de una regla y el dibujo se transforma en otro sin dejar de cerrar. Gracias por escuchar.

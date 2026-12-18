@@ -97,6 +97,13 @@ y el **compás** dibujado en azul tenue. Las construcciones se dibujan mientras 
   `ejer1a`/`ejer1b` (la lámina 1 de abajo con una sola abertura R: red de lado R, estrellas en un panal de lado 2R,
   arcos desde el nudo de fuera; comparada con r0) y `ejer24a`/`ejer24b` (la lámina 24: rectas a ¼, cruces en equis,
   R = √2/8 como diagonal del cuadrado de lado 1/8, círculos pequeños por tangencia y la regla p18).
+- `animar_gi17.py`: tipos de gi17 (la rejilla fina), para patrones dibujados enteros sobre una retícula triangular
+  fina: `rejfina` (una regla sobre su retícula, con un nudo en el centro de giro; `reticula()` dibuja las tres familias
+  de cualquier e1, e2), `pasos` (las verticales de la 101 a k/16 del centro y las tres familias), `chaflan` (la punta
+  de un gancho de la 101: triangulito con la retícula doble, chaflán con la de medio lado), `girada` (la lámina 9:
+  tres pasos y dos a 60°, 23,41°, la red girada, b009 y las muescas en Y), `dividir` (mitades con la mediatriz y
+  Euclides VI, 9) y `ejer101a`/`ejer101b` (la rejilla de lado 1/(16√3) con regla y compás, la cometa del dominio p6
+  con los 63 lados generadores, los seis giros, las traslaciones y la regla b101).
 - `teselados.py`: los once teselados de Kepler, el de ladrillos y sus duales, calculados desde los vértices (las
   aristas son los pares a distancia 1 y las caras salen recorriendo el grafo plano).
 - `tiempos.py`: después de `narrar.py`, da el instante en que empieza cada frase, para sincronizar.
