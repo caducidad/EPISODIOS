@@ -1,0 +1,221 @@
+@@ e01 | titulo | {"t": "Una regla, muchos dibujos", "s": "Geometría islámica · Temporada dos · Episodio dieciocho"}
+Una regla, muchos dibujos.
+
+@@ e02 | rotulo | {"t": "Una construcción, no un dibujo", "s": "en el Taller, cada regla de Bourgoin guarda sus rectas y circunferencias generadoras; las medidas libres son deslizadores"}
+En los episodios anteriores hemos tratado cada lámina de Bourgoin como un problema con una sola respuesta: había que encontrar la medida exacta, el radio justo, el punto donde se cortan tres rectas. Hoy vamos a hacer lo contrario. Vamos a coger una regla ya resuelta y a mover sus medidas, para ver qué otros dibujos estaban escondidos en la misma construcción.
+
+La idea viene del Taller de Lacería, el programa del proyecto que redibuja las láminas. El uno de diciembre de dos mil veintiséis se decidió guardar cada regla no como una lista de puntos, sino como su construcción: qué rectas y qué circunferencias la generan, a qué distancia de qué centro pasa cada una y qué trozos se dibujan. Una vez escrita así, cada medida que no está fijada por la geometría se convierte en un deslizador, como el del volumen de una radio. Lo mueves y el dibujo cambia, pero sigue siendo exactamente simétrico.
+
+Hoy hay ciento treinta y una reglas de Bourgoin comprobadas en el Taller, y cincuenta y siete reglas del proyecto llevan deslizadores. Veremos qué pasa al mover una medida en una lámina concreta, por qué cada deslizador tiene un tope, qué ocurre cuando se desplaza el punto donde se tocan los polígonos, cómo cambian de tamaño unos polígonos sin dejar de cubrir el plano y, al final, cómo se cierra un dibujo infinito en un medallón. Y en el ejercicio construiremos con regla y compás una misma lámina con tres valores distintos de su medida.
+
+@@ e03 | capitulo | {"n": "Primera parte", "t": "Mover una medida"}
+Empecemos por una sola regla y una sola medida.
+
+@@ e04 | deslizar | {"esc": 300, "S": [0, 4, 5, 7, 9, 11, 12]}
+Esta es la lámina cincuenta y cuatro de Bourgoin: estrellas de ocho puntas y octógonos entrelazados sobre una red cuadrada. Su construcción es de las más sencillas del libro. Todas las rectas van en direcciones que son múltiplos de veintidós grados y medio, y todas pasan a la misma distancia de un centro de giro. Esa distancia es la única medida libre del dibujo, y en el proyecto se llama te.
+
+Alrededor de cada centro de orden cuatro, el punto donde el dibujo gira un cuarto de vuelta y queda igual, hay ocho rectas tangentes a una circunferencia pequeña de radio te. Junto a cada centro de orden dos, en el punto medio del lado de la red, pasan dos rectas perpendiculares a ese lado, una a cada lado del punto, también a la distancia te. Y las diagonales completan el trazado.
+
+En la lámina, te vale raíz de dos menos uno, dividido entre cuatro: algo más de una décima parte del lado de la red. Es el valor que se midió sobre el escaneo y que resultó coincidir con ese número exacto.
+
+Ahora movamos te hacia abajo. Las ocho rectas se acercan al centro, la circunferencia que tocan se encoge, y las puntas de la estrella se afilan. Los octógonos que la rodean crecen, porque las rectas que los cortan se han alejado de ellos.
+
+Y si movemos te hacia arriba, ocurre lo contrario: la estrella engorda, sus puntas se hacen romas, y otras piezas que en la lámina eran grandes se van comprimiendo. Todo el tiempo, el dibujo conserva sus cuatro espejos y sus giros. No hay ningún momento en que deje de ser exactamente simétrico, porque las rectas que lo generan lo son.
+
+@@ e05 | rotulo | {"t": "Tres dibujos, una construcción", "s": "lámina 54 con t = 0,03, con el valor de Bourgoin (raíz de 2 menos 1, entre 4: unos 0,104) y con t = 0,13"}
+Si ponemos tres valores uno junto a otro, cuesta creer que sean la misma regla. Con te igual a tres centésimas, las rectas pasan casi por los centros y lo que domina son unos octógonos grandes separados por piezas largas y estrechas. Con el valor de Bourgoin, el equilibrio que conocemos: estrellas y octógonos de tamaños parecidos. Con trece centésimas, las estrellas se hinchan y aparecen unos hexágonos alargados que en la lámina apenas se adivinaban.
+
+Esto es lo que se quiere decir con una familia de diseños. Las direcciones de las rectas son las mismas, la red es la misma, el orden en que se cruzan es el mismo, y sin embargo la impresión visual cambia por completo. El ojo no percibe la construcción, percibe las piezas, y las piezas cambian de tamaño unas a costa de otras.
+
+Bourgoin publicó un único valor. No sabemos si probó otros en su cuaderno, ni si el artesano que hizo el original del que copió tenía alguna razón para elegir ese. Lo que sí podemos decir es que ese valor cae hacia los tres cuartos del margen posible, en una zona donde ninguna pieza es demasiado pequeña para pintarla ni demasiado grande para que el dibujo parezca vacío.
+
+@@ e05b | rotulo | {"t": "Cada vértice, un cruce", "s": "cada vértice es el cruce de dos rectas de la construcción; al mover t, las rectas se desplazan paralelas y cada vértice avanza en línea recta"}
+Detrás de esta suavidad hay una razón geométrica sencilla, y merece la pena verla porque explica por qué los deslizadores son exactos. En la regla escrita como construcción, cada vértice del dibujo no es un punto guardado, sino el cruce de dos rectas de la construcción.
+
+Cuando te cambia, esas rectas no giran: se desplazan paralelas a sí mismas, cada una en proporción a lo que ha cambiado te, y algunas, como las de los espejos, se quedan quietas. Y el cruce de dos rectas que se desplazan paralelas avanza en línea recta y a velocidad constante. Si te cambia el doble, el vértice se desplaza el doble en la misma dirección.
+
+Por eso basta conocer el dibujo para dos valores de te para conocerlo para todos los demás: cada vértice está en la recta que une sus dos posiciones. Y por eso el dibujo nunca pierde la simetría al moverlo. Las rectas que lo generan se obtienen unas de otras por giros y espejos, y sus cruces, también.
+
+Esto vale para las reglas hechas solo de rectas. Cuando entran circunferencias, como en las láminas de arcos del episodio dieciséis, los vértices ya no avanzan en línea recta, sino por curvas, pero la idea es la misma: cada punto es el cruce de dos elementos de la construcción.
+
+@@ e06 | rotulo | {"t": "El margen", "s": "en la lámina 54, t puede ir de casi 0 a unos 0,138: en los dos extremos, alguna arista se reduce a un punto"}
+Un deslizador no puede ir a cualquier sitio. Si te baja hasta cero, las ocho rectas pasan exactamente por el centro y las puntas de la estrella se reducen a un solo punto: el dibujo pierde piezas. Si sube por encima de trece centésimas y media, más o menos, otras aristas se encogen hasta desaparecer, y un poco más allá dos rectas cambiarían el orden en que cortan a una tercera.
+
+La herramienta del proyecto que escribe estas reglas, llamada parametrizar, calcula ese margen sola. Mueve el parámetro en pasos muy pequeños y comprueba cuatro cosas en cada paso: que todos los cruces siguen existiendo, que ninguna arista se anula ni se da la vuelta, que cada arista sigue sobre una recta de la construcción, y que ninguna arista corta a otra fuera de sus extremos. En cuanto una falla, ahí está el tope.
+
+Para la lámina cincuenta y cuatro, el margen va de dos milésimas a trece centésimas y ocho milésimas del lado de la red. Dentro de él, cualquier valor da un dibujo correcto, con las mismas piezas y los mismos cruces. Fuera, el dibujo es otro, o deja de ser un dibujo de cintas.
+
+@@ e07 | rotulo | {"t": "Sin medida libre", "s": "lámina 55: la altura la fija un punto triple; lo mismo las láminas 45 y 64 y, sin ninguna medida, la 101"}
+No todas las reglas tienen deslizadores, y eso también es una información interesante. En la lámina cincuenta y cinco, la medida que parecía libre resultó estar fijada por un punto triple: tres rectas tienen que pasar por el mismo sitio, y eso solo ocurre para un valor. Si se mueve, el punto triple se abre en un triangulito y el dibujo se estropea.
+
+Ya vimos en el episodio quince que los puntos triples son una de las maneras en que el dibujante fija una medida sin calcularla. Aquí vemos la otra cara: un punto triple quita libertad. Cuantos más puntos triples tiene una lámina, menos dibujos distintos caben en su construcción, hasta llegar a láminas como la cuarenta y cinco o la sesenta y cuatro, que no tienen ningún parámetro libre.
+
+Y en el extremo están las láminas de rejilla, como la ciento uno del episodio anterior. Allí no hay ni una medida: todo está dado por la retícula, y lo único que se puede cambiar es qué lados llevan tinta, que ya no es un deslizador, sino otra regla.
+
+@@ e08 | rotulo | {"t": "Familias dentro del libro", "s": "láminas 99 y 100: los mismos trípodes de cintas; láminas 50 y 51: octógonos en red rectangular y en red rómbica"}
+Lo curioso es que Bourgoin, sin hablar nunca de parámetros, a veces publica dos miembros de la misma familia en láminas seguidas. Las láminas noventa y nueve y cien comparten unos trípodes de cintas, tres brazos que salen de un punto; en las dos, la anchura de las cintas es la misma medida, y lo que cambia es lo que rodea a las estrellas.
+
+Las láminas cincuenta y cincuenta y uno ponen los mismos octógonos regulares en dos redes distintas: una rectangular con proporción raíz de dos y otra rómbica con proporción uno más raíz de dos. Y las láminas cuarenta y seis y cincuenta y cuatro salen de rectas en las mismas direcciones, múltiplos de veintidós grados y medio, a una distancia de los centros de giro: en la cuarenta y seis solo desde los centros de orden cuatro, en la cincuenta y cuatro también desde los de orden dos.
+
+Visto así, el libro de Bourgoin no es una colección de dibujos sueltos, sino un muestrario de construcciones, cada una con un valor elegido entre muchos posibles. Es una lectura moderna, y conviene no atribuirle a él una idea que no escribió, pero ayuda a ordenar lo que vemos.
+
+@@ e09 | capitulo | {"n": "Segunda parte", "t": "El punto de contacto"}
+Pasemos ahora de las reglas de Bourgoin a los mosaicos de polígonos, donde las medidas libres son de otra clase.
+
+@@ e10 | contacto | {"teselado": "488", "theta": 67.5, "S": [0, 2, 4, 6, 8, 12]}
+Recordemos el método de los polígonos en contacto, que vimos en el episodio catorce. Se parte de un mosaico, aquí de octógonos y cuadrados, que cubre el plano sin huecos.
+
+En el punto medio de cada lado se marca un punto de contacto. Es el sitio donde dos piezas vecinas se tocan, y por él pasará una cinta de un lado al otro.
+
+Desde cada punto de contacto salen dos rectas hacia dentro de cada polígono, formando una equis, con un ángulo fijo respecto al lado. Ese ángulo es el ángulo de contacto.
+
+Las rectas de dos lados vecinos se cortan dentro del polígono, y ahí se detienen. Repetido en todos los lados, aparecen estrellas de ocho puntas en los octógonos y estrellas de cuatro en los cuadrados, enlazadas por las cintas que cruzan cada lado.
+
+Ese ángulo es ya un deslizador. Con ángulos pequeños, las rectas van casi pegadas al lado y las estrellas salen anchas y chatas. Con ángulos grandes, las rectas se meten hacia el centro y las estrellas se afilan. Jay Bonner, en su libro de dos mil diecisiete, agrupa los patrones históricos en familias según ese ángulo, a las que llama aguda, mediana y obtusa, y una cuarta en la que cada cinta cruza el lado por dos puntos en vez de uno.
+
+Lo que vemos en pantalla es una familia continua. Entre dos dibujos clásicos hay infinitos intermedios, y el artesano elegía uno. Muchas veces, el que hacía que ciertas rectas de piezas distintas quedaran alineadas, o que dos longitudes salieran iguales.
+
+@@ e11 | rotulo | {"t": "Hankin y un dibujo a lápiz", "s": "E. H. Hankin (1925): la red de polígonos, dibujada muy suave junto a las estrellas en los muros de un baño; C. S. Kaplan (2005) lo llevó al ordenador"}
+El método tiene una historia curiosa. Lo describió Ernest Hanbury Hankin, un bacteriólogo británico que trabajó muchos años en la India y que dedicó su tiempo libre a estudiar los lazos de la arquitectura islámica. En una memoria de mil novecientos veinticinco contaba que había visto, en los muros de un baño turco, los dibujos de estrellas acompañados de una red de polígonos trazada muy suave, como el andamio que el artesano no había llegado a borrar.
+
+De ahí sacó la idea de que los lazos se construían a partir de esos polígonos escondidos. Hoy se discute hasta qué punto era el método habitual de los artesanos, porque hay patrones que se explican mejor de otras maneras, pero como herramienta para generar lazos funciona muy bien.
+
+En dos mil cinco, el informático Craig Kaplan, de la Universidad de Waterloo, lo convirtió en un programa: un mosaico y unos pocos parámetros, el ángulo de contacto el primero, y el ordenador dibuja la estrella. El Taller de Lacería parte de la misma idea y le ha ido añadiendo deslizadores.
+
+@@ e12 | remolino | {"S": [0, 3, 6, 9, 12, 14]}
+El segundo deslizador de los polígonos en contacto mueve el propio punto de contacto. En vez de estar en el centro del lado, se corre un poco hacia uno de los extremos. En el Taller se llama desplazamiento, sigma, y se añadió el uno de diciembre.
+
+Veamos qué pasa en un lado. La equis de rectas sigue saliendo del punto de contacto, con el mismo ángulo, pero el punto ya no está en el medio. Una de las rectas se alarga y la otra se acorta.
+
+Al hacerlo en todos los lados de un octógono, cada vez hacia el mismo sentido de giro, la estrella de ocho puntas se tuerce. Sus puntas ya no apuntan al centro de los lados, sino un poco de lado, todas a la vez, como las aspas de un molinillo. Es lo que en los lazos se llama una estrella en remolino.
+
+Y ahora lo importante: el dibujo conserva los giros, porque cada octógono sigue siendo igual a sí mismo girado un octavo de vuelta, pero ha perdido los espejos. Una estrella en remolino reflejada en un espejo gira hacia el otro lado, y ya no coincide con la original. Es la misma diferencia entre los grupos con espejos y sin espejos que vimos en la lámina nueve.
+
+Con desplazamientos pequeños, el remolino es apenas un temblor. Con algo más, se convierte en el rasgo principal del dibujo, y piezas que eran simétricas, como los rombos entre estrellas, se vuelven trapecios torcidos.
+
+No hay que pensar que los remolinos se hacían con un deslizador: el deslizador es una manera moderna de recorrer la familia, no una receta antigua.
+
+@@ e13 | rotulo | {"t": "Por lado, no por pieza", "s": "cada lado lo recorren dos piezas en sentidos opuestos: el desplazamiento lo marca la pieza de más lados; entre piezas iguales, el punto se queda en el centro"}
+Hay una sutileza que costó resolver en el Taller. Cada lado del mosaico lo comparten dos piezas, y cada una lo recorre en un sentido distinto si las dos van girando, por ejemplo, en sentido contrario al de las agujas del reloj. Si cada pieza corriera su punto de contacto hacia delante según su propio sentido, las dos pondrían el punto en sitios distintos, y la cinta que debería atravesar el lado quedaría rota en dos.
+
+La solución fue decidir el desplazamiento por lado y no por pieza. En cada lado manda la pieza de más lados, el octógono frente al cuadrado, y la vecina acepta el punto donde se lo ponen, aunque para ella quede corrido hacia atrás.
+
+Entre dos piezas iguales, dos octógonos por ejemplo, el punto medio del lado es un centro de giro de orden dos: si una de las piezas lo corriera, la simetría lo obligaría a correrse también hacia el otro lado. Así que ahí se queda en el centro. Por eso, en mosaicos de una sola pieza, como el de cuadrados, al principio el desplazamiento no cambiaba nada. Se resolvió tres días después coloreando las piezas como un tablero de ajedrez: en cada lado manda la pieza de un color, y el remolino aparece también ahí.
+
+@@ e14 | rotulo | {"t": "Hasta dónde", "s": "con sigma por encima de 0,12 a 0,15, según el ángulo, las rectas ya no se cortan dentro de la pieza: la estrella degenera y se pierde el entrelazado"}
+Este deslizador también tiene su tope, y es menos evidente que el de la lámina cincuenta y cuatro. Con desplazamientos pequeños todo va bien. Pero a partir de doce o quince centésimas del lado, según el ángulo de contacto, las dos rectas que deberían cortarse dentro de una pieza ya no se cortan dentro: se cruzan fuera, o no se cruzan.
+
+Entonces la estrella degenera. El programa tiene que unir los puntos de arranque con un tramo recto, o deja la pieza vacía, y las cintas dejan de pasar por encima y por debajo unas de otras. En las pruebas del proyecto, en el mosaico de cuadrados, el número de cruces entre cintas pasaba de más de cuatrocientos a ninguno entre una décima y quince centésimas de desplazamiento.
+
+Es un buen recordatorio de que un deslizador no es una garantía. La construcción solo vale dentro de una zona, y fuera de ella el dibujo puede seguir pareciendo un dibujo, pero ya no es un lazo.
+
+@@ e14b | rotulo | {"t": "Un deslizador en el espacio", "s": "deformaciones de parqué: William Huff y sus alumnos; D. R. Hofstadter, Scientific American, julio de 1983"}
+Hasta ahora hemos movido cada deslizador en el tiempo: un dibujo, y luego otro, y luego otro. Pero hay otra posibilidad muy sugerente, que es moverlo en el espacio. Que a la izquierda de la hoja el ángulo de contacto sea pequeño, a la derecha grande, y que entre medias vaya cambiando poco a poco.
+
+Esa idea tiene nombre. El arquitecto William Huff, profesor en Buffalo, pedía a sus alumnos desde los años sesenta dibujos de mosaicos que se transforman lentamente de un extremo a otro de una tira de papel, y los llamó deformaciones de parqué. Douglas Hofstadter les dedicó una de sus columnas de Scientific American, en julio de mil novecientos ochenta y tres, y desde entonces se han hecho muchas.
+
+Con un lazo, la dificultad es que las cintas tienen que seguir enteras al pasar de una zona a otra. Si el deslizador cambia muy deprisa, las piezas vecinas dejan de encajar. Si cambia despacio, el ojo ve una estrella chata que, diez celdas más allá, se ha convertido en una estrella afilada, sin poder decir dónde ocurrió el cambio.
+
+@@ e15 | capitulo | {"n": "Tercera parte", "t": "Polígonos que crecen y menguan"}
+El tercer tipo de medida no mueve rectas ni puntos, sino el tamaño de las piezas.
+
+@@ e16 | proporcion | {"S": [0, 6, 8, 11, 13, 14, 15]}
+Volvamos al mosaico de octógonos y cuadrados. En el mosaico regular, todos los lados miden lo mismo, y eso fija el tamaño de los cuadrados respecto al de los octógonos. Pero podríamos querer cuadrados más pequeños y octógonos más grandes, o al revés.
+
+Si encogemos los cuadrados sin más, aparecen huecos. Si agrandamos los octógonos regulares, se solapan. Hace falta decidir qué se deforma para que el mosaico siga cerrando.
+
+La solución del Taller es dejar fija la red, la distancia entre los centros de los octógonos, y hacer que los octógonos dejen de ser regulares. Conservan sus ángulos, todos de ciento treinta y cinco grados, pero sus lados se alternan: los que tocan a otro octógono miden una cosa, y los que tocan a un cuadrado miden otra.
+
+Los cuadrados siguen siendo cuadrados, porque sus cuatro lados tocan octógonos y miden lo mismo. Y como los ángulos no han cambiado, en cada vértice siguen juntándose un ángulo recto y dos de ciento treinta y cinco, que suman exactamente trescientos sesenta grados. Por eso el mosaico sigue cubriendo el plano sin huecos.
+
+La medida que se mueve se llama ro, la proporción entre el lado del cuadrado y el lado que comparten dos octógonos. Con ro igual a uno, el mosaico regular. Con ro pequeña, cuadrados diminutos y octógonos casi cuadrados. Con ro grande, cuadrados enormes y octógonos que se parecen a cuadrados girados.
+
+Y sobre el mosaico deformado, el método de los polígonos en contacto sigue funcionando: las estrellas de ocho se estiran en cruz, las de cuatro crecen o menguan, y aparecen familias de lazos que no salen de ningún mosaico regular.
+
+@@ e17 | rotulo | {"t": "Lo que se deforma, lo que se conserva", "s": "ro = lado del cuadrado / lado entre octógonos, de 0,3 a 2,5: octógonos equiángulos de lados alternos; la red, los espejos y los giros, intactos"}
+La regla general es elegir qué se sacrifica. Aquí se sacrifica la regularidad de los octógonos, pero se conserva todo lo demás: la red no cambia de tamaño, el grupo de simetría sigue siendo el mismo, con sus espejos y sus giros de un cuarto de vuelta, y cada lado sigue siendo compartido por exactamente dos piezas.
+
+Podría haberse hecho de otra manera, por ejemplo dejando los octógonos regulares y deformando los cuadrados en rectángulos, pero entonces se perderían los giros de un cuarto de vuelta, porque un rectángulo no queda igual al girarlo noventa grados. Elegir bien la deformación es elegir qué simetrías se quieren conservar.
+
+En el Taller está hecho para dos mosaicos, el de octógonos y cuadrados y el de dodecágonos y triángulos. Quedan pendientes los que tienen tres tipos de piezas, donde hacen falta dos proporciones a la vez y el problema de que todo siga cerrando es más delicado.
+
+@@ e18 | capitulo | {"n": "Cuarta parte", "t": "El medallón"}
+Y llegamos a la última transformación, la que más cambia el carácter del dibujo.
+
+@@ e19 | medallon | {"esc": 210, "S": [0, 3, 6, 7, 8, 9, 12]}
+Todos los dibujos que hemos visto son, en principio, infinitos. La lámina es solo una ventana sobre un patrón que sigue en todas direcciones. Pero muchos objetos decorados no piden un patrón infinito, sino una figura cerrada: el fondo de un plato, el centro de una puerta, una cúpula, la tapa de un libro.
+
+Para cerrar un dibujo, lo primero es elegir su centro, y no vale cualquier punto. Tiene que ser un centro de giro del patrón, un punto alrededor del cual el dibujo gira y queda igual. En la lámina cincuenta y cuatro, el mejor es el centro de una estrella de ocho, un centro de orden cuatro.
+
+Después se elige el borde. Con un centro de orden cuatro, el Taller pone un octógono regular, con el doble de lados que el orden del giro, girado de manera que sus vértices queden entre los espejos y cada espejo pase por el centro de un lado del marco.
+
+Las rectas del patrón se cortan en el borde. Las que quedan dentro se conservan, y las que corren pegadas al marco, a menos de la anchura de una cinta, se quitan, porque dejarían entre ellas y el borde una tira demasiado fina para colorear.
+
+El borde mismo se convierte en una cinta más, y las cintas que llegan a él terminan contra el marco. Si alguna se queda a unos píxeles sin tocarlo, se prolonga en su dirección hasta encontrarlo, para que no se cuele el color de una pieza a otra.
+
+El resultado ya no es una ventana sobre un patrón infinito, sino un objeto acabado, con un centro claro y un contorno. Y el mismo patrón da medallones muy distintos según el tamaño del borde: más pequeño, solo la estrella central y su corona; más grande, varios anillos de piezas.
+
+@@ e20 | rotulo | {"t": "Elegir el centro", "s": "el medallón va en un centro de giro: orden 4, borde de 8 lados; orden 6, de 12; desde el 6-12-2026 el Taller busca todos los centros posibles"}
+El centro no tiene por qué ser el de la estrella principal. En la lámina cincuenta y cuatro hay también centros de orden dos, en los puntos medios de los lados de la red, y centros de orden cuatro en el centro de cada cuadrado de la red, donde no hay estrella sino otra figura.
+
+Desde el seis de diciembre, el Taller busca solo todos esos centros. Prueba puntos de una rejilla fina de la celda y los centros, vértices y puntos medios de las piezas, y se queda con los puntos alrededor de los cuales el dibujo gira sobre sí mismo. Luego descarta los que son el mismo centro visto desde otra celda.
+
+Cada centro da un medallón con un carácter distinto. Uno con una estrella en el medio parece una flor; uno con una pieza pequeña en el medio parece una rueda. Elegir el centro es, en buena medida, elegir lo que el ojo verá primero.
+
+@@ e21 | rotulo | {"t": "Piezas enteras", "s": "otra forma de borde: quedarse con las piezas enteras que caben en un círculo; las copias de cada pieza alrededor del centro entran o salen juntas"}
+Hay otra manera de cerrar un dibujo, que no corta ninguna pieza. En vez de un marco con forma de polígono, se traza un círculo y se conservan solo las piezas que caben enteras dentro. El borde del medallón es entonces el contorno de esas piezas, con entrantes y salientes, como una roseta recortada.
+
+Para que el resultado sea simétrico, hay una condición: todas las copias de una misma pieza alrededor del centro tienen que entrar o salir juntas. Si por un error de redondeo entrara una y no su gemela del otro lado, el medallón quedaría cojo.
+
+Esta idea venía de un proyecto anterior del mismo repositorio, un puzle de piezas de lacería que se abandonó, en el que se buscaron medallones de ocho y de dieciséis puntas que se pudieran montar con piezas sueltas. Salieron veintisiete medallones de ocho y cuatro de dieciséis, y el interés por los medallones se quedó en el Taller.
+
+@@ e21b | rotulo | {"t": "Del patrón al objeto", "s": "el mismo patrón, tres tamaños de marco: la estrella sola, la estrella con su corona, varios anillos de piezas"}
+Merece la pena detenerse en el tamaño del marco, porque cambia el resultado más de lo que parece. Con un marco pequeño, que apenas rodea la estrella central, el medallón es una estrella con unas pocas piezas alrededor, casi un emblema. Con un marco algo mayor, aparece la primera corona de octógonos, y el medallón empieza a parecer una flor con pétalos.
+
+Con un marco todavía mayor, entran varios anillos de piezas, y el ojo empieza a reconocer el patrón infinito del que salió. Llega un momento en que el medallón deja de leerse como figura cerrada y vuelve a leerse como una ventana. En ese punto intermedio, donde todavía hay un centro claro pero ya se intuye el patrón, suelen estar los medallones que mejor funcionan.
+
+Para el que dibuja a mano, la regla práctica es sencilla: elegir el marco de modo que pase por cruces del dibujo o entre ellos, pero nunca rozando una cinta en casi toda su longitud, porque esa tira estrecha entre la cinta y el borde es imposible de colorear y fea de ver.
+
+@@ e22 | capitulo | {"n": "Quinta parte", "t": "Con regla y compás: una lámina, tres dibujos"}
+Ahora, el ejercicio. Vamos a construir la lámina cincuenta y cuatro desde la red, y después a moverla.
+
+@@ e23 | ejer54a | {"esc": 420, "S": [0, 1, 3, 4, 5, 7, 11, 13, 16]}
+Empezamos por la red cuadrada: un cuadrado de lado uno, y en sus esquinas los centros de orden cuatro. Los puntos medios de los lados son los centros de orden dos, y el centro del cuadrado es otro centro de orden cuatro.
+
+Primero, la medida te. En la lámina vale raíz de dos menos uno, entre cuatro, y se lleva con el compás sin hacer ninguna cuenta. La diagonal del cuadrado mide raíz de dos. Si sobre ella llevamos el lado, con el compás abierto a la medida del lado y pinchando en una esquina, lo que sobra de la diagonal mide raíz de dos menos uno.
+
+Partimos ese trozo por la mitad con la mediatriz, y la mitad otra vez por la mitad. Lo que queda es te, algo más de una décima del lado.
+
+Segundo, las direcciones. Necesitamos rectas a veintidós grados y medio. El ángulo recto de la esquina se parte en dos con la bisectriz, y sale la diagonal, a cuarenta y cinco grados. Esa mitad se vuelve a partir en dos, y sale la dirección de veintidós grados y medio. Con espejos y giros, salen las ocho direcciones.
+
+Tercero, la estrella. Con centro en la esquina y radio te, trazamos una circunferencia pequeña. Las ocho rectas de la estrella son tangentes a ella, cada una en una de las ocho direcciones: se cortan dos a dos y dibujan una estrella de ocho puntas alrededor del centro.
+
+Cuarto, las rectas junto a los centros de orden dos. En el punto medio de cada lado de la red, dos rectas perpendiculares a ese lado, una a cada lado del punto, a la distancia te. Se llevan con el mismo compás.
+
+Quinto, las diagonales, que completan el trazado. Con eso tenemos todas las rectas de la construcción, y la lámina sale borrando los trozos que no se dibujan.
+
+@@ e24 | ejer54b | {"esc": 420, "S": [0, 1, 3, 7, 9, 12]}
+Así queda la lámina con el valor de Bourgoin. Si la comparamos con la regla exacta del proyecto, en dorado, coincide tramo por tramo.
+
+Ahora cambiemos la abertura del compás. En vez de te, tomemos una abertura más pequeña, por ejemplo tres centésimas del lado, casi un tercio de la anterior. Todas las rectas se desplazan paralelas a sí mismas: las de la estrella se acercan al centro, las de los centros de orden dos se acercan al punto medio.
+
+Y como las direcciones no cambian, los cruces siguen produciéndose en el mismo orden. Las piezas son las mismas, pero con otros tamaños: la estrella se afila, los octógonos crecen.
+
+Probemos ahora una abertura mayor, trece centésimas, poco más de una vez y cuarto la de Bourgoin. Las rectas se alejan de los centros, la estrella engorda y aparecen los hexágonos alargados.
+
+Una observación práctica: con regla y compás no hace falta saber el número. Basta abrir el compás a la distancia que queramos, siempre que quede dentro del margen, y trazar las mismas rectas tangentes. Lo que sí hay que vigilar es no pasarse: con una abertura de más de trece centésimas y media del lado, alguna arista desaparece, y conviene comprobarlo antes de pasar a tinta.
+
+Para terminar, cerramos uno de estos dibujos en un medallón. Un octógono regular centrado en una estrella, las rectas cortadas en el borde, y el borde dibujado como una cinta más. Tres aberturas del compás y un marco dan cuatro objetos distintos salidos de la misma construcción.
+
+@@ e25 | rotulo | {"t": "Lo que no sabemos", "s": "si los artesanos pensaban en familias de diseños o elegían cada valor por separado; los rollos de patrones muestran variantes, no deslizadores"}
+Conviene terminar con una cautela. Los deslizadores son una herramienta moderna, y no hay pruebas de que los artesanos pensaran en sus diseños como familias con un parámetro que se puede mover. Lo que sí conservamos son rollos de patrones, como el de Topkapı, con los dibujos acompañados de sus líneas de construcción, que muestran que los diseños se pensaban desde una geometría de base.
+
+Es razonable pensar que un taller tenía construcciones de base y que las ajustaba al encargo, al tamaño del muro o al material. Pero de ahí a decir que pensaban en un margen y en un valor óptimo hay un salto que las fuentes no permiten dar.
+
+Lo que sí nos dan los deslizadores es una manera de entender por qué un dibujo es como es. Al mover una medida y ver cómo se estropea o mejora, se aprecia mejor el valor que eligió el dibujante, y se descubren, a veces, dibujos nuevos que nadie había trazado y que salen de la misma regla.
+
+@@ e26 | lista6 | {"t": "Una regla, muchos dibujos", "items": ["una regla guardada como su construcción", "cada medida libre, un deslizador con su margen", "puntos triples: medidas que no se pueden mover", "el punto de contacto corrido: remolinos sin espejos", "octógonos de lados alternos que siguen cerrando", "el medallón: el dibujo cerrado en un centro de giro"]}
+Repasemos. Una regla de Bourgoin, escrita como su construcción de rectas y circunferencias, se convierte en una familia de dibujos: cada medida libre es un deslizador. Cada deslizador tiene un margen, fuera del cual las piezas desaparecen o las rectas se cruzan en otro orden. Los puntos triples fijan medidas y quitan libertad. En los mosaicos de polígonos, el punto de contacto desplazado da remolinos que conservan los giros y pierden los espejos, y la proporción entre polígonos deforma los octógonos sin que el mosaico deje de cerrar. Y el medallón cierra cualquier patrón alrededor de uno de sus centros de giro.
+
+@@ e27 | fin | {"t": "Próximos episodios", "items": ["Doce, diez y nueve puntas", "Cinco piezas y una estrella de diez", "Un lazo de principio a fin"], "desde": 19}
+En el próximo episodio iremos hacia las rosetas de muchas puntas de la segunda mitad del libro de Bourgoin: estrellas de doce, las primeras de diez y unas estrellas de nueve puntas que no se pueden construir con regla y compás. Hasta entonces.

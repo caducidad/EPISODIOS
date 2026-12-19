@@ -104,6 +104,13 @@ y el **compás** dibujado en azul tenue. Las construcciones se dibujan mientras 
   tres pasos y dos a 60°, 23,41°, la red girada, b009 y las muescas en Y), `dividir` (mitades con la mediatriz y
   Euclides VI, 9) y `ejer101a`/`ejer101b` (la rejilla de lado 1/(16√3) con regla y compás, la cometa del dominio p6
   con los 63 lados generadores, los seis giros, las traslaciones y la regla b101).
+- `animar_gi18.py`: tipos de gi18 (una regla, muchos dibujos): `deslizar` (la lámina 54 con su parámetro t, calculada
+  para cualquier t con el bloque `parametros` de GEOMISLAM: cada vértice es el cruce de dos rectas y se mueve en línea
+  recta con t; `b054_V`, `b054_segs`, `b054_rectas`), `remolino` (polígonos en contacto en 4.8.8 con el punto de
+  contacto desplazado sigma, marcado por el octógono; `hankin_s`), `proporcion` (octógonos equiángulos de lados alternos,
+  ro = lado del cuadrado / lado entre octógonos; `m488`), `medallon` (la 54 cerrada en un octógono alrededor de un centro
+  de orden 4: recorte de Cyrus-Beck, fuera las líneas pegadas al marco, el marco como cinta) y `ejer54a`/`ejer54b`
+  (raíz de 2 menos 1 y t con el compás, las tangentes a la circunferencia de radio t, t = 0,03 y 0,13 y el medallón).
 - `teselados.py`: los once teselados de Kepler, el de ladrillos y sus duales, calculados desde los vértices (las
   aristas son los pares a distancia 1 y las caras salen recorriendo el grafo plano).
 - `tiempos.py`: después de `narrar.py`, da el instante en que empieza cada frase, para sincronizar.

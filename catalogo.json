@@ -1149,9 +1149,55 @@
               "id": "gi18",
               "titulo": "Una regla, muchos dibujos",
               "descripcion": "Lo que pasa al mover una medida en el Taller: familias de diseños que salen de una misma construcción, el punto de contacto desplazado que hace remolinos, polígonos que crecen o menguan sin dejar de teselar (octógonos de lados alternos) y el medallón, que cierra un dibujo infinito en una figura alrededor de un centro de giro. Ejercicio: una misma regla de Bourgoin con tres valores de su parámetro y el medallón de un diseño, construido paso a paso.",
-              "estado": "pendiente",
+              "estado": "publicado",
               "formato": "video",
-              "estilo": "animado"
+              "estilo": "animado",
+              "archivo": "https://caducidad.github.io/EPISODIOS_2/media/gi18-una-regla-muchos-dibujos.mp4",
+              "guion": "guiones/gi18-una-regla-muchos-dibujos.txt",
+              "duracion": "31 min",
+              "fecha": "2026-12-19",
+              "fuentes": [
+                {
+                  "titulo": "E. H. Hankin, The Drawing of Geometric Patterns in Saracenic Art (1925), ficha del libro",
+                  "url": "https://cdn.exoticindia.com/book/details/drawing-of-geometric-patterns-in-saracenic-art-IDJ481/"
+                },
+                {
+                  "titulo": "Craig S. Kaplan, Islamic Star Patterns from Polygons in Contact (Graphics Interface 2005)",
+                  "url": "https://graphicsinterface.org/proceedings/gi2005/gi2005-22"
+                },
+                {
+                  "titulo": "Craig S. Kaplan, Islamic Star Patterns (página del autor)",
+                  "url": "https://cs.uwaterloo.ca/~csk/other/starpatterns/"
+                },
+                {
+                  "titulo": "Hankin's 'Polygons in Contact' Grid Method (Bridges 2008)",
+                  "url": "https://archive.bridgesmathart.org/2008/bridges2008-21.html"
+                },
+                {
+                  "titulo": "Jay Bonner, Islamic Geometric Patterns: Their Historical Development and Traditional Methods of Construction (Springer, 2017)",
+                  "url": "https://link.springer.com/book/10.1007/978-1-4419-0217-7"
+                },
+                {
+                  "titulo": "Islamic geometric patterns: categorías de Bonner (resumen, Universidad de Edimburgo)",
+                  "url": "https://blogs.ed.ac.uk/s1960140_drawn-from-the-city-2020-2021sem2/2021/04/29/islamic-geometric-patterns-categories/?print=pdf"
+                },
+                {
+                  "titulo": "Douglas Hofstadter, Metamagical Themas, cap. 10: Parquet Deformations",
+                  "url": "https://dll110.github.io/documents/Douglas%20Hofstadter%20-%20Metamagical%20Themas_%20ch10_Parquet_Deformations.pdf"
+                },
+                {
+                  "titulo": "Metamagical Themas (Wikipedia)",
+                  "url": "https://en.wikipedia.org/wiki/Metamagical_Themas"
+                },
+                {
+                  "titulo": "The Topkapi Scroll (Getty, edición digital)",
+                  "url": "https://www.getty.edu/publications/virtuallibrary/9780892363353.html"
+                },
+                {
+                  "titulo": "Les Éléments de l'art arabe: le trait des entrelacs, ficha de la Biblioteca del Met",
+                  "url": "https://www.metmuseum.org/art/collection/search/368303"
+                }
+              ]
             },
             {
               "id": "gi19",
