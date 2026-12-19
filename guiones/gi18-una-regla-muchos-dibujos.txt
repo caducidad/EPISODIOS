@@ -116,6 +116,8 @@ Esa idea tiene nombre. El arquitecto William Huff, profesor en Buffalo, pedía a
 
 Con un lazo, la dificultad es que las cintas tienen que seguir enteras al pasar de una zona a otra. Si el deslizador cambia muy deprisa, las piezas vecinas dejan de encajar. Si cambia despacio, el ojo ve una estrella chata que, diez celdas más allá, se ha convertido en una estrella afilada, sin poder decir dónde ocurrió el cambio.
 
+El propio Craig Kaplan lo probó en su artículo de dos mil cinco con lo que llamó deformaciones de parqué islámicas: el ángulo de contacto cambia de un lado a otro del dibujo, de veintidós grados y medio en los bordes a sesenta y siete y medio en el centro. Para que las cintas no se rompan, las cuatro rectas que salen de cada punto de contacto siguen formando una equis aunque el ángulo cambie dentro de una misma pieza. Y Kaplan añade que los artesanos difícilmente las habrían hecho, porque apenas se repiten y calcular a mano tantas formas distintas habría agotado la paciencia de cualquiera.
+
 @@ e15 | capitulo | {"n": "Tercera parte", "t": "Polígonos que crecen y menguan"}
 El tercer tipo de medida no mueve rectas ni puntos, sino el tamaño de las piezas.
 

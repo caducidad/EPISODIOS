@@ -1158,11 +1158,19 @@
               "fecha": "2026-12-19",
               "fuentes": [
                 {
-                  "titulo": "E. H. Hankin, The Drawing of Geometric Patterns in Saracenic Art (1925), ficha del libro",
+                  "titulo": "E. H. Hankin, The Drawing of Geometric Patterns in Saracenic Art, Memoirs of the Archaeological Survey of India, vol. 15 (Government of India, 1925), ficha del libro",
                   "url": "https://cdn.exoticindia.com/book/details/drawing-of-geometric-patterns-in-saracenic-art-IDJ481/"
                 },
                 {
                   "titulo": "Craig S. Kaplan, Islamic Star Patterns from Polygons in Contact (Graphics Interface 2005)",
+                  "url": "https://cs.uwaterloo.ca/~csk/publications/Papers/kaplan_2005.pdf"
+                },
+                {
+                  "titulo": "Craig S. Kaplan y David H. Salesin, Islamic Star Patterns in Absolute Geometry (ACM Transactions on Graphics 23(2), 2004): la red de polígonos que Hankin vio en un baño turco",
+                  "url": "https://cs.uwaterloo.ca/~csk/publications/Papers/kaplan_salesin_2004_b.pdf"
+                },
+                {
+                  "titulo": "Graphics Interface 2005, ficha del artículo de Kaplan",
                   "url": "https://graphicsinterface.org/proceedings/gi2005/gi2005-22"
                 },
                 {
