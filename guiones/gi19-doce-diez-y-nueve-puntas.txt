@@ -1,0 +1,205 @@
+@@ e01 | titulo | {"t": "Doce, diez y nueve puntas", "s": "Geometría islámica · Temporada dos · Episodio diecinueve"}
+Doce, diez y nueve puntas.
+
+@@ e02 | rotulo | {"t": "Contar puntas", "s": "por qué una estrella puede tener más simetría que el muro donde está, y qué pasa cuando su número no encaja con la red"}
+Hasta ahora, casi todas las láminas de Bourgoin que hemos visto tenían estrellas de seis, de ocho o de doce puntas, y casi siempre las estrellas caían en los centros de giro de la red, donde parecían estar en su casa. Hoy vamos a contar puntas con más cuidado. Vamos a ver estrellas de doce donde la red apenas gira, rosetas de diez dentro de un rectángulo, estrellas de nueve que no se pueden trazar con regla y compás, y, al final del recorrido, las de dieciséis, veinte y veinticuatro puntas que el proyecto ha analizado estas mismas noches.
+
+Detrás de todas ellas hay una pregunta sencilla. En el episodio ocho vimos que un dibujo que se repite en red solo puede girar media vuelta, un tercio, un cuarto o un sexto de vuelta, nunca un quinto ni un octavo ni un doceavo. Y sin embargo la lacería está llena de estrellas de diez, de doce y de dieciséis. ¿Cómo encaja una estrella que gira un doceavo en un muro que solo gira un sexto? Y, sobre todo, ¿qué le cuesta al artesano que encaje?
+
+La respuesta corta es que la estrella tiene su propia simetría, que solo vale cerca de su centro, y que el resto del dibujo tiene que hacer de puente entre esa simetría y la de la red. Cuando el número de puntas y la red se entienden bien, el puente sale con regla y compás. Cuando no se entienden, el puente hay que medirlo. Esa diferencia, entre lo que se construye y lo que se mide, va a ser el hilo de todo el episodio.
+
+@@ e03 | regla | {"rid": "b076", "lam": 76, "esc": 330, "notas": ["lámina 76: estrellas de doce en una red hexagonal", "cada estrella, en un centro de giro de orden seis", "entre las estrellas, hexágonos alargados y rombos", "todas las rectas, en múltiplos de quince grados"], "S": [0, 1, 3, 5]}
+Empecemos por una lámina que ya conocemos de lejos, la setenta y seis, que servirá también para el ejercicio del final. Son estrellas de doce puntas colocadas en los nudos de una red hexagonal, la misma red de triángulos equiláteros que sostiene los panales y los mosaicos de seis.
+
+Cada estrella está en un centro de giro de orden seis: si giramos el dibujo entero un sexto de vuelta alrededor de ella, todo cae sobre sí mismo. Entre estrella y estrella hay hexágonos alargados y rombos, y todas las rectas del dibujo van en direcciones múltiplos de quince grados, la mitad de treinta.
+
+La estrella, mirada sola, tiene doce puntas iguales, así que admite un giro de un doceavo de vuelta, treinta grados. El dibujo entero, en cambio, no lo admite. Vamos a comprobarlo con los ojos, girando una copia del dibujo encima del original.
+
+@@ e04 | girolocal | {"rid": "b076", "c": [0, 0], "esc": 280, "angs": [30, 60], "radio": 0.5, "notas": ["giramos una copia un doceavo de vuelta, treinta grados", "dorado: lo que vuelve a caer sobre el dibujo", "rojo: lo que no; la estrella sí, los vecinos no", "giramos un sexto de vuelta, sesenta grados", "ahora coincide todo: es el giro de la red"], "S": [0, 2, 4, 5, 7]}
+Pongamos una copia transparente del dibujo encima del original y hagámosla girar alrededor del centro de una estrella. Al principio no coincide nada, como es lógico, salvo el propio centro.
+
+Al llegar a treinta grados, un doceavo de vuelta, ocurre algo curioso. La estrella vuelve a caer exactamente sobre sí misma, punta sobre punta, y la pintamos de dorado. Pero un poco más allá, en los hexágonos alargados y en los rombos que la rodean, la copia y el original se cruzan sin coincidir, y eso lo pintamos de rojo.
+
+Seguimos girando hasta los sesenta grados, un sexto de vuelta, y ahora sí coincide todo, de un extremo a otro de la pantalla. Ese es el giro de verdad, el que tiene el dibujo entero, el que permite la red.
+
+A esto se le llama simetría local: una simetría que solo se cumple dentro de un círculo alrededor de un punto, no en todo el plano. La estrella de doce tiene simetría local de orden doce, y el muro, en ese mismo punto, tiene simetría de orden seis. No hay ninguna contradicción con la regla del episodio ocho, porque esa regla habla del muro entero, no de cada pieza.
+
+@@ e05 | rotulo | {"t": "La regla del múltiplo", "s": "una estrella cabe en un centro de giro si su número de puntas es un múltiplo del orden de ese centro: doce sobre seis, ocho sobre cuatro, diez sobre dos, nueve sobre tres"}
+Hay una condición, sin embargo, que la estrella no puede saltarse. Si el muro gira un sexto de vuelta alrededor de ella, la estrella también tiene que girar un sexto de vuelta y caer sobre sí misma, porque forma parte del muro. Una estrella de doce lo hace sin problema, porque dos doceavos son un sexto. Una de ocho, en cambio, no podría estar en un centro de orden seis, porque un sexto de vuelta no lleva sus puntas sobre otras puntas.
+
+De ahí sale lo que podríamos llamar la regla del múltiplo: el número de puntas de una estrella tiene que ser un múltiplo del orden del centro donde está. Doce puntas en un centro de orden seis, ocho o dieciséis en uno de orden cuatro, nueve en uno de orden tres, diez en uno de orden dos. Y también al revés: si una estrella está en un punto que no es centro de giro de ningún orden, como un punto cualquiera sobre un espejo, solo le hace falta tener ese espejo.
+
+Con esta regla en la mano, el catálogo de Bourgoin se lee de otra manera. Ya no preguntamos solo qué estrellas hay, sino dónde están y qué simetría les deja el muro alrededor.
+
+@@ e06 | capitulo | {"n": "Primera parte", "t": "Doce puntas donde la red apenas gira"}
+Primera parte. Doce puntas donde la red apenas gira.
+
+@@ e07 | regla | {"rid": "b112", "lam": 112, "esc": 400, "notas": ["lámina 112: rosetas de doce en una red rectangular", "el rectángulo mide uno por raíz de tres", "las rosetas, en los cruces de los espejos", "entre las filas, una banda de hexágonos que rompe el giro de seis"], "S": [0, 2, 4, 8]}
+En la lámina setenta y seis, la estrella de doce estaba en un centro de orden seis, y el muro le dejaba la mitad de su simetría. Ahora vamos a ver estrellas de doce que el muro trata con mucha menos consideración.
+
+La lámina ciento doce tiene rosetas de doce puntas colocadas en filas, y entre fila y fila una banda de hexágonos. El proyecto encontró que su celda no es hexagonal sino rectangular, con los lados en la proporción de uno a raíz de tres, que es justo la de un rectángulo dibujado sobre una red hexagonal. Si solo hubiera rosetas, formarían una red de triángulos equiláteros, y el muro giraría un sexto alrededor de cada una. Pero la banda de hexágonos que corre entre las filas no se repite en esa dirección, y rompe el giro.
+
+Lo que queda es una celda rectangular con espejos horizontales y verticales, el grupo que los cristalógrafos llaman pe eme eme, y las rosetas en los cruces de esos espejos. En un cruce de dos espejos perpendiculares, el dibujo gira media vuelta y nada más. Así que aquí tenemos estrellas de doce puntas en centros de orden dos: el muro les deja solo un sexto de su simetría.
+
+Y, sin embargo, la regla sale exacta, salvo una sola medida. Todas las rectas van en múltiplos de quince grados, la estrella es un dodecágono girado quince grados con los lados prolongados, y su tamaño queda fijado por un punto donde se cruzan tres rectas. La única medida libre es el hexágono del centro de la banda. La red rectangular y la estrella de doce se entienden, porque la proporción raíz de tres sale del mismo triángulo equilátero que el doce.
+
+@@ e08 | regla | {"rid": "b097", "lam": 97, "esc": 330, "notas": ["lámina 97: rosetas de doce en filas", "red rectangular centrada, de proporción medida 2,2664", "entre las filas, hexágonos y octógonos", "dos dodecágonos por roseta; uno de ellos, medido"], "S": [0, 2, 4, 6]}
+La lámina noventa y siete va un paso más allá. También tiene rosetas de doce en filas, pero ahora entre las filas hay hexágonos y octógonos, y la celda es un rectángulo centrado, con una roseta en cada esquina y otra en el centro.
+
+Lo llamativo es la proporción del rectángulo. No es raíz de tres, ni ningún otro número sencillo: el proyecto la midió en dos coma dos seis seis cuatro, y no hay ninguna red hexagonal detrás. Las rosetas de doce están en centros de orden dos, con espejos horizontales y verticales, y el resto del dibujo tiene que arreglárselas para unirlas.
+
+La regla se reconstruyó por familias de rectas, y vuelve a aparecer el truco de los polígonos escondidos que vimos en el episodio catorce. Alrededor de cada roseta hay dos dodecágonos que nunca se dibujan: uno girado quince grados, cuyos lados prolongados forman la estrella, y otro sin girar, cuyo tamaño queda fijado porque sus lados a sesenta grados tienen que pasar por los centros de orden dos de la banda. Ese segundo dodecágono es exacto. El primero, el que da el tamaño de la estrella, es una medida, y en el Taller es un deslizador.
+
+En la lámina ciento cuarenta y dos, analizada anoche mismo, pasa algo parecido: estrellas de doce sobre un dodecágono prolongado, estrellas de seis entre hexágonos, y una red rectangular centrada de proporción medida, uno coma tres seis uno dos. Ahí ni siquiera se encontraron familias de rectas, y los vértices quedaron medidos.
+
+@@ e09 | rotulo | {"t": "Lo que encaja se construye", "s": "doce sobre seis: todo en múltiplos de quince grados; doce sobre dos, en un rectángulo cualquiera: aparecen las medidas"}
+Con tres láminas ya se ve la tendencia. Cuando la estrella de doce está en un centro de orden seis, o en un rectángulo de proporción raíz de tres, que es una red hexagonal disfrazada, todas las rectas van en múltiplos de quince grados y casi todo sale exacto. Cuando la estrella está en un rectángulo de proporción arbitraria, aparecen las medidas.
+
+La razón es geométrica. La estrella de doce trae consigo doce direcciones, cada treinta grados, y la red hexagonal tiene seis de esas mismas direcciones. Las rectas que salen de una estrella llegan a la siguiente en una dirección que la otra estrella también entiende, y los cruces caen en sitios que se pueden construir. En un rectángulo de proporción cualquiera, la diagonal que une dos rosetas ya no va a treinta ni a sesenta grados, y el artesano tiene que inventar el camino.
+
+Esto no quiere decir que esas láminas estén peor dibujadas. Quiere decir que su autor eligió primero la proporción del rectángulo, quizá para ajustarse a un panel o a una puerta, y luego resolvió a ojo, con mucho oficio, cómo unir las estrellas.
+
+@@ e10 | capitulo | {"n": "Segunda parte", "t": "Diez puntas en un rectángulo"}
+Segunda parte. Diez puntas en un rectángulo.
+
+@@ e11 | regla | {"rid": "b109", "lam": 109, "esc": 380, "notas": ["lámina 109: rosetas de diez, grandes y pequeñas", "red rectangular de proporción raíz de tres", "las rosetas, en los cruces de los espejos", "rectas a 65°, 83°, 96°, 115°, 131°: ni de la red ni del decágono"], "S": [0, 4, 6, 10]}
+Las rosetas de diez puntas son, probablemente, las más características de la lacería, y llevan dentro el pentágono y el número de oro, como vimos en el episodio siete. Pero el diez es incompatible con cualquier red: no hay muro que gire un décimo de vuelta ni un quinto. Así que una roseta de diez siempre está en un sitio donde el muro le deja muy poco.
+
+La primera lámina de diez puntas que ha analizado el proyecto es la ciento nueve. A primera vista, en la miniatura, parecían rosetas de ocho; al medir las direcciones de las rectas, resultaron ser de diez. Hay rosetas de dos tamaños: las grandes en las esquinas de un rectángulo de proporción raíz de tres, y las pequeñas en el centro. Juntas forman una red de triángulos, pero como son de dos tamaños, el periodo es el rectángulo.
+
+Las rosetas están en los cruces de los espejos, en centros de orden dos. Diez es múltiplo de dos, así que cumplen la regla del múltiplo, pero el muro solo les deja una quinta parte de su simetría. Y aquí viene lo interesante: las rectas que unen unas rosetas con otras van en direcciones de sesenta y cinco, ochenta y tres, noventa y seis, ciento quince y ciento treinta y un grados, aproximadamente. No son direcciones de la red, que serían cero, treinta, sesenta y noventa, ni del decágono, que serían múltiplos de dieciocho.
+
+El proyecto probó a redondear esas direcciones a múltiplos de dieciocho grados, como si todo saliera del decágono, y la coincidencia con la lámina cayó del noventa y siete al noventa y uno por ciento, con la precisión hundida. Así que la regla quedó con los vértices medidos, sin parámetros. Las rosetas son decágonos perfectos, pero lo que hay entre ellas es un tejido de transición que el dibujante resolvió a su manera.
+
+@@ e12 | girolocal | {"rid": "b109", "c": [0, 0], "esc": 340, "angs": [36, 180], "radio": 0.16, "tol": 0.01, "notas": ["giramos una copia un décimo de vuelta alrededor de una roseta grande", "la roseta coincide; todo lo demás, no", "giramos media vuelta", "media vuelta sí: es el centro de orden dos de la red"], "S": [1, 2, 4, 5]}
+Hagamos con esta lámina la misma prueba de antes. Ponemos una copia encima y la giramos alrededor de una roseta grande.
+
+Al llegar a treinta y seis grados, un décimo de vuelta, la roseta coincide consigo misma, pero el círculo dorado es pequeño: enseguida, en cuanto salimos de sus puntas, todo es rojo. La simetría local de orden diez apenas alcanza la propia roseta.
+
+Seguimos girando, y no vuelve a coincidir nada hasta la media vuelta. Ahí sí, el dibujo entero cae sobre sí mismo. Es lo único que la red rectangular le ofrece a una estrella de diez: dos espejos y media vuelta.
+
+@@ e13 | regla | {"rid": "b126", "lam": 126, "esc": 320, "c": [0, 0.785], "notas": ["lámina 126: estrellas de diez en una red rectangular", "rectángulo de proporción medida 2,4154", "todas las rectas, en múltiplos de dieciocho grados", "y aun así, vértices medidos", "las estrellas, sobre un espejo: ningún giro"], "S": [0, 1, 2, 4, 6]}
+La lámina ciento veintiséis es la segunda de diez puntas que ha aparecido, y es casi lo contrario de la ciento nueve. Las estrellas de diez están sobre los espejos verticales de un rectángulo muy alargado, de proporción medida dos coma cuatro uno cinco cuatro, pero no en los cruces de los espejos, y están enmarcadas por franjas de rectángulos que hacen pensar que hay dos dibujos distintos, aunque es uno solo.
+
+Aquí todas las rectas van en múltiplos de dieciocho grados, como corresponde a una lacería de diez: dieciocho, cincuenta y cuatro, noventa, ciento veintiséis y ciento sesenta y dos, con sus perpendiculares. El dibujante se mantuvo fiel al decágono en todas partes. Y sin embargo, cuando el proyecto intentó reconstruir la regla por familias de rectas, como se hace con las de doce, salía peor que con los vértices medidos. Las direcciones son las del decágono, pero las distancias de cada recta al centro no salen de ninguna construcción sencilla.
+
+Es el caso que dejamos anunciado con la regla del múltiplo: alrededor de estas estrellas el muro no gira nada, y la estrella solo tiene que respetar un espejo. La razón de las medidas es la misma de antes, vista desde el otro lado. El rectángulo tiene ángulos de noventa grados, y noventa no es múltiplo de treinta y seis. Por mucho que todas las rectas vayan en direcciones del decágono, para que una estrella se encuentre con la siguiente a la distancia justa hace falta ajustar las distancias a mano. La proporción del rectángulo, que nadie ha podido explicar con un número sencillo, es probablemente el resultado de ese ajuste.
+
+@@ e14 | rotulo | {"t": "Lo que no encaja se mide", "s": "rosetas de diez en un rectángulo: el decágono se construye; el tejido que lo une a sus vecinos, no"}
+Una roseta de diez, por sí sola, se construye exactamente con regla y compás: el decágono sale de la construcción de Ptolomeo que vimos en el episodio siete, con el punto medio del radio y un arco. El problema no está en la roseta, sino en lo que la rodea.
+
+Los diseñadores de los siglos once a quince conocían bien este problema y lo resolvieron de varias maneras. Una fue colocar las rosetas de diez en redes cuyas proporciones salen del propio pentágono, para que las rectas de una roseta lleguen bien a la siguiente. Otra, la que vemos en estas dos láminas de Bourgoin, fue elegir el rectángulo y rellenar el espacio entre rosetas con figuras de transición, ajustadas con el compás de puntas hasta que todo cerrara.
+
+Los historiadores que estudian estos sistemas, como Jay Bonner en su gran libro de dos mil diecisiete sobre los patrones geométricos islámicos, distinguen precisamente familias de diseños según la simetría local que dominan: sistemas de cuatro, de cinco, de seis, de siete. El sistema de cinco, con sus estrellas de diez, es uno de los más ricos, y tiene ejemplos tan tempranos como la torre funeraria de Maragha llamada Gonbad-e Kabud, la cúpula azul, en el noroeste de Irán, fechada hacia mil ciento noventa y siete. De las piezas con que se construyen esos dibujos hablaremos con calma en el próximo episodio.
+
+@@ e15 | capitulo | {"n": "Tercera parte", "t": "Nueve puntas: donde el compás no llega"}
+Tercera parte. Nueve puntas: donde el compás no llega.
+
+@@ e16 | regla | {"rid": "b108", "lam": 108, "esc": 400, "notas": ["lámina 108: estrellas de nueve y de seis", "las de nueve, en los centros de orden tres", "sus lados, tangentes a una circunferencia: un eneágono escondido", "las de seis, dentro de hexágonos, en los centros de orden seis"], "S": [0, 3, 5, 8]}
+Si el diez es incompatible con las redes pero se construye con regla y compás, el nueve tiene los dos problemas a la vez. Es un número raro en la lacería, y la lámina ciento ocho de Bourgoin es la única de la colección analizada hasta ahora con estrellas de nueve puntas.
+
+Están en los centros de giro de orden tres de una red hexagonal, los puntos donde se juntan tres hexágonos. Nueve es múltiplo de tres, así que cumplen la regla del múltiplo: el muro gira un tercio de vuelta alrededor de cada estrella, y la estrella, que admitiría un noveno, lo acepta. En los centros de orden seis, entre tanto, hay estrellas de seis encerradas en hexágonos.
+
+El proyecto midió los lados de las estrellas de nueve y encontró que son tangentes a una circunferencia pequeña, de radio cero coma cero seis ocho ocho veces el lado de la red. Es decir, que detrás de cada estrella de nueve hay un eneágono escondido, un polígono regular de nueve lados con los lados prolongados, igual que detrás de las de doce hay un dodecágono.
+
+Y aquí está la dificultad: el eneágono regular no se puede construir con regla y compás. Lo vimos en el episodio siete: hace falta dividir la circunferencia en nueve partes de cuarenta grados, es decir, partir en tres un ángulo de ciento veinte, y la trisección de ese ángulo es imposible con esas dos herramientas. Pierre Wantzel lo demostró en mil ochocientos treinta y siete, y desde entonces sabemos que no es cuestión de ingenio: no hay truco que encontrar.
+
+@@ e17 | girolocal | {"rid": "b108", "c": "o3", "esc": 430, "angs": [40, 120], "radio": 0.25, "notas": ["giramos una copia un noveno de vuelta alrededor de una estrella de nueve", "la estrella coincide; lo demás, no", "giramos un tercio de vuelta", "un tercio sí: es un centro de orden tres"], "S": [0, 1, 2, 3]}
+Hagamos la prueba del giro también aquí, alrededor de una estrella de nueve. Al llegar a cuarenta grados, un noveno de vuelta, la estrella cae sobre sí misma, y fuera de ella todo es rojo.
+
+Al llegar a ciento veinte grados, un tercio de vuelta, todo coincide. Es el giro que le da la red hexagonal a un centro de orden tres.
+
+Hay otra consecuencia, más práctica. Las direcciones de las rectas de la estrella de nueve van cada veinte grados, y solo tres de ellas coinciden con las de la red. Las demás llegan a los hexágonos vecinos en direcciones que la red no conoce. Por eso, igual que en las rosetas de diez, la regla de la ciento ocho quedó con los vértices medidos y sin parámetros: el nueve no da rectas en las direcciones de la red, y el proyecto no encontró familias que lo explicaran. Aun así, la regla cubre la lámina entera y su precisión, casi del noventa y ocho por ciento, es de las buenas.
+
+@@ e18 | persona | {"n": "Al-Biruni", "r": "astrónomo y matemático de Corasmia; el Canon de Masud", "a": "973 – hacia 1050"}
+Que el eneágono no se pueda construir exactamente no quiere decir que los matemáticos del mundo islámico se rindieran. Abu Rayhan al-Biruni, nacido en el año novecientos setenta y tres en Corasmia, al sur del mar de Aral, fue uno de los sabios más universales de su época: astrónomo, geógrafo, historiador de la India.
+
+En su gran obra de astronomía, el Canon dedicado al sultán Masud de Gazni, escrito hacia mil treinta, al-Biruni necesitaba calcular el seno de un grado con muchísima precisión, porque de él dependían todas sus tablas. Y para llegar a él, se encontró con el mismo problema que el eneágono: partir un ángulo en tres.
+
+Lo que hizo fue traducir el lado del eneágono a una ecuación de tercer grado, una ecuación en la que la incógnita aparece multiplicada tres veces por sí misma, y resolverla por aproximaciones sucesivas, hasta varias cifras sexagesimales de precisión. Fue un rodeo brillante: si la regla y el compás no llegan, se calcula el número y luego se lleva al papel. Unas décadas después, Omar Jayam, el poeta de las cuartetas, estudió de forma sistemática esas ecuaciones de tercer grado y las resolvió cortando curvas más complicadas que la circunferencia.
+
+@@ e19 | tanteo | {"S": [0, 2, 3, 4, 6, 9]}
+Pero el artesano no trabajaba con ecuaciones. Para él, la solución era mucho más directa, y vamos a verla en la pantalla: el tanteo con el compás.
+
+Queremos dividir en tres partes iguales un arco de ciento veinte grados, la tercera parte de la circunferencia. Abrimos el compás a ojo, más o menos a la tercera parte de la cuerda, y lo vamos llevando a lo largo del arco: una vez, dos veces, tres veces.
+
+Lo más probable es que la tercera vez no caigamos justo en el extremo del arco, sino un poco antes o un poco después. Ese error, el trocito que sobra o que falta, está repartido entre los tres pasos, así que corregimos la abertura del compás en un tercio de ese trocito, cerrándolo si nos pasamos o abriéndolo si nos quedamos cortos.
+
+Volvemos a llevar el compás tres veces, y ahora el error es mucho más pequeño. Con dos o tres correcciones, el error queda por debajo del grosor de la punta del compás, y a efectos prácticos el arco está dividido en tres. Es el mismo método que sirve para dividir en siete, en once o en cualquier número.
+
+No es una construcción exacta en el sentido de Euclides, y el artesano lo sabía. Pero sobre un muro o una puerta de madera, ningún ojo distingue un eneágono tanteado de uno perfecto. Lo que sí se nota, y mucho, es si las estrellas vecinas no cierran bien. Por eso, en láminas como la ciento ocho, el verdadero mérito del dibujante no está en la estrella de nueve, sino en el tejido que la une con las de seis.
+
+@@ e20 | capitulo | {"n": "Cuarta parte", "t": "Dieciséis, veinte y veinticuatro"}
+Cuarta parte. Dieciséis, veinte y veinticuatro.
+
+@@ e21 | regla | {"rid": "b134", "lam": 134, "esc": 560, "notas": ["lámina 134: estrellas de dieciséis y de ocho, red cuadrada", "dieciséis en un centro de orden cuatro: le deja un cuarto", "la estrella no son dieciséis rectas, sino treinta y dos", "cada pareja, separada dos grados y medio"], "S": [0, 1, 3, 5]}
+Más allá del doce, la regla del múltiplo sigue funcionando, y las últimas noches del proyecto han traído varios ejemplos. La lámina ciento treinta y cuatro tiene estrellas de dieciséis puntas en una red cuadrada, en los centros de orden cuatro, junto con estrellas de ocho y rectas largas que cruzan todo el dibujo. Dieciséis es múltiplo de cuatro, y el muro le deja a la estrella un cuarto de su simetría.
+
+Esta lámina tiene una sorpresa que se descubrió precisamente anoche. Se podría pensar que una estrella de dieciséis puntas son dieciséis rectas, cada una a la misma distancia del centro, en dieciséis direcciones separadas veintidós grados y medio. Pero al medir las rectas una a una, el proyecto vio que son treinta y dos: en cada una de esas dieciséis direcciones hay dos rectas, una girada un grado y cuarto a un lado y otra un grado y cuarto al otro.
+
+Al imponerles la simetría exacta de orden dieciséis, la nota de la regla apenas se movió, pero la estrella quedó perfectamente simétrica. Las medidas, el desvío de un grado y cuarto y la distancia al centro, siguen siendo medidas: el proyecto no les ha encontrado construcción.
+
+@@ e22 | regla | {"rid": "b138", "lam": 138, "esc": 430, "c": [0.5, 0.5], "notas": ["lámina 138: estrellas de veinte y de doce, red cuadrada", "veinte en el centro de la celda; doce en los nudos", "las dos, múltiplos de cuatro: caben en una red cuadrada", "la primera estrella de veinte de la colección"], "S": [0, 2, 4, 5]}
+La lámina ciento treinta y ocho trae la primera estrella de veinte puntas de toda la colección, y es un caso precioso de la regla del múltiplo. Está en el centro de una celda cuadrada, que es un centro de orden cuatro, y veinte es múltiplo de cuatro. Pero en los nudos de la misma red, que también son centros de orden cuatro, hay estrellas de doce puntas, y doce también es múltiplo de cuatro.
+
+Así que en un mismo dibujo conviven dos estrellas que, a primera vista, no tienen nada que ver: una del sistema de cinco, porque veinte es cuatro veces cinco, y otra del sistema de seis, porque doce es dos veces seis. Lo único que comparten es el cuatro, y eso basta para que las dos quepan en una red cuadrada.
+
+Y para terminar este recorrido, las láminas ciento treinta y nueve y ciento cuarenta, analizadas estas dos últimas noches, tienen rosetas de veinticuatro puntas en los centros de orden seis de una red hexagonal. Veinticuatro es cuatro veces seis: el muro le deja a la roseta un cuarto de su simetría. En la ciento cuarenta, además, hay estrellas de doce en los centros de orden tres, que también cumplen la regla, porque doce es cuatro veces tres. Ninguna de estas láminas de muchas puntas salió con parámetros: todas tienen vértices medidos. Cuanto más se aleja el número de puntas del orden de la red, más tiene que trabajar el tejido de en medio.
+
+@@ e23 | capitulo | {"n": "Ejercicio", "t": "Una estrella de doce sobre dos dodecágonos (lámina 76)"}
+Ejercicio. Una estrella de doce sobre dos dodecágonos, la lámina setenta y seis.
+
+@@ e24 | ejer76a | {"S": [0, 4, 6, 7, 9, 10, 12, 14, 17, 19]}
+Para terminar, vamos a construir con regla y compás la lámina setenta y seis, la del principio, en la que la estrella de doce y la red hexagonal se entienden perfectamente. Según el análisis del proyecto, toda la lámina sale de dos dodecágonos regulares alrededor de cada centro de orden seis, con los lados prolongados. Uno, grande, sin girar, que es exacto. Y otro, pequeño, girado quince grados, que da la estrella y cuyo tamaño es la única medida de la lámina.
+
+Empezamos por la red. Trazamos una red de triángulos equiláteros, como en los episodios anteriores: una recta, el lado de la celda llevado con el compás, y arcos que se cortan para fijar los terceros vértices. Cada nudo de esta red será el centro de una estrella. Elegimos uno, en el centro de la pantalla, y trabajamos alrededor de él.
+
+Marcamos ahora los puntos medios de los seis lados de la red que salen de ese nudo, con la mediatriz de cada lado. Esos puntos medios son los centros de giro de orden dos, los puntos alrededor de los cuales el dibujo gira media vuelta, y van a fijar el dodecágono grande.
+
+Unimos cada punto medio con el siguiente, y aparece un hexágono regular alrededor del centro. Prolongamos sus seis lados de un extremo a otro de la pantalla. Esas seis rectas son la mitad de los lados del dodecágono grande, y pasan exactamente por los centros de orden dos: por eso este dodecágono no tiene ninguna medida libre.
+
+Para la otra mitad de los lados, pinchamos el compás en el centro y lo abrimos hasta el punto medio de uno de los lados del hexágono. Trazamos la circunferencia: es la circunferencia inscrita en el hexágono, que toca a sus seis lados justo en el medio.
+
+Esa circunferencia corta a los seis segmentos que van del centro a los centros de orden dos. En cada uno de esos cortes trazamos la perpendicular al segmento, que es la recta tangente a la circunferencia en ese punto. Las prolongamos también de un lado al otro.
+
+Ahora tenemos doce rectas, todas tangentes a la misma circunferencia y separadas treinta grados: son los lados prolongados de un dodecágono regular, sin girar, cuya apotema, la distancia del centro a cada lado, es raíz de tres partido por cuatro veces el lado de la red. Eso es casi cero coma cuatro tres.
+
+Fijémonos en un detalle que lo hace todo exacto. Las seis primeras rectas salían de unir puntos medios, y las otras seis, de una circunferencia y una perpendicular. No hemos tenido que medir nada ni dividir ningún ángulo a mano. El dodecágono grande es pura red.
+
+@@ e25 | ejer76b | {"S": [0, 3, 5, 6, 10, 12, 14, 16]}
+Vamos ahora con el dodecágono pequeño, el que da la estrella. Sus lados no van en las mismas direcciones que los del grande, sino girados quince grados, la mitad de treinta. Así que lo primero es conseguir esas direcciones.
+
+Partimos con la bisectriz cada uno de los ángulos de treinta grados que forman entre sí las perpendiculares al dodecágono grande. Como ya sabemos, la bisectriz se traza con el compás: un arco desde el vértice, dos arcos iguales desde los cortes, y la recta por el vértice y el cruce. Así obtenemos veinticuatro rayos, cada quince grados, y nos quedamos con los doce intermedios.
+
+Ahora trazamos una circunferencia pequeña alrededor del centro. Su radio es la única medida de la lámina: el proyecto lo midió en unas nueve centésimas del lado de la red. Curiosamente, cae justo encima del valor dos menos raíz de tres, partido por tres, pero no hay ninguna construcción conocida que lleve a ese número de forma natural, así que el proyecto lo deja como medida. En la práctica, se toma con el compás de la lámina, o se elige a gusto, como veremos enseguida.
+
+En cada punto donde los doce rayos intermedios cortan esa circunferencia pequeña, trazamos la perpendicular al rayo: la tangente. Son doce rectas que forman un dodecágono diminuto alrededor del centro, girado quince grados respecto al grande.
+
+Y ahora, el gesto de siempre: prolongamos los lados del dodecágono pequeño. Cada lado se alarga hasta que corta a otros lados prolongados, y al cruzarse dibujan, de dentro afuera, una estrella de doce puntas cada vez más afilada.
+
+¿Hasta dónde se prolongan? Hasta que tropiezan con los lados del dodecágono grande. Ahí está la clave de la lámina: las puntas de la estrella pequeña quedan atrapadas entre las rectas del dodecágono grande, y los cruces de unas con otras fijan los hexágonos alargados y los rombos que rodean cada estrella.
+
+Lo repetimos alrededor de cada nudo de la red, con el mismo radio, y las rectas de unas estrellas se encuentran con las de las vecinas, porque todas van en direcciones múltiplos de quince grados, que son las mismas para todos los centros.
+
+@@ e26 | ejer76c | {"S": [0, 1, 3, 4, 6, 7, 8, 10]}
+Ya tenemos todas las rectas de la construcción. Pongamos encima la regla del proyecto, en dorado, para ver qué trozos de cada recta son lacería y cuáles hay que borrar.
+
+Lo que queda es exactamente la lámina de Bourgoin, con una coincidencia con el escaneo de casi el noventa y nueve por ciento. Borramos lo demás: las circunferencias, los rayos, los trozos de recta que sobran, y queda el dibujo limpio, listo para convertirse en cinta y entrelazarse, como vimos en el episodio diez.
+
+Y como el radio de la circunferencia pequeña es una medida libre, vamos a hacer lo que aprendimos en el episodio anterior: moverla. Si la circunferencia es muy pequeña, casi un punto, los lados del dodecágono pequeño pasan casi por el centro, y la estrella se convierte en un abanico de rayos que salen del centro.
+
+Si la hacemos crecer, la estrella se ensancha, sus puntas se acortan, y los hexágonos alargados de alrededor se van estrechando. Hacia las once centésimas del lado, las piezas de alrededor se quedan sin espacio y el dibujo deja de funcionar: ese es el límite que marca el Taller.
+
+Bourgoin, o el artesano cuyo dibujo copió, eligió un valor intermedio, cerca de las nueve centésimas, en el que las puntas de la estrella y los rombos de alrededor tienen proporciones parecidas, y nada parece ni apretado ni suelto. Es una decisión de ojo, no de geometría, y por eso la regla la guarda como un deslizador y no como una construcción.
+
+En resumen: el dodecágono grande, el que conecta cada estrella con sus vecinas, sale de la red sin medir nada; el pequeño, el que decide cómo es la estrella, es libre. Es el mismo reparto que hemos visto en todo el episodio, pero aquí, porque doce y seis se entienden, la parte libre se reduce a un solo número.
+
+@@ e27 | lista6 | {"t": "Doce, diez y nueve puntas", "items": ["simetría local: la estrella, más que el muro", "las puntas, múltiplo del orden del centro", "doce en redes de seis: casi todo exacto", "diez en un rectángulo: tejido medido", "nueve: el eneágono no se construye", "lámina 76: un solo número libre"]}
+Recapitulemos. Una estrella puede tener más simetría que el muro donde está, porque su simetría es local, y solo vale cerca de su centro. Lo que no puede es tener menos: su número de puntas tiene que ser un múltiplo del orden del centro de giro donde se coloca.
+
+Cuando el número de puntas y la red comparten direcciones, como el doce y el seis, casi todo sale con regla y compás, y las medidas se reducen a una o dos. Cuando no las comparten, como el diez en un rectángulo, la roseta sigue siendo exacta, pero el tejido que la une con sus vecinas hay que medirlo. Y el nueve añade una dificultad más, porque ni siquiera su polígono se puede construir: los matemáticos lo calcularon con ecuaciones de tercer grado, y los artesanos lo tantearon con el compás.
+
+En el próximo episodio cambiaremos de método: en lugar de partir de una red y unas estrellas, partiremos de cinco piezas, todas con lados iguales y ángulos múltiplos de treinta y seis grados, que al juntarse producen la lacería de diez casi sin pensar. Es la otra solución al problema del diez, y una de las ideas más bonitas de toda la historia de este arte.
+
+@@ e28 | fin | {"t": "Próximos episodios", "items": ["Cinco piezas y una estrella de diez", "Un lazo de principio a fin", "Una máquina que completa lazos"], "desde": 20}
+Gracias por acompañarnos. Hasta el próximo episodio.

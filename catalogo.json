@@ -1211,9 +1211,63 @@
               "id": "gi19",
               "titulo": "Doce, diez y nueve puntas",
               "descripcion": "Hacia las rosetas de muchas puntas en Bourgoin: estrellas de doce con simetría propia de orden doce dentro de una red que solo gira un sexto, las primeras rosetas de diez en una red rectangular y estrellas de nueve puntas que no se pueden construir con regla y compás. Ejercicio con regla y compás: una roseta de doce sobre dodecágonos prolongados (láminas 76 u 86), paso a paso.",
-              "estado": "pendiente",
+              "estado": "publicado",
               "formato": "video",
-              "estilo": "animado"
+              "estilo": "animado",
+              "archivo": "https://caducidad.github.io/EPISODIOS_2/media/gi19-doce-diez-y-nueve-puntas.mp4",
+              "guion": "guiones/gi19-doce-diez-y-nueve-puntas.txt",
+              "duracion": "33 min",
+              "fecha": "2026-12-20",
+              "fuentes": [
+                {
+                  "titulo": "Crystallographic restriction theorem (Wikipedia)",
+                  "url": "https://en.wikipedia.org/wiki/Crystallographic_restriction_theorem"
+                },
+                {
+                  "titulo": "Timeline of crystallography (Wikipedia)",
+                  "url": "https://en.wikipedia.org/wiki/Timeline_of_crystallography"
+                },
+                {
+                  "titulo": "Pierre Wantzel (Wikipedia)",
+                  "url": "https://en.wikipedia.org/wiki/Pierre_Wantzel"
+                },
+                {
+                  "titulo": "Angle trisection (Wikipedia)",
+                  "url": "https://en.wikipedia.org/wiki/Angle_trisection"
+                },
+                {
+                  "titulo": "Al-Biruni, Encyclopaedia Iranica: matemáticas y astronomía",
+                  "url": "https://www.iranicaonline.org/articles/biruni-abu-rayhan-iii/"
+                },
+                {
+                  "titulo": "Al-Biruni, Biographical Encyclopedia of Astronomers (MacTutor)",
+                  "url": "https://mathshistory.st-andrews.ac.uk/BEA/al_biruni_bea.pdf"
+                },
+                {
+                  "titulo": "Jay Bonner, Islamic Geometric Patterns: Their Historical Development and Traditional Methods of Construction (Springer, 2017)",
+                  "url": "https://link.springer.com/book/10.1007/978-1-4419-0217-7"
+                },
+                {
+                  "titulo": "Reseña del libro de Bonner en Acta Crystallographica A (2019)",
+                  "url": "https://journals.iucr.org/a/issues/2019/06/00/xo0124/"
+                },
+                {
+                  "titulo": "Gonbad-e Kabud, Maragha (Iran Gazetteer, UCLA)",
+                  "url": "https://irangazetteer.ucla.edu/catalogue/gonbad-e-kabud"
+                },
+                {
+                  "titulo": "A. J. Lee y A. Soliman, The Geometric Rosette (análisis de rosetas)",
+                  "url": "https://tilingsearch.mit.edu/RosetteAnalysis.pdf"
+                },
+                {
+                  "titulo": "Craig S. Kaplan, Islamic Star Patterns from Polygons in Contact (2005)",
+                  "url": "https://cs.uwaterloo.ca/~csk/publications/Papers/kaplan_2005.pdf"
+                },
+                {
+                  "titulo": "Les Éléments de l'art arabe: le trait des entrelacs, ficha de la Biblioteca del Met",
+                  "url": "https://www.metmuseum.org/art/collection/search/368303"
+                }
+              ]
             },
             {
               "id": "gi20",

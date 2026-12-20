@@ -111,6 +111,13 @@ y el **compás** dibujado en azul tenue. Las construcciones se dibujan mientras 
   ro = lado del cuadrado / lado entre octógonos; `m488`), `medallon` (la 54 cerrada en un octógono alrededor de un centro
   de orden 4: recorte de Cyrus-Beck, fuera las líneas pegadas al marco, el marco como cinta) y `ejer54a`/`ejer54b`
   (raíz de 2 menos 1 y t con el compás, las tangentes a la circunferencia de radio t, t = 0,03 y 0,13 y el medallón).
+- `animar_gi19.py`: tipos de gi19 (doce, diez y nueve puntas): `girolocal` (una copia de una regla gira alrededor del
+  centro de una estrella; al giro de la estrella, 30°, 36° o 40°, coincide solo cerca del centro, en dorado, y lo demás
+  sale en rojo; al giro de la red coincide todo; `c` admite "o3" para el centro de orden 3 y `tol` para reglas con
+  vértices medidos), `tanteo` (dividir un arco de 120° en tres llevando el compás y corrigiendo la abertura en un tercio
+  de lo que sobra) y `ejer76a`/`ejer76b`/`ejer76c` (la lámina 76: el dodecágono grande de apotema raíz de 3 / 4 con los
+  centros de orden 2, la circunferencia inscrita y sus tangentes; bisectrices, el dodecágono pequeño de radio r0 girado
+  15° y la estrella; la regla encima y r0 moviéndose; `b076_V`, `b076_segs` calculan la 76 para cualquier r0).
 - `teselados.py`: los once teselados de Kepler, el de ladrillos y sus duales, calculados desde los vértices (las
   aristas son los pares a distancia 1 y las caras salen recorriendo el grafo plano).
 - `tiempos.py`: después de `narrar.py`, da el instante en que empieza cada frase, para sincronizar.
