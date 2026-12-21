@@ -1273,9 +1273,63 @@
               "id": "gi20",
               "titulo": "Cinco piezas y una estrella de diez",
               "descripcion": "Un diseño del Taller de Lacería que no es de Bourgoin: las piezas girih (decágono, pentágono, hexágono alargado, pajarita y rombo), todas con lados iguales y ángulos múltiplos de treinta y seis grados, con sus líneas a cincuenta y cuatro grados que al juntarse forman la lacería de diez. Los rollos de patrones de los artesanos, la propuesta de Lu y Steinhardt (2007) sobre mosaicos casi cuasiperiódicos y lo que se discute de ella. Ejercicio: construir las cinco piezas con regla y compás y montar con ellas un dibujo.",
-              "estado": "pendiente",
+              "estado": "publicado",
               "formato": "video",
-              "estilo": "animado"
+              "estilo": "animado",
+              "archivo": "https://caducidad.github.io/EPISODIOS_2/media/gi20-cinco-piezas-y-una-estrella-de-diez.mp4",
+              "guion": "guiones/gi20-cinco-piezas-y-una-estrella-de-diez.txt",
+              "duracion": "32 min",
+              "fecha": "2026-12-21",
+              "fuentes": [
+                {
+                  "titulo": "P. J. Lu y P. J. Steinhardt, Decagonal and Quasi-Crystalline Tilings in Medieval Islamic Architecture, Science 315 (2007), PubMed",
+                  "url": "https://pubmed.ncbi.nlm.nih.gov/17322056/"
+                },
+                {
+                  "titulo": "El mismo artículo en NASA ADS",
+                  "url": "https://ui.adsabs.harvard.edu/abs/2007Sci...315.1106L/abstract"
+                },
+                {
+                  "titulo": "Nature News: Medieval Islamic architects used quasicrystal tilings (2007)",
+                  "url": "https://www.nature.com/news/2007/070219/full/news070219-9.html"
+                },
+                {
+                  "titulo": "Physics World: Islamic quasicrystals predate Penrose tiles (2007)",
+                  "url": "https://physicsworld.com/a/islamic-quasicrystals-predate-penrose-tiles/"
+                },
+                {
+                  "titulo": "Harvard Gazette: Medieval Islamic architecture presages 20th-century mathematics (2007)",
+                  "url": "https://content.news.harvard.edu/gazette/story/2007/03/medieval-islamic-architecture-presages-20th-century-mathematics/"
+                },
+                {
+                  "titulo": "P. J. Lu, conferencia sobre las teselas girih (Swarthmore, 2011)",
+                  "url": "https://www.swarthmore.edu/sites/default/files/assets/documents/mathematics-statistics/Lu_2011.pdf"
+                },
+                {
+                  "titulo": "P. R. Cromwell, The Search for Quasi-Periodicity in Islamic 5-fold Ornament, Mathematical Intelligencer 31 (2009)",
+                  "url": "https://dx.doi.org/10.1007%2Fs00283-008-9018-6"
+                },
+                {
+                  "titulo": "P. R. Cromwell, Cognitive Bias and Claims of Quasiperiodicity in Traditional Islamic Patterns, Mathematical Intelligencer 37 (2015)",
+                  "url": "https://link.springer.com/doi/10.1007/s00283-015-9538-9"
+                },
+                {
+                  "titulo": "Jay Bonner, Islamic Geometric Patterns: Their Historical Development and Traditional Methods of Construction (Springer, 2017)",
+                  "url": "https://link.springer.com/book/10.1007/978-1-4419-0217-7"
+                },
+                {
+                  "titulo": "G. Necipoğlu, The Topkapı Scroll: Geometry and Ornament in Islamic Architecture (Getty, 1995)",
+                  "url": "https://www.getty.edu/publications/virtuallibrary/9780892363353.html"
+                },
+                {
+                  "titulo": "Gonbad-e Kabud, Maragha (Iran Gazetteer, UCLA)",
+                  "url": "https://irangazetteer.ucla.edu/catalogue/gonbad-e-kabud"
+                },
+                {
+                  "titulo": "Craig S. Kaplan, Islamic Star Patterns from Polygons in Contact (2005)",
+                  "url": "https://cs.uwaterloo.ca/~csk/publications/Papers/kaplan_2005.pdf"
+                }
+              ]
             },
             {
               "id": "gi21",

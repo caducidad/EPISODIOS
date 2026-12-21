@@ -118,6 +118,15 @@ y el **compás** dibujado en azul tenue. Las construcciones se dibujan mientras 
   de lo que sobra) y `ejer76a`/`ejer76b`/`ejer76c` (la lámina 76: el dodecágono grande de apotema raíz de 3 / 4 con los
   centros de orden 2, la circunferencia inscrita y sus tangentes; bisectrices, el dodecágono pequeño de radio r0 girado
   15° y la estrella; la regla encima y r0 moviéndose; `b076_V`, `b076_segs` calculan la 76 para cualquier r0).
+- `animar_gi20.py`: tipos de gi20 (cinco piezas y una estrella de diez): las piezas girih de lado 1 y sus líneas a 54°
+  (`hankin54`: rayos desde los puntos medios emparejados con el cruce más cercano dentro de la pieza), con las cinco
+  composiciones periódicas del Taller de Lacería incrustadas en `TIL` (`parche` da las piezas que caen en pantalla).
+  Tipos: `piezas`, `direcciones` (lados a múltiplos de 36°, líneas a 18° + 36°·k), `decorar`, `empalme` (un decágono y
+  un hexágono con un lado común), `montaje` {"til", "esc"} (piezas, líneas y borrar los bordes), `cinco` (los cinco
+  paneles y en cuántas composiciones sale cada pieza) y `ejer20a`/`ejer20b`/`ejer20c` (el pentágono sobre A B por el
+  número de oro; el decágono en una circunferencia de radio el número de oro, el rombo, el hexágono y la pajarita
+  caminando con giros de 108° y 36°; líneas, montar alrededor de un decágono y borrar). Los rellenos de las piezas se
+  suman al halo: colores muy oscuros (`RELL`).
 - `teselados.py`: los once teselados de Kepler, el de ladrillos y sus duales, calculados desde los vértices (las
   aristas son los pares a distancia 1 y las caras salen recorriendo el grafo plano).
 - `tiempos.py`: después de `narrar.py`, da el instante en que empieza cada frase, para sincronizar.

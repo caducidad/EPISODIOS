@@ -1,0 +1,219 @@
+@@ e01 | titulo | {"t": "Cinco piezas y una estrella de diez", "s": "Geometría islámica · Temporada dos · Episodio veinte"}
+Cinco piezas y una estrella de diez.
+
+@@ e02 | rotulo | {"t": "Otra manera de hacer lacería", "s": "en vez de una red y unas estrellas, cinco piezas con sus líneas dibujadas: al juntarlas, la lacería aparece sola"}
+En el episodio anterior vimos que las rosetas de diez puntas son incómodas para cualquier red. Se construyen exactamente con regla y compás, pero el tejido que las une con sus vecinas, dentro de un rectángulo o de un rombo, hay que ajustarlo a mano, y en las láminas de Bourgoin ese ajuste aparece como vértices medidos. Hoy vamos a ver la otra solución, la más ingeniosa que encontraron los diseñadores del mundo islámico para el problema del diez.
+
+La idea es cambiar el orden del trabajo. En lugar de empezar por una red de puntos, colocar estrellas en los nudos y luego rellenar los huecos, se empieza por un puñado de piezas, como las de un rompecabezas, cada una con un trozo de línea dibujado encima. Las piezas se juntan como se quiera, siempre que encajen, y al juntarlas las líneas empalman de una pieza a otra y forman, ellas solas, la red de la lacería. Luego se borran los bordes de las piezas y solo queda el lazo.
+
+Este diseño no sale de ninguna lámina de Bourgoin, sino del Taller de Lacería del proyecto, que tiene estas cinco piezas y algunas composiciones hechas con ellas. Las piezas, en cambio, no las inventó nadie hace poco: aparecen dibujadas en los rollos de patrones de los artesanos, y en dos mil siete dos físicos les dieron un nombre y una fama inesperada. Ya los mencionamos en el primer episodio de la serie. Hoy vamos a mirarlas despacio, a construirlas con regla y compás y a contar lo que se discute de ellas.
+
+@@ e03 | capitulo | {"n": "Primera parte", "t": "Cinco piezas"}
+Primera parte. Cinco piezas.
+
+@@ e04 | piezas | {"S": [0, 2, 4, 6, 8, 10]}
+Las piezas son cinco, y todas tienen una propiedad en común: sus lados miden lo mismo. Da igual cuál cojamos; cualquier lado de cualquier pieza puede apoyarse en cualquier lado de otra.
+
+La primera es un decágono regular, un polígono de diez lados iguales, con todos sus ángulos de ciento cuarenta y cuatro grados. Es la pieza grande, la que va a dar las estrellas de diez puntas.
+
+La segunda es un pentágono regular, de cinco lados, con ángulos de ciento ocho grados. Es la pieza más conocida de la familia del cinco, la que vimos construir con el método de Ptolomeo en el episodio siete.
+
+La tercera es un hexágono alargado: seis lados iguales, pero no es un hexágono regular. Tiene dos ángulos agudos de setenta y dos grados, en los extremos, y cuatro de ciento cuarenta y cuatro, como un decágono aplastado.
+
+La cuarta tiene forma de pajarita, o de lazo de corbata: seis lados iguales, cuatro ángulos de setenta y dos grados y dos entrantes, hacia dentro, de doscientos dieciséis. Es la única pieza que no es convexa, la única con un hueco.
+
+Y la quinta es un rombo, cuatro lados iguales, con dos ángulos de setenta y dos grados y dos de ciento ocho. Es la pieza más pequeña, y en las composiciones del Taller, la más rara.
+
+@@ e05 | rotulo | {"t": "Todo, múltiplos de treinta y seis", "s": "72, 108, 144 y 216 grados: dos, tres, cuatro y seis veces la décima parte de media vuelta"}
+Si miramos los ángulos de las cinco piezas, aparecen solo cuatro números: setenta y dos, ciento ocho, ciento cuarenta y cuatro y doscientos dieciséis grados. Los cuatro son múltiplos de treinta y seis: dos, tres, cuatro y seis veces treinta y seis. Y treinta y seis grados es la décima parte de media vuelta, el ángulo de la punta de la estrella de cinco.
+
+Esto tiene una consecuencia inmediata. Cuando juntamos varias piezas alrededor de un punto, los ángulos que se reúnen allí tienen que sumar trescientos sesenta, que son diez veces treinta y seis. Como todos los ángulos son múltiplos de treinta y seis, hay muchas maneras de completar la vuelta: dos de ciento ocho y uno de ciento cuarenta y cuatro; dos de ciento cuarenta y cuatro y uno de setenta y dos; cinco de setenta y dos; uno de doscientos dieciséis y uno de ciento cuarenta y cuatro. Las piezas encajan entre sí con muchísima libertad.
+
+Y hay otra consecuencia, más profunda. Todos los lados de todas las piezas, coloquemos las piezas como las coloquemos, apuntan en una de solo diez direcciones, separadas treinta y seis grados. Es la geometría del decágono extendida por todo el plano, sin necesidad de ninguna red que la sostenga.
+
+@@ e05b | direcciones | {"S": [0, 1, 5, 8]}
+Merece la pena ver esas diez direcciones dibujadas. Tomamos un punto y trazamos desde él una recta en la dirección de cada lado posible: cero grados, treinta y seis, setenta y dos, ciento ocho y ciento cuarenta y cuatro, con sus opuestas. Son las diez direcciones de una rosa de los vientos de diez puntas.
+
+Cualquier lado de cualquier pieza, en cualquier composición, es paralelo a una de estas rectas. Da igual cuántas piezas pongamos o en qué orden: las piezas giran siempre en saltos de treinta y seis grados, porque sus ángulos son múltiplos de treinta y seis, y nunca aparece una dirección nueva.
+
+Ahora dibujamos las direcciones de las líneas de lacería, que, como veremos enseguida, forman cincuenta y cuatro grados con los lados. Cincuenta y cuatro es treinta y seis más dieciocho, así que las líneas van justo en medio de las direcciones de los lados: dieciocho grados, cincuenta y cuatro, noventa, ciento veintiséis y ciento sesenta y dos. Otra rosa de diez, girada media división.
+
+Es la misma familia de direcciones que encontramos en la lámina ciento veintiséis de Bourgoin, todas en múltiplos de dieciocho grados. Pero allí las direcciones estaban bien y las distancias había que medirlas. Con las piezas, como vamos a ver, también las distancias quedan resueltas.
+
+@@ e06 | decorar | {"S": [1, 5, 6, 7, 8, 9, 10]}
+Ahora, las líneas. Cada pieza lleva dibujado un trozo de lacería, y la regla para dibujarlo es siempre la misma. Desde el punto medio de cada lado salen dos líneas hacia dentro de la pieza, inclinadas cincuenta y cuatro grados respecto al lado, una hacia cada extremo.
+
+Cincuenta y cuatro grados es la mitad de ciento ocho, el ángulo del pentágono. Las dos líneas que salen de un mismo punto medio forman entre sí setenta y dos grados, y se abren hacia el interior de la pieza como una uve.
+
+Cada línea sigue recta hasta que se encuentra con otra que viene de un lado vecino, y allí se paran las dos. En el decágono, las líneas de dos lados contiguos se cruzan cerca de cada esquina, y el conjunto dibuja una estrella de diez puntas que toca con sus puntas los diez puntos medios.
+
+En el pentágono sale, de la misma manera, una estrella de cinco puntas. En el hexágono alargado, dos líneas largas recorren la pieza de punta a punta con un quiebro. En la pajarita, las líneas dibujan una especie de doble flecha. Y en el rombo, dos uves que se miran.
+
+Fijémonos en que todos los segmentos de línea, en todas las piezas, también van en las mismas diez direcciones que los lados, desplazadas dieciocho grados. Por eso, cuando las piezas se junten, las líneas de una y otra pieza hablarán el mismo idioma.
+
+@@ e06b | rotulo | {"t": "El gesto de Hankin, pieza a pieza", "s": "las líneas de las girih son polígonos en contacto con un ángulo de 54°: el método del episodio nueve sobre piezas que no son regulares"}
+Si esta regla os resulta familiar, es porque ya la vimos en el episodio nueve. Es el método de los polígonos en contacto que Ernest Hankin describió en mil novecientos veinticinco: desde el centro de cada lado de un polígono salen dos rayos con un ángulo fijo, se prolongan hasta que se cortan, y aparecen las estrellas.
+
+Allí lo aplicábamos a mosaicos de polígonos regulares, como cuadrados y octógonos, y el ángulo era un deslizador que cambiaba el dibujo. Aquí las piezas no son todas regulares, el hexágono alargado, la pajarita y el rombo no lo son, y el ángulo está fijado en cincuenta y cuatro grados. Es lo que hace el Taller con estas piezas, que incluso recomienda ese valor cuando se elige una composición girih.
+
+Con otro ángulo, las líneas seguirían empalmando en los lados, porque la regla es la misma para todas las piezas, pero los segmentos ya no irían en las direcciones del decágono y los cruces quedarían torcidos. Cincuenta y cuatro es el ángulo que mantiene todo dentro de la familia del diez.
+
+@@ e07 | empalme | {"S": [0, 2, 3, 4, 6]}
+Veamos ahora qué pasa en el lado que comparten dos piezas cualesquiera, por ejemplo un decágono y un hexágono alargado. Los dos lados miden lo mismo, así que, al juntarlos, sus puntos medios coinciden.
+
+Desde ese punto medio, el decágono lanza dos líneas hacia su interior, a cincuenta y cuatro grados del lado. Y el hexágono lanza otras dos hacia el suyo, también a cincuenta y cuatro grados.
+
+Ahora bien, una recta que cruza el lado formando cincuenta y cuatro grados por un lado forma también cincuenta y cuatro grados por el otro, medidos hacia el extremo contrario. Así que cada línea del decágono, al atravesar el lado, continúa exactamente en una línea del hexágono, sin quiebro ninguno.
+
+En cada punto medio, por tanto, se cruzan dos rectas que pasan de una pieza a la otra, formando una equis con ángulos de setenta y dos y ciento ocho grados. No hace falta comprobar nada, ni medir, ni ajustar: la continuidad está garantizada por la propia regla, y vale para cualquier pareja de piezas y cualquier lado.
+
+Esta es la gran ventaja del método. En la lacería de diez construida desde una red, cada cruce entre estrellas vecinas era un problema que resolver. Con las piezas, el problema ya está resuelto de antemano, en cada lado, de una vez para siempre.
+
+@@ e08 | montaje | {"til": "G-db", "esc": 70, "S": [0, 3, 5]}
+Juntemos ahora piezas de verdad. Empezamos con dos tipos solamente: decágonos y pajaritas. Cada decágono toca seis pajaritas y otros cuatro decágonos, y cada pajarita queda rodeada de decágonos por sus seis lados, encajando sus ángulos de setenta y dos grados en los huecos que dejan.
+
+Las piezas cubren todo el plano sin huecos ni solapes, y la composición se repite en red, como un papel pintado. Ahora dibujamos las líneas de cada pieza. Las estrellas de diez aparecen en los decágonos, y las líneas de las pajaritas las unen de una estrella a la siguiente, empalmando en cada lado.
+
+Y ahora, el último gesto: borramos los bordes de las piezas. Queda una lacería de diez completa, con sus estrellas, sus cruces y sus polígonos intermedios, sin una sola medida ajustada a mano. Las piezas eran un andamio, y el andamio desaparece.
+
+Quien mira el muro terminado no ve decágonos ni pajaritas: ve estrellas de diez puntas unidas por cintas. Las piezas son una herramienta del dibujante, no una parte del dibujo.
+
+@@ e09 | montaje | {"til": "G-dpr", "esc": 62, "S": [0, 3, 5]}
+Probemos otra composición, con decágonos, pentágonos y rombos. Ahora entre los decágonos hay pentágonos y, en los huecos más estrechos, rombos. Las piezas son distintas, pero los lados siguen siendo iguales y los ángulos siguen sumando trescientos sesenta en cada vértice.
+
+Las líneas vuelven a empalmar en todos los lados. Las estrellas de diez de los decágonos están ahora unidas por estrellas de cinco, las de los pentágonos, y el dibujo final es muy distinto del anterior, más denso, con más estrellas pequeñas.
+
+Con solo cinco piezas, cada composición da una lacería distinta. Y como las piezas encajan de tantas maneras, el número de composiciones posibles es enorme.
+
+@@ e10 | cinco | {"S": [0, 1, 3]}
+En el Taller del proyecto hay cinco composiciones periódicas con estas piezas, encontradas por su buscador: decágonos y pajaritas, decágonos con pentágonos y rombos, hexágonos alargados con pajaritas, hexágonos alargados con pentágonos, y hexágonos alargados solos.
+
+Esta última es curiosa: el hexágono alargado cubre el plano él solo, como los ladrillos de una pared, y con sus líneas da una lacería de diez sin una sola estrella de diez. Las estrellas grandes solo aparecen donde hay decágonos.
+
+El buscador también contó cuántas veces aparece cada pieza. El hexágono alargado sale en tres de las cinco composiciones; el decágono, el pentágono y la pajarita, en dos; el rombo, solo en una.
+
+@@ e10b | rotulo | {"t": "Componer a mano", "s": "pieza a pieza, desde el centro hacia el borde: el dibujo se adapta a la superficie sin red previa"}
+Hay una diferencia práctica enorme entre estas composiciones y las láminas de red que hemos visto toda la temporada. Para trazar una lámina de Bourgoin hay que decidir primero la red, su tamaño y su orientación, y luego repetir la celda hasta llenar el panel. Si el panel no tiene la proporción adecuada, la red se corta en el borde por cualquier sitio.
+
+Con las piezas, en cambio, se puede trabajar desde un punto. Se pone un decágono en el centro de una puerta, se rodea de pajaritas o de pentágonos, y se va creciendo hacia fuera, eligiendo en cada hueco la pieza que mejor encaja. Al llegar al borde, se escoge la pieza que lo cierra con más limpieza, o se corta una pieza por la mitad siguiendo una de sus líneas de simetría.
+
+Por eso el mismo juego de plantillas sirve para un panel cuadrado, un friso largo o las caras de una cúpula. Y por eso, también, muchas composiciones con estas piezas no se repiten en red: no porque se busque un orden especial, sino porque el dibujante decide pieza a pieza. Esta observación, como veremos, es importante para la polémica.
+
+@@ e11 | capitulo | {"n": "Segunda parte", "t": "Los rollos de los artesanos"}
+Segunda parte. Los rollos de los artesanos.
+
+@@ e12 | rollo | {"pie": "dibujo propio: un rollo con líneas de construcción, no una copia"}
+¿Usaban de verdad los artesanos estas piezas, o son una invención moderna para explicar sus dibujos? La pista más importante está en un documento del que ya hablamos en el episodio tres: el rollo de Topkapi, una tira de papel de casi treinta metros con más de cien dibujos de patrones, hecha probablemente en Irán a finales del siglo quince y conservada hoy en el palacio de Topkapi, en Estambul.
+
+La historiadora Gulru Necipoglu publicó en mil novecientos noventa y cinco un estudio fundamental sobre el rollo, con todos sus paneles reproducidos. En muchos de ellos, además de las líneas definitivas de la lacería, se ven líneas auxiliares trazadas en rojo, con puntitos, o marcadas en seco sobre el papel, sin tinta.
+
+En uno de esos paneles, el que se suele numerar como el veintiocho, las líneas de puntos rojos dibujan precisamente los contornos de piezas como las nuestras: decágonos, pentágonos, hexágonos alargados, pajaritas. Y la lacería en tinta negra pasa por los puntos medios de sus lados, tal como dice la regla de los cincuenta y cuatro grados.
+
+Para Necipoglu, estos rollos eran repertorios de trabajo de los talleres, modelos que se copiaban y se llevaban de una obra a otra. Las líneas auxiliares eran el andamio, y el dibujo en tinta, lo que se iba a construir. Es razonable pensar que el arquitecto o el maestro de obra que los usaba conocía bien ese andamio, aunque no sabemos con qué nombre lo llamaba ni cómo lo enseñaba.
+
+@@ e13 | rotulo | {"t": "Dos escalas en un mismo dibujo", "s": "en el panel 28, líneas rojas de piezas grandes y líneas negras de piezas pequeñas: el mismo método aplicado dos veces"}
+Lo más interesante del panel veintiocho es que no tiene una sola capa. Según la lectura de Peter Lu y Paul Steinhardt, los dos físicos que lo estudiaron en dos mil siete, las líneas rojas corresponden a piezas grandes y la lacería negra a piezas mucho más pequeñas, colocadas dentro de las grandes.
+
+Es decir, el dibujante habría empezado con unas pocas piezas grandes, habría dibujado su lacería, y luego habría usado esa lacería como guía para colocar piezas pequeñas, con su propia lacería, más fina. El mismo método aplicado dos veces, a dos escalas. Volveremos sobre esta idea enseguida, porque es el centro de la polémica. La relación entre las dos escalas no es arbitraria: cada pieza grande tiene que quedar rellena exactamente por piezas pequeñas cuyas líneas sigan la lacería de la grande, y eso solo funciona con ciertos tamaños y ciertas colocaciones. Si funciona, el proceso se puede repetir otra vez, con piezas aún más pequeñas, y el dibujo se vuelve semejante a sí mismo a distintas escalas, como un helecho.
+
+@@ e14 | capitulo | {"n": "Tercera parte", "t": "Orden sin repetición"}
+Tercera parte. Orden sin repetición.
+
+@@ e15 | fecha | {"a": "1974", "t": "Roger Penrose: un mosaico ordenado que nunca se repite", "s": "dos piezas, reglas de encaje y simetría local de cinco"}
+Para entender por qué estas piezas causaron tanto revuelo, hay que dar un salto a la matemática del siglo veinte. En mil novecientos setenta y cuatro, el matemático británico Roger Penrose describió unos mosaicos muy especiales que, en su forma más conocida, usan solo dos tipos de piezas, que cubren todo el plano sin huecos y sin repetirse nunca.
+
+No son desordenados: tienen una estructura muy rígida, con estrellas de cinco y decágonos que aparecen una y otra vez, siempre con la misma orientación, pero nunca forman una red. Ningún trozo del mosaico, desplazado, vuelve a caer exactamente sobre el resto. A este tipo de orden se le llama cuasiperiódico: está a medio camino entre la red perfecta y el desorden.
+
+Una de las maneras de construir los mosaicos de Penrose es la subdivisión. Se parte de unas pocas piezas grandes, se divide cada una en piezas más pequeñas siguiendo siempre las mismas reglas, y se repite el proceso. Cada generación es una versión más fina de la anterior, y al cabo de varios pasos sale un mosaico cuasiperiódico.
+
+Y en mil novecientos ochenta y dos, el científico de materiales israelí Dan Shechtman encontró en el laboratorio un metal cuyos átomos estaban ordenados con simetría de cinco, algo que la restricción cristalográfica del episodio ocho declaraba imposible para un cristal. Era un orden cuasiperiódico, como el de Penrose, pero en tres dimensiones. Le costó años de incredulidad, y en dos mil once recibió el premio Nobel de Química. A esos materiales se les llama cuasicristales.
+
+@@ e16 | fecha | {"a": "2007", "t": "Lu y Steinhardt, en la revista Science", "s": "«teselados decagonales y cuasicristalinos en la arquitectura islámica medieval»"}
+En febrero de dos mil siete, Peter Lu, entonces estudiante de doctorado de física en Harvard, y Paul Steinhardt, físico de Princeton y uno de los pioneros de la teoría de los cuasicristales, publicaron en Science un artículo que dio la vuelta al mundo. Según contó Lu, la idea le vino al ver lacería de diez en un viaje por Uzbekistán.
+
+El artículo decía tres cosas. La primera, que hacia el año mil doscientos los diseñadores de lacería ya pensaban sus dibujos como composiciones de estas cinco piezas con líneas, a las que ellos llamaron teselas girih, de la palabra persa para nudo. Como ejemplo temprano citaban la llamada Cúpula Azul de Maragha, de mil ciento noventa y siete.
+
+La segunda, que en el panel veintiocho del rollo de Topkapi se ve el método de las dos escalas, con piezas grandes y pequeñas. Para comprobarlo, compararon las lacerías de muchos edificios con composiciones de piezas, y encontraron que bastantes se leen con naturalidad de esa manera, con las líneas pasando siempre por los puntos medios de los lados. Y la tercera, la más llamativa: que en el santuario de Darb-i Imam, en Isfahán, en una portada fechada en mil cuatrocientos cincuenta y tres, la lacería se puede leer como piezas girih organizadas por subdivisión, de manera que el resultado es casi un mosaico cuasiperiódico, cinco siglos antes de Penrose.
+
+@@ e17 | rotulo | {"t": "Casi perfecto", "s": "según Lu, los pocos defectos del panel de Isfahán se arreglan girando unas cuantas piezas"}
+Casi, porque el panel de Isfahán no es perfecto. Lu y Steinhardt encontraron en él unos pocos defectos, sitios donde las piezas no siguen la regla de la subdivisión, y Lu explicó que se arreglarían girando unas cuantas piezas. Su interpretación es que el diseñador buscaba la perfección y que los defectos se colaron al construir o al restaurar el panel.
+
+Hay que entender bien el alcance de lo que proponían. No decían que los artesanos de Isfahán conocieran la teoría de los cuasicristales, ni que buscaran un orden sin repetición. Decían que un método práctico, el de las piezas con líneas aplicado a dos escalas, lleva de forma natural a patrones que se parecen muchísimo a los de Penrose, y que en al menos un monumento se llegó muy cerca.
+
+La noticia, sin embargo, corrió mucho más deprisa que los matices. Los periódicos titularon que los artesanos medievales habían descubierto los cuasicristales quinientos años antes que la ciencia occidental, y eso provocó una respuesta crítica de quienes llevaban décadas estudiando la lacería.
+
+@@ e18 | lista | {"t": "Lo que se discute", "items": ["¿piezas girih o polígonos en contacto?", "la subdivisión, ¿práctica de taller?", "casi cuasiperiódico no es cuasiperiódico", "¿intención o resultado?"], "S": [1, 5, 6, 7]}
+Las críticas vinieron de varios lados. Jay Bonner, diseñador y estudioso de la lacería, cuyo libro de dos mil diecisiete es hoy la gran referencia, defiende que el método principal de los maestros fue el de los polígonos en contacto que vimos en el episodio nueve, del que las piezas girih serían un caso particular, y desconfía de las lecturas cuasiperiódicas. Ya Ernest Hankin, en mil novecientos veinticinco, describía cómo la lacería nace de una red de polígonos ocultos.
+
+El matemático Peter Cromwell publicó en dos mil nueve un estudio detallado sobre la búsqueda de cuasiperiodicidad en la ornamentación islámica de cinco. Su conclusión es que con las piezas girih se pueden fabricar mosaicos cuasiperiódicos, tanto por subdivisión como con reglas de encaje, pero que los diseños conocidos no demuestran que sus autores conocieran un procedimiento así. Además, señala que subdividir varias veces seguidas es poco práctico en una obra real, y que en los bordes de los paneles se ven soluciones pragmáticas, rellenos hechos a ojo.
+
+Otros, como el cristalógrafo Emil Makovicky, que ya en mil novecientos noventa y dos había estudiado la Cúpula Azul de Maragha, discuten qué edificios se pueden leer así y cuáles no.
+
+Y en dos mil quince, Cromwell volvió sobre el asunto con un artículo de título elocuente sobre el sesgo cognitivo: la tendencia a ver en los patrones tradicionales lo que la ciencia moderna nos ha enseñado a buscar. Es una advertencia que vale para todos, también para esta serie.
+
+@@ e19 | rotulo | {"t": "Lo que sabemos y lo que no", "s": "las piezas, en los rollos: seguro; las dos escalas: probable; un orden cuasiperiódico buscado a propósito: no demostrado"}
+Hagamos balance con prudencia. Es seguro que en los rollos de patrones aparecen contornos de piezas como estas, trazados como guía, y que la lacería en tinta pasa por los puntos medios de sus lados. Es muy probable que algunos dibujantes trabajaran a dos escalas, con piezas grandes y pequeñas. Y no está demostrado que nadie buscara un orden sin repetición, ni que supiera que lo estaba rozando.
+
+Lo que sí deja claro esta historia es la potencia del método. Con cinco piezas y una sola regla, la de los cincuenta y cuatro grados en el punto medio, un dibujante puede componer lacería de diez sin red, sin medidas y sin ajustes, y puede improvisar sobre la marcha, pieza a pieza, para cubrir una superficie de cualquier forma. Es exactamente lo que necesita un maestro de obra delante de una cúpula, una portada o un alminar.
+
+Hay también una pregunta pendiente del episodio anterior. Allí vimos que, en las láminas de Bourgoin, las dos de diez puntas, la ciento nueve y la ciento veintiséis, quedaron con los vértices medidos sobre el papel, porque el tejido entre las rosetas no salía de ninguna construcción sencilla. Sería interesante comprobar algún día si alguna de ellas se deja leer como una composición de piezas girih, con sus líneas pasando por los puntos medios de lados iguales. Si fuera así, las medidas que hoy parecen libres saldrían todas de un solo lado y de un pentágono. Es una pregunta abierta, y de las buenas, porque se puede contestar con regla, compás y paciencia, sin más instrumentos que los que tenían los propios artesanos. Bastaría con calcar la lámina, buscar los decágonos, unir sus centros y ver si las distancias coinciden con las de las cinco piezas que hemos montado hoy.
+
+Y ahora, como siempre, vamos a construir.
+
+@@ e20 | capitulo | {"n": "Ejercicio", "t": "Las cinco piezas con regla y compás"}
+Ejercicio. Las cinco piezas con regla y compás.
+
+@@ e21 | ejer20a | {"S": [0, 5, 6, 9, 11, 14, 15, 17]}
+Todo empieza con un segmento, el lado común de todas las piezas. Lo llamamos A B, y le damos la longitud que queramos: será la unidad de todo el dibujo.
+
+Lo primero que necesitamos es el pentágono construido sobre ese lado, porque de él saldrán todos los ángulos. Para eso hace falta la diagonal del pentágono, que es el lado multiplicado por el número de oro. Vamos a conseguirla con el compás, sin medir.
+
+En el extremo B levantamos una perpendicular al segmento, y sobre ella llevamos con el compás la longitud del lado: obtenemos un punto C, a la misma distancia de B que A. Después buscamos el punto medio M del segmento A B, con la mediatriz de siempre.
+
+Pinchamos el compás en M y lo abrimos hasta C. Por el teorema de Pitágoras, esa distancia es la raíz de cinco partida por dos, si el lado mide uno. Trazamos el arco hasta que corte la prolongación de A B, más allá de B, en un punto D.
+
+La distancia de A a D es un medio más la raíz de cinco partida por dos: exactamente el número de oro, uno coma seis uno ocho. Es la diagonal del pentágono.
+
+Con esa abertura, pinchamos en A y en B y trazamos dos arcos que se cortan por encima del segmento. El cruce es el vértice de arriba del pentágono, el que está enfrente del lado A B.
+
+Ahora abrimos el compás a la longitud del lado. Desde A y desde el vértice de arriba, dos arcos se cortan en el cuarto vértice; desde B y desde el vértice de arriba, en el quinto. Unimos los cinco puntos y tenemos el pentágono regular.
+
+Y con el pentágono, todos los ángulos que necesitamos. Cada ángulo interior mide ciento ocho grados. Su suplemento, lo que le falta para media vuelta, mide setenta y dos. Las puntas de la estrella que forman las diagonales miden treinta y seis. Y la bisectriz del ángulo de ciento ocho nos da los cincuenta y cuatro grados de las líneas.
+
+@@ e22 | ejer20b | {"S": [1, 3, 6, 7, 8, 10, 12]}
+Con el pentágono hecho, las demás piezas salen llevando el lado con el compás y copiando ángulos, como enseña Euclides en su primer libro: para copiar un ángulo basta trazar un arco en el original, otro igual en el sitio nuevo, y llevar con el compás la cuerda que separa los dos lados.
+
+El decágono tiene un atajo precioso. Si su lado mide uno, la distancia de su centro a cada vértice es exactamente el número de oro, la misma diagonal del pentágono que ya tenemos. Así que trazamos una circunferencia con esa abertura y llevamos el lado diez veces sobre ella. Cierra exactamente, sin error, porque el número de oro y el decágono están hechos el uno para el otro.
+
+Un consejo práctico que repiten los manuales de dibujo geométrico: al llevar un lado muchas veces seguidas, los pequeños errores se acumulan, así que conviene comprobar de vez en cuando con una distancia larga. En el decágono, por ejemplo, el vértice opuesto a uno dado tiene que quedar a dos veces el número de oro, el diámetro de la circunferencia, y si no es así, es mejor corregir la abertura del compás antes de seguir que descubrir el error al cerrar.
+
+El rombo es lo más sencillo: dos lados que forman setenta y dos grados, copiados del pentágono, y los dos lados paralelos que lo cierran, con el compás desde los extremos.
+
+El hexágono alargado se construye caminando: avanzamos un lado, giramos ciento ocho grados, avanzamos otro, giramos treinta y seis, otro, treinta y seis, y repetimos. Cada giro es el suplemento del ángulo interior, y la suma de los seis giros es una vuelta completa.
+
+La pajarita es igual, pero con un giro hacia el lado contrario: avanzamos, giramos ciento ocho, avanzamos, giramos ciento ocho, avanzamos, y giramos treinta y seis al revés, hacia fuera, que es lo que produce el entrante de doscientos dieciséis grados. Repetimos la secuencia y la pieza se cierra.
+
+Ya tenemos las cinco piezas, todas con el mismo lado y todas con ángulos sacados de un solo pentágono. Si las recortamos en cartón, sirven de plantilla para dibujar tantas como queramos.
+
+@@ e23 | ejer20c | {"S": [1, 2, 3, 4, 6, 7]}
+Falta dibujar las líneas sobre cada pieza. Marcamos el punto medio de cada lado con la mediatriz, y en cada punto medio copiamos dos veces el ángulo de cincuenta y cuatro grados, uno hacia cada extremo del lado, hacia dentro de la pieza.
+
+Prolongamos cada línea hasta que choca con la línea que viene del lado vecino, y ahí la paramos. Lo hacemos pieza a pieza: en el decágono sale la estrella de diez, en el pentágono la de cinco, y en las otras tres, sus uves y sus quiebros.
+
+Ahora, a montar. Ponemos un decágono en el centro, y alrededor de él seis pajaritas y cuatro decágonos, cada pieza apoyada en un lado. Las líneas empalman en cada lado, porque las dos piezas las cortan en el punto medio a cincuenta y cuatro grados.
+
+Seguimos añadiendo decágonos y pajaritas, y el dibujo crece hacia fuera sin que tengamos que decidir nada más que dónde poner la siguiente pieza.
+
+Borramos los contornos de las piezas, y queda la lacería de diez, lista para convertirse en cinta y entrelazarse por encima y por debajo, como vimos en el episodio diez. Ninguna medida libre, ningún ajuste: todo ha salido del lado A B y de un pentágono.
+
+Y si queremos otra lacería, basta cambiar las piezas o su colocación. Con las mismas plantillas de cartón se puede cubrir un panel rectangular, un círculo o la cara de un alminar, adaptando la composición al borde, pieza a pieza. Esa libertad es, probablemente, la mejor explicación de por qué los artesanos usaron algo así.
+
+@@ e24 | lista6 | {"t": "Cinco piezas y una estrella de diez", "items": ["cinco piezas de lados iguales", "ángulos múltiplos de 36°", "líneas a 54° desde cada punto medio", "empalmes garantizados en cada lado", "piezas en los rollos; dos escalas", "cuasiperiódico: casi, y discutido"]}
+Recapitulemos. Las piezas girih son cinco, decágono, pentágono, hexágono alargado, pajarita y rombo, todas con el mismo lado y con ángulos múltiplos de treinta y seis grados. Cada una lleva su trozo de lacería, trazado con una sola regla: dos líneas a cincuenta y cuatro grados desde el punto medio de cada lado.
+
+Como todas cortan sus lados del mismo modo, las líneas empalman siempre, sea cual sea la pieza vecina, y la lacería de diez sale sin red y sin medidas. Los rollos de los artesanos conservan contornos de estas piezas como líneas auxiliares, y al menos uno los usa a dos escalas. Lo que se discute es si eso llevó, a propósito o por casualidad, a un orden cuasiperiódico como el de Penrose.
+
+En el próximo episodio haremos un lazo completo de principio a fin: elegir el tamaño, trazar la red sobre el papel o el muro, los centros y los espejos, borrar lo que sobra, convertir las líneas en cintas, decidir el por encima y por debajo, y colorear.
+
+@@ e25 | fin | {"t": "Próximos episodios", "items": ["Un lazo de principio a fin", "Una máquina que completa lazos"], "desde": 21}
+Gracias por acompañarnos. Hasta el próximo episodio.
