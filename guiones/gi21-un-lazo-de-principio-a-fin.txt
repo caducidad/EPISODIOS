@@ -1,0 +1,161 @@
+@@ e01 | titulo | {"t": "Un lazo de principio a fin", "s": "Geometría islámica · Temporada dos · Episodio veintiuno"}
+Un lazo de principio a fin.
+
+@@ e02 | rotulo | {"t": "Del papel en blanco al lazo de colores", "s": "elegir, medir, trazar la red, generar, prolongar, borrar, convertir en cintas, tejer y colorear"}
+Durante esta temporada hemos aprendido a leer las láminas de Bourgoin: a encontrar su red, sus centros de giro y sus espejos, y a reconocer qué rectas y qué circunferencias generan cada dibujo. Hemos visto también que algunas medidas salen obligadas por la red y que otras quedan libres, a gusto del dibujante. Hoy vamos a hacer algo distinto. En lugar de leer un patrón ya hecho, vamos a construir uno entero, desde el papel en blanco hasta el lazo terminado y coloreado, como si lo fuéramos a llevar a una pared.
+
+El camino tiene nueve pasos, y los iremos dando uno a uno, con el porqué de cada uno. Elegir el patrón y el tamaño de la celda. Trazar la red. Marcar los centros y los espejos. Dibujar la figura que lo genera todo. Prolongar sus líneas. Borrar lo que sobra. Convertir las líneas en cintas. Decidir qué cinta pasa por encima en cada cruce. Y, por último, colorear los huecos. Al final de cada paso diremos qué se puede comprobar para no arrastrar errores al siguiente, que es la manera de trabajar de cualquier taller.
+
+@@ e03 | capitulo | {"n": "Primera parte", "t": "Elegir y medir"}
+Primera parte. Elegir y medir.
+
+@@ e04 | lazo42 | {"fase": "final", "S": [0, 6, 8]}
+El patrón que vamos a construir es el de la lámina cuarenta y dos de Bourgoin, un dibujo de estrellas de ocho puntas sobre una red cuadrada. Lo hemos elegido por tres razones. La primera, que es exacto: en el proyecto de las láminas se comprobó que todas sus medidas salen de la red, sin ningún número tomado a ojo, y que la regla reconstruida cubre la lámina original prácticamente al cien por cien. La segunda, que es sencillo sin ser pobre: cada celda tiene veintiséis vértices y cuarenta tramos, pero todo sale de una sola figura repetida, una estrella dibujada dentro de una circunferencia. Y la tercera, que tiene todo lo que hace falta para aprender el oficio completo: estrellas, cruces, cintas que se tejen y huecos de varias formas para colorear.
+
+Hay además un detalle que lo hace especialmente apropiado. En la lámina impresa, debajo del dibujo, Bourgoin dejó visible una retícula punteada de construcción, con circunferencias. Es decir, él mismo nos enseña el andamio. Eso es lo que vamos a reconstruir hoy, paso a paso, hasta llegar a esta imagen terminada, con sus cintas y sus colores.
+
+@@ e04b | rotulo | {"t": "Un libro de láminas ordenado por redes", "s": "Bourgoin, 1879: los patrones de ocho, juntos, sobre la red cuadrada; la 42 y la 44, a dos láminas de distancia"}
+Recordemos de dónde sale la lámina. Jules Bourgoin, arquitecto francés que vivió y dibujó en El Cairo, publicó en mil ochocientos setenta y nueve Los elementos del arte árabe, con el subtítulo de el trazado de los entrelazos. Es un libro casi sin texto, hecho de láminas, y su gran mérito es el orden: los patrones no están agrupados por monumentos ni por épocas, sino por su geometría, por la red sobre la que se construyen y por el número de puntas de sus estrellas.
+
+Las láminas de los cuarenta, en concreto, reúnen muchos patrones de estrellas de ocho sobre red cuadrada, uno detrás de otro. Pasar sus páginas es como asistir a una clase de variaciones: el mismo punto de partida, la red cuadrada con sus diagonales, y cada lámina saca de ella un dibujo distinto. Por eso la cuarenta y dos es un buen ejemplo para aprender, y por eso, como veremos al borrar, su vecina, la cuarenta y cuatro, resulta estar hecha con las mismas rectas.
+
+Conviene decir también lo que no sabemos. Bourgoin no cuenta de qué edificio copió cada lámina, ni si las redibujó a partir de un modelo o las compuso él mismo siguiendo la tradición. Lo que sí sabemos es que su método de dibujo, la red, las circunferencias y las rectas que las cruzan, es el mismo que vamos a seguir.
+
+@@ e05 | lazo42 | {"fase": "panel", "S": [1, 2, 3, 5, 10, 11]}
+Antes de coger el compás hay que decidir el tamaño de la celda, y esa decisión no depende de la geometría sino de la superficie que vamos a cubrir. Supongamos un panel rectangular, un poco más ancho que alto. El patrón se repite en cuadrados iguales, así que lo primero es decidir cuántas celdas caben a lo ancho y cuántas a lo alto.
+
+La regla práctica es que el borde del panel debe pasar por líneas de simetría del dibujo, no por cualquier sitio. Si el borde cae sobre un espejo, el patrón queda cortado de la misma manera a los dos lados, y el ojo lo percibe como terminado. Si cae en un lugar cualquiera, las estrellas del borde quedan mutiladas de forma distinta a la izquierda y a la derecha, y el panel parece un recorte de algo más grande.
+
+En nuestra red hay espejos de tres clases que veremos enseguida: las líneas de la red, las líneas que pasan por la mitad de cada celda y las diagonales. Las dos primeras sirven para un marco rectangular. Así que la cuenta es sencilla: el ancho del panel tiene que ser un número entero de medias celdas, y el alto también. Por ejemplo, para un panel de ciento veinte centímetros por ochenta, una celda de veinte centímetros da seis celdas por cuatro, con el borde pasando por los centros de las estrellas.
+
+Si queremos que el borde pase por el centro de las estrellas, el número de celdas es entero. Si preferimos que pase por el medio de las celdas, entre estrella y estrella, sobra media celda a cada lado. Las dos opciones son correctas, y cambian mucho el aspecto del borde. Conviene dibujar un trozo pequeño de cada una antes de decidir. Y hay una tercera cuestión, la escala: unas estrellas demasiado pequeñas se convierten, vistas desde lejos, en una textura gris, y unas demasiado grandes no dejan ver la repetición. Una buena referencia es que desde el sitio habitual del espectador quepan en la vista, por lo menos, tres o cuatro estrellas en cada dirección.
+
+@@ e06 | capitulo | {"n": "Segunda parte", "t": "La red, los centros y los espejos"}
+Segunda parte. La red, los centros y los espejos.
+
+@@ e07 | lazo42 | {"fase": "red", "S": [0, 1, 2, 3, 5, 7, 8]}
+Todo empieza con dos rectas perpendiculares. En el papel, la perpendicular se traza con la mediatriz de siempre: dos arcos de la misma abertura desde dos puntos de una recta, y la línea que une sus cruces. En una pared, los albañiles usan desde hace siglos una cuerda con nudos: si se forma un triángulo con lados de tres, cuatro y cinco partes iguales, el ángulo entre los lados de tres y de cuatro es recto, porque nueve más dieciséis son veinticinco.
+
+Con el ángulo recto hecho, se lleva el lado de la celda con el compás a lo largo de las dos rectas, tantas veces como celdas tenga el panel, y por cada marca se trazan paralelas. Aquí está el primer consejo práctico, y quizá el más importante: no conviene llevar la medida de marca en marca, porque cada pequeño error se suma al siguiente. Es mejor llevar desde el origen distancias largas, dos celdas, cuatro celdas, y luego dividir.
+
+Cuando la red está trazada, se comprueba. Las dos diagonales de cualquier rectángulo de celdas tienen que medir lo mismo; si no miden lo mismo, el ángulo no es recto y la red está torcida. Y la diagonal de una celda tiene que ser la raíz de dos veces su lado, un poco más de una vez y cuatro décimas. Si estas dos comprobaciones salen bien, el resto del dibujo saldrá bien, porque todo lo que viene después se apoya en esta red.
+
+@@ e07b | rotulo | {"t": "Del papel a la pared", "s": "una plantilla de la octava parte de la celda, a tamaño real, y la red trazada con cordel"}
+En una obra real, la red no se dibuja con un compás de bolsillo. Para trazar rectas largas sobre un muro o sobre el suelo se usa un cordel tensado, frotado con polvo de color, que se pellizca y se suelta para que deje una línea recta sobre la superficie. Las circunferencias grandes se trazan con un cordel atado a un clavo, que hace de compás. Y para no repetir mil veces la misma construcción, lo práctico es dibujar una sola vez, a tamaño real y con todo cuidado, la octava parte de la celda, el triángulo del que hablaremos enseguida, y convertirla en plantilla.
+
+Una técnica antigua de pintores y decoradores es el estarcido: se pica el contorno del dibujo con una aguja sobre un papel fuerte, se apoya el papel en la pared y se golpea con una muñequilla llena de polvo de carbón, que pasa por los agujeros y deja el dibujo punteado. Volteando la plantilla se obtienen los reflejos, y girándola, las demás copias. Así, la simetría del patrón no solo es una propiedad matemática, sino también un ahorro de trabajo.
+
+@@ e08 | lazo42 | {"fase": "centros", "S": [1, 2, 3, 4, 5, 7, 9]}
+Ahora marcamos los puntos especiales de la red, que son los centros de giro. En cada nudo de la red, donde se cruzan dos rectas, irá el centro de una estrella de ocho puntas. Si giramos el dibujo un cuarto de vuelta alrededor de un nudo, coincide consigo mismo, así que es un centro de orden cuatro.
+
+En el centro de cada celda hay otro centro de orden cuatro, distinto del primero, porque allí el dibujo no es una estrella de ocho sino una figura más pequeña, una estrellita de cuatro puntas, como veremos. Y en el punto medio de cada lado de la celda hay un centro de orden dos: si giramos media vuelta alrededor de él, el dibujo coincide consigo mismo.
+
+Después, los espejos. Son de tres familias: las propias líneas de la red, las líneas que pasan por la mitad de las celdas, paralelas a las anteriores, y las diagonales, en las dos direcciones. Es la simetría que los cristalógrafos llaman pe cuatro eme, la de un tablero de ajedrez sin colores.
+
+Estos espejos dividen cada celda en ocho triángulos iguales. Cada triángulo tiene un vértice en un nudo, otro en el punto medio de un lado y otro en el centro de la celda. Esto tiene una consecuencia práctica enorme: basta dibujar bien uno de esos triángulos, que es la octava parte de una celda, y todo lo demás sale reflejándolo. Si algún trazo no respeta los espejos, es un error, y se ve enseguida.
+
+@@ e09 | capitulo | {"n": "Tercera parte", "t": "La figura que lo genera todo"}
+Tercera parte. La figura que lo genera todo.
+
+@@ e10 | lazo42 | {"fase": "generar", "S": [0, 2, 4, 5, 7, 11, 12, 16]}
+Pinchamos el compás en un nudo de la red y lo abrimos hasta el punto medio de un lado de la celda, es decir, a media celda. Trazamos la circunferencia. Pasa por los cuatro puntos medios que rodean al nudo, y en cada uno de ellos toca a la circunferencia del nudo vecino, que tiene el mismo radio. Repetimos en todos los nudos, y la red queda cubierta de circunferencias que se tocan de dos en dos, como monedas iguales puestas en cuadrícula.
+
+Ahora dividimos cada circunferencia en ocho partes iguales. Cuatro puntos ya los tenemos: son los puntos medios, donde la circunferencia corta las líneas de la red. Los otros cuatro están donde la circunferencia corta las diagonales de las celdas, que ya trazamos como espejos. No hace falta medir ningún ángulo: la red y sus diagonales dividen la vuelta en ocho partes de cuarenta y cinco grados.
+
+Y ahora, el gesto principal. Unimos cada uno de los ocho puntos con el que está tres lugares más allá, saltándonos dos. Desde el punto medio de la derecha, por ejemplo, vamos al tercer punto contando hacia arriba, y al tercero contando hacia abajo. Al recorrer los ocho puntos así, sin levantar el lápiz, sale una estrella de ocho puntas muy afilada, que los matemáticos escriben como ocho tercios: ocho puntos, unidos de tres en tres.
+
+¿Por qué de tres en tres, y no de dos en dos? Si uniéramos cada punto con el segundo, saldrían dos cuadrados cruzados, una estrella más gruesa y con ángulos rectos. Con el salto de tres, cada lado de la estrella forma con la red un ángulo de veintidós grados y medio, la mitad de cuarenta y cinco. Ese es el ángulo que da carácter a todo el patrón. Desde ahora, todas las rectas que dibujemos irán en direcciones múltiplos de veintidós grados y medio, y ninguna en otra dirección.
+
+Merece la pena fijarse en un detalle. Las rectas que salen de un punto medio, al cruzarlo, entran en la circunferencia vecina, y allí son exactamente lados de la estrella vecina. Cada recta de este tipo es un lado de dos estrellas a la vez. Es la primera señal de que el dibujo va a encajar solo.
+
+@@ e11 | lazo42 | {"fase": "prolongar", "S": [0, 2, 5, 6, 9, 12, 17]}
+Las rectas que salen de los puntos de las diagonales no tienen esa suerte: al salir de su circunferencia, no caen dentro de ninguna otra. Hay que prolongarlas a mano, con la regla, hasta que encuentren algo. Y lo que encuentran es el espejo que pasa por la mitad de la celda, la línea que separa una estrella de su vecina. Allí, cada recta se cruza con su reflejo, que viene del otro lado.
+
+El punto de encuentro no hay que medirlo, porque lo fija la propia construcción, pero se puede calcular para comprobar. Si la celda mide uno, el cruce queda en el espejo a una distancia de raíz de dos menos uno del eje de la estrella, unas cuarenta y una centésimas de celda. Cuatro de esos cruces, alrededor del centro de cada celda, dibujan la estrellita de cuatro puntas que anunciábamos.
+
+Hay también un número que conviene conocer para comprobar el centro de cada estrella. Las rectas de la estrella de ocho tercios se cruzan entre sí muchas veces cerca del centro. Los primeros cruces sobre los espejos quedan a raíz de dos menos uno, partido por dos, unas veintiuna centésimas de celda del nudo. Si al medir con el compás sale otra cosa, alguna recta está mal trazada.
+
+Estos dos números no son casuales, y vale la pena ver de dónde salen. Las rectas de la estrella van a veintidós grados y medio de la red, y la tangente de veintidós grados y medio, la pendiente de esas rectas, es exactamente raíz de dos menos uno. La recta que prolongamos hasta el espejo sale, en realidad, del punto medio del lado opuesto de la circunferencia, a media celda por el otro lado del nudo; recorre una celda entera en horizontal hasta llegar al espejo, y en ese recorrido sube raíz de dos menos uno. Del mismo modo, la recta que baja desde el punto medio de arriba recorre media celda en vertical hasta el eje horizontal, y en ese recorrido se desplaza de lado raíz de dos menos uno, partido por dos. Todo el patrón está hecho con el cuadrado, su diagonal y la mitad de cuarenta y cinco grados.
+
+Y aquí viene la comprobación más bonita de todas. En el proyecto de las láminas se tomaron los cuarenta tramos de la regla, uno por uno, y se comprobó si cada tramo cae sobre alguna de las rectas de las estrellas de ocho tercios de los nudos. Caen todos. No hay ni una sola recta que venga de otra parte. Toda la lámina cuarenta y dos es una sola figura, la estrella de ocho tercios inscrita en una circunferencia de media celda, repetida en cada nudo, prolongada y recortada.
+
+@@ e12 | capitulo | {"n": "Cuarta parte", "t": "Borrar lo que sobra"}
+Cuarta parte. Borrar lo que sobra.
+
+@@ e13 | lazo42 | {"fase": "borrar", "S": [0, 2, 3, 4, 8, 9, 10, 11, 13]}
+Tenemos ahora un enjambre de rectas, mucho más de lo que se ve en la lámina. Hay que borrar, y borrar con criterio. La regla de la lámina cuarenta y dos se puede decir en una frase: cada recta se sigue desde la punta de la estrella hacia dentro hasta que toca el primer espejo que pasa por el centro de la estrella, y allí se detiene, porque se encuentra con su reflejo. Hacia fuera, las rectas que prolongamos se detienen en el espejo de la mitad de la celda, donde ya se cruzan con su pareja.
+
+Todo lo que queda más allá de esos espejos se borra. En el centro de cada estrella desaparece el nudo de rectas que se cruzaban una y otra vez, y queda una estrella de ocho puntas más pequeña y más ancha, con las puntas a unas veintisiete centésimas de celda y los entrantes a unas veintiuna. Las ocho puntas largas de la estrella de ocho tercios siguen ahí, pero ahora se leen como cintas que salen de la estrella hacia fuera.
+
+Si contamos los huecos que quedan en una celda, salen catorce. Una estrella de ocho puntas alrededor de cada nudo. Una estrellita de cuatro puntas en el centro de la celda. Cuatro hexágonos entre una y otra. Y ocho cuadriláteros pequeños con forma de cometa, simétricos respecto a un espejo. Solo cuatro formas distintas, repetidas, que es lo que hace que el patrón se lea de un vistazo.
+
+Antes de seguir, otra comprobación sencilla: en cada vértice que ha quedado deben juntarse dos tramos o cuatro, nunca tres ni uno. Un vértice con un solo tramo es un cabo suelto, una recta que no se borró hasta el final o que se borró de más. Un vértice con tres tramos significa que una recta termina contra otra, formando una te, y en lacería eso no puede ocurrir. En la lámina cuarenta y dos, por celda, hay veintiséis vértices: doce esquinas con dos tramos y catorce cruces con cuatro. Y la cuenta cuadra: doce por dos más catorce por cuatro son ochenta extremos de tramo, es decir, cuarenta tramos, los mismos que tiene la regla.
+
+@@ e14 | lazo42 | {"fase": "variante", "S": [0, 2, 4]}
+Lo interesante es que borrar es una decisión del dibujante, y no la única posible. En el proyecto de las láminas se descubrió que la lámina cuarenta y cuatro, que en el libro está dos láminas más allá, va exactamente sobre las mismas rectas que la cuarenta y dos. La retícula de construcción es idéntica. Lo único que cambia es qué tramos se conservan y cuáles se borran.
+
+En la cuarenta y cuatro, Bourgoin conserva otros trozos de las mismas rectas, y aparecen octógonos y estrellas de ocho de otro aspecto, con un solo valor nuevo, un vértice en el espejo de la mitad de la celda, a dos menos raíz de dos, partido por dos, unas veintinueve centésimas de celda. Es una lección importante para quien dibuja: una misma red de construcción guarda varios patrones dentro, y el oficio consiste también en saber cuál sacar a la luz. Por eso conviene trazar la construcción con lápiz suave y no borrar nada hasta tener decidido el patrón entero.
+
+@@ e15 | capitulo | {"n": "Quinta parte", "t": "Cintas, cruces y color"}
+Quinta parte. Cintas, cruces y color.
+
+@@ e16 | lazo42 | {"fase": "cintas", "S": [0, 2, 4, 5, 8, 10]}
+Hasta aquí tenemos un dibujo de líneas. El lazo propiamente dicho empieza cuando cada línea se convierte en una cinta con dos bordes. La manera más sencilla es trazar, a cada lado de cada tramo, una paralela a la misma distancia. Esa distancia es la mitad del ancho de la cinta, y conviene que sea pequeña comparada con los huecos más estrechos del dibujo, porque si no, las cometas, que son los huecos más pequeños, desaparecerían tapadas por las cintas.
+
+En los vértices de dos tramos, las paralelas de un tramo se cortan con las del siguiente y forman la esquina de la cinta, que dobla sin interrumpirse. En los cruces de cuatro tramos pasa otra cosa: las dos cintas se atraviesan rectas, sin doblar. Esta es la regla de oro de la lacería, que se repite en todos los manuales: en un cruce, las cintas siguen rectas; solo doblan en las esquinas. En nuestra animación, el ancho de la cinta es de unas cuatro centésimas de celda, lo bastante estrecho para que las cometas, que miden unas veintinueve centésimas de punta a punta, se sigan viendo bien.
+
+Si seguimos una cinta con el dedo, siempre recto en los cruces y doblando en las esquinas, descubrimos algo inesperado en este patrón. No hay ningún lazo cerrado. Cada cinta es una línea quebrada, en zigzag, que atraviesa todo el panel de lado a lado sin volver nunca sobre sí misma. Hay cintas horizontales, cintas verticales y cintas en las dos diagonales, con dos formas distintas de zigzag: uno más corto para las horizontales y verticales, y otro más amplio para las diagonales.
+
+Esto encaja con una observación de los matemáticos Branko Grünbaum y Geoffrey Shephard, que en mil novecientos noventa y dos estudiaron los entrelazados de la colección de Bourgoin. Encontraron que la mayoría de estos patrones están hechos con cintas todas iguales, o con solo dos formas de cinta. Y proponían esa economía como una explicación de que estos patrones se repitan tanto en el arte islámico.
+
+@@ e17 | lazo42 | {"fase": "encima", "S": [0, 3, 4, 10, 13]}
+Falta decidir, en cada cruce, qué cinta pasa por encima. En la inmensa mayoría de los entrelazados islámicos, y así lo señalan también Grünbaum y Shephard, la regla es alternar: si sigues una cinta, pasa por encima en un cruce, por debajo en el siguiente, otra vez por encima, y así siempre.
+
+Lo sorprendente es que basta decidir un solo cruce. Elegimos uno cualquiera y decimos que allí la cinta horizontal pasa por encima. Al seguir esa cinta, el cruce siguiente tiene que ser por debajo; al seguir la otra cinta de ese cruce, el siguiente vuelve a ser por encima, y la decisión se propaga por todo el panel sin dejar ningún cruce libre. Con la otra elección inicial sale el mismo tejido visto desde el otro lado.
+
+¿Y si en algún sitio no cuadra? No puede pasar, y la razón es un resultado conocido de la teoría de nudos: cualquier dibujo de líneas que se cruzan de dos en dos, sin cabos sueltos, se puede tejer alternando sin contradicciones. Por eso era tan importante la comprobación de antes, la de los vértices con dos o cuatro tramos. Si hubiera un vértice con tres, la alternancia se rompería allí.
+
+En la práctica, en el papel, se marca cada cruce con una pequeña señal antes de pintar, y se recorren las cintas una a una comprobando que alternan. Después se borran, en cada cruce, los dos trocitos del borde de la cinta que pasa por debajo, y el tejido aparece.
+
+Hay una comprobación visual muy rápida para el tejido terminado. En un entrelazado alterno bien hecho, alrededor de cualquier hueco las cintas se van turnando: una pasa por encima del borde del hueco, la siguiente por debajo, y así. Si en algún hueco dos cintas seguidas pasan las dos por encima, hay un error, y suele estar en el cruce que separa a esas dos cintas. Es mucho más fácil encontrarlo así, hueco a hueco, que recorriendo cintas larguísimas.
+
+@@ e18 | lazo42 | {"fase": "color", "S": [0, 2, 3, 7, 10]}
+El último paso es el color. Aquí hay una propiedad geométrica muy útil. Como en cada vértice del dibujo se juntan dos o cuatro tramos, un número par, los huecos se pueden pintar con solo dos colores, como las casillas de un tablero de ajedrez, sin que dos huecos del mismo color compartan nunca un lado. La razón es fácil de ver: si damos una vuelta alrededor de un vértice, cruzamos un tramo tras otro, y cada vez cambiamos de color; con un número par de tramos, al terminar la vuelta volvemos al color de partida, y nunca hay conflicto. Con un vértice de tres tramos, en cambio, la vuelta terminaría en el color equivocado. En la lámina cuarenta y dos el reparto es este: las estrellas de ocho y los hexágonos de un color, y las cometas y las estrellitas de cuatro puntas del otro.
+
+Pero los artesanos casi nunca se limitaban a dos colores. Lo habitual es dar a cada forma su propio color, de manera que todas las estrellas de ocho vayan iguales, todos los hexágonos iguales, y así sucesivamente. El color subraya entonces la repetición, y el ojo encuentra enseguida la celda. En nuestro caso, con cuatro formas, bastan cuatro colores, y las cintas, en un tono claro, separan unos de otros.
+
+En los alicatados nazaríes de la Alhambra, los análisis de los vidriados encuentran sobre todo blanco, azul, verde turquesa, negro y el color de la miel, que en los textos se llama melado. Algunos paramentos, como la fachada del palacio de Comares, se conformaban con una gama muy austera, negro, verde y azul. Y algunos investigadores advierten de que la imagen que tenemos hoy, con mucho blanco y azul, puede no reflejar los colores originales, que el tiempo ha ido cambiando.
+
+Para nuestro panel elegimos una gama inspirada en esa paleta, adaptada a la noche estrellada de la serie: azul profundo para las estrellas de ocho, verde para los hexágonos, melado para las cometas y un rojo oscuro para las estrellitas de cuatro. Pero cualquier otra elección es válida, siempre que formas iguales lleven colores iguales.
+
+@@ e19 | capitulo | {"n": "Sexta parte", "t": "En el taller y en la obra"}
+Sexta parte. En el taller y en la obra.
+
+@@ e20 | fecha | {"a": "1633", "t": "Diego López de Arenas, alarife de Sevilla", "s": "«Breve compendio de la carpintería de lo blanco»: el lazo trazado con cartabones"}
+Lo que hemos hecho con compás y regla tiene una larga tradición escrita también en castellano. En mil seiscientos treinta y tres se imprimió en Sevilla el Breve compendio de la carpintería de lo blanco y tratado de alarifes, de Diego López de Arenas, alarife de la ciudad. Se reeditó en mil setecientos veintisiete, en mil ochocientos sesenta y siete y en mil novecientos doce, y se conservan manuscritos anteriores, de mil seiscientos diecinueve y mil seiscientos veintiséis.
+
+La carpintería de lo blanco es la de los techos de madera con lazo, las armaduras de tradición mudéjar. Sus carpinteros no trazaban con compás sobre el papel, sino con cartabones, unas plantillas de madera con los ángulos del lazo, que López de Arenas enseña a obtener con un dibujo a tamaño real llamado montea. Con los cartabones se trazaba a la vez el lazo y la estructura del techo. La idea de fondo es la misma que la nuestra: unos pocos ángulos fijos, sacados de la división de la circunferencia, y todo lo demás derivado de ellos.
+
+@@ e21 | rotulo | {"t": "En Fez, piezas cortadas a mano y montadas boca abajo", "s": "el alicatado se corta pieza a pieza de baldosas vidriadas y se monta del revés sobre el suelo"}
+En el otro extremo del oficio está el alicatado, el mosaico de piezas cortadas que en Marruecos se llama zellij. La palabra alicatado viene del árabe y se relaciona con la idea de cortar. En los talleres de Fez, los maestros cortan cada pieza de una baldosa vidriada de un solo color con un martillo de filo, que se suele transcribir como menqach, trabajando en buena parte a ojo y de memoria.
+
+Según un reportaje de la revista Aramco World, las piezas se colocan boca abajo sobre el suelo, siguiendo el dibujo geométrico de memoria, hasta formar paneles que pueden pasar de tres metros. Después se cubre el reverso con yeso y, cuando seca, se levanta el panel con cuidado y aparece el dibujo por el lado bueno. Es decir, el artesano compone el lazo al revés, sin verlo, y solo ve el resultado al final. Lo que nosotros hemos hecho como dibujo, ellos lo llevan en la cabeza y en la mano, después de muchos años de aprendizaje.
+
+Los historiadores del oficio en Marruecos hablan de métodos tradicionales de trazado con nombres propios, y en los dos casos se trata de lo mismo que hemos hecho hoy: partir de una circunferencia dividida y de una red, y derivar todo lo demás con regla y compás.
+
+@@ e22 | lista | {"t": "Consejos de compás y regla", "items": ["lápiz duro y fino, compás que no ceda", "distancias largas desde el origen", "comprobar diagonales y medidas clave", "borrar solo con el patrón decidido", "dos o cuatro tramos en cada vértice"], "S": [1, 3, 5, 6, 7]}
+Para terminar, unos consejos de compás y regla que se repiten en los manuales y que hemos ido usando a lo largo de la temporada. El primero, el material: un lápiz duro y bien afilado para la construcción, porque una línea gruesa ya es un error de medio milímetro, y un compás que no ceda al apretar, mejor con tornillo de ajuste. Pinchar con suavidad, siempre en el cruce exacto, y sin agrandar el agujero, que luego desvía la aguja.
+
+El segundo consejo ya lo dijimos: llevar las distancias largas desde el origen, y no de marca en marca, para que los errores no se acumulen. Y prolongar las rectas más allá de lo necesario, porque una recta corta trazada entre dos puntos cercanos tuerce mucho su dirección con un error pequeño.
+
+El tercero, comprobar en cada paso con una medida que sabemos de antemano: las diagonales iguales de la red, la diagonal de la celda, las veintiuna centésimas de los primeros cruces, las cuarenta y una de los cruces en el espejo. El cuarto, no borrar nada hasta tener el patrón entero decidido, porque la misma construcción esconde otros dibujos. Y el quinto, el control final: en cada vértice, dos tramos o cuatro, nunca uno ni tres.
+
+A estos cinco se puede añadir uno más, que es casi una actitud. Cuando una medida no sale, la tentación es corregirla a ojo, desplazando un poco una recta hasta que parezca bien. Es mejor volver atrás, encontrar el paso donde se torció y rehacerlo desde ahí, porque en un patrón exacto cada error pequeño se repite en todas las celdas y acaba siendo visible desde lejos. Lo que hemos aprendido durante la temporada es precisamente esto: en las láminas exactas, todo cae en su sitio solo, y si algo no cae, es una pista de que nos hemos equivocado nosotros.
+
+@@ e23 | lista6 | {"t": "Un lazo de principio a fin", "items": ["el borde, por los espejos", "red cuadrada y diagonales", "circunferencias de media celda", "estrellas de ocho tercios", "prolongar hasta el espejo y borrar", "cintas, alternancia y color"]}
+Recapitulemos. Elegimos la lámina cuarenta y dos por ser exacta y completa, y decidimos el tamaño de la celda para que el borde del panel pasara por espejos. Trazamos la red cuadrada, comprobando las diagonales, y marcamos los centros de orden cuatro y de orden dos y las tres familias de espejos. En cada nudo dibujamos una circunferencia de media celda, la dividimos en ocho con la red y sus diagonales, y unimos los puntos de tres en tres: la estrella de ocho tercios, cuyas rectas generan toda la lámina.
+
+Prolongamos las rectas hasta el espejo de la mitad de la celda y borramos lo que sobra, con una regla de una sola frase. Convertimos las líneas en cintas que siguen rectas en los cruces, descubrimos que todas son zigzags infinitos sin ningún lazo cerrado, las tejimos alternando a partir de una sola decisión y pintamos los huecos, con dos colores como un tablero o con un color para cada forma.
+
+@@ e24 | fin | {"t": "Próximo episodio", "items": ["Una máquina que completa lazos"], "desde": 22}
+En el próximo episodio cambiaremos de herramienta. Veremos qué puede y qué no puede hacer hoy la inteligencia artificial con la lacería, a partir de un trabajo reciente de la Universidad de Bradford: una red neuronal que completa patrones desde unos pocos puntos. Y lo compararemos con lo que hemos hecho durante esta temporada, la reconstrucción exacta, con regla y compás, de las láminas históricas. Gracias por acompañarnos. Hasta el próximo episodio.

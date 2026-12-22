@@ -1335,9 +1335,51 @@
               "id": "gi21",
               "titulo": "Un lazo de principio a fin",
               "descripcion": "Ejercicio práctico completo con uno de los patrones más representativos de los analizados (elegido por ser claro y exacto, por ejemplo uno de estrellas de ocho o de doce): elegir el tamaño de la celda, trazar la red sobre el papel o el muro, los centros y los espejos, las circunferencias y rectas generadoras, borrar lo que sobra, convertir las líneas en cintas, decidir el por encima y por debajo, y colorear. Con los consejos prácticos del compás y de la regla que ha ido reuniendo el proyecto.",
-              "estado": "pendiente",
+              "estado": "publicado",
               "formato": "video",
-              "estilo": "animado"
+              "estilo": "animado",
+              "archivo": "https://caducidad.github.io/EPISODIOS_2/media/gi21-un-lazo-de-principio-a-fin.mp4",
+              "guion": "guiones/gi21-un-lazo-de-principio-a-fin.txt",
+              "duracion": "31 min",
+              "fecha": "2026-12-22",
+              "fuentes": [
+                {
+                  "titulo": "Jules Bourgoin, Les Éléments de l'art arabe: le trait des entrelacs (1879), ficha de la Biblioteca del Met",
+                  "url": "https://www.metmuseum.org/art/collection/search/368303"
+                },
+                {
+                  "titulo": "B. Grünbaum y G. C. Shephard, Interlace Patterns in Islamic and Moorish Art, Leonardo 25 (1992)",
+                  "url": "https://faculty.washington.edu/moishe/branko/BG187%20Interlace%20patterns.pdf"
+                },
+                {
+                  "titulo": "Girih strapwork: las cintas no doblan en los cruces (Bridges 2025)",
+                  "url": "https://archive.bridgesmathart.org/2025/bridges2025-61.pdf"
+                },
+                {
+                  "titulo": "La carpintería de lo blanco y el tratado de López de Arenas (Revista Arquitectura, 1932)",
+                  "url": "https://www.coam.org/media/Default%20Files/fundacion/biblioteca/revista-arquitectura-100/1932-1936/docs/revista-articulos/revista-arquitectura-1932-n161-162-pag265-302.pdf"
+                },
+                {
+                  "titulo": "La carpintería de lo blanco en ejemplos granadinos (Universidad de Granada, 2015), muestra",
+                  "url": "https://editorial.ugr.es/media/ugr/files/sample-138451.pdf"
+                },
+                {
+                  "titulo": "M. E. Díez Jorge, Los alicatados de la Alhambra (Universidad de Granada)",
+                  "url": "https://digibug.ugr.es/bitstream/handle/10481/32738/DiezJorge_AlicatadosAlhambra.pdf?sequence=1"
+                },
+                {
+                  "titulo": "Archaeometric analysis of Nasrid glazed architectural ceramics, Boletín de la Sociedad Española de Cerámica y Vidrio",
+                  "url": "https://www.elsevier.es/en-revista-boletin-sociedad-espanola-ceramica-vidrio-26-articulo-archaeometric-analysis-nasrid-glazed-architectural-S0366317525000639"
+                },
+                {
+                  "titulo": "AramcoWorld: FirstLook, Zillij in Fez (2024)",
+                  "url": "https://www.aramcoworld.com/articles/2024/firstlook-zillij-in-fez"
+                },
+                {
+                  "titulo": "AramcoWorld: Zillij in Fez (2001)",
+                  "url": "https://archive.aramcoworld.com/issue/200103/zillij.in.fez.htm"
+                }
+              ]
             },
             {
               "id": "gi22",

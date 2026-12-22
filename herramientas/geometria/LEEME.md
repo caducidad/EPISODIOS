@@ -127,6 +127,15 @@ y el **compás** dibujado en azul tenue. Las construcciones se dibujan mientras 
   número de oro; el decágono en una circunferencia de radio el número de oro, el rombo, el hexágono y la pajarita
   caminando con giros de 108° y 36°; líneas, montar alrededor de un decágono y borrar). Los rellenos de las piezas se
   suman al halo: colores muy oscuros (`RELL`).
+- `animar_gi21.py`: tipo `lazo42` de gi21 (un lazo de principio a fin), con `{"fase": ...}`: la lámina 42 de Bourgoin
+  construida entera y exacta (cinco aristas generadoras con valores en raíz de 2, copiadas por p4m: `tramos42`),
+  desde el tamaño de la celda (`panel`), la red (`red`), los centros y espejos (`centros`), las circunferencias de
+  media celda y la estrella {8/3} (`generar`), las rectas prolongadas hasta el espejo de la mitad de la celda
+  (`prolongar`) y la regla de borrar (`borrar`), con la 44 sobre las mismas rectas (`variante`), hasta las cintas
+  (`cintas`: `hebras` sigue recto en los cruces y dobla en las esquinas; en la 42 todas son zigzags infinitos), el por
+  encima y por debajo alternado desde un cruce (`encima`, `tejido`) y los huecos coloreados con shapely (`color`,
+  `final`: dos colores como un tablero o uno por forma). Los rellenos y las cajas de los rótulos van en la banda
+  (`poner`, `caja_negra`), porque las capas de líneas se suman y no tapan.
 - `teselados.py`: los once teselados de Kepler, el de ladrillos y sus duales, calculados desde los vértices (las
   aristas son los pares a distancia 1 y las caras salen recorriendo el grafo plano).
 - `tiempos.py`: después de `narrar.py`, da el instante en que empieza cada frase, para sincronizar.
