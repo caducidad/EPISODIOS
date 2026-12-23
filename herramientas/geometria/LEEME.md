@@ -136,6 +136,11 @@ y el **compás** dibujado en azul tenue. Las construcciones se dibujan mientras 
   encima y por debajo alternado desde un cruce (`encima`, `tejido`) y los huecos coloreados con shapely (`color`,
   `final`: dos colores como un tablero o uno por forma). Los rellenos y las cajas de los rótulos van en la banda
   (`poner`, `caja_negra`), porque las capas de líneas se suman y no tapan.
+- `animar_gi22.py`: tipo `maquina` de gi22 (una máquina que completa lazos), con diecisiete fases (ver su cabecera):
+  completar desde pocos puntos, el andamio de líneas candidatas, las órbitas de giro, cobertura y precisión, la prueba
+  casera, un fragmento común a las láminas 42 y 44, el tejido al azar frente al alternado y el recuento de reglas.
+  Los casos y cifras de la prueba casera los calcula `rosetas_red.py` (torch, unos 10 s, semilla fija), que escribe
+  `casos_gi22.json`.
 - `teselados.py`: los once teselados de Kepler, el de ladrillos y sus duales, calculados desde los vértices (las
   aristas son los pares a distancia 1 y las caras salen recorriendo el grafo plano).
 - `tiempos.py`: después de `narrar.py`, da el instante en que empieza cada frase, para sincronizar.

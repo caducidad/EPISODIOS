@@ -1385,9 +1385,51 @@
               "id": "gi22",
               "titulo": "Una máquina que completa lazos",
               "descripcion": "Qué puede y qué no puede hacer hoy la inteligencia artificial con la lacería, a partir del preprint de Hassan Ugail e Irfan Mehmood (Universidad de Bradford, julio de 2026, arXiv 2607.02573): una red neuronal completa patrones desde unos pocos puntos con la simetría de giro garantizada por construcción, pero solo con patrones sintéticos, sin espejos ni grupos del plano y con el entrelazado como simple dibujo. Contrastarlo con la reconstrucción exacta de láminas históricas y con el uso de la IA como ayudante para construir herramientas, no para generar imágenes.",
-              "estado": "pendiente",
+              "estado": "publicado",
               "formato": "video",
-              "estilo": "animado"
+              "estilo": "animado",
+              "archivo": "https://caducidad.github.io/EPISODIOS_2/media/gi22-una-maquina-que-completa-lazos.mp4",
+              "guion": "guiones/gi22-una-maquina-que-completa-lazos.txt",
+              "duracion": "32 min",
+              "fecha": "2026-12-23",
+              "fuentes": [
+                {
+                  "titulo": "H. Ugail e I. Mehmood, Symmetry-Structured Neural Completion of Islamic Geometric Patterns from Sparse Control Geometry (preprint, 2026)",
+                  "url": "https://arxiv.org/abs/2607.02573"
+                },
+                {
+                  "titulo": "Código de la red de Bradford",
+                  "url": "https://github.com/ugail/Neural-Completion-of-Islamic-Geometric-Patterns"
+                },
+                {
+                  "titulo": "Text-to-Image Diffusion Models Cannot Count, and Prompt Refinement Cannot Help (preprint, 2025)",
+                  "url": "https://arxiv.org/abs/2503.06884"
+                },
+                {
+                  "titulo": "A. F. Ashour y W. Rashdan, Heritage-Aware Generative AI Workflow for Islamic Geometry in Interiors, Heritage 8 (2025)",
+                  "url": "https://www.mdpi.com/2571-9408/8/11/486"
+                },
+                {
+                  "titulo": "Planar Symmetric Pattern Generation (preprint, 2026)",
+                  "url": "https://arxiv.org/abs/2606.02073"
+                },
+                {
+                  "titulo": "Solving olympiad geometry without human demonstrations (AlphaGeometry), Nature 625 (2024)",
+                  "url": "https://www.nature.com/articles/s41586-023-06747-5.pdf"
+                },
+                {
+                  "titulo": "C. S. Kaplan, el programa Taprats y el método de Hankin, Bridges 2000",
+                  "url": "https://cs.uwaterloo.ca/~csk/publications/Papers/kaplan_2000.pdf"
+                },
+                {
+                  "titulo": "C. S. Kaplan y D. Salesin, Islamic Star Patterns in Absolute Geometry (Najm, 2004)",
+                  "url": "https://cs.uwaterloo.ca/~csk/publications/Papers/kaplan_salesin_2004_b.pdf"
+                },
+                {
+                  "titulo": "CADSmith: programas que construyen piezas y un motor geométrico que las mide (preprint, 2026)",
+                  "url": "https://arxiv.org/abs/2603.26512"
+                }
+              ]
             }
           ],
           "nota": "Detallada el 11-12-2026 a partir de lo aprendido en el proyecto GEOMISLAM (repositorio privado caducidad/GEOMISLAM, en /home/user/geomislam; si no está, clonarlo con --depth 1): antes de escribir cada episodio, leer docs/estado.md y, de reglas/bourgoin/, METODO.md, BITACORA.md (el «Diagnóstico rápido» y la sección de cada lámina que se cite) y ESTADO.md, porque el proyecto avanza cada noche. Permitido por el autor (11-12-2026): usar las reglas exactas (reglas/bourgoin/reglas/*.json, especificaciones y los parámetros del Taller) para dibujar las animaciones, citar láminas por número y nombrar monumentos con fuentes. Los escaneos de Bourgoin (dominio público, en GEOMISLAM: Láminas-Les_Elements_de_l_Art_Arabe-Bourgoin/) se pueden enseñar, pero con mesura y con un fin didáctico: unos segundos para ver cómo es la lámina original o comparar la lámina con la regla superpuesta (sobre todo en «Leer una lámina»); el peso de cada episodio lo llevan los dibujos redibujados y construidos paso a paso, que explican mejor lo aprendido (preferencia del autor, 11-12-2026). Enfoque práctico siempre que proceda: construir en pantalla, paso a paso y con el porqué de cada paso, cómo se llega al patrón con regla y compás desde la red (trazar la red, los centros, las circunferencias y rectas generadoras, los cruces que fijan cada medida, qué se borra y qué queda), como si el oyente lo fuera a trazar; cuando una medida de la regla no tenga construcción conocida, decirlo y enseñar cómo se llevaría con el compás. Elegir para los ejercicios los patrones más representativos y más distintos entre sí, y comprobar cada construcción con la regla exacta antes de animarla. También caben diseños del Taller de Lacería que no son de Bourgoin (mosaicos clásicos con polígonos en contacto, piezas girih, medallones), diciendo siempre de dónde sale cada uno. El Taller se desarrolló con ayuda de una IA, pero sus láminas no usan IA generativa de imágenes. Investigar en internet lo histórico (Bourgoin, sus viajes, su obra, los monumentos) y contrastar las cifras del proyecto con su estado del día."

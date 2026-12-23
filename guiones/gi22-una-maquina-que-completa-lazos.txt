@@ -1,0 +1,193 @@
+@@ e01 | titulo | {"t": "Una máquina que completa lazos", "s": "Geometría islámica · Temporada dos · Episodio veintidós"}
+Una máquina que completa lazos.
+
+@@ e02 | rotulo | {"t": "¿Puede terminarlo una máquina?", "s": "unos pocos puntos, una red neuronal y una regla que no se aprende: se impone"}
+Imaginemos un panel antiguo del que solo queda un trozo. Se ven unas cuantas puntas de estrella, algún cruce, el arranque de una cinta, y todo lo demás se ha perdido. Un artesano con oficio mira ese resto y termina el dibujo, porque sabe cómo se construyen estos patrones. La pregunta de hoy es si una máquina puede hacer lo mismo, y sobre todo qué significa que lo haga bien.
+
+No es una pregunta teórica. En el verano de dos mil veintiséis, dos investigadores de la Universidad de Bradford, en Inglaterra, Hassan Ugail e Irfan Mehmood, publicaron un trabajo sobre una red neuronal que completa patrones geométricos islámicos a partir de unos pocos puntos. Es todavía un preprint, es decir, un artículo que se difunde antes de pasar la revisión de otros especialistas. Nos sirve muy bien para cerrar esta temporada, porque lo que consigue y lo que deja pendiente tienen mucho que ver con todo lo que hemos aprendido.
+
+@@ e03 | capitulo | {"n": "Primera parte", "t": "Dibujar no es lo mismo que construir"}
+Primera parte. Dibujar no es lo mismo que construir.
+
+@@ e04 | maquina | {"fase": "completar", "S": [1, 2, 4, 5]}
+Empecemos por ver el problema con nuestros propios ojos. Aquí hay ocho puntos sobre una circunferencia, y un centro. Son muy pocos datos, pero ya dicen algo importante: que la figura tiene ocho partes iguales, y que lo que haya en una de ellas se repetirá en las otras siete.
+
+Con esos mismos ocho puntos se pueden dibujar figuras distintas. Si los unimos de dos en dos salen dos cuadrados cruzados, y si los unimos de tres en tres sale la estrella con la que construimos la lámina cuarenta y dos en el episodio anterior. Completar un patrón, por tanto, no es rellenar huecos sin más. Es elegir, entre todas las figuras que encajan con lo que se ve, la que tiene sentido, y después dibujarla sin faltar a la regla que la gobierna.
+
+@@ e05 | maquina | {"fase": "pixeles", "S": [1, 3, 4, 6, 8]}
+La inteligencia artificial más conocida hoy es la que genera imágenes a partir de una frase. Si le pedimos un mosaico de estrellas, nos devolverá en unos segundos algo vistoso, con brillos, con sombras y hasta con las grietas del barniz. A primera vista convence. Pero conviene acercarse y contar.
+
+Lo que vemos ahora no lo ha hecho ninguno de esos programas: es una recreación nuestra, dibujada a propósito, del tipo de fallo que hay que buscar. En esta fila de estrellas, casi todas tienen ocho puntas, pero una tiene nueve y otra tiene siete. Los ángulos cambian un poco de una a otra. Y hay una línea que entra por un lado del cruce y sale por el otro ligeramente desplazada.
+
+La razón es la manera de trabajar. Un generador de imágenes no maneja rectas, ni puntos, ni giros: maneja píxeles, y ha aprendido qué píxeles suelen ir juntos. Cada estrella le sale parecida a una estrella, pero en ninguna parte del programa está escrito que tenga que tener exactamente ocho puntas, ni que la de la izquierda deba ser idéntica a la de la derecha.
+
+@@ e06 | rotulo | {"t": "Contar también es difícil", "s": "un estudio de 2025 pidió a los generadores de imágenes entre uno y quince objetos: ninguno contaba bien siempre"}
+Esto está medido, al menos en una versión más sencilla del problema. Un estudio de dos mil veinticinco preparó una prueba para generadores de imágenes que consistía solo en pedirles un número concreto de objetos, entre uno y quince. Todos los modelos de difusión que evaluaron se equivocaban, y fallaban más cuanto mayor era el número pedido. Reescribir la petición con más detalle, en general, no lo arreglaba. Los programas mejoran deprisa, y los de hoy pueden contar mejor que aquellos, pero la dificultad de fondo es instructiva.
+
+En la lacería ocurre algo parecido, y con más exigencia. Un trabajo publicado en la revista Heritage, también en dos mil veinticinco, estudia cómo usar estos generadores con geometría islámica en el diseño de interiores. Sus autores empiezan reconociendo que las imágenes pueden ser muy fieles a la vista, pero que rara vez se convierten en una geometría que se pueda fabricar sin volver a dibujarla casi entera. Y otros investigadores han presentado este mismo año un método para imponer a un generador cualquiera de los diecisiete tipos de simetría del plano. Si hace falta imponérsela desde fuera, es que por sí solo no la garantiza.
+
+Aquí está la diferencia que nos va a acompañar todo el episodio. Dibujar algo que parece un lazo es una cosa, y construir un lazo es otra. Una imagen se juzga por el parecido. Una construcción se juzga por sus reglas, y las reglas se cumplen o no se cumplen.
+
+@@ e07 | capitulo | {"n": "Segunda parte", "t": "La máquina de Bradford"}
+Segunda parte. La máquina de Bradford.
+
+@@ e08 | maquina | {"fase": "candidatas", "S": [0, 2, 4, 5, 6, 9]}
+El trabajo de Ugail y Mehmood toma otro camino. Su máquina no pinta píxeles, sino que elige líneas. El punto de partida son unos pocos puntos de control y un número, el orden de la figura, que dice en cuántas partes iguales se divide la vuelta.
+
+Con esos datos, el programa prepara primero una especie de andamio. Traza varios anillos concéntricos. Traza los radios. Y une los puntos de cada anillo de varias maneras, saltando de dos en dos o de tres en tres, como hacemos nosotros con la regla. El resultado es esta maraña, en la que están todas las líneas que podrían formar parte del patrón. Es la misma idea de los episodios anteriores: primero todas las rectas posibles, y después decidir cuáles se quedan.
+
+Y ahí entra la red neuronal. Su tarea es mirar los puntos que se le han dado, mirar el andamio y decidir, línea por línea, cuál se dibuja y cuál no. Es una red de grafos, un tipo de red neuronal pensada para trabajar con puntos unidos por líneas en lugar de con fotografías. Para enseñarle, le mostraron muchos patrones completos junto con su versión incompleta, hasta que aprendió a pasar de una a otra. Nosotros diríamos que ha aprendido a borrar lo que sobra.
+
+@@ e09 | maquina | {"fase": "orbitas", "S": [1, 3, 4, 7, 9]}
+El hallazgo del trabajo está en el paso siguiente, y es muy bonito porque lo conocemos de sobra. Tomemos una sola línea del andamio. Si el patrón tiene ocho partes iguales, esa línea no puede ir sola. Al girar la figura un octavo de vuelta, la línea cae en otro sitio, y allí tiene que haber otra igual. Girando ocho veces se vuelve al principio, y tenemos ocho líneas que forman una familia. En una construcción con regla y compás hacemos lo mismo sin darle nombre, cada vez que repetimos una medida en los ocho radios.
+
+Los matemáticos llaman órbita a una familia así: todas las copias que se obtienen de una pieza aplicándole los giros del patrón. Y la regla es muy simple: de una órbita se dibujan las ocho líneas o no se dibuja ninguna. Si se dibujaran siete, la simetría estaría rota.
+
+Así que, en vez de preguntar a la red por cada línea, se le pregunta por cada órbita. La red puede acertar o equivocarse de familia, pero no puede romperla, porque ya no tiene manera de hacerlo. La simetría no es algo que haya aprendido mirando ejemplos y que respete casi siempre. Está puesta en la construcción del programa, como está puesta en la nuestra cuando dibujamos una octava parte y la giramos.
+
+@@ e10 | rotulo | {"t": "Dos maneras de no romper la simetría", "s": "atar las ocho líneas mientras aprende, o reunir los ocho votos al final"}
+Los autores probaron dos formas de conseguirlo. En la primera, las líneas de cada órbita están atadas desde el principio, y la red las trata como una sola mientras aprende. En la segunda, la red opina por separado sobre cada línea, con toda libertad, y al final se reúnen las ocho opiniones, se hace la media y se toma una única decisión para las ocho. Es como una votación en la que la familia entera acepta el resultado.
+
+Las dos dan prácticamente lo mismo, y las dos tienen la misma garantía. Además, los autores lo demuestran con una pequeña proposición matemática y no solo con pruebas. Es una diferencia importante. Una prueba dice que no falló en los casos que se miraron, y una demostración dice que no puede fallar en ninguno.
+
+@@ e11 | maquina | {"fase": "resultado", "S": [0, 1, 3, 5, 7, 12]}
+¿Y qué resultados da? Los investigadores comparan la red libre, la que decide línea por línea, con las redes que respetan las órbitas. Cuando los datos de partida están limpios, la red libre rompe unas tres órbitas en cada patrón. No parece mucho, pero basta una para que la figura esté mal.
+
+Después estropean los datos a propósito, quitando el treinta por ciento de los puntos de partida, que es lo que pasaría con un panel dañado. Entonces la red libre rompe unas treinta y siete órbitas por patrón. Las que tienen la simetría puesta en la construcción rompen cero en los dos casos, porque no pueden romper ninguna.
+
+Quedaba una duda razonable: a lo mejor, al obligar a la red a respetar la regla, acierta menos en lo demás. Pues no. El parecido con el patrón verdadero es casi el mismo con la regla y sin ella. La nota ronda las cincuenta y dos centésimas sobre uno en los tres casos. La exactitud, por tanto, sale gratis. Es una buena noticia, y no era evidente de antemano.
+
+Hay que ser justos también con ese número. Una nota de cincuenta y dos centésimas quiere decir que la máquina acierta una parte del dibujo y falla otra parte considerable. Sus figuras son perfectamente simétricas, pero muchas veces no son la figura que había. Eso nos lleva a una de las observaciones más finas del artículo.
+
+@@ e12 | maquina | {"fase": "plantilla", "S": [0, 4, 5, 8, 9, 11]}
+Para comparar, los autores prepararon también un programa sin inteligencia artificial de ninguna clase, una simple plantilla con reglas fijas. Y la plantilla sacó una nota un poco más alta que las redes, cincuenta y tres centésimas. ¿Era mejor? No. Lo que ocurría es que dibujaba de más.
+
+Lo vemos en este ejemplo nuestro. A la izquierda, el patrón que buscamos. A la derecha, un programa perezoso que dibuja casi todo el andamio. Contiene todas las líneas buenas, así que en esa mitad del examen saca un diez.
+
+Por eso hacen falta dos preguntas y no una. La primera es la cobertura: de las líneas que deberían estar, cuántas están. La segunda es la precisión: de las líneas que hemos dibujado, cuántas deberían estar. Son las mismas dos preguntas que hacíamos al superponer una regla sobre la lámina de Bourgoin. Y los autores piden añadir todavía otras dos, si se respeta la simetría y si la densidad de líneas es razonable. En un oficio donde la regla lo es todo, el parecido no basta.
+
+@@ e12b | rotulo | {"t": "Las reglas ya dibujaban solas", "s": "Taprats (2000), Najm (2004), polígonos en contacto (2005): lacería por ordenador, sin aprender de ejemplos"}
+Tampoco hay que olvidar que los ordenadores dibujan lacería desde mucho antes de esta ola de inteligencia artificial. En el año dos mil, Craig Kaplan presentó un programa llamado Taprats, que aplicaba el método de los polígonos en contacto, el que Hankin había descrito en mil novecientos veinticinco y que vimos en la primera temporada. Cuatro años después, con David Salesin, publicó otro, Najm, capaz de llevar las mismas estrellas a la superficie de una esfera.
+
+Aquellos programas no aprendían nada de ningún ejemplo. Alguien había entendido la regla y la había escrito, y el ordenador la aplicaba sin fallar jamás. Los propios investigadores de Bradford reconocen que, para las familias de patrones bien documentadas, esos sistemas de reglas siguen siendo mejores que el suyo. Lo que buscan es otra cosa: qué hacer cuando no sabemos la regla y solo tenemos unos cuantos puntos.
+
+@@ e13 | capitulo | {"n": "Tercera parte", "t": "Una prueba casera"}
+Tercera parte. Una prueba casera.
+
+@@ e14 | maquina | {"fase": "casera", "S": [1, 4, 5, 6, 7, 9]}
+Para entenderlo mejor, hemos preparado una prueba casera, mucho más modesta que la de Bradford y que no pretende reproducirla. Hemos inventado un juego de rosetas de ocho partes sobre un andamio de quinientas sesenta líneas, que se agrupan en setenta órbitas. A una red neuronal pequeña le enseñamos cada roseta con solo una tercera parte de sus líneas, más o menos, y le pedimos que complete el resto.
+
+Aquí tenemos un caso real de esa prueba. A la izquierda, lo que la red recibe, unas cuantas líneas sueltas. En el centro, lo que contesta la red libre. A primera vista está muy bien, pero en rojo se ven las líneas de las familias que ha dejado a medias. Y a la derecha, la misma red, con las mismas opiniones, reunidas por órbitas. La votación de cada familia ha corregido los fallos, y la roseta queda completa.
+
+Fijémonos en lo que cambia por dentro. La red libre toma quinientas sesenta decisiones para cada roseta, y cualquiera de ellas puede estropearla. La que agrupa por órbitas toma solo setenta, y ninguna de esas setenta puede romper la simetría. No es una máquina más lista ni ha visto más ejemplos. Es la misma máquina con un problema más pequeño y mejor planteado, y quien lo ha planteado así es alguien que sabía geometría.
+
+@@ e15 | maquina | {"fase": "tabla", "S": [0, 1, 3, 5, 8, 10]}
+Un caso bonito no demuestra nada, así que repetimos el examen con quinientas rosetas que la red no había visto nunca. Enseñada con solo trescientos ejemplos, la red libre respetó la simetría en cuatrocientas cuarenta y ocho de las quinientas. Es decir, rompió más o menos una de cada diez.
+
+Con seis mil ejemplos, veinte veces más, la respetó en cuatrocientas noventa. Aprende, y aprende bien, pero le siguen quedando diez rotas. Agrupando por órbitas, en cambio, salieron simétricas las quinientas en los dos casos, y la nota de parecido fue idéntica hasta la tercera cifra decimal. Nuestro experimento de juguete cuenta la misma historia que el artículo.
+
+Pero hay otra cifra que nos parece todavía más interesante. De esas quinientas rosetas perfectamente simétricas, ¿cuántas eran además la roseta correcta? Con pocos ejemplos, trescientas cincuenta y una, y con muchos, cuatrocientas cuarenta y cuatro. Las demás eran figuras impecables, regulares, muy convincentes, y equivocadas. La simetría garantiza que la figura es una figura posible, pero no que sea la que había.
+
+@@ e15b | maquina | {"fase": "dosfinales", "S": [0, 2, 3, 4, 6]}
+Esto no es un defecto de la máquina, sino del problema. Tenemos un ejemplo muy a mano, en las dos láminas que comparamos en el episodio anterior. Imaginemos que de un panel solo se han conservado estos trazos, repetidos con toda regularidad.
+
+Pueden completarse así, y sale la lámina cuarenta y dos de Bourgoin. Pero también pueden completarse de esta otra manera, y sale la cuarenta y cuatro. Hemos medido lo que comparten: dos tercios de todo el trazo de la cuarenta y dos están también en la otra.
+
+Los dos finales respetan los giros, los espejos y la red. Los dos se construyen con regla y compás, sobre las mismas rectas. Ningún programa, por listo que sea, puede saber cuál era el original mirando solo lo que ha quedado, y tampoco puede saberlo una persona. Para decidir hace falta otra cosa: un trozo más del panel, un dibujo antiguo, una obra del mismo taller.
+
+@@ e16 | maquina | {"fase": "porcentaje", "S": [1, 3, 4, 7, 8, 10]}
+¿Por qué nos importa tanto ese pequeño porcentaje de fallos? Porque un patrón repite. Hagamos una cuenta con la lámina cuarenta y dos, que tiene cuarenta tramos en cada celda. Supongamos una máquina muy buena, que acierta cada tramo noventa y nueve veces de cada cien, y supongamos, para simplificar, que los fallos son independientes unos de otros.
+
+La probabilidad de que una celda entera salga bien es de un sesenta y siete por ciento. Y en el panel de seis por cuatro celdas que preparamos en el episodio anterior hay novecientos sesenta tramos. La probabilidad de que salga entero sin un solo fallo es de unas seis entre cien mil. Prácticamente nunca.
+
+Ahora hagamos la cuenta usando la simetría. Los cuarenta tramos de la celda son copias de solo cinco, porque los giros y los espejos hacen todo lo demás. Con cinco decisiones bien tomadas, la probabilidad de acertar sube al noventa y cinco por ciento. Y no para una celda, sino para el panel entero, y para uno que cubriera una ciudad, porque ya no queda nada más que decidir. Eso es lo que hace una regla: convierte infinitas ocasiones de equivocarse en cinco.
+
+@@ e17 | capitulo | {"n": "Cuarta parte", "t": "Lo que todavía falta"}
+Cuarta parte. Lo que todavía falta.
+
+@@ e18 | maquina | {"fase": "espejos", "S": [1, 2, 4, 5, 8]}
+Los autores del artículo son claros con sus límites, y es una de sus virtudes. El primero es que su garantía cubre los giros, pero no los espejos. Veamos por qué importa. Esta figura coincide consigo misma cada octavo de vuelta, de modo que cumple exactamente la regla del giro.
+
+Sin embargo, tiene un sentido, como un molinillo. Si la miramos en un espejo, gira al revés. Hay lazos que son así a propósito, y son preciosos, pero la mayoría de las láminas que hemos estudiado tienen además espejos. Para esas, la familia de una línea no es de ocho, sino en general de dieciséis: ocho giradas y ocho reflejadas. Si el programa no lo sabe, puede dar una figura con giro perfecto y, a pesar de eso, torcida. La solución, en principio, es la misma idea llevada un poco más lejos: formar familias con todos los movimientos del patrón, y no solo con los giros. Los autores la apuntan como el siguiente paso natural.
+
+@@ e19 | maquina | {"fase": "plano", "S": [0, 3, 4, 5, 6, 7]}
+El segundo límite es mayor. Su máquina completa una roseta, una figura alrededor de un centro. Pero un patrón de lacería cubre el plano, y ahí la dificultad cambia de sitio. No basta con tener una estrella preciosa: hay que conseguir que se encuentre con sus vecinas.
+
+Pongamos nuestras estrellas de ocho en los nudos de una red cuadrada. Cada una es perfecta por separado. Lo que decide el patrón es lo que ocurre entre ellas, cómo se prolongan las rectas de una hasta tocar las de la otra y qué figura nueva aparece en medio. En la lámina cuarenta y dos es una estrellita de cuatro puntas, que no estaba en ninguna de las rosetas.
+
+Para describir eso ya no sirven solo los giros alrededor de un punto. Hacen falta las traslaciones, los espejos y los centros repartidos por toda la celda, los diecisiete grupos del plano de los que hablamos al principio de la temporada. El artículo lo deja expresamente para trabajos futuros. En nuestro proyecto de las láminas es, en cambio, el punto de partida de cada reconstrucción.
+
+@@ e20 | maquina | {"fase": "tejer", "S": [1, 3, 5, 6, 7, 9]}
+El tercer límite es el que da nombre a la lacería, el lazo. En el trabajo de Bradford, el entrelazado es solo una manera de presentar el dibujo. Primero se decide qué líneas hay y después, al pintarlas, se les da aspecto de cinta. Pero ya vimos que el tejido tiene su propia regla: cada cinta pasa alternativamente por encima y por debajo.
+
+¿Podría una máquina acertarlo por casualidad? En la lámina cuarenta y dos hay catorce cruces por celda. En cada uno hay dos posibilidades, así que hay dos multiplicado por sí mismo catorce veces, dieciséis mil trescientas ochenta y cuatro maneras de tejer la celda. De todas ellas, solo dos alternan bien, y una es la contraria de la otra.
+
+Un tejido puesto al azar tiene, por tanto, una posibilidad entre ocho mil ciento noventa y dos de ser correcto. Con la regla, en cambio, basta decidir un cruce, uno solo, y todos los demás quedan decididos. Los propios autores proponen, como paso siguiente, que la red trate el tejido como parte de la estructura y no como un adorno final.
+
+@@ e21 | lista | {"t": "Los límites que reconoce el artículo", "items": ["patrones sintéticos, no históricos", "giros, sin espejos ni red", "el entrelazado, solo dibujo", "no certifica autenticidad"], "S": [0, 8, 9, 10]}
+Reunamos los límites. El más importante es que todos los patrones con los que se ha enseñado y examinado la máquina son sintéticos, fabricados por un programa. Se inspiran en la tradición, pero no son diseños históricos. Es comprensible, porque para enseñar a una red hacen falta miles de ejemplos en forma de líneas exactas, y casi nadie los tiene. Las fotografías de monumentos abundan, pero las reglas escritas de esos monumentos, no.
+
+Es fácil entender la dificultad si pensamos en lo que ha costado cada lámina de esta temporada. Primero hay que encontrar la red en el papel, enderezar lo que el tiempo y la imprenta han torcido, separar las rectas, calcular los cruces y comprobar el resultado sobre toda la lámina. Solo entonces una imagen antigua se convierte en algo que un programa puede leer como geometría. Ese trabajo lento, de traducir dibujos a reglas, es seguramente lo que más falta hace para que estas máquinas aprendan de la tradición y no de una imitación suya.
+
+Los otros ya los hemos visto: solo giros, sin espejos ni red. El entrelazado, como simple dibujo. Y una advertencia que los autores hacen con toda claridad: que un patrón cumpla la simetría no certifica que sea históricamente auténtico. Si alguien usara una máquina así para completar un panel perdido, obtendría una propuesta coherente, no un documento. Un restaurador tendría que decir siempre qué parte es original y qué parte es hipótesis.
+
+@@ e22 | capitulo | {"n": "Quinta parte", "t": "Medir no es entender"}
+Quinta parte. Medir no es entender.
+
+@@ e23 | maquina | {"fase": "medida", "S": [0, 1, 4, 6, 8, 10]}
+Volvamos ahora a lo que hemos hecho nosotros durante la temporada, porque la comparación enseña mucho. En la lámina cuarenta y dos, un programa puede medir a qué distancia del centro se cruzan dos rectas de la estrella. La medida sale, por ejemplo, doscientas siete milésimas del lado de la celda, con un error de alrededor de media milésima.
+
+Una red neuronal se quedaría ahí, porque le basta con un número que funcione. Pero nosotros sabemos que ese dibujo se hizo con regla y compás sobre una red cuadrada, y en una red cuadrada aparece una y otra vez la raíz de dos. Podemos preguntarnos entonces qué números sencillos hechos con la raíz de dos caen dentro de ese margen.
+
+Hemos hecho la búsqueda, combinando la raíz de dos con números enteros que no pasan de doce. Y dentro del margen solo hay uno: raíz de dos menos uno, partido por dos. Si la medida fuera veinte veces peor, con un error de una centésima, habría diecinueve candidatos, y no sabríamos cuál elegir. Por eso importa medir bien: no por la medida, sino para reconocer la construcción. Ese ya no es un número medido. Es una construcción, la que hicimos en el episodio anterior, y es exacta en un papel pequeño y en el muro de una mezquita.
+
+Este paso, del número a la razón del número, es el que más nos ha interesado siempre. La medida dice dónde está el cruce, y la construcción dice por qué está ahí. Con lo primero se puede copiar una lámina, y con lo segundo se puede entender, variar y llevar a cualquier tamaño.
+
+@@ e24 | maquina | {"fase": "laminas", "S": [1, 3, 4, 5, 7]}
+Y conviene contar cuántas veces se consigue, porque no es siempre. A día de hoy, el proyecto de las láminas de Bourgoin lleva reconstruidos y comprobados ciento cincuenta y cuatro dibujos. Cada punto de esta imagen es uno de ellos.
+
+En treinta y tres, todas las medidas tienen construcción conocida, sin un solo número tomado a ojo. En otros sesenta y cinco la construcción es exacta, pero queda alguna medida libre, un ancho o un ángulo que el dibujante podía elegir. Y en los cincuenta y seis restantes hay medidas que por ahora solo sabemos medir. Coinciden con la lámina, pero no sabemos explicar de dónde salen.
+
+Nos parece importante decirlo así, con las tres cifras separadas. Las reglas de la tercera clase dibujan patrones tan bonitos como las otras, y nadie notaría la diferencia mirando. Un sistema que solo persigue el parecido las daría todas por buenas. La diferencia está en lo que sabemos, no en lo que se ve.
+
+@@ e25 | capitulo | {"n": "Sexta parte", "t": "La máquina como ayudante"}
+Sexta parte. La máquina como ayudante.
+
+@@ e26 | fecha | {"a": "25 de 30", "t": "problemas de olimpiada de geometría", "s": "AlphaGeometry, 2024: una red propone, un motor lógico comprueba"}
+¿Quiere esto decir que la inteligencia artificial no sirve para la geometría exacta? Al contrario. Pero hay que ponerla en otro sitio. El mejor ejemplo es de enero de dos mil veinticuatro, cuando la revista Nature publicó un sistema de Google DeepMind llamado AlphaGeometry. Resolvió veinticinco de treinta problemas de geometría de las olimpiadas matemáticas internacionales, cerca del promedio de los medallistas de oro. El mejor método anterior resolvía diez.
+
+Lo interesante es cómo está hecho, porque son dos programas que se reparten el trabajo. Uno es un modelo de lenguaje, que propone ideas: traza este punto, prolonga esta recta. Puede proponer tonterías, y no pasa nada. El otro es un motor de deducción, que solo sabe aplicar reglas de la geometría, una detrás de otra, sin inventar nada. Cuando con la idea del primero el segundo llega a la conclusión, hay una demostración, y cada uno de sus pasos se puede comprobar.
+
+Es el mismo reparto que hemos visto en Bradford, aunque allí sea más modesto. La parte que ha aprendido sugiere, y la parte que tiene la regla garantiza.
+
+@@ e27 | maquina | {"fase": "ayudante", "S": [0, 4, 5, 6, 7, 8, 12]}
+Así se ha trabajado también en el proyecto de las láminas, y en esta serie. Una inteligencia artificial ha ayudado a escribir los programas que leen las láminas, a proponer construcciones a redactar los guiones y a preparar estas animaciones, y también es sintética la voz que los cuenta. Pero ninguna imagen sale de un generador de imágenes. Cada línea que se ve en pantalla la ha calculado un programa a partir de una regla escrita, que se puede leer y corregir.
+
+El trabajo es un círculo. Primero, una hipótesis: quizá estas rectas son los lados de un octógono. Después, la regla escrita con esa hipótesis. Luego, el dibujo que sale de la regla. Y por último, el dibujo se pone encima de la lámina original, y se mira en qué coincide y en qué no.
+
+Si no coincide, se vuelve al principio. La máquina puede dar muchas vueltas a ese círculo en una noche, y ahí es una ayuda magnífica. Lo que no puede es saltarse el último paso, porque el juez no es la máquina, ni tampoco nosotros. El juez es la lámina.
+
+En otros oficios se está llegando a la misma conclusión. En el diseño de piezas mecánicas, varios trabajos recientes ya no piden a la inteligencia artificial una imagen de la pieza, sino el programa que la construye. Después, un motor geométrico mide el resultado, compara las cotas y le devuelve los errores para que los corrija. Sus autores explican por qué no se fían solo de la vista: una imagen puede parecer correcta y esconder un error de milímetros, que en una pieza, como en un lazo, es la diferencia entre encajar y no encajar.
+
+@@ e28 | rotulo | {"t": "Dos errores nuestros", "s": "diez pajaritas que eran seis pajaritas y cuatro decágonos; dieciséis esquinas que eran doce"}
+Ese último paso no es un adorno, y lo sabemos por experiencia. En el episodio de las cinco piezas, una primera versión del guion decía que un decágono estaba rodeado de diez pajaritas. Sonaba muy bien, y era falso. Al contar las piezas del dibujo con un programa salieron seis pajaritas y cuatro decágonos.
+
+En el episodio anterior pasó algo parecido. El borrador decía que cada celda de la lámina cuarenta y dos tenía dieciséis vértices con dos tramos y diez con cuatro. La cuenta dio doce y catorce, y corregimos el texto antes de publicarlo. Las dos frases equivocadas eran fluidas, precisas y convincentes. Ese es el riesgo de estas herramientas, que se equivocan con la misma seguridad con la que aciertan. Y el remedio es viejo: contar, medir y superponer.
+
+@@ e29 | comparar | {"izq": ["Puede", "proponer hipótesis", "escribir programas", "probar muchas veces", "completar un boceto"], "der": ["No basta para", "garantizar sin regla", "decir qué se perdió", "explicar una medida", "ser su propio juez"], "S": [0, 1, 2]}
+Hagamos balance. ¿Qué puede hacer hoy la inteligencia artificial con la lacería? Puede proponer hipótesis, escribir los programas que las prueban, repetir la prueba muchas veces sin cansarse y completar un boceto de manera razonable.
+
+¿Y para qué no basta? No basta para garantizar una simetría, si la regla no se la ponemos nosotros. No puede saber cómo era de verdad lo que se perdió. No explica por sí sola de dónde sale una medida, y no debería ser juez de su propio trabajo. Son límites de hoy, y algunos pueden caer pronto. Una máquina que aprenda de cientos de láminas históricas ya convertidas en reglas, con espejos, redes y tejido, es perfectamente imaginable, y nos gustaría verla.
+
+@@ e30 | maquina | {"fase": "final", "S": [0, 1, 2, 3, 4, 6]}
+Con esto terminamos la segunda temporada. Hemos pasado por un francés que dibujaba lazos y ordenó en un libro cientos de años de oficio. Hemos aprendido a reconocer espejos y giros, a leer una lámina, y a descubrir polígonos que no se ven y que sostienen todo el dibujo.
+
+Hemos visto que, cuando tres rectas pasan por un mismo punto, una medida deja de ser libre. Hemos trazado arcos y rejillas finas, hemos movido una sola medida para ver nacer familias enteras, y nos hemos asomado a las estrellas de nueve y de diez puntas y a las cinco piezas de los rollos persas. Y construimos un lazo completo, del papel en blanco al color.
+
+Quizá lo más notable sea que la idea central de una red neuronal de dos mil veintiséis ya estuviera en los talleres de hace ochocientos años. Los artesanos no confiaban la simetría a la buena vista ni a la buena mano. Dibujaban una sola parte con todo cuidado, y la repetían. Sabían que la perfección de un lazo no consiste en no equivocarse nunca, sino en dejar muy pocas ocasiones para hacerlo.
+
+@@ e31 | lista6 | {"t": "Una máquina que completa lazos", "items": ["parecerse no es cumplir la regla", "una órbita: las ocho líneas o ninguna", "simétrico no quiere decir correcto", "faltan espejos, red y tejido", "de la medida a la construcción", "la máquina propone; la lámina juzga"], "S": [0, 1, 2, 3, 4, 5]}
+Recapitulemos. Una imagen que se parece a un lazo no es todavía un lazo, porque la regla se cumple o no se cumple. La máquina de Bradford lo resuelve decidiendo familias enteras de líneas, las ocho o ninguna. Eso garantiza figuras simétricas, aunque no siempre la figura que había. Le quedan por incorporar los espejos, la red del plano y el tejido de las cintas. Entre medir un punto y saber por qué está ahí hay un paso que sigue siendo el más interesante. Y la mejor manera de usar estas herramientas es dejar que propongan, y que sea la lámina quien juzgue.
+
+@@ e32 | rotulo | {"t": "Gracias por acompañarnos", "s": "un compás, una regla sin marcas y un papel: todo lo demás ya está dibujado en la red"}
+Aquí se cierra, por ahora, esta serie sobre la geometría islámica. Si algo nos gustaría que quedara de ella, es la costumbre de mirar despacio. La próxima vez que tengan delante un zócalo de azulejos o una puerta de lacería, busquen el centro de una estrella, cuenten sus puntas, sigan una cinta con la vista y pregunten dónde están los espejos. El dibujo empezará a explicarse solo. Y si se animan, cojan un compás. Muchas gracias por acompañarnos.
