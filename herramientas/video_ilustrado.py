@@ -10,8 +10,8 @@ Tipo nuevo:
 Las figuras se dibujan en un lienzo de 1160x440 (se coloca entre la cabecera y el pie). Cada función recibe el
 tema T (colores de la serie) y devuelve el contenido SVG. Para un episodio nuevo, añade sus figuras a FIGURAS.
 Figuras actuales: episodios ia01 (Qué es una red neuronal, desde cero), sc02 (Los lobos de Yellowstone),
-fi0-2 (El mapa de las grandes preguntas), ia02 (El juego de la vida), fi0-3 (Los debates que nunca se cierran), sc04 (Fallos en cascada)
-y fi0-4 (La caja de herramientas del filósofo).
+fi0-2 (El mapa de las grandes preguntas), ia02 (El juego de la vida), fi0-3 (Los debates que nunca se cierran), sc04 (Fallos en cascada),
+fi0-4 (La caja de herramientas del filósofo) e ia04 (Grokking, prefijo g_, con los datos de casos_ia04.json).
 """
 import math, os, random, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -2362,6 +2362,164 @@ FIGURAS.update({"bipedo": f_bipedo, "caja": f_caja, "argumento": f_argumento, "v
                 "tranvia": f_tranvia, "pasarela": f_pasarela, "maquina_moral": f_maquina_moral, "habitacion": f_habitacion,
                 "knobe": f_knobe, "condiciones": f_condiciones, "cefalo": f_cefalo, "lucero": f_lucero, "kant_cruce": f_kant_cruce,
                 "guillotina": f_guillotina, "rapoport": f_rapoport})
+
+# ---------------------------------------------------------------- ia04 (Grokking)
+import json as _json
+_IA04 = None
+def _ia04():
+    global _IA04
+    if _IA04 is None:
+        _IA04 = _json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "casos_ia04.json")))
+    return _IA04
+
+def _graf(T, xmax, marcas, x0=130, x1=900, y0=24, y1=370, ny="Aciertos", nx="Pasos de entrenamiento", ejey=True):
+    X = lambda v: x0 + (x1 - x0) * v / xmax
+    Y = lambda v: y1 - (y1 - y0) * v
+    s = ""
+    for v in (0, .5, 1):
+        s += linea(x0, Y(v), x1, Y(v), T["suave"], 1.5, .35)
+        if ejey: s += tx(x0 - 14, Y(v) + 8, f"{int(v * 100)} %", T, 23, T["suave"], "end")
+    for v in marcas:
+        s += tx(X(v), y1 + 32, f"{v:,}".replace(",", "."), T, 23, T["suave"])
+    s += tx((x0 + x1) / 2, y1 + 64, nx, T, 24, T["suave"])
+    return s, X, Y
+
+def _traza(pts, X, Y, col, w=5, extra=""):
+    return "<polyline points='" + " ".join(f"{X(a):.1f},{Y(b):.1f}" for a, b in pts) + f"' fill='none' stroke='{col}' stroke-width='{w}' stroke-linejoin='round' {extra}/>"
+
+def _esfera(T, cx, cy, R, n, nums=True, size=26):
+    s = f"<circle cx='{cx}' cy='{cy}' r='{R}' fill='{T['c2']}' stroke='{T['linea']}' stroke-width='4'/>"
+    for k in range(n):
+        a = 2 * math.pi * k / n - math.pi / 2
+        if nums: s += tx(cx + (R - 30) * math.cos(a), cy + (R - 30) * math.sin(a) + 9, str(k or n), T, size, T["tinta"])
+        else: s += f"<circle cx='{cx + R * math.cos(a):.1f}' cy='{cy + R * math.sin(a):.1f}' r='4' fill='{T['suave']}'/>"
+    return s
+
+def _arco(cx, cy, r, a0, a1, col, w=8):
+    P = [(cx + r * math.cos(a0 + (a1 - a0) * k / 60), cy + r * math.sin(a0 + (a1 - a0) * k / 60)) for k in range(61)]
+    s = "<polyline points='" + " ".join(f"{x:.1f},{y:.1f}" for x, y in P) + f"' fill='none' stroke='{col}' stroke-width='{w}' stroke-linecap='round'/>"
+    return s + flecha(P[-5][0], P[-5][1], P[-1][0], P[-1][1], col, w)
+
+def f_g_reloj(T):
+    cx, cy, R = 330, 212, 200
+    A = lambda h: 2 * math.pi * h / 12 - math.pi / 2
+    s = _esfera(T, cx, cy, R, 12, size=30)
+    s += flecha(cx, cy, cx + 118 * math.cos(A(8)), cy + 118 * math.sin(A(8)), T["suave"], 7)
+    s += flecha(cx, cy, cx + 118 * math.cos(A(3)), cy + 118 * math.sin(A(3)), T["acento"], 9)
+    s += _arco(cx, cy, 78, A(8), A(15) - .06, CORAL, 7) + f"<circle cx='{cx}' cy='{cy}' r='9' fill='{T['tinta']}'/>"
+    s += tx(840, 150, "8 + 7 = 3", T, 84, T["acento"], peso=600)
+    s += tx(840, 222, "Sumar 7 es dar siempre", T, 34) + tx(840, 266, "el mismo giro", T, 34, CORAL, peso=600)
+    return s + tx(840, 330, "Al pasar de 12, se vuelve a empezar", T, 27, T["suave"])
+
+def f_g_tabla(T):
+    r = random.Random(4); n = 9; c = 44; x0, y0 = 110, 34; s = ""
+    for i in range(n):
+        s += tx(x0 + c * i + c / 2, y0 - 9, str(i), T, 23, T["suave"]) + tx(x0 - 18, y0 + c * i + 31, str(i), T, 23, T["suave"])
+        for j in range(n):
+            ve = r.random() < .5
+            s += (f"<rect x='{x0 + c * j + 2}' y='{y0 + c * i + 2}' width='{c - 4}' height='{c - 4}' rx='6' fill='{T['tierra'] if ve else T['c2']}' "
+                  f"stroke='{T['linea'] if ve else CORAL}' stroke-width='1.6'/>")
+            s += tx(x0 + c * j + c / 2, y0 + c * i + 31, str((i + j) % n) if ve else "?", T, 25, T["tinta"] if ve else CORAL, peso=600)
+    s += tx(840, 100, "Tabla de un reloj de 9 horas", T, 38, peso=600)
+    s += f"<rect x='610' y='158' width='38' height='38' rx='6' fill='{T['tierra']}' stroke='{T['linea']}' stroke-width='2'/>" + tx(668, 187, "Casillas para entrenar", T, 32, anc="start")
+    s += f"<rect x='610' y='228' width='38' height='38' rx='6' fill='{T['c2']}' stroke='{CORAL}' stroke-width='2'/>" + tx(629, 257, "?", T, 26, CORAL, peso=600) + tx(668, 257, "Casillas para el examen", T, 32, anc="start")
+    return s + tx(840, 340, "En los experimentos: 97 o 113 horas", T, 29, T["suave"])
+
+def f_g_curva(T):
+    D = [r for r in _ia04()["con"] if r[0] <= 13000]
+    s, X, Y = _graf(T, 13000, (0, 3000, 6000, 9000, 12000))
+    s += _traza([(r[0], r[1]) for r in D], X, Y, T["linea"], 6) + _traza([(r[0], r[2]) for r in D], X, Y, T["acento"], 7)
+    s += tx(920, 34, "Lo que ha visto", T, 28, T["linea"], "start", 600) + tx(920, 84, "Lo que no", T, 28, T["acento"], "start", 600) + tx(920, 118, "ha visto", T, 28, T["acento"], "start", 600)
+    return s + tx(X(1050), Y(.62), "Todo de", T, 26, T["tinta"], "start") + tx(X(1050), Y(.62) + 32, "memoria", T, 26, T["tinta"], "start")
+
+def f_g_giro(T):
+    s = ""; n = 24
+    A = lambda k: 2 * math.pi * k / n - math.pi / 2
+    for i, (cx, rot, col) in enumerate([(200, "Giro a", T["linea"]), (580, "Giro b", CORAL), (960, "Giro a + b", T["acento"])]):
+        cy, R = 200, 150
+        s += _esfera(T, cx, cy, R, n, False)
+        ini, fin = [(0, 4), (4, 10), (0, 10)][i]
+        s += linea(cx, cy, cx + R * math.cos(A(ini)), cy + R * math.sin(A(ini)), T["suave"], 4, .7)
+        s += flecha(cx, cy, cx + (R - 8) * math.cos(A(fin)), cy + (R - 8) * math.sin(A(fin)), col, 8)
+        s += _arco(cx, cy, 72, A(ini), A(fin) - .08, col, 6) + tx(cx, 405, rot, T, 36, col, peso=600)
+    return s + tx(390, 218, "y", T, 44, T["suave"]) + tx(770, 218, "=", T, 54, T["suave"])
+
+def f_g_fases(T):
+    X = lambda v: 60 + 1040 * v / 14000
+    s = ""
+    for a, b, n1, col in [(0, 1400, "Memoriza", CORAL), (1400, 9400, "Construye los relojes sin que se note", T["linea"]), (9400, 14000, "Limpia la memoria", T["acento"])]:
+        s += f"<rect x='{X(a) + 2:.1f}' y='250' width='{X(b) - X(a) - 4:.1f}' height='64' rx='8' fill='{col}' opacity='.88'/>"
+        s += tx((X(a) + X(b)) / 2, 292, "" if a == 0 else n1, T, 29, T["c2"], peso=600)
+    s += tx(X(0) + 2, 236, "Memoriza", T, 29, CORAL, "start", 600)
+    for v, t in ((0, "0"), (1400, "1.400"), (9400, "9.400"), (14000, "14.000")): s += tx(X(v), 350, t, T, 27, T["suave"], "start" if v == 0 else "end" if v == 14000 else "middle")
+    s += tx(580, 396, "Rondas de entrenamiento", T, 26, T["suave"])
+    f = lambda v: .02 + .96 / (1 + math.exp(-(v - 11200) / 480))
+    s += _traza([(v, f(v)) for v in range(0, 14001, 100)], X, lambda q: 200 - 160 * q, T["tinta"], 6)
+    return s + tx(X(4900), 150, "Nota del examen (esquema)", T, 29, T["tinta"])
+
+def f_g_dentro(T):
+    D = _ia04(); s, X, Y = _graf(T, 12000, (0, 3000, 6000, 9000, 12000), ny="")
+    s += _traza(D["orden"], X, Y, CORAL, 7) + _traza([(r[0], r[2]) for r in D["examen"]], X, Y, T["acento"], 7)
+    s += tx(920, Y(.815) + 8, "Orden interior", T, 28, CORAL, "start", 600) + tx(920, Y(1) + 8, "Examen", T, 28, T["acento"], "start", 600)
+    s += linea(X(1000), Y(1), X(1000), Y(0), T["tinta"], 2.5, .75) + tx(X(1000) + 12, Y(.93), "Paso 1.000", T, 25, T["tinta"], "start")
+    return s
+
+def f_g_neuronas(T):
+    N = _ia04()["neurona"]; s = ""
+    for k, (cl, tit, col) in enumerate([("antes", "Paso 450: de memoria", CORAL), ("despues", "Paso 12.000: ya acierta", T["acento"])]):
+        W_ = N[cl]; m = sum(W_) / len(W_); W_ = [w - m for w in W_]; M = max(abs(w) for w in W_)
+        x0 = 30 + k * 580; X = lambda i: x0 + 520 * i / 58; Y = lambda w: 205 - 140 * w / M
+        s += linea(x0, 205, x0 + 520, 205, T["suave"], 2, .5) + _traza(list(enumerate(W_)), X, Y, col, 4)
+        s += "".join(f"<circle cx='{X(i):.1f}' cy='{Y(w):.1f}' r='4.5' fill='{col}'/>" for i, w in enumerate(W_))
+        s += tx(x0 + 260, 34, tit, T, 32, col, peso=600) + tx(x0, 388, "0", T, 24, T["suave"]) + tx(x0 + 520, 388, "58", T, 24, T["suave"])
+        s += tx(x0 + 260, 388, "Los 59 números", T, 26, T["suave"])
+    return s
+
+def f_g_impuesto(T):
+    D = _ia04(); s, X, Y = _graf(T, 20000, (0, 5000, 10000, 15000, 20000))
+    s += _traza([(r[0], r[2]) for r in D["con"]], X, Y, T["acento"], 7) + _traza([(r[0], r[2]) for r in D["sin"]], X, Y, CORAL, 7)
+    s += tx(920, Y(1) + 8, "Con impuesto", T, 28, T["acento"], "start", 600) + tx(920, Y(0) - 8, "Sin impuesto", T, 28, CORAL, "start", 600)
+    return s + tx(X(11500), Y(.55), "Aciertos en el examen", T, 30, T["tinta"])
+
+def f_g_datos(T):
+    D = _ia04()["datos"]; s, X, Y = _graf(T, 20000, (0, 5000, 10000, 15000, 20000))
+    cols = {"0.7": T["tinta"], "0.5": T["acento"], "0.4": T["linea"], "0.3": CORAL}
+    for f in ("0.3", "0.4", "0.5", "0.7"): s += _traza([(r[0], r[2]) for r in D[f]], X, Y, cols[f], 6)
+    s += tx(920, 60, "Parte que ve:", T, 27, T["suave"], "start")
+    for i, (f, t) in enumerate((("0.7", "7 de cada 10"), ("0.5", "5 de cada 10"), ("0.4", "4 de cada 10"), ("0.3", "3 de cada 10"))):
+        s += linea(920, 104 + i * 52, 956, 104 + i * 52, cols[f], 8) + tx(970, 113 + i * 52, t, T, 27, cols[f], "start", 600)
+    return s
+
+def f_g_pizza(T):
+    s = ""; n = 12; R = 165; cy = 200
+    A = lambda k: 2 * math.pi * k / n - math.pi / 2
+    P = lambda cx, k, r=R: (cx + r * math.cos(A(k)), cy + r * math.sin(A(k)))
+    cx = 290; s += _esfera(T, cx, cy, R, n, False)
+    s += _arco(cx, cy, 90, A(0), A(2), T["linea"], 7) + _arco(cx, cy, 90, A(2) + .08, A(5), CORAL, 7)
+    s += flecha(cx, cy, *P(cx, 5, R - 8), T["acento"], 8) + linea(cx, cy, *P(cx, 0), T["suave"], 3, .7)
+    s += tx(cx, 415, "El reloj: suma los giros", T, 34, T["acento"], peso=600)
+    cx = 870; s += f"<circle cx='{cx}' cy='{cy}' r='{R}' fill='{T['c2']}' stroke='{T['linea']}' stroke-width='4'/>"
+    m = 3.5
+    for c0 in (m, m + 6):
+        a, b = P(cx, c0 - .5), P(cx, c0 + .5)
+        s += f"<path d='M{cx},{cy} L{a[0]:.1f},{a[1]:.1f} A{R},{R} 0 0 1 {b[0]:.1f},{b[1]:.1f} Z' fill='{T['acento']}' opacity='{.55 if c0 == m else .25}'/>"
+    for k in range(n): s += linea(cx, cy, *P(cx, k), T["linea"], 2, .7)
+    a, b = P(cx, 2), P(cx, 5); s += linea(*a, *b, CORAL, 5) + nodo(*a, 11, T, CORAL, CORAL) + nodo(*b, 11, T, CORAL, CORAL)
+    s += nodo((a[0] + b[0]) / 2, (a[1] + b[1]) / 2, 11, T, T["tinta"], T["c2"])
+    return s + tx(cx + R + 26, 190, "Punto", T, 27, T["tinta"], "start") + tx(cx + R + 26, 222, "medio", T, 27, T["tinta"], "start") + tx(cx, 415, "La pizza: mira la porción", T, 34, T["acento"], peso=600)
+
+def f_g_helice(T):
+    s = ""; X = lambda v: 110 + 940 * v / 40; ang = lambda v: 2 * math.pi * v / 10
+    P = lambda v: (X(v) + 34 * math.sin(ang(v)), 205 - 125 * math.cos(ang(v)))
+    for k in range(400):
+        v = k / 10; det = math.sin(ang(v)) < 0
+        s += linea(*P(v), *P(v + .11), T["linea"], 3 if det else 7, .45 if det else 1)
+    for v in range(0, 41, 5):
+        x, y = P(v); dec = v % 10 == 0
+        s += nodo(x, y, 11, T, T["acento"] if dec else CORAL, T["c2"]) + tx(x, y - 24 if dec else y + 46, str(v), T, 32, T["acento"] if dec else CORAL, peso=600)
+    return s + flecha(110, 420, 1050, 420, T["suave"], 3) + tx(580, 408, "Cada vez mayores", T, 27, T["suave"])
+
+FIGURAS.update({k[2:]: v for k, v in list(globals().items()) if k.startswith("f_g_")})
 
 # ---------------------------------------------------------------- integración con video_ligero
 _plantilla_base = VL.plantilla

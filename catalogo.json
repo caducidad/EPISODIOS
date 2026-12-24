@@ -9,7 +9,7 @@
       "sh",
       "fi"
     ],
-    "ultima": "fi",
+    "ultima": "ia",
     "nota": "Un episodio de cada serie por turno. El siguiente es el primer pendiente de la serie que va detrás de 'ultima' en 'orden'. Al publicar, 'ultima' pasa a ser la serie de ese episodio.",
     "prioridad": [
       "gi"
@@ -2391,10 +2391,100 @@
             {
               "id": "ia04",
               "titulo": "Grokking",
-              "descripcion": "Redes que memorizan durante mucho tiempo y de repente parecen entender.",
-              "estado": "pendiente",
+              "descripcion": "Redes que memorizan durante mucho tiempo y de repente parecen entender: el descuido de unas vacaciones en OpenAI, la palabra marciana de Heinlein, la red que inventó la trigonometría para sumar en un reloj, lo que ocurre dentro mientras el examen marca cero, por qué olvidar ayuda a entender, el reloj y la pizza, los modelos que suman con hélices y una prueba hecha en casa.",
+              "estado": "publicado",
               "formato": "video",
-              "estilo": "ligero"
+              "estilo": "ilustrado",
+              "archivo": "https://caducidad.github.io/EPISODIOS_2/media/ia04-grokking.mp4",
+              "guion": "guiones/ia04-grokking.txt",
+              "duracion": "32 min",
+              "fecha": "2026-12-24",
+              "fuentes": [
+                {
+                  "titulo": "Power et al., Grokking: Generalization Beyond Overfitting on Small Algorithmic Datasets (2022)",
+                  "url": "https://arxiv.org/abs/2201.02177"
+                },
+                {
+                  "titulo": "Quanta Magazine, How Do Machines 'Grok' Data? (2024)",
+                  "url": "https://www.quantamagazine.org/how-do-machines-grok-data-20240412/"
+                },
+                {
+                  "titulo": "Nanda et al., Progress measures for grokking via mechanistic interpretability (ICLR 2023)",
+                  "url": "https://arxiv.org/abs/2301.05217"
+                },
+                {
+                  "titulo": "Liu et al., Towards Understanding Grokking: An Effective Theory of Representation Learning (NeurIPS 2022)",
+                  "url": "https://arxiv.org/abs/2205.10343"
+                },
+                {
+                  "titulo": "Liu, Michaud y Tegmark, Omnigrok: Grokking Beyond Algorithmic Data (ICLR 2023)",
+                  "url": "https://arxiv.org/abs/2210.01117"
+                },
+                {
+                  "titulo": "Varma et al., Explaining grokking through circuit efficiency (2023)",
+                  "url": "https://arxiv.org/abs/2309.02390"
+                },
+                {
+                  "titulo": "Prieto et al., Grokking at the Edge of Numerical Stability (ICLR 2025)",
+                  "url": "https://arxiv.org/abs/2501.04697"
+                },
+                {
+                  "titulo": "Mallinar et al., Emergence in non-neural models: grokking modular arithmetic via AGOP (ICML 2025)",
+                  "url": "https://arxiv.org/abs/2407.20199"
+                },
+                {
+                  "titulo": "Lee et al., Grokfast: Accelerated Grokking by Amplifying Slow Gradients (2024)",
+                  "url": "https://arxiv.org/abs/2405.20233"
+                },
+                {
+                  "titulo": "Zhong et al., The Clock and the Pizza (NeurIPS 2023)",
+                  "url": "https://arxiv.org/abs/2306.17844"
+                },
+                {
+                  "titulo": "Unifying Mechanistic Interpretations of Neural Networks Trained on Modular Addition (NeurIPS 2025)",
+                  "url": "https://neurips.cc/virtual/2025/133808"
+                },
+                {
+                  "titulo": "Chughtai et al., A Toy Model of Universality (2023)",
+                  "url": "https://arxiv.org/abs/2302.03025"
+                },
+                {
+                  "titulo": "Stander et al., Grokking Group Multiplication with Cosets (ICML 2024)",
+                  "url": "https://arxiv.org/abs/2312.06581"
+                },
+                {
+                  "titulo": "Li, Fan y Zhou, Grokking in LLM Pretraining? (ICLR 2026)",
+                  "url": "https://arxiv.org/abs/2506.21551"
+                },
+                {
+                  "titulo": "A Pre-Training Analogue of Grokking in Language Models (AACL 2026)",
+                  "url": "https://aclanthology.org/2026.aacl-long.213/"
+                },
+                {
+                  "titulo": "Kantamneni y Tegmark, Language Models Use Trigonometry to Do Addition (2025)",
+                  "url": "https://arxiv.org/abs/2502.00873"
+                },
+                {
+                  "titulo": "MIT Technology Review, sobre el rastreo de circuitos de Anthropic (2025)",
+                  "url": "https://www.technologyreview.com/2025/03/27/1113916/anthropic-can-now-track-the-bizarre-inner-workings-of-a-large-language-model/"
+                },
+                {
+                  "titulo": "Metcalfe y Wiebe, Intuition in insight and noninsight problem solving (1987)",
+                  "url": "https://link.springer.com/article/10.3758/BF03197722"
+                },
+                {
+                  "titulo": "Hedne, Norman y Metcalfe, Intuitive Feelings of Warmth and Confidence… Magic Tricks (2016)",
+                  "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5005374/"
+                },
+                {
+                  "titulo": "Löwe et al., Abrupt and spontaneous strategy switches emerge in simple regularised neural networks (2024)",
+                  "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11527165/"
+                },
+                {
+                  "titulo": "The Encyclopedia of Science Fiction, Grok",
+                  "url": "https://www.sf-encyclopedia.com/entry/grok"
+                }
+              ]
             },
             {
               "id": "ia05",

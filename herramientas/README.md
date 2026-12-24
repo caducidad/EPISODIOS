@@ -16,6 +16,7 @@ pip install --break-system-packages pocket-tts
 | `video_ligero.py` | Vídeo ligero: dibuja un rótulo por escena (título, dato, fecha, persona, cita, lista, comparación, mapa, línea de tiempo) sobre el fondo propio de cada serie, con cabecera y barra de progreso. |
 | `montar_video.py` | Monta el MP4 final: una imagen fija por escena con fundidos y el audio de `mezclar.py`, sin recodificar. |
 | `video_ilustrado.py` | Vídeo ilustrado: igual que `video_ligero.py` más el tipo `ilus` (`{"fig": nombre, "pie": texto}`), con ilustraciones SVG hechas a propósito en `FIGURAS` (episodios ia01, sc02 y fi0-2). Mismos argumentos que `video_ligero.py`. |
+| `grokking_casero.py` | Experimento del episodio ia04: una red pequeña que aprende a sumar en un reloj (PyTorch, 2-3 minutos). Sus curvas, en `casos_ia04.json`, alimentan las figuras `g_*` de `video_ilustrado.py`. |
 | `video_escenas.py` | Vídeo ilustrado: plantillas e ilustraciones del piloto de filosofía (punto de partida para episodios ilustrados). |
 | `video_montar.py` | Montaje usado en el piloto (sustituido por `montar_video.py`). |
 
