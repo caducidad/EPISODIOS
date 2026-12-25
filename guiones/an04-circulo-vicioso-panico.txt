@@ -1,0 +1,183 @@
+@@ s01 | titulo | {"t": "El círculo vicioso del pánico", "s": "Temporada 1 · Episodio 4"}
+El círculo vicioso del pánico. La mente contra sí misma. Temporada uno, episodio cuatro.
+
+Quizá estés escuchando esto mientras caminas. Si es así, tu corazón late más deprisa que cuando estabas sentado, respiras más hondo, tienes calor y puede que empieces a sudar un poco. No le has dado importancia, porque sabes de dónde viene. Ahora imagina exactamente las mismas sensaciones, el mismo corazón, el mismo calor, la misma falta de aire, pero sentado en un sofá, un domingo por la tarde, sin ninguna causa a la vista.
+
+@@ s02 | rotulo | {"t": "Las mismas sensaciones, otra explicación", "s": "Andando es ejercicio. En el sofá, ¿qué es?"}
+El cuerpo haría casi lo mismo en los dos casos. Lo que cambia es la pregunta que aparece en la cabeza. Andando, nadie se pregunta por qué se le acelera el pulso. En el sofá, la pregunta surge sola, y la respuesta que demos en los dos o tres segundos siguientes puede decidir lo que ocurra después. Si la respuesta es que he tomado demasiado café, probablemente todo quede ahí. Si la respuesta es que me está dando un infarto, puede empezar algo muy distinto.
+
+@@ s03 | rotulo | {"t": "Una alarma que se alimenta de sí misma", "s": "Qué es una crisis de pánico y cómo se detiene el círculo"}
+Hoy vamos a hablar de ese algo. Veremos de dónde viene la palabra pánico y cómo un médico de la guerra civil estadounidense describió un corazón que se desbocaba sin estar enfermo. Conoceremos un modelo de los años ochenta que dibujó la crisis como un círculo, los experimentos que lo pusieron a prueba y las objeciones que recibió. Y terminaremos con un ensayo publicado este mismo año que trata el pánico corriendo.
+
+@@ s04 | rotulo | {"t": "Dos advertencias antes de empezar", "s": "Divulgación, no terapia · Los síntomas nuevos los valora un médico"}
+Antes, dos advertencias breves. La primera es la de siempre: esto es divulgación, y si las crisis te complican la vida, lo mejor es hablarlo con un profesional, porque es uno de los problemas de ansiedad que mejor responden al tratamiento. La segunda es más concreta. Un dolor en el pecho o una falta de aire que aparecen por primera vez los tiene que valorar un médico. Todo lo que vamos a contar vale para cuando ya se ha descartado otra causa.
+
+@@ s05 | capitulo | {"n": "Primera parte", "t": "El dios que asustaba a los rebaños"}
+La palabra tiene un origen mitológico, o al menos eso nos han contado siempre. Pan era el dios griego de los pastores, mitad hombre y mitad cabra, que habitaba los montes de Arcadia. Se le atribuía la capacidad de provocar un terror repentino y sin motivo, el que hace que un rebaño entero salga en estampida por la noche sin que nadie haya visto al lobo. Ese miedo sin causa visible era el miedo de Pan.
+
+@@ s06 | fecha | {"a": "Siglo IV a. C.", "t": "Eneas el Táctico habla del pánico en los ejércitos", "s": "Terrores súbitos, a menudo de noche y sin enemigo"}
+Los militares griegos conocían bien el fenómeno. Un autor del siglo cuarto antes de nuestra era, al que llamamos Eneas el Táctico, usaba ya un término emparentado para los terrores súbitos que se propagan por un campamento. Hay filólogos que sospechan que la palabra pudo ser una voz regional, asociada con el dios más tarde, y no al revés. Sea cual sea el orden, la idea quedó fijada: un miedo inmenso, contagioso y sin enemigo a la vista.
+
+@@ s07 | rotulo | {"t": "Una estampida dentro de una sola persona", "s": "El rebaño corre porque corre"}
+La imagen sigue siendo útil, porque una estampida tiene una propiedad curiosa. Cada animal corre porque ve correr a los demás, y al correr hace que los otros corran más. No hace falta un lobo, basta con que uno se sobresalte. A lo largo del episodio veremos que una crisis de pánico se parece mucho a eso, salvo que el rebaño entero está dentro de una sola persona. Las sensaciones asustan, el susto produce más sensaciones, y todas echan a correr a la vez.
+
+@@ s08 | capitulo | {"n": "Segunda parte", "t": "El corazón irritable"}
+Durante mucho tiempo, quien sufría estas crisis no iba al psicólogo, sino al médico del corazón. Y tiene toda la lógica. Si de repente notas el pecho oprimido, el pulso disparado y la certeza de que te mueres, lo último que piensas es que te pasa algo relacionado con el miedo. Lo que piensas es que se te ha estropeado el corazón. Por eso la primera descripción sistemática que suele citarse la hizo un internista.
+
+@@ s09 | persona | {"n": "Jacob Mendes Da Costa", "r": "Médico en Filadelfia. Describió el «corazón irritable» de los soldados", "a": "1833 – 1900"}
+Se llamaba Jacob Mendes Da Costa y atendía en Filadelfia a soldados de la guerra civil estadounidense. Muchos llegaban agotados, con palpitaciones, falta de aire, mareos y dolor en el pecho, a menudo después de una campaña dura o de unas fiebres. Los examinaba con cuidado y, en buena parte de los casos, no encontraba una lesión que lo explicara. En mil ochocientos setenta y uno publicó sus observaciones sobre unos trescientos hombres y llamó al cuadro corazón irritable.
+
+@@ s10 | rotulo | {"t": "No era solo pánico", "s": "Agotamiento, infecciones, trauma y miedo, todo en el mismo saco"}
+Sería un error decir que Da Costa descubrió el trastorno de pánico. Entre aquellos soldados había de todo: secuelas de infecciones, agotamiento extremo y, seguramente, lo que hoy llamaríamos estrés postraumático. Pero su trabajo dejó escrita una observación que ha llegado hasta nosotros. Se podía tener un corazón que se comportaba como si estuviera muy enfermo sin que lo estuviera. El síntoma era completamente real y la explicación obvia era falsa.
+
+@@ s11 | tiempo | {"t": "Un problema que cambia de nombre", "marcas": [["1871", "Corazón irritable"], ["1895", "Neurosis de angustia"], ["Años 60", "Klein separa las crisis"], ["1980", "Trastorno de pánico"]]}
+En mil ochocientos noventa y cinco, Sigmund Freud propuso separar un grupo de síntomas al que llamó neurosis de angustia. Combinaba una inquietud de fondo con ataques repentinos, y su descripción de esos ataques se parece mucho a la actual. Después, durante más de medio siglo, casi toda la ansiedad se metió en un mismo cajón. El trastorno de pánico no tuvo nombre propio en los manuales de psiquiatría hasta mil novecientos ochenta, y lo consiguió en buena medida gracias a un fármaco.
+
+@@ s12 | persona | {"n": "Donald F. Klein", "r": "Psiquiatra estadounidense. Separó la crisis de pánico de la ansiedad de fondo", "a": "1928 – 2019"}
+A principios de los años sesenta, el psiquiatra Donald Klein probó la imipramina, un antidepresivo recién llegado, con pacientes hospitalizados que sufrían una ansiedad intensa. Observó algo inesperado. Las crisis repentinas disminuían, pero la inquietud de fondo tardaba más en irse, porque los pacientes seguían temiendo que la crisis volviera. Klein concluyó que ahí había dos cosas distintas, la crisis en sí y la ansiedad de anticiparla. Esa distinción, el ataque por un lado y el miedo al ataque por otro, es la llave de todo lo que viene.
+
+@@ s13 | capitulo | {"n": "Tercera parte", "t": "Qué es y a cuánta gente le pasa"}
+Una crisis de pánico es una oleada de miedo intenso que alcanza su punto máximo en pocos minutos. La acompañan sensaciones físicas muy variadas, como palpitaciones, sudor, temblor, ahogo, opresión en el pecho, náuseas, mareo, hormigueo o escalofríos. Con frecuencia aparece también una extraña sensación de irrealidad. Y casi siempre hay una convicción, la de estar a punto de morir, de desmayarse o de perder la cabeza.
+
+@@ s14 | dato | {"v": "13 de cada 100", "t": "personas han tenido alguna crisis de pánico a lo largo de su vida", "s": "Encuestas de la OMS en 25 países, 142.949 personas. De Jonge y otros, 2016"}
+Es mucho más común de lo que parece. En dos mil dieciséis se publicó un análisis con más de ciento cuarenta y dos mil personas de veinticinco países. Trece de cada cien habían tenido al menos una crisis en algún momento de su vida. Si estás en un vagón con cuarenta pasajeros, lo normal es que unos cinco sepan de primera mano de qué estamos hablando, aunque ninguno lo vaya a decir.
+
+@@ s15 | comparar | {"izq": ["Una crisis", "13 de cada 100 personas", "Puede quedar en un susto"], "der": ["Trastorno de pánico", "Menos de 2 de cada 100", "Miedo a que vuelva", "La vida se organiza alrededor"]}
+El dato que más me interesa es el siguiente. Solo una pequeña parte de esas personas, menos de dos de cada cien en el conjunto de la población, llega a tener un trastorno de pánico. Es decir, que casi todos los que sufren una crisis no desarrollan el problema. La crisis, por sí sola, no es el trastorno. El trastorno aparece cuando la persona empieza a vivir pendiente de la próxima. La pregunta, entonces, es qué distingue a quien pasa página de quien se queda atrapado.
+
+@@ s16 | dato | {"v": "1 de cada 4", "t": "pacientes que acudieron a urgencias por dolor en el pecho cumplía criterios de pánico", "s": "Estudio de 1996 con 441 pacientes. Casi ninguno fue identificado"}
+Entre los que se quedan atrapados, muchos conocen bien las salas de urgencias. En un estudio de mil novecientos noventa y seis se entrevistó a cuatrocientos cuarenta y un pacientes que habían acudido por dolor en el pecho. Uno de cada cuatro cumplía los criterios del trastorno de pánico, y a noventa y ocho de cada cien de ellos nadie se lo había detectado. Se marchaban con la noticia de que su corazón estaba bien, que es una noticia magnífica, y sin ninguna explicación de lo que les había pasado.
+
+@@ s17 | rotulo | {"t": "«No tiene usted nada»", "s": "Una frase que tranquiliza un rato y deja la pregunta abierta"}
+Y esa ausencia importa. Decirle a alguien que no tiene nada, cuando acaba de vivir los diez peores minutos de su vida, no cierra la pregunta. La deja abierta. Si no es el corazón, ¿qué es? ¿Y si la prueba ha fallado? El alivio dura unos días, y la próxima palpitación vuelve a encontrar el mismo vacío. Lo que hacía falta era una explicación mejor que la del infarto, una que contara por qué el cuerpo hace eso y por qué no es peligroso.
+
+@@ s18 | capitulo | {"n": "Cuarta parte", "t": "El círculo"}
+Esa explicación la dibujó en mil novecientos ochenta y seis un psicólogo de Oxford, David Clark, al que ya conocimos en el episodio de las conductas de seguridad. En aquel momento dominaba la idea de que el pánico era un fallo bioquímico que se disparaba solo. Había buenas razones, porque ciertas sustancias provocaban crisis en el laboratorio. Clark se fijó en un detalle que no terminaba de encajar. Las mismas sustancias producían sensaciones parecidas en casi todo el mundo, pero solo algunas personas entraban en pánico.
+
+@@ s19 | persona | {"n": "David M. Clark", "r": "Psicólogo clínico. «Un enfoque cognitivo del pánico», 1986", "a": "Universidad de Oxford. Investigador en activo"}
+Su propuesta cabía en una frase. Las crisis de pánico se producen por una interpretación catastrófica de ciertas sensaciones corporales. Catastrófica quiere decir algo muy preciso: se toma una sensación inofensiva como señal de un desastre inmediato. No es pensar que algo irá mal algún día. Es pensar que esta palpitación, ahora mismo, es el principio de un infarto, que este mareo acaba en desmayo o que esta sensación de irrealidad es el primer paso hacia la locura.
+
+@@ s20 | ilus | {"fig": "p_circulo", "pie": "El círculo del pánico, según el modelo de David Clark (1986)"}
+A partir de ahí, el círculo se cierra solo. Aparece una sensación, por ejemplo un latido más fuerte. Se interpreta como un peligro. Esa interpretación da miedo, y el miedo hace lo que ha hecho siempre, preparar el cuerpo para huir o luchar. El corazón se acelera, la respiración se agita y los músculos se tensan. Y todo eso son nuevas sensaciones, más intensas que la primera, que parecen confirmar la sospecha. Cada vuelta aprieta un poco más, y bastan unas pocas para llegar arriba.
+
+@@ s21 | rotulo | {"t": "La alarma y el incendio son la misma cosa", "s": "El cuerpo responde al miedo, y el miedo al cuerpo"}
+Fijémonos en lo que tiene de cruel. Si alguien teme a los perros, puede alejarse del perro. Aquí, la respuesta al peligro y el supuesto peligro son lo mismo. Es como una alarma de incendios que se disparase con el ruido de su propia sirena. Cuanto más suena, más motivos tiene para sonar. Y no se puede salir corriendo de la habitación, porque la habitación es uno mismo.
+
+@@ s22 | lista | {"t": "La sensación y su traducción catastrófica", "items": ["Palpitaciones: «es un infarto»", "Falta de aire: «me ahogo»", "Mareo: «me voy a desmayar»", "Irrealidad: «me vuelvo loco»", "Temblor: «pierdo el control»"]}
+Clark observó también que las traducciones no son caprichosas. Quien nota sobre todo el corazón teme un infarto, y a quien le falta el aire le asusta ahogarse. El mareo lleva a pensar en el desmayo, y la extrañeza, en la locura. Cada persona tiene su sensación favorita, por así decirlo, y su catástrofe particular. Por eso dos crisis pueden parecer enfermedades completamente distintas, cuando el mecanismo que las sostiene es el mismo.
+
+@@ s23 | rotulo | {"t": "¿Y la primera chispa?", "s": "Un café, una mala noche, un enfado, una escalera, un cambio de postura"}
+¿Y de dónde sale la primera sensación? De casi cualquier sitio. Puede ser un café de más, una noche de poco sueño, haberse levantado demasiado rápido, una discusión de hace una hora o el calor de una tienda. El cuerpo produce ruidos sin parar, y casi todos pasan inadvertidos. Muchas personas dicen que la crisis les vino de la nada, y son sinceras. Lo que suele haber es un ruido pequeño al que nadie, ni siquiera ellas, prestó atención hasta que ya estaba hablando muy alto.
+
+@@ s24 | capitulo | {"n": "Quinta parte", "t": "El cuerpo que respira de más"}
+Uno de los engranajes del círculo merece que nos detengamos, porque explica las sensaciones más desconcertantes. Cuando nos asustamos respiramos más deprisa o más hondo. Es útil si vamos a echar a correr. Pero si seguimos sentados, metemos más aire del que el cuerpo está gastando. Y aquí viene la paradoja: el problema no es que falte oxígeno, sino que expulsamos demasiado dióxido de carbono, el gas que soltamos al espirar.
+
+@@ s25 | ilus | {"fig": "p_aire", "pie": "Respirar de más produce la sensación de respirar de menos"}
+Solemos pensar en ese gas como un desecho, pero la sangre necesita una cierta cantidad. Cuando baja mucho, los vasos que riegan el cerebro se estrechan un poco y aparece el mareo. Los nervios se vuelven más excitables y llega el hormigueo en las manos o alrededor de la boca. Y, para colmo, puede dar la impresión de que falta el aire. La persona respira aún más para compensar, y con eso empeora justo lo que intenta arreglar. Es un segundo círculo, metido dentro del primero.
+
+@@ s26 | rotulo | {"t": "El mareo no suele acabar en desmayo", "s": "En la crisis, el pulso y la tensión tienden a subir"}
+Conviene detenerse en el desmayo, uno de los miedos más frecuentes. Para desmayarse suele hacer falta que la tensión baje mucho, de modo que llegue poca sangre al cerebro. En una crisis de pánico ocurre más bien lo contrario, porque el pulso y la tensión tienden a subir. Por eso tanta gente se siente a punto de caer, y solo en contadas ocasiones alguien cae de verdad. Hay excepciones, como las personas que se desmayan al ver sangre, en quienes la tensión sube y luego se desploma. Pero sentirse mareado y desmayarse son dos cosas mucho más distintas de lo que parecen por dentro.
+
+@@ s27 | fecha | {"a": "1989", "t": "La bolsa de papel, desaconsejada", "s": "Annals of Emergency Medicine: tres muertes en pacientes con otra enfermedad"}
+Y ya que hablamos de respirar, toca desmontar un remedio de película, la bolsa de papel. La idea era recuperar el gas perdido volviendo a respirar el propio aire. En mil novecientos ochenta y nueve, una revista de medicina de urgencias describió tres casos en los que el truco se aplicó por error a personas que en realidad tenían un problema de corazón o de falta de oxígeno, y murieron. El mismo trabajo comprobó en voluntarios sanos que la bolsa reduce el oxígeno disponible. Recomendaba abandonarla como remedio de primeros auxilios.
+
+@@ s28 | capitulo | {"n": "Sexta parte", "t": "El círculo, a prueba"}
+Un dibujo convincente no es una demostración. Si Clark tenía razón, debía ser posible cambiar el pánico sin tocar el cuerpo, modificando solo lo que la persona cree que le está pasando. A finales de los años ochenta, varios laboratorios se pusieron a ello, con experimentos ingeniosos en los que participaron voluntarios que tenían crisis y que habían aceptado que se les provocaran sensaciones incómodas.
+
+@@ s29 | fecha | {"a": "1988", "t": "Un corazón que se acelera de mentira", "s": "Ehlers, Margraf, Roth y otros · 25 pacientes y 25 controles"}
+En mil novecientos ochenta y ocho, Anke Ehlers y sus colegas reunieron a veinticinco pacientes y a veinticinco personas sin el problema. Les hacían escuchar lo que creían que era su propio corazón, y de pronto el sonido se aceleraba. Era falso. El corazón verdadero no había cambiado. Los pacientes que se lo creyeron se asustaron, y entonces su cuerpo sí reaccionó: subieron el pulso, el sudor y la tensión. Las personas del otro grupo apenas se inmutaron. Una noticia inventada sobre el cuerpo había acabado por cambiar el cuerpo.
+
+@@ s30 | dato | {"v": "8 de 10 frente a 2 de 10", "t": "tuvieron una crisis sin y con la ilusión de poder controlar el gas", "s": "Sanderson, Rapee y Barlow, 1989. Porcentajes según un manual posterior"}
+Un año después, William Sanderson, Ronald Rapee y David Barlow hicieron otro experimento que se ha vuelto un clásico. Veinte pacientes respiraron durante quince minutos aire enriquecido con dióxido de carbono, que provoca ahogo y palpitaciones. A la mitad se les dijo que, cuando se encendiera una luz, podrían reducir el gas girando un mando. El mando no estaba conectado a nada. Según recoge un manual posterior, entre quienes no tenían esa posibilidad entraron en pánico ocho de cada diez, y entre quienes creían tenerla, dos de cada diez.
+
+@@ s31 | rotulo | {"t": "El mando no hacía nada. Creer en él, sí", "s": "Otro laboratorio repitió la idea y no encontró el efecto"}
+El gas era idéntico, las sensaciones también, y la diferencia la marcaba sentirse a merced de ellas o no. Ahora bien, hay que contarlo entero. Otro grupo hizo más tarde un experimento parecido, con un mando que sí funcionaba, y no encontró esa ventaja. El efecto de la sensación de control es verosímil y se cita mucho, pero no es tan sólido como sugieren algunos libros.
+
+@@ s32 | rotulo | {"t": "Explicar lo que se va a sentir", "s": "Rapee, Mattick y Murrell, 1986"}
+Más sencillo todavía es otro estudio, de mil novecientos ochenta y seis. También se hacía inhalar gas a personas con crisis de pánico. A unas se les explicó con detalle qué iban a notar y por qué. A las otras no se les dijo nada. Las que habían recibido la explicación tuvieron menos pensamientos catastróficos y menos pánico. Nadie les había dado una medicina ni una técnica. Les habían dado una frase que decía de dónde venía aquello, y la frase ocupaba el hueco en el que suele instalarse el infarto.
+
+@@ s33 | comparar | {"izq": ["Clark y otros, 1988", "Leer «ahogo – asfixia»", "Reacción intensa en 10 de 12 pacientes"], "der": ["Réplica de 2013", "Las mismas parejas de palabras", "Más ansiedad", "Ninguna crisis completa"]}
+Y luego está el experimento más llamativo, que ha envejecido peor. El equipo de Clark contó que bastaba con pedir a los pacientes que leyeran en voz alta parejas de palabras, como ahogo y asfixia, para que la mayoría, diez de doce, reaccionara con fuerza. En dos mil trece, otro grupo publicó un intento de repetirlo. Los pacientes se ponían más ansiosos con esas palabras que con otras neutras, pero ninguno llegó a tener una crisis según el criterio original. El mecanismo existe, aunque unas palabras, por sí solas, no parecen tener tanto poder.
+
+@@ s34 | capitulo | {"n": "Séptima parte", "t": "El miedo al miedo"}
+Volvamos a la pregunta que habíamos dejado en el aire. ¿Por qué unas personas pasan página y otras no? Una de las respuestas mejor estudiadas se llama sensibilidad a la ansiedad, y la propusieron Steven Reiss y Richard McNally a mediados de los ochenta. No mide cuánta ansiedad tiene uno, sino cuánto miedo le da tenerla. Es la diferencia entre que el corazón acelerado resulte molesto y que resulte amenazador.
+
+@@ s35 | dato | {"v": "Más de 1.000 cadetes", "t": "evaluados antes y después de cinco semanas de instrucción militar", "s": "Schmidt, Lerew y Jackson · Academia de la Fuerza Aérea de Estados Unidos, 1997"}
+Para saber si ese rasgo viene antes o después de las crisis hay que medirlo antes de que ocurran. Norman Schmidt y sus colegas encontraron el lugar perfecto, una academia militar. Evaluaron a más de mil cadetes que iban a pasar cinco semanas de instrucción muy dura, con poco sueño y mucho estrés. Quienes llegaban con más miedo a sus propias sensaciones tuvieron más crisis de pánico durante ese tiempo. Un segundo estudio encontró lo mismo, incluso teniendo en cuenta lo ansiosos que eran en general y si ya habían sufrido crisis.
+
+@@ s36 | rotulo | {"t": "¿Oyen mejor su corazón?", "s": "55 estudios reunidos en 2022: la precisión no va unida a la ansiedad"}
+Se podría pensar que estas personas, sencillamente, notan más su cuerpo. En parte así lo describen ellas. Pero cuando se les pide que cuenten sus latidos sin tomarse el pulso, la cosa se complica. Un trabajo del año dos mil encontró algo más de precisión entre los pacientes con pánico. En cambio, una revisión de dos mil veintidós, con cincuenta y cinco estudios sobre ansiedad en general, no halló ninguna relación. Parece que lo decisivo no es oír mejor el corazón, sino estar siempre escuchándolo y temer lo que pueda decir.
+
+@@ s37 | rotulo | {"t": "Quien escucha todo el tiempo, siempre oye algo", "s": "La vigilancia del cuerpo encuentra lo que busca"}
+Haz la prueba con algo inofensivo. Atiende durante unos segundos a la sensación de la lengua dentro de la boca, o al roce del cuello de la camiseta. Hace un momento no existían y ahora no hay manera de quitárselos de encima. Con el corazón ocurre lo mismo. Todos tenemos latidos de más, pinchazos sin importancia y mareos de medio segundo. Quien monta guardia junto a su cuerpo los registra uno por uno, y cada hallazgo le parece una buena razón para seguir de guardia.
+
+@@ s37b | rotulo | {"t": "El mapa se va llenando de sitios prohibidos", "s": "Del miedo a la sensación al miedo al lugar"}
+La vigilancia tiene además una consecuencia práctica. Si la crisis llegó en un supermercado, el supermercado queda marcado. Luego se marca el autobús, después las colas y más tarde cualquier lugar del que sea difícil salir o en el que nadie podría ayudar. Es lo que llamamos agorafobia, que no es miedo a los espacios abiertos, como suele creerse, sino a quedarse sin escapatoria si vuelve a ocurrir. También se evitan cosas menos visibles, como el café, el ejercicio, la sauna o las películas de miedo, porque todas mueven el cuerpo. Y ya sabemos por el primer episodio lo que hace la evitación. Alivia hoy y encoge la vida mañana.
+
+@@ s38 | capitulo | {"n": "Octava parte", "t": "Lo que el círculo no explica"}
+Hasta aquí, el modelo parece redondo, y nunca mejor dicho. Pero la ciencia avanza también por lo que no encaja, y hay varias piezas incómodas. La primera son las crisis nocturnas. Entre cuatro y siete de cada diez personas con trastorno de pánico se han despertado alguna vez en plena crisis. Suele ocurrir en fases de sueño sin ensoñaciones intensas. ¿Cómo va a interpretar algo de forma catastrófica alguien que está dormido?
+
+@@ s39 | persona | {"n": "La paciente S. M.", "r": "Vive sin amígdala, la estructura cerebral que suele llamarse «centro del miedo»", "a": "Feinstein y otros, Nature Neuroscience, 2013"}
+La segunda pieza es una mujer conocida por sus iniciales, ese eme. Una enfermedad rara le destruyó las dos amígdalas, unas pequeñas estructuras del cerebro muy ligadas al miedo. Los investigadores la habían llevado entre serpientes y arañas y le habían puesto películas de terror, y no daba muestras de asustarse. En dos mil trece, Justin Feinstein y su equipo le hicieron inhalar una bocanada de dióxido de carbono. Esperaban que no pasara nada. Tuvo un ataque de pánico, algo que, según contó, no se parecía a nada que hubiera sentido.
+
+@@ s40 | dato | {"v": "3 de 3 frente a 3 de 12", "t": "tuvieron una crisis al inhalar el gas: personas sin amígdala y personas sanas", "s": "Feinstein y otros, 2013"}
+Probaron con otras dos personas que tenían la misma lesión, y las dos entraron en pánico. Entre las doce personas sanas que hicieron de comparación, solo tres. Así que se puede sentir terror sin el supuesto centro del miedo, siempre que la señal venga de dentro. Los autores propusieron que hay al menos dos caminos, uno para los peligros del mundo y otro para los del propio cuerpo. Y quizá la amígdala, en ciertos casos, ayude más a frenar el pánico que a provocarlo.
+
+@@ s41 | fecha | {"a": "1993", "t": "La falsa alarma de asfixia", "s": "La teoría de Donald Klein"}
+La alarma que salta con ese gas es muy antigua, porque un aire cargado de dióxido de carbono puede significar que nos estamos asfixiando. Donald Klein, el psiquiatra de la imipramina, propuso en mil novecientos noventa y tres que en algunas personas ese detector está ajustado demasiado fino y salta sin motivo. Sería una falsa alarma de asfixia. Su teoría ha recibido críticas serias, igual que la de Clark. Pero las dos pueden convivir: una habla de qué enciende la chispa y la otra, de qué la convierte en incendio.
+
+@@ s42 | ilus | {"fig": "p_hora", "pie": "Trece crisis registradas en 1.960 horas: el cuerpo ya estaba cambiando antes"}
+La tercera pieza es mi favorita. En dos mil once, Alicia Meuret y sus colegas colocaron sensores a cuarenta y tres pacientes durante días enteros, mientras hacían su vida. En casi dos mil horas de registro capturaron trece crisis naturales. Los pacientes las describían como repentinas e inesperadas. Los aparatos contaban otra historia. Durante la hora anterior ya había una inestabilidad en señales como el pulso, la respiración o el sudor, que apenas aparecía en otros momentos comparables. Y al parecer nadie la había notado.
+
+@@ s43 | rotulo | {"t": "Venía de algún sitio", "s": "«De la nada» suele querer decir «de algo que no noté»"}
+Este resultado tiene una lectura inquietante y otra que alivia. La inquietante es que el cuerpo puede llevar un rato alterado sin avisarnos. La que alivia es que la crisis no es un rayo que cae al azar, sino el final de un proceso que tiene su propia lógica. Fueron solo trece crisis, y convendría tener muchas más. Aun así, apuntan en la misma dirección que el círculo de Clark. Hay una primera agitación silenciosa, y el pánico empieza cuando la persona la descubre y se asusta.
+
+@@ s44 | capitulo | {"n": "Novena parte", "t": "Cómo se rompe un círculo"}
+Un círculo tiene una ventaja sobre una línea recta, y es que se puede cortar por cualquier punto. Los fármacos actúan sobre todo en el cuerpo y bajan el volumen de la alarma. Son una opción válida, que decide cada uno con su médico. La terapia cognitiva apunta a la interpretación. Y la exposición a las sensaciones, de la que hablaremos enseguida, ataca el miedo que las une.
+
+@@ s45 | ilus | {"fig": "p_romper", "pie": "Un círculo se puede cortar por más de un sitio"}
+Clark y su equipo compararon varias de estas vías en mil novecientos noventa y cuatro, con sesenta y cuatro pacientes. Unos recibieron terapia cognitiva, otros relajación, otros imipramina y otros esperaron. Los tres tratamientos ayudaron más que esperar. A los tres meses, la terapia cognitiva iba por delante, y a los seis, el fármaco la había alcanzado. Luego, al retirarlo, algunos pacientes recayeron, y a los quince meses la terapia volvía a estar mejor situada. El fármaco había bajado la alarma. La terapia había cambiado lo que la alarma significaba.
+
+@@ s46 | rotulo | {"t": "Buscar a propósito lo que se teme", "s": "Exposición interoceptiva: provocar la sensación para perderle el miedo"}
+La tercera vía tiene un nombre feo, exposición interoceptiva, y una idea sencilla. Si lo que se teme es una sensación, habrá que acercarse a ella, igual que quien teme a los perros acaba por acercarse a un perro. En la consulta, el terapeuta y el paciente provocan a propósito un pequeño mareo dando vueltas en una silla, o aceleran el corazón subiendo un escalón muchas veces. No para aguantarlo con los dientes apretados, sino para comprobar qué ocurre después. Y lo que ocurre es que sube, molesta y se va.
+
+@@ s47 | dato | {"v": "72 estudios", "t": "analizados pieza a pieza para saber qué parte de la terapia funciona", "s": "Pompoli y otros, Psychological Medicine, 2018. 4.064 pacientes"}
+En dos mil dieciocho, Alessandro Pompoli y sus colegas hicieron algo muy útil. Reunieron setenta y dos estudios, con más de cuatro mil pacientes, y desmontaron las terapias en piezas para ver cuál aportaba más. La exposición a las sensaciones salió como uno de los ingredientes asociados a mejores resultados. La relajación muscular, en cambio, salió mal parada, y se asociaba a una eficacia menor. Los ejercicios de respiración hacían la terapia más llevadera, pero su efecto sobre el pánico era pequeño.
+
+@@ s48 | comparar | {"izq": ["Como herramienta", "Respiro despacio", "y sigo con lo que hacía"], "der": ["Como muleta", "Respiro despacio", "porque si no, me ahogo"]}
+A primera vista resulta extraño que relajarse no sea la solución. Pero si recordamos el episodio de las conductas de seguridad, encaja. Quien se relaja para impedir la crisis se está diciendo, sin querer, que la crisis era peligrosa y que se ha salvado por los pelos. Respirar despacio es agradable y nadie tiene que renunciar a ello. Lo que cuenta es para qué se hace. No es lo mismo respirar con calma mientras la ola pasa que hacerlo convencido de que, si paras, te ahogas.
+
+@@ s49 | capitulo | {"n": "Décima parte", "t": "Correr treinta segundos"}
+Y así llegamos a este año. En febrero de dos mil veintiséis, un equipo brasileño encabezado por Ricardo Muotri publicó un ensayo que tomó esa idea y la sacó de la consulta. Si el corazón acelerado, el sudor y la falta de aire asustan, hay una manera natural de provocarlos que no tiene nada de rara. Se llama correr.
+
+@@ s50 | ilus | {"fig": "p_sesion", "pie": "Una sesión del ensayo: caminar, unos esprints cortos y volver a caminar"}
+Participaron setenta y dos adultos sedentarios con trastorno de pánico que no tomaban medicación. La mitad hizo un programa supervisado de doce semanas. Cada sesión empezaba con un calentamiento y quince minutos caminando. Después venía un esprint de treinta segundos, y al final, otros quince minutos de paseo. Cada dos semanas se añadía un esprint, hasta llegar a seis. La otra mitad practicó una relajación muscular clásica durante el mismo tiempo. Quienes evaluaban los resultados no sabían a qué grupo pertenecía cada uno.
+
+@@ s51 | ilus | {"fig": "p_resultado", "pie": "Gravedad del pánico a las 24 semanas (menos es mejor)"}
+A las doce semanas, la gravedad del pánico era claramente menor en el grupo que corría, y la diferencia se mantenía a las veinticuatro. En la escala que usaron, unos estaban en catorce puntos y los otros en casi veinticinco. También tenían menos crisis, aproximadamente la mitad. Los autores creen que el ejercicio funciona como una exposición natural. El corazón se desboca, falta el aire, y al cabo de un rato todo vuelve a su sitio, sesión tras sesión, hasta que el cuerpo acelerado deja de ser una mala noticia.
+
+@@ s52 | lista | {"t": "Antes de salir corriendo", "items": ["Un solo ensayo, con 72 personas", "Se comparó con relajación, no con terapia cognitiva", "Todo bajo supervisión", "Con revisión médica antes de esforzarse", "Nadie sabe aún para quién funciona mejor"]}
+Como siempre, hay letra pequeña. Es un solo ensayo, y no muy grande. Se comparó con la relajación, que ya sabemos que no es el rival más duro, y no con una terapia cognitiva completa. Además, el ejercicio estaba supervisado, y quien lleve tiempo parado o tenga algún problema de salud debe consultarlo antes de ponerse a esprintar. No sustituye al tratamiento. Pero es una idea hermosa, porque convierte lo que muchas personas con pánico evitan, moverse, en una parte del camino de salida.
+
+@@ s53 | capitulo | {"n": "Undécima parte", "t": "Lo que podemos llevarnos"}
+¿Qué queda de todo esto para la vida corriente? Lo primero, que las sensaciones son reales y la conclusión puede no serlo. Nadie se inventa una palpitación. Lo que se puede revisar es la frase que viene justo después, la que dice qué significa. Esa frase suele ir tan deprisa que ni siquiera parece una frase. Parece un hecho.
+
+@@ s54 | lista | {"t": "Ideas de la investigación", "items": ["Tener lista una explicación mejor", "Dejar que la ola suba y baje", "No montar guardia junto al cuerpo", "Volver poco a poco a lo evitado", "Pedir ayuda: tiene buen tratamiento"]}
+Lo segundo, que una crisis sube, llega a un máximo y baja, también cuando no se hace nada para pararla. Los experimentos sugieren que tener preparada una buena explicación ayuda más que buscar una salida de emergencia. No hace falta convencerse de que uno está tranquilo. Basta con reconocer lo que ocurre, algo como esto es mi alarma y no un incendio, y seguir en lo posible con lo que se estaba haciendo. Es más fácil decirlo que hacerlo, y por eso existe quien ayuda a practicarlo.
+
+@@ s54b | rotulo | {"t": "Si le pasa a alguien a tu lado", "s": "Presencia, pocas palabras y nada de «cálmate»"}
+¿Y si le pasa a otra persona? Aquí ayuda recordar que el círculo se alimenta de señales de peligro. Rodearla, gritar o meterle prisa añade sirenas a la sirena. Decirle que se calme tampoco suele servir, porque es justo lo que lleva un rato intentando sin éxito. Es mejor quedarse cerca, hablar despacio, preguntarle si le ha ocurrido otras veces y qué suele venirle bien, y recordarle que esto pasa. Si es la primera vez, si hay dolor en el pecho o si algo no encaja, no hay que adivinar. Se llama a emergencias y que lo valoren. Equivocarse por prudencia no hace daño a nadie.
+
+@@ s55 | rotulo | {"t": "Se puede vivir con un corazón que a veces corre", "s": "El objetivo no es no sentir nada"}
+Y lo tercero es quizá lo menos intuitivo. El objetivo no es que el corazón no vuelva a acelerarse. Se acelerará al subir una cuesta, al enamorarse, al ver llegar tarde un autobús. Una vida en la que el cuerpo no diera nunca un sobresalto sería muy pequeña. Lo que cambia, en las personas que mejoran, es que el sobresalto deja de ser una pregunta de vida o muerte. Vuelve a ser lo que era al principio, un ruido del cuerpo entre otros muchos.
+
+@@ s56 | rotulo | {"t": "Nunca hubo un lobo", "s": "La estampida se para cuando un animal deja de correr"}
+Volvamos por un momento a los montes de Arcadia y al rebaño de Pan. Un pastor con experiencia sabe que una estampida no se frena poniéndose delante y gritando, porque eso asusta más a los animales. Se trata de no añadir ruido, de ir a su paso y de esperar a que uno afloje, y luego otro. Cuando todo se calma, el campo está igual que antes. No había ningún lobo. Había un ruido en la noche y un montón de animales asustados del miedo de los demás.
+
+Si has escuchado esto andando, tu corazón lleva media hora latiendo más deprisa de lo normal, y no ha pasado nada. Bueno, sí ha pasado algo. Has hecho, sin proponértelo, un pequeño experimento con el protagonista de este episodio.
+
+@@ s57 | rotulo | {"t": "Próximo episodio: la intención paradójica", "s": "¿Y si, en lugar de huir del síntoma, lo invitáramos a pasar?"}
+En el próximo episodio de esta serie llevaremos la idea un poco más lejos, y con sentido del humor. Hablaremos de Viktor Frankl, un psiquiatra vienés que pedía a algunos de sus pacientes que intentaran, con todas sus fuerzas, tener el síntoma que más temían. Veremos por qué a veces es la mejor manera de que no aparezca.
+
+@@ s58 | fin | {"t": "Próximamente en esta serie", "items": ["La intención paradójica", "Rumiar y preocuparse", "La búsqueda de reafirmación", "Intentar dormir"]}
+Gracias por escuchar La mente contra sí misma. Hasta el próximo episodio.

@@ -9,7 +9,7 @@
       "sh",
       "fi"
     ],
-    "ultima": "ia",
+    "ultima": "an",
     "nota": "Un episodio de cada serie por turno. El siguiente es el primer pendiente de la serie que va detrás de 'ultima' en 'orden'. Al publicar, 'ultima' pasa a ser la serie de ese episodio.",
     "prioridad": [
       "gi"
@@ -2779,10 +2779,100 @@
             {
               "id": "an04",
               "titulo": "El círculo vicioso del pánico",
-              "descripcion": "Cómo interpretar un síntoma físico como peligro dispara la crisis.",
-              "estado": "pendiente",
+              "descripcion": "El miedo de Pan y el corazón irritable de los soldados, el círculo que dibujó David Clark, el corazón que se aceleraba de mentira, el mando que no controlaba nada, la mujer sin amígdala que sintió pánico, las crisis que empiezan una hora antes de notarse, por qué relajarse no siempre ayuda y un ensayo de 2026 que trata el pánico con esprints de treinta segundos.",
+              "estado": "publicado",
               "formato": "video",
-              "estilo": "ligero"
+              "estilo": "ilustrado",
+              "archivo": "https://caducidad.github.io/EPISODIOS_2/media/an04-circulo-vicioso-panico.mp4",
+              "guion": "guiones/an04-circulo-vicioso-panico.txt",
+              "duracion": "32 min",
+              "fecha": "2026-12-25",
+              "fuentes": [
+                {
+                  "titulo": "Clark, A cognitive approach to panic, Behaviour Research and Therapy (1986)",
+                  "url": "https://ora.ox.ac.uk/objects/uuid:96416d34-2558-4cef-9622-401c7b11490a"
+                },
+                {
+                  "titulo": "Ehlers et al., Anxiety induced by false heart rate feedback in patients with panic disorder (1988)",
+                  "url": "https://ora.ox.ac.uk/objects/uuid:54fe1425-c8de-4754-bdee-629f1e0c6ae8"
+                },
+                {
+                  "titulo": "Sanderson, Rapee y Barlow, The Influence of an Illusion of Control on Panic Attacks (1989)",
+                  "url": "https://jamanetwork.com/journals/jamapsychiatry/fullarticle/494482"
+                },
+                {
+                  "titulo": "Psychotherapy: A Cognitive Perspective (capítulo de Springer, con los porcentajes del estudio de 1989)",
+                  "url": "https://link.springer.com/chapter/10.1007/978-1-4939-9098-6_12"
+                },
+                {
+                  "titulo": "Rapee, Mattick y Murrell, Cognitive mediation in the affective component of spontaneous panic attacks (1986)",
+                  "url": "https://researchers.mq.edu.au/en/publications/cognitive-mediation-in-the-affective-component-of-spontaneous-pan/"
+                },
+                {
+                  "titulo": "The Weight of Cognitions in Panic, PLOS ONE (2013)",
+                  "url": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0070315"
+                },
+                {
+                  "titulo": "Clark y Salkovskis, manual de terapia cognitiva para el pánico (2009)",
+                  "url": "https://oxcadatresources.com/wp-content/uploads/2018/06/Cognitive-Therapy-for-Panic-Disorder_IAPT-Manual.pdf"
+                },
+                {
+                  "titulo": "De Jonge et al., Cross-national epidemiology of panic disorder and panic attacks (2016)",
+                  "url": "https://pubmed.ncbi.nlm.nih.gov/27775828/"
+                },
+                {
+                  "titulo": "Trastorno de pánico en pacientes con dolor torácico en urgencias (1996)",
+                  "url": "https://pubmed.ncbi.nlm.nih.gov/8873507/"
+                },
+                {
+                  "titulo": "Hypoxic hazards of traditional paper bag rebreathing in hyperventilating patients (1989)",
+                  "url": "https://pubmed.ncbi.nlm.nih.gov/2499228/"
+                },
+                {
+                  "titulo": "Adams et al., The association between anxiety and cardiac interoceptive accuracy (2022)",
+                  "url": "https://eprints.soton.ac.uk/467913/"
+                },
+                {
+                  "titulo": "Universidad Estatal de Ohio, estudios con cadetes de la Fuerza Aérea (1999)",
+                  "url": "https://www.sciencedaily.com/releases/1999/01/990108075952.htm"
+                },
+                {
+                  "titulo": "Feinstein et al., Fear and panic in humans with bilateral amygdala damage (2013)",
+                  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3739474"
+                },
+                {
+                  "titulo": "Klein, False suffocation alarms, spontaneous panics, and related conditions (1993)",
+                  "url": "https://gwern.net/doc/psychiatry/anxiety/1993-klein.pdf"
+                },
+                {
+                  "titulo": "Meuret et al., Do unexpected panic attacks occur spontaneously? (2011)",
+                  "url": "https://pubmed.ncbi.nlm.nih.gov/21783179/"
+                },
+                {
+                  "titulo": "Clark et al., A comparison of cognitive therapy, applied relaxation and imipramine (1994)",
+                  "url": "https://www.psy.ox.ac.uk/publications/428553"
+                },
+                {
+                  "titulo": "Pompoli et al., Dismantling cognitive-behaviour therapy for panic disorder (2018)",
+                  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6137372"
+                },
+                {
+                  "titulo": "Muotri et al., Brief intermittent intense exercise as interoceptive exposure for panic disorder (2026)",
+                  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12926410/"
+                },
+                {
+                  "titulo": "Panic disorder: history and epidemiology, European Psychiatry",
+                  "url": "https://resolve.cambridge.org/core/journals/european-psychiatry/article/panic-disorder-history-and-epidemiology/E0908A7413B722BF772F18087F5F0265"
+                },
+                {
+                  "titulo": "Jacob Mendes Da Costa (Wikipedia)",
+                  "url": "https://en.wikipedia.org/wiki/Jacob_Mendes_Da_Costa"
+                },
+                {
+                  "titulo": "The Mythological Origin of 'Panic' (Merriam-Webster) y Panic, Classical Review 40",
+                  "url": "https://penelope.uchicago.edu/Thayer/E/Journals/CR/40/1/Panic*.html"
+                }
+              ]
             },
             {
               "id": "an05",

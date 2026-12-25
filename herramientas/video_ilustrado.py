@@ -11,7 +11,8 @@ Las figuras se dibujan en un lienzo de 1160x440 (se coloca entre la cabecera y e
 tema T (colores de la serie) y devuelve el contenido SVG. Para un episodio nuevo, añade sus figuras a FIGURAS.
 Figuras actuales: episodios ia01 (Qué es una red neuronal, desde cero), sc02 (Los lobos de Yellowstone),
 fi0-2 (El mapa de las grandes preguntas), ia02 (El juego de la vida), fi0-3 (Los debates que nunca se cierran), sc04 (Fallos en cascada),
-fi0-4 (La caja de herramientas del filósofo) e ia04 (Grokking, prefijo g_, con los datos de casos_ia04.json).
+fi0-4 (La caja de herramientas del filósofo), ia04 (Grokking, prefijo g_, con los datos de casos_ia04.json)
+y an04 (El círculo vicioso del pánico, prefijo p_).
 """
 import math, os, random, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -2520,6 +2521,83 @@ def f_g_helice(T):
     return s + flecha(110, 420, 1050, 420, T["suave"], 3) + tx(580, 408, "Cada vez mayores", T, 27, T["suave"])
 
 FIGURAS.update({k[2:]: v for k, v in list(globals().items()) if k.startswith("f_g_")})
+
+# ---------------------------------------------------------------- an04 (El círculo vicioso del pánico)
+def _caja(x, y, w, h, t, T, col, size=30, sub=None):
+    s = f"<rect x='{x - w / 2}' y='{y - h / 2}' width='{w}' height='{h}' rx='20' fill='#1b2140' fill-opacity='.9' stroke='{col}' stroke-width='3.5'/>"
+    if sub: return s + tx(x, y - 5, t, T, size, col, peso=600) + tx(x, y + 28, sub, T, 24, T["tinta"])
+    return s + tx(x, y + 11, t, T, size, col, peso=600)
+
+def _circulo_panico(T, cortes=False):
+    a, b = T["acento"], T["linea"]
+    s = ""
+    for x1, y1, x2, y2 in ((790, 62, 922, 160), (922, 262, 790, 358), (370, 358, 238, 262), (238, 160, 370, 62)):
+        s += flecha(x1, y1, x2, y2, b, 6, .9)
+    s += _caja(580, 52, 400, 88, "Sensación", T, a, 32, "Un latido más fuerte")
+    s += _caja(930, 211, 400, 88, "Interpretación", T, a, 32, "«Esto es un infarto»")
+    s += _caja(580, 370, 400, 88, "Miedo", T, a, 32, "Peligro inmediato")
+    s += _caja(230, 211, 400, 88, "Alarma del cuerpo", T, a, 32, "Más pulso, más aire")
+    if not cortes: return s + tx(580, 205, "Cada vuelta", T, 32, T["tinta"]) + tx(580, 245, "aprieta más", T, 32, T["tinta"])
+    return s
+
+def f_p_circulo(T): return _circulo_panico(T)
+
+def f_p_romper(T):
+    s = _circulo_panico(T, True)
+    for x, y, t, xt, yt, anc in ((856, 111, "Terapia cognitiva", 896, 104, "start"), (304, 310, "Fármacos", 262, 340, "end"), (304, 111, "Exposición a las sensaciones", 0, 0, "end")):
+        s += linea(x - 24, y - 24, x + 24, y + 24, CORAL, 9) + linea(x - 24, y + 24, x + 24, y - 24, CORAL, 9)
+        if xt: s += tx(xt, yt, t, T, 29, T["tinta"], anc, 600)
+    return s + tx(262, 78, "Exposición a las", T, 29, T["tinta"], "end", 600) + tx(262, 112, "sensaciones", T, 29, T["tinta"], "end", 600)
+
+def f_p_aire(T):
+    a, b = T["acento"], T["linea"]; s = ""
+    P = [(190, "Respiro", "de más"), (580, "Baja el dióxido", "de carbono"), (970, "Mareo, hormigueo,", "sensación de ahogo")]
+    for i, (x, t1, t2) in enumerate(P):
+        s += f"<rect x='{x - 165}' y='70' width='330' height='130' rx='22' fill='#1b2140' fill-opacity='.9' stroke='{a}' stroke-width='3.5'/>"
+        s += tx(x, 126, t1, T, 30, T["tinta"], peso=600) + tx(x, 168, t2, T, 30, T["tinta"], peso=600)
+        if i < 2: s += flecha(x + 172, 135, x + 217, 135, b, 6)
+    s += f"<path d='M970,206 C970,330 190,330 190,214' fill='none' stroke='{CORAL}' stroke-width='6' stroke-dasharray='14 10'/>"
+    s += f"<polygon points='190,206 178,230 202,230' fill='{CORAL}'/>"
+    return s + tx(580, 352, "«Me falta aire»: y respiro todavía más", T, 34, CORAL, peso=600)
+
+def f_p_hora(T):
+    X = lambda m: 90 + 980 * (m + 60) / 70; r = random.Random(11); s = ""
+    s += f"<rect x='{X(0):.0f}' y='50' width='{X(10) - X(0):.0f}' height='280' fill='{CORAL}' opacity='.28'/>"
+    f = lambda m: 268 - (0 if m < -60 else 46 * (m + 60) / 60 * (1 if m < 0 else 1)) - (0 if m < 0 else 110 * min(1, m / 4)) + r.uniform(-1, 1) * (9 + 16 * (m + 60) / 60)
+    s += "<polyline points='" + " ".join(f"{X(m / 2):.1f},{f(m / 2):.1f}" for m in range(-120, 21)) + f"' fill='none' stroke='{T['acento']}' stroke-width='5' stroke-linejoin='round'/>"
+    s += linea(X(0), 40, X(0), 335, T["tinta"], 3) + flecha(90, 335, 1085, 335, T["suave"], 3)
+    s += tx(X(0) - 16, 72, "Aquí la nota", T, 32, T["tinta"], "end", 600) + tx(X(-32), 172, "El cuerpo ya está inquieto", T, 32, T["acento"], peso=600)
+    for m, t in ((-60, "60 min antes"), (-30, "30 min antes"), (0, "Crisis")): s += tx(X(m), 374, t, T, 27, T["suave"], "start" if m == -60 else "middle")
+    return s + tx(580, 414, "Dibujo esquemático, no datos reales", T, 23, T["suave"])
+
+def f_p_sesion(T):
+    s = ""; a = T["acento"]; X0, L = 40, 1080
+    tr = [("Calentar", 5, 90, "5 min"), ("Caminar", 15, 90, "15 min"), ("Esprints", 12, 0, "De 1 a 6 de 30 s"), ("Caminar", 15, 90, "15 min")]
+    tot = sum(t[1] for t in tr); x = X0
+    for n, d, h, sub in tr:
+        w = L * d / tot
+        if n == "Esprints":
+            s += f"<rect x='{x + 3:.0f}' y='240' width='{w - 6:.0f}' height='60' rx='8' fill='{T['linea']}' opacity='.35'/>"
+            for k in range(6):
+                cx = x + w * (k + .5) / 6
+                s += f"<rect x='{cx - 11:.0f}' y='90' width='22' height='210' rx='6' fill='{CORAL}' opacity='{1 if k == 0 else .62}'/>"
+            col = CORAL
+        else:
+            hh = 40 if n == "Calentar" else 90
+            s += f"<rect x='{x + 3:.0f}' y='{300 - hh}' width='{w - 6:.0f}' height='{hh}' rx='8' fill='{T['linea']}' opacity='{.5 if n == 'Calentar' else .75}'/>"; col = T["tinta"]
+        s += tx(x + w / 2, 342, n, T, 28 if d > 5 else 24, col, peso=600) + tx(x + w / 2, 378, sub, T, 25, T["suave"])
+        x += w
+    return s + tx(X0 + L * 26 / tot, 60, "Cada dos semanas, uno más", T, 31, CORAL, peso=600)
+
+def f_p_resultado(T):
+    s = ""
+    for i, (n, v, col) in enumerate((("Ejercicio intenso", 14.2, T["acento"]), ("Relajación", 24.7, T["linea"]))):
+        y = 90 + i * 130
+        s += tx(330, y + 48, n, T, 34, T["tinta"], "end", 600) + f"<rect x='356' y='{y}' width='{v * 25:.0f}' height='72' rx='10' fill='{col}'/>"
+        s += tx(356 + v * 25 + 20, y + 50, str(v).replace(".", ","), T, 42, col, "start", 600)
+    return s + tx(580, 385, "Escala de Pánico y Agorafobia · 72 personas · Muotri y otros, 2026", T, 25, T["suave"])
+
+FIGURAS.update({k[2:]: v for k, v in list(globals().items()) if k.startswith("f_p_")})
 
 # ---------------------------------------------------------------- integración con video_ligero
 _plantilla_base = VL.plantilla
