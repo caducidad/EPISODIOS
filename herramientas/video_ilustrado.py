@@ -12,7 +12,8 @@ tema T (colores de la serie) y devuelve el contenido SVG. Para un episodio nuevo
 Figuras actuales: episodios ia01 (Qué es una red neuronal, desde cero), sc02 (Los lobos de Yellowstone),
 fi0-2 (El mapa de las grandes preguntas), ia02 (El juego de la vida), fi0-3 (Los debates que nunca se cierran), sc04 (Fallos en cascada),
 fi0-4 (La caja de herramientas del filósofo), ia04 (Grokking, prefijo g_, con los datos de casos_ia04.json)
-y an04 (El círculo vicioso del pánico, prefijo p_).
+an04 (El círculo vicioso del pánico, prefijo p_)
+y sc05 (Orden sin jefe, prefijo o_, con los datos de casos_sc05.json, que calcula orden_sin_jefe.py).
 """
 import math, os, random, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -2598,6 +2599,227 @@ def f_p_resultado(T):
     return s + tx(580, 385, "Escala de Pánico y Agorafobia · 72 personas · Muotri y otros, 2026", T, 25, T["suave"])
 
 FIGURAS.update({k[2:]: v for k, v in list(globals().items()) if k.startswith("f_p_")})
+
+# ---- sc05 «Orden sin jefe» (prefijo o_). Los datos de las simulaciones salen de orden_sin_jefe.py → casos_sc05.json
+_SC05 = None
+def _o_datos():
+    global _SC05
+    if _SC05 is None:
+        import json
+        _SC05 = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "casos_sc05.json")))
+    return _SC05
+
+def _o_ave(x, y, a, col, k=1.0):
+    P = [(11, 0), (-8, 6.5), (-4, 0), (-8, -6.5)]; c, s = math.cos(a) * k, math.sin(a) * k
+    return "<polygon points='" + " ".join(f"{x + p * c - q * s:.1f},{y + p * s + q * c:.1f}" for p, q in P) + f"' fill='{col}'/>"
+
+def _o_coche(x, y, a, col, k=1.0):
+    return (f"<g transform='translate({x:.1f},{y:.1f}) rotate({math.degrees(a):.1f}) scale({k})'><rect x='-17' y='-9' width='34' height='18' rx='6' fill='{col}'/>"
+            f"<rect x='2' y='-6.5' width='7' height='13' rx='2' fill='#10202a' opacity='.65'/></g>")
+
+def _o_hormiga(x, y, a, col, k=1.0):
+    p = "".join(f"<path d='M{u},0 L{u + d},{s * 9}' stroke='{col}' stroke-width='1.8'/>" for u, d in ((-3, -5), (0, 0), (3, 5)) for s in (1, -1))
+    return (f"<g transform='translate({x:.1f},{y:.1f}) rotate({math.degrees(a):.1f}) scale({k})'>{p}<ellipse cx='-9' cy='0' rx='6.5' ry='4.6' fill='{col}'/>"
+            f"<ellipse cx='0' cy='0' rx='4' ry='3' fill='{col}'/><circle cx='7' cy='0' r='3.8' fill='{col}'/></g>")
+
+def f_o_reglas(T):
+    s = ""
+    for i, (t, sub) in enumerate((("Separación", "No choques"), ("Alineamiento", "Vuela como ellos"), ("Cohesión", "No te alejes"))):
+        cx = 200 + i * 380
+        s += f"<rect x='{cx - 175}' y='6' width='350' height='398' rx='22' fill='{T['panel']}' stroke='{T['linea']}' stroke-width='2.5'/>"
+        s += tx(cx, 322, t, T, 38, T["acento"], peso=600) + tx(cx, 368, sub, T, 28)
+        cy = 155
+        if i == 0: V = [(-70, -30, -.5), (-52, 42, -.5), (35, -72, -.5)]
+        elif i == 1: V = [(-95, -50, -.62), (85, -58, -.55), (-70, 72, -.6), (100, 48, -.58)]
+        else: V = [(45, -80, -.4), (112, -40, -.4), (70, -20, -.4), (115, 28, -.4)]
+        for dx, dy, a in V: s += _o_ave(cx + dx, cy + dy, a, T["linea"], 2.1)
+        if i == 0: s += _o_ave(cx, cy, -.5, T["acento"], 2.6) + flecha(cx + 28, cy + 20, cx + 95, cy + 62, T["acento"], 5)
+        if i == 1:
+            s += _o_ave(cx, cy, .5, T["acento"], 2.6)
+            P = [(cx + 62 * math.cos(b), cy + 62 * math.sin(b)) for b in (.5, .2, -.1, -.4, -.6)]
+            s += "<polyline points='" + " ".join(f"{x:.0f},{y:.0f}" for x, y in P) + f"' fill='none' stroke='{T['acento']}' stroke-width='5'/>" + flecha(*P[-2], *P[-1], T["acento"], 5)
+        if i == 2: s += _o_ave(cx - 105, cy + 58, -.4, T["acento"], 2.6) + flecha(cx - 68, cy + 38, cx + 28, cy - 8, T["acento"], 5)
+    return s
+
+def f_o_bandada(T):
+    D = _o_datos()["con"]; s = ""; W = 350
+    for i, (k, t) in enumerate((("0", "Al empezar"), ("60", "Poco después"), ("900", "Al final"))):
+        x0 = 25 + i * 380
+        s += f"<rect x='{x0}' y='4' width='{W}' height='{W}' rx='18' fill='#07191d' stroke='{T['linea']}' stroke-width='2.5'/>"
+        for x, y, u, v in D["fotos"][k]:
+            s += _o_ave(x0 + 10 + x / D["L"] * (W - 20), 14 + y / D["L"] * (W - 20), math.atan2(v, u), T["acento"] if i == 2 else T["tinta"], .95)
+        s += tx(x0 + W / 2, 398, t, T, 32, T["acento"], peso=600)
+    return s
+
+def f_o_orden(T):
+    D = _o_datos(); x0, x1, y0, y1 = 150, 830, 24, 350
+    X = lambda v: x0 + (x1 - x0) * v / 900; Y = lambda v: y1 - (y1 - y0) * v
+    s = ""
+    for v, t in ((0, "0"), (.5, "0,5"), (1, "1")): s += linea(x0, Y(v), x1, Y(v), T["suave"], 1.5, .35) + tx(x0 - 16, Y(v) + 9, t, T, 27, T["suave"], "end")
+    for v in (0, 200, 400, 600, 800): s += tx(X(v), y1 + 36, str(v), T, 25, T["suave"])
+    s += tx((x0 + x1) / 2, y1 + 72, "Pasos de la simulación", T, 26, T["suave"])
+    s += _traza(D["con"]["orden"], X, Y, T["acento"], 6) + _traza(D["sin"]["orden"], X, Y, CORAL, 5)
+    s += tx(850, Y(1) + 8, "Con las tres reglas", T, 30, T["acento"], "start", 600) + tx(850, Y(.06) - 22, "Sin imitar", T, 30, CORAL, "start", 600) + tx(850, Y(.06) + 14, "la dirección", T, 30, CORAL, "start", 600)
+    return s
+
+def f_o_vecinos(T):
+    s = ""
+    r = random.Random(4); P = []
+    while len(P) < 26:
+        p = (r.uniform(-1, 1), r.uniform(-1, 1))
+        if .15 < math.hypot(*p) < 1 and all(math.dist(p, q) > .2 for q in P): P.append(p)
+    P.sort(key=lambda p: math.hypot(*p))
+    for cx, R, t in ((220, 105, "Bandada apretada"), (890, 190, "Bandada abierta")):
+        for i, (a, b) in enumerate(P):
+            x, y = cx + a * R * 1.15, 190 + b * R * .95
+            if i < 7: s += linea(cx, 190, x, y, T["acento"], 3, .75)
+        for i, (a, b) in enumerate(P):
+            s += _o_ave(cx + a * R * 1.15, 190 + b * R * .95, -.35, T["acento"] if i < 7 else T["suave"], 1.35)
+        s += _o_ave(cx, 190, -.35, CORAL, 2.0) + tx(cx, 418, t, T, 32, peso=600)
+    return s + tx(512, 180, "Los mismos", T, 30, T["acento"], peso=600) + tx(512, 218, "siete vecinos", T, 30, T["acento"], peso=600)
+
+def f_o_onda(T):
+    s = ""
+    for i, (n, a, b, col) in enumerate((("Los pájaros vuelan", 7, 12, T["linea"]), ("La orden de girar viaja", 20, 40, T["acento"]))):
+        y = 80 + i * 135; k = 14
+        s += tx(440, y + 48, n, T, 33, anc="end", peso=600)
+        s += f"<rect x='{470 + a * k}' y='{y}' width='{(b - a) * k}' height='72' rx='12' fill='{col}'/>" + tx(470 + (a + b) / 2 * k, y - 14, f"{a} a {b} m/s", T, 32, col, peso=600)
+    for v in (0, 10, 20, 30, 40): s += linea(470 + v * 14, 60, 470 + v * 14, 320, T["suave"], 1.5, .3) + tx(470 + v * 14, 356, str(v), T, 26, T["suave"])
+    return s + tx(750, 396, "Metros por segundo", T, 26, T["suave"])
+
+def f_o_puente(T):
+    a, b = T["acento"], T["linea"]
+    s = f"<path d='M300,215 Q580,60 860,215' fill='none' stroke='{a}' stroke-width='34' opacity='.35'/><path d='M300,215 C330,470 830,470 860,215' fill='none' stroke='{b}' stroke-width='34' opacity='.25'/>"
+    s += linea(210, 215, 300, 215, T["suave"], 30, .4) + linea(860, 215, 950, 215, T["suave"], 30, .4)
+    for i in range(15):
+        t = (i + .5) / 15; x = (1 - t) ** 2 * 300 + 2 * t * (1 - t) * 580 + t * t * 860; y = (1 - t) ** 2 * 215 + 2 * t * (1 - t) * 60 + t * t * 215
+        an = math.atan2(2 * t * 0 + 2 * (1 - t) * (-155) + 2 * t * 155, 560); s += _o_hormiga(x, y + (6 if i % 2 else -6), an + (math.pi if i % 3 == 0 else 0), T["tinta"], 1.15)
+    for t in (.3, .72):
+        x = (1 - t) ** 3 * 300 + 3 * t * (1 - t) ** 2 * 330 + 3 * t * t * (1 - t) * 830 + t ** 3 * 860; y = 215 + 255 * 3 * t * (1 - t); s += _o_hormiga(x, y, .3 if t < .5 else -.4, T["tinta"], 1.15)
+    s += f"<circle cx='150' cy='215' r='72' fill='#6b4a2e'/><circle cx='150' cy='215' r='20' fill='#1c120b'/>" + tx(150, 325, "Nido", T, 32, peso=600)
+    s += "".join(f"<circle cx='{1010 + dx}' cy='{215 + dy}' r='17' fill='{a}'/>" for dx, dy in ((-26, 10), (10, 14), (-8, -18), (28, -14), (42, 18))) + tx(1015, 325, "Comida", T, 32, peso=600)
+    return s + tx(580, 84, "Camino corto", T, 32, a, peso=600) + tx(580, 340, "Camino largo", T, 32, b, peso=600)
+
+def f_o_colonias(T):
+    H = _o_datos()["hormigas"]; du = H["rep"] - H["corto"] - H["largo"]; s = ""
+    cols = [T["acento"]] * H["corto"] + [T["suave"]] * du + [CORAL] * H["largo"]
+    for i, c in enumerate(cols):
+        s += f"<circle cx='{74 + (i // 8) * 42.2:.1f}' cy='{30 + (i % 8) * 33}' r='13' fill='{c}'/>"
+    for x, n, t, c in ((250, H["corto"], "por el camino corto", T["acento"]), (595, du, "sin ganador claro", T["suave"]), (930, H["largo"], "por el camino largo", CORAL)):
+        s += tx(x, 356, str(n), T, 60, c, peso=600) + tx(x, 400, t, T, 30)
+    return s
+
+def f_o_contactos(T):
+    s = ""
+    for i, (t, n, sub, m) in enumerate((("Vuelven muchas", 5, "Roces frecuentes", 6), ("Vuelven pocas", 2, "Roces escasos", 1))):
+        x0 = 20 + i * 580; c = T["acento"] if i == 0 else T["linea"]
+        s += f"<rect x='{x0}' y='6' width='540' height='400' rx='22' fill='{T['panel']}' stroke='{c}' stroke-width='3'/>" + tx(x0 + 270, 56, t, T, 36, c, peso=600)
+        s += f"<ellipse cx='{x0 + 80}' cy='205' rx='52' ry='90' fill='#6b4a2e'/><ellipse cx='{x0 + 95}' cy='205' rx='24' ry='44' fill='#1c120b'/>"
+        for k in range(n):
+            x = x0 + 165 + (k + .5) * 350 / n; s += _o_hormiga(x, 150, math.pi, T["tinta"], 1.7) + f"<circle cx='{x - 20:.0f}' cy='150' r='6.5' fill='{T['acento']}'/>"
+        for k in range(m):
+            x = x0 + 165 + (k + .5) * 350 / max(m, 2); s += _o_hormiga(x, 250, 0, T["tinta"], 1.7)
+        s += flecha(x0 + 500, 192, x0 + 165, 192, T["suave"], 3, .7) + flecha(x0 + 165, 292, x0 + 500, 292, T["suave"], 3, .7)
+        s += tx(x0 + 270, 345, sub, T, 30) + tx(x0 + 270, 386, "Salen más" if i == 0 else "Se quedan en casa", T, 32, c, peso=600)
+    return s
+
+def f_o_anillo(T):
+    D = _o_datos()["atasco"]; tr = D["tray"]; L = D["L"]; s = ""
+    for cx, k, t in ((290, 5, "Al principio"), (870, 120, "Cuatro minutos después")):
+        R = 165; s += f"<circle cx='{cx}' cy='190' r='{R}' fill='none' stroke='#22343a' stroke-width='46'/><circle cx='{cx}' cy='190' r='{R}' fill='none' stroke='{T['suave']}' stroke-width='1.5' stroke-dasharray='8 10' opacity='.6'/>"
+        for i, x in enumerate(tr[k]):
+            v = ((tr[k + 1][i] - x + L / 2) % L - L / 2) / 2 * 3.6; a = 2 * math.pi * x / L
+            s += _o_coche(cx + R * math.cos(a), 190 + R * math.sin(a), a + math.pi / 2, CORAL if v < 4 else T["acento"], .95)
+        s += tx(cx, 428, t, T, 32, peso=600)
+    return s + tx(290, 200, "22 coches", T, 34, T["acento"], peso=600) + tx(870, 184, "En rojo,", T, 30, CORAL, peso=600) + tx(870, 222, "casi parados", T, 30, CORAL, peso=600)
+
+def f_o_trayectorias(T):
+    D = _o_datos()["atasco"]; tr = D["tray"]; L = D["L"]; x0, x1, y0, y1 = 110, 1130, 8, 362; i0 = 60; n = len(tr) - 1
+    X = lambda t: x0 + (x1 - x0) * (t - i0) / (n - i0); Y = lambda x: y1 - (y1 - y0) * x / L
+    s = f"<rect x='{x0}' y='{y0}' width='{x1 - x0}' height='{y1 - y0}' fill='#07191d'/>"
+    for i in range(len(tr[0])):
+        for t in range(i0, n):
+            a, b = tr[t][i], tr[t + 1][i]
+            if b < a - 60: continue
+            v = (b - a) / 2 * 3.6
+            s += f"<line x1='{X(t):.1f}' y1='{Y(a):.1f}' x2='{X(t + 1):.1f}' y2='{Y(b):.1f}' stroke='{CORAL if v < 4 else T['acento']}' stroke-width='{4 if v < 4 else 2}'/>"
+    s += tx(620, 402, "Tiempo  →", T, 30, T["tinta"]) + f"<g transform='translate(70,185) rotate(-90)'>{tx(0, 0, 'Avance  →', T, 30)}</g>"
+    return s
+
+def f_o_frenazo(T):
+    s = f"<rect x='20' y='150' width='1120' height='96' rx='14' fill='#22343a'/>" + linea(30, 198, 1130, 198, T["suave"], 2, .5, "16 14")
+    V = [(1050, 24, "Se distrae"), (815, 19, ""), (610, 13, ""), (430, 6, ""), (290, 0, "Se detiene")]
+    for i, (x, v, t) in enumerate(V):
+        s += _o_coche(x, 174, 0, T["acento"] if v > 15 else CORAL, 2.2)
+        h = (30 - v) * 3.6; s += f"<rect x='{x - 26}' y='{372 - h:.0f}' width='52' height='{h:.0f}' rx='7' fill='{CORAL}' opacity='{.45 + i * .13:.2f}'/>"
+        if t: s += tx(x, 126, t, T, 30, peso=600)
+    s += _o_coche(180, 174, 0, CORAL, 2.2) + _o_coche(80, 174, 0, CORAL, 2.2)
+    s += tx(690, 412, "Cuánto frena cada uno", T, 30, CORAL, peso=600) + flecha(930, 60, 420, 60, CORAL, 6) + tx(675, 40, "El frenazo viaja hacia atrás", T, 32, CORAL, peso=600)
+    return s
+
+def f_o_calma(T):
+    V = _o_datos()["calma"]["vel"]; x0, x1, y0, y1 = 110, 840, 20, 350
+    X = lambda t: x0 + (x1 - x0) * t / 600; Y = lambda v: y1 - (y1 - y0) * v / 28; s = ""
+    for v in (0, 10, 20): s += linea(x0, Y(v), x1, Y(v), T["suave"], 1.5, .35) + tx(x0 - 14, Y(v) + 9, str(v), T, 27, T["suave"], "end")
+    for m in (0, 2, 4, 6, 8, 10): s += tx(X(m * 60), y1 + 36, str(m), T, 26, T["suave"])
+    s += tx((x0 + x1) / 2, y1 + 72, "Minutos", T, 26, T["suave"]) + tx(20, 14, "km/h", T, 25, T["suave"], "start")
+    s += "<polygon points='" + " ".join([f"{X(t):.1f},{Y(b):.1f}" for t, a, b in V] + [f"{X(t):.1f},{Y(a):.1f}" for t, a, b in V[::-1]]) + f"' fill='{T['linea']}' opacity='.22'/>"
+    s += _traza([(t, b) for t, a, b in V], X, Y, T["acento"], 4) + _traza([(t, a) for t, a, b in V], X, Y, CORAL, 4)
+    s += linea(X(300), y0 - 10, X(300), y1, T["tinta"], 3, .8, "9 9")
+    s += tx(862, 60, "El más rápido", T, 32, T["acento"], "start", 600) + tx(862, 112, "El más lento", T, 32, CORAL, "start", 600)
+    return s + tx(862, 220, "Línea discontinua:", T, 28, None, "start", 600) + tx(862, 258, "empieza a conducir", T, 28, None, "start") + tx(862, 294, "el coche tranquilo", T, 28, None, "start")
+
+def f_o_molino(T):
+    s = ""; r = random.Random(2)
+    for j in range(7):
+        R = 62 + j * 22; n = int(2 * math.pi * R / 34)
+        for k in range(n):
+            a = 2 * math.pi * k / n + j * .4 + r.uniform(-.05, .05); q = R + r.uniform(-4, 4)
+            s += _o_hormiga(580 + q * 1.35 * math.cos(a), 212 + q * math.sin(a), math.atan2(math.cos(a), -1.35 * math.sin(a)), T["tinta"] if (j + k) % 5 else T["acento"], 1.05)
+    P = [(580 + 330 * math.cos(b), 212 + 232 * math.sin(b)) for b in [-.75 + i * .05 for i in range(24)]]
+    P = [(x, max(6, min(432, y))) for x, y in P]
+    s += "<polyline points='" + " ".join(f"{x:.0f},{y:.0f}" for x, y in P) + f"' fill='none' stroke='{T['acento']}' stroke-width='6' stroke-linecap='round'/>" + flecha(*P[-2], *P[-1], T["acento"], 6)
+    return s + tx(170, 195, "Una regla", T, 34, peso=600) + tx(170, 238, "perfecta...", T, 34, peso=600) + tx(1035, 195, "...y ninguna", T, 34, peso=600) + tx(1035, 238, "salida", T, 34, peso=600)
+
+def f_o_multitud(T):
+    s = ""; r = random.Random(7)
+    for i, (t, n, col) in enumerate((("Hay hueco", 34, T["linea"]), ("Más de 4 por metro cuadrado", 170, CORAL))):
+        x0 = 30 + i * 570; Q = []
+        s += f"<rect x='{x0}' y='6' width='530' height='345' rx='20' fill='#07191d' stroke='{col}' stroke-width='3'/>"; k = 0
+        while len(Q) < n and k < 60000:
+            k += 1; p = (x0 + r.uniform(20, 510), r.uniform(26, 331))
+            if all(math.dist(p, q) > (24 if i else 46) for q in Q): Q.append(p)
+        s += "".join(f"<circle cx='{x:.0f}' cy='{y:.0f}' r='10' fill='{col}' opacity='.75'/>" for x, y in Q)
+        if i:
+            for cx, cy, sg in ((x0 + 145, 178, 1), (x0 + 385, 178, 1)): s += _arco(cx, cy, 82, -1.2, 4.0, "#07191d", 16) + _arco(cx, cy, 82, -1.2, 4.0, T["tinta"], 8)
+        s += tx(x0 + 265, 398, t, T, 32, col, peso=600)
+    return s
+
+def f_o_moho(T):
+    C = {"T": (600, 215), "a": (430, 120), "b": (300, 200), "c": (400, 300), "d": (560, 90), "e": (720, 80), "f": (760, 200), "g": (900, 140), "h": (730, 320), "i": (880, 300), "j": (560, 350), "k": (250, 330), "l": (180, 110), "m": (1000, 240)}
+    E = [("T", "a", 14), ("T", "c", 13), ("T", "d", 11), ("T", "f", 14), ("T", "h", 11), ("a", "b", 9), ("a", "l", 7), ("b", "c", 7), ("c", "k", 8), ("c", "j", 6), ("d", "e", 8), ("e", "f", 6), ("f", "g", 9), ("f", "i", 6), ("h", "i", 8), ("g", "m", 6), ("i", "m", 5), ("j", "h", 5), ("a", "d", 5), ("l", "b", 4)]
+    s = f"<ellipse cx='590' cy='215' rx='480' ry='200' fill='#e9c94a' opacity='.10'/>"; r = random.Random(3)
+    for a, b, w in E:
+        (x1, y1), (x2, y2) = C[a], C[b]; mx, my = (x1 + x2) / 2 + r.uniform(-22, 22), (y1 + y2) / 2 + r.uniform(-22, 22)
+        s += f"<path d='M{x1},{y1} Q{mx:.0f},{my:.0f} {x2},{y2}' fill='none' stroke='#e9c94a' stroke-width='{w}' stroke-linecap='round'/>"
+    for k, (x, y) in C.items(): s += f"<ellipse cx='{x}' cy='{y}' rx='{24 if k == 'T' else 15}' ry='{17 if k == 'T' else 11}' fill='#f6ecd2' stroke='#8a6a35' stroke-width='3'/>"
+    return s + tx(600, 268, "Tokio", T, 32, peso=600, extra="stroke='#0c1a1c' stroke-width='7' paint-order='stroke'")
+
+def f_o_abejas(T):
+    s = ""
+    def abeja(x, y, k=1.0): return (f"<g transform='translate({x:.0f},{y:.0f}) scale({k})'><ellipse cx='-3' cy='-9' rx='8' ry='5' fill='#fff' opacity='.55'/><ellipse cx='0' cy='0' rx='12' ry='7' fill='#f0b93a'/>"
+                                   f"<rect x='-4' y='-7' width='3.5' height='14' fill='#2b1d0c'/><rect x='3' y='-6.5' width='3.5' height='13' fill='#2b1d0c'/></g>")
+    r = random.Random(5)
+    for i, (t, n) in enumerate((("Sitio A", 4), ("Sitio B", 15), ("Sitio C", 2))):
+        cx = 210 + i * 370; ok = n >= 15; c = T["acento"] if ok else T["linea"]
+        s += f"<rect x='{cx - 160}' y='6' width='320' height='290' rx='22' fill='{T['panel']}' stroke='{c}' stroke-width='{5 if ok else 2.5}'/>"
+        s += f"<rect x='{cx - 46}' y='16' width='92' height='270' fill='#5b4028' rx='8'/><ellipse cx='{cx}' cy='140' rx='21' ry='30' fill='#170e07'/>"
+        for k in range(n):
+            a = 2 * math.pi * k / n + .5; R = 1 + .28 * (k % 2); s += abeja(cx + 88 * R * math.cos(a), 142 + 88 * R * math.sin(a), 1.25)
+        s += tx(cx, 345, t, T, 34, c, peso=600) + tx(cx, 390, f"{n} exploradoras" + (": ¡vamos!" if ok else ""), T, 30)
+    return s
+
+FIGURAS.update({k[2:]: v for k, v in list(globals().items()) if k.startswith("f_o_")})
 
 # ---------------------------------------------------------------- integración con video_ligero
 _plantilla_base = VL.plantilla

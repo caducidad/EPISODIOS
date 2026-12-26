@@ -1,0 +1,191 @@
+@@ s01 | titulo | {"t": "Orden sin jefe", "s": "Temporada 1 · Episodio 5"}
+Orden sin jefe. Sistemas complejos y efectos inesperados. Temporada uno, episodio cinco.
+
+@@ s02 | mapa | {"titulo": "Roma, dormitorio de estorninos", "region": [2, 24, 35, 49], "puntos": [{"n": "Roma", "lat": 41.9, "lon": 12.5, "p": true, "pos": "der"}], "nota": "Cada invierno, al atardecer, sobre la estación Termini"}
+En invierno, cuando cae la tarde, el cielo que hay sobre la estación Termini de Roma se llena de manchas oscuras que se estiran, se pliegan y vuelven a juntarse. Son estorninos, miles de ellos, que han pasado el día comiendo en el campo y regresan a dormir a los árboles de la ciudad. Antes de posarse vuelan un rato en grupos tan compactos que desde la acera parecen un solo animal enorme, capaz de cambiar de forma en un segundo.
+
+@@ s03 | rotulo | {"t": "¿Quién da la orden de girar?", "s": "Miles de pájaros, ningún director de orquesta"}
+La pregunta que se hace cualquiera que los mira es quién da la orden. Si mil personas quisieran girar a la vez en una plaza, harían falta ensayos, una coreografía y alguien que contara hasta tres. Los estorninos no ensayan, no llevan la cuenta y, hasta donde sabemos, tampoco tienen a nadie al mando. Y sin embargo giran, se abren cuando ataca un halcón y se cierran de nuevo sin chocar entre ellos.
+
+@@ s04 | lista | {"t": "Tres órdenes sin jefe", "items": ["Bandadas que giran a la vez", "Hormigueros que toman decisiones", "Atascos que nacen de la nada"]}
+En el episodio anterior vimos cómo un fallo pequeño puede recorrer un sistema entero y tumbarlo. Hoy veremos la otra cara de la misma moneda, porque lo que se contagia de pieza en pieza también puede ser el orden. Hablaremos de bandadas, de hormigueros que deciden sin que la reina decida nada y de atascos que aparecen en una carretera sin obras ni accidentes. Y veremos también la parte menos amable, porque un orden que nadie dirige es un orden que nadie puede parar con una simple instrucción.
+
+@@ s05 | capitulo | {"n": "Primera parte", "t": "El misterio de las bandadas"}
+Durante mucho tiempo, la coordinación de los pájaros pareció tan perfecta que hubo quien buscó la explicación fuera de la biología conocida.
+
+@@ s06 | persona | {"n": "Edmund Selous", "r": "Naturalista británico, autor de «Thought-transference (or what?) in Birds»", "a": "Libro publicado en Londres en 1931"}
+El naturalista británico Edmund Selous dedicó buena parte de su vida a observar aves con una paciencia admirable, cuando lo habitual era estudiarlas después de abatirlas. Había visto muchas bandadas levantar el vuelo y girar a la vez, y no encontraba ninguna señal que lo explicara. En mil novecientos treinta y uno publicó un libro cuyo título era ya una confesión de perplejidad: Transferencia de pensamiento, ¿o qué?, en las aves. Su conclusión era que las mentes de los pájaros debían de estar conectadas de algún modo.
+
+@@ s07 | rotulo | {"t": "Una idea equivocada, una buena pregunta", "s": "Ninguna señal conocida parecía lo bastante rápida"}
+Hoy la telepatía de los estorninos suena a disparate, pero la observación de fondo era buena. Si cada pájaro esperase a ver girar a su vecino para girar él, la orden debería avanzar despacio, como una noticia que pasa de boca en boca. Lo que Selous veía era demasiado rápido para eso. Faltaban dos cosas que en su época no existían: cámaras capaces de congelar el movimiento y ordenadores capaces de reconstruirlo.
+
+@@ s08 | persona | {"n": "Wayne Potts", "r": "Biólogo. Filmó bandadas de correlimos y midió cómo se propaga un giro", "a": "Artículo en «Nature», 1984"}
+Medio siglo después, el biólogo Wayne Potts analizó películas de correlimos, unas pequeñas aves de costa. Comprobó que un solo pájaro podía iniciar la maniobra, y que esta se extendía por la bandada como una ola. Lo sorprendente era la velocidad, porque la ola avanzaba unas tres veces más deprisa de lo que permitiría reaccionar únicamente al vecino de al lado. Potts propuso que los pájaros hacen lo mismo que las bailarinas de una línea de coro: ven venir el movimiento desde lejos y calculan cuándo les toca.
+
+@@ s09 | persona | {"n": "Craig Reynolds", "r": "Programador de gráficos por ordenador. Creó los «boids», pájaros artificiales", "a": "Presentados en el congreso SIGGRAPH de 1987"}
+Casi al mismo tiempo, la respuesta empezó a llegar desde un lugar inesperado, los dibujos animados por ordenador. Craig Reynolds quería animar una bandada sin tener que dibujar a mano la trayectoria de cada pájaro, algo agotador y con resultados poco creíbles. En mil novecientos ochenta y seis se le ocurrió hacerlo al revés, dando a cada pájaro virtual unas pocas normas y dejando que la bandada se hiciera sola. A sus criaturas las llamó boids, una abreviatura de objeto con aspecto de pájaro.
+
+@@ s10 | ilus | {"fig": "o_reglas", "pie": "Las tres reglas de los «boids»: cada pájaro solo mira a sus vecinos cercanos"}
+Las normas eran tres, y caben en una servilleta. La primera, separación: si un compañero está demasiado cerca, apártate para no chocar. La segunda, alineamiento: ajusta tu dirección y tu velocidad a las de quienes te rodean. Y la tercera, cohesión: no te alejes del grupo, tiende hacia el centro de tus vecinos. Ninguna de las tres menciona la bandada, ni dice qué forma debe tener, ni hacia dónde hay que ir.
+
+@@ s11 | rotulo | {"t": "Nadie había escrito la palabra «bandada»", "s": "El conjunto no estaba en las reglas: salía de ellas"}
+Al poner en marcha el programa, los puntos se agrupaban, viajaban juntos, se dividían al encontrar un obstáculo y se reunían al otro lado. Aquello funcionaba tan bien que pocos años después el cine lo aprovechó. En Batman vuelve, de mil novecientos noventa y dos, los enjambres de murciélagos y el ejército de pingüinos se animaron con programas basados en la idea de Reynolds. Es probable que casi todas las multitudes de criaturas que hemos visto desde entonces en una pantalla le deban algo.
+
+@@ s12 | ilus | {"fig": "o_bandada", "pie": "Simulación propia: 220 pájaros virtuales que solo atienden a sus siete vecinos más próximos"}
+Para este episodio hemos hecho una versión casera del experimento, con doscientos veinte pájaros virtuales que solo hacen caso a sus siete vecinos más próximos. A la izquierda se ve el principio, con cada uno volando hacia donde le ha tocado al azar. En el centro, unos instantes después, ya aparecen corrientes, grupos que han acordado una dirección sin que nadie la proponga. Y a la derecha, al final, prácticamente todos vuelan hacia el mismo sitio.
+
+@@ s13 | ilus | {"fig": "o_orden", "pie": "Cuánto coinciden las direcciones de vuelo, con y sin la regla de imitar al vecino (simulación propia)"}
+Lo podemos medir con una nota de cero a uno, en la que cero significa que cada cual va por su lado y uno que todos vuelan en paralelo. Con las tres reglas, la nota arranca casi en cero y en doscientos pasos roza el uno. Después repetimos la prueba quitando una sola regla, la de imitar la dirección de los vecinos, y el grupo no se pone de acuerdo jamás. Un detalle mínimo en el comportamiento de cada uno separa el desorden completo del orden casi perfecto.
+
+@@ s14 | capitulo | {"n": "Segunda parte", "t": "Siete vecinos"}
+Que un programa imite a una bandada no demuestra que los pájaros de verdad usen esas reglas. Para saberlo había que subirse a un tejado y medir.
+
+@@ s15 | persona | {"n": "Giorgio Parisi", "r": "Físico italiano. Premio Nobel de Física de 2021 por sus trabajos sobre sistemas complejos", "a": "Autor de «En un vuelo de estorninos»"}
+Eso hizo un grupo de físicos de Roma en el que estaban Andrea Cavagna, Irene Giardina y Giorgio Parisi, que en dos mil veintiuno compartiría el Nobel de Física por su trabajo sobre los sistemas complejos. En dos mil cinco instalaron sus cámaras en la azotea del palacio Massimo, un museo que mira a la plaza de la estación Termini, justo delante de uno de los dormitorios preferidos de los estorninos.
+
+@@ s16 | dato | {"v": "2.600", "t": "estorninos situados en el espacio, uno a uno, en las bandadas mayores", "s": "Ballerini y otros, PNAS, 2008"}
+La dificultad era enorme, porque había que fotografiar la bandada desde varios puntos a la vez y averiguar qué puntito negro de una foto era el mismo puntito negro de las otras. Resuelto ese rompecabezas, consiguieron la posición en tres dimensiones de bandadas de hasta dos mil seiscientos pájaros. La primera sorpresa fue la forma: lo que desde la calle parece una nube gruesa es en realidad algo bastante delgado, y va más apretado en los bordes que en el centro.
+
+@@ s17 | ilus | {"fig": "o_vecinos", "pie": "No cuenta la distancia, sino el número: cada estornino atiende a sus seis o siete vecinos más próximos"}
+La segunda sorpresa es la que hizo famoso el estudio. Lo natural era pensar que un pájaro atiende a todos los que vuelan a menos de cierta distancia, pongamos dos metros. Los datos decían otra cosa: cada estornino está pendiente, de media, de los seis o siete vecinos más próximos, estén cerca o lejos. No mide metros, sino que cuenta compañeros.
+
+@@ s18 | comparar | {"izq": ["Mirar por distancia", "«Atiendo a quien esté a dos metros»", "Si el grupo se abre, me quedo solo"], "der": ["Mirar por número", "«Atiendo a mis siete más próximos»", "El grupo se estira y no se rompe"]}
+La diferencia parece un matiz y es la clave de la supervivencia del grupo. Cuando un halcón se lanza contra ellos, la bandada se abre de golpe y las distancias se duplican en un momento. Con la regla de los dos metros, muchos pájaros dejarían de ver a nadie dentro de su radio y el grupo se desharía precisamente cuando más falta hace. Con la regla de los siete, los vecinos siguen siendo los mismos aunque estén más lejos, y la bandada se estira como una goma.
+
+@@ s19 | rotulo | {"t": "¿Y por qué siete?", "s": "Con menos, el grupo se deshilacha; con más, el esfuerzo apenas compensa"}
+En dos mil trece, un equipo en el que estaban George Young y Naomi Leonard, de la Universidad de Princeton, se preguntó por qué ese número y no otro. Estudiaron las redes de vecinos de las bandadas romanas y calcularon cuánto ayuda cada compañero adicional a mantener la cohesión. Seguir a más vecinos cuesta atención, y a partir de seis o siete lo que se gana por cada uno ya no compensa el esfuerzo. Los estorninos, sin saberlo, se han quedado en el punto en que ese equilibrio es mejor.
+
+@@ s20 | ilus | {"fig": "o_onda", "pie": "La señal de giro cruza la bandada mucho más deprisa de lo que vuelan los propios pájaros"}
+Quedaba la vieja pregunta de Selous, la de la velocidad. En dos mil catorce el mismo grupo de Roma siguió la señal de giro mientras atravesaba bandadas reales. Los pájaros volaban a entre siete y doce metros por segundo, pero la decisión de girar viajaba a entre veinte y cuarenta. Y lo hacía sin debilitarse, como el sonido por una barra de metal y no como una gota de tinta que se va diluyendo en el agua.
+
+@@ s21 | rotulo | {"t": "La bandada entera se entera", "s": "Un cambio pequeño se apaga; uno grande lo recorre todo"}
+Esa historia sigue abierta. A comienzos de este mismo mes de diciembre de dos mil veintiséis, la revista de la Sociedad de Matemática Industrial y Aplicada de Estados Unidos contaba un trabajo nuevo que describe esas señales como solitones, unas olas solitarias que avanzan sin deformarse. Según ese modelo, si un pájaro se desvía un poco, sus vecinos lo absorben y no pasa nada. Si se desvía mucho, la perturbación recorre la bandada de punta a punta, y eso es lo que vemos desde abajo como un pliegue que cruza el cielo.
+
+@@ s22 | dato | {"v": "30.000", "t": "estorninos en una bandada típica, según más de 3.000 observaciones", "s": "Las mayores llegaban a 750.000. Estudio con voluntarios, 2017"}
+¿Y para qué lo hacen? Un estudio británico reunió más de tres mil observaciones enviadas por voluntarios, con bandadas de unos treinta mil pájaros de media y alguna de setecientos cincuenta mil. Cuando había halcones u otras rapaces cerca, los vuelos eran mayores y duraban más. Eso apoya la idea de que son sobre todo una defensa, porque resulta muy difícil elegir una presa dentro de una mancha que no se está quieta. En Roma, además, se vio que las ondas oscuras que recorren el grupo iban asociadas a más fracasos del halcón.
+
+@@ s23 | rotulo | {"t": "Un halcón que era un robot", "s": "Communications Biology, 2026"}
+Este mismo año, un equipo de la Universidad de Groninga ha publicado otro paso curioso. En lugar de esperar a que atacara una rapaz de verdad, persiguieron a las bandadas con un depredador robótico y compararon las grabaciones con una simulación en tres dimensiones. Vieron que en una misma bandada ocurren varias cosas a la vez, y que la reacción de cada pájaro depende de dónde le pilla el ataque y de lo deprisa que le llega el aviso. La coreografía única que creemos ver es la suma de muchas huidas pequeñas.
+
+@@ s24 | comparar | {"izq": ["Estorninos", "Miles de pájaros", "Sin jerarquía conocida", "Cada uno mira a siete"], "der": ["Palomas mensajeras", "Hasta diez pájaros", "Con jerarquía clara", "Unas deciden y otras copian"]}
+Conviene no convertir todo esto en una ley universal. En dos mil diez, unos investigadores de Budapest y de Oxford pusieron pequeños aparatos de geolocalización a grupos de hasta diez palomas mensajeras. Encontraron una jerarquía bastante nítida, con palomas cuyos giros copiaban las demás una fracción de segundo después. De modo que en la naturaleza hay grupos con líderes y grupos sin ellos, y mirando desde fuera no siempre se distinguen.
+
+@@ s24b | rotulo | {"t": "Unos pocos que saben adónde ir", "s": "Cuanto mayor es el grupo, menor es la proporción que hace falta"}
+Existe incluso un término medio. En dos mil cinco, el biólogo Iain Couzin y otros investigadores simularon grupos en los que solo unos pocos individuos conocían el destino, y nadie más sabía quiénes eran. Esa minoría bastaba para guiar al conjunto sin dar una sola señal, simplemente porque los demás tendían a seguir a sus vecinos. Además, cuanto mayor era el grupo, menor era la proporción de enterados que hacía falta. Es un modo de dirigir muy discreto, en el que ni los que siguen ni los que guían tienen por qué saber que lo están haciendo.
+
+@@ s25 | capitulo | {"n": "Tercera parte", "t": "El hormiguero que decide"}
+Si las bandadas nos engañan porque parecen tener un director, los hormigueros nos engañan todavía más, porque hasta le hemos puesto nombre.
+
+@@ s26 | rotulo | {"t": "La reina no reina", "s": "Pone huevos. No da órdenes"}
+La llamamos reina, y el nombre sugiere una corte, unas órdenes y unas súbditas obedientes. La reina de un hormiguero, en realidad, pone huevos, y ahí termina su mandato. No sabe cuánta comida queda, ni si ha llovido, ni cuántas obreras están fuera. Y sin embargo la colonia sale a buscar alimento, abre caminos, retira la basura y cambia de planes cuando cambian las circunstancias. Alguien debería estar tomando esas decisiones, y nadie las toma.
+
+@@ s27 | ilus | {"fig": "o_puente", "pie": "El experimento del puente: dos caminos hasta la comida, uno el doble de largo que el otro"}
+A finales de los años ochenta, un grupo de Bruselas en el que estaban Simon Goss y Jean-Louis Deneubourg planteó a las hormigas argentinas un problema muy limpio. Unieron el nido con la comida mediante un puente de dos ramales, uno el doble de largo que el otro. Ninguna hormiga podía ver el puente completo ni comparar los dos caminos. Al cabo de unos minutos, sin embargo, casi todo el tráfico pasaba por el ramal corto.
+
+@@ s28 | lista | {"t": "Cómo elige una colonia", "items": ["Cada hormiga deja un rastro químico", "Por el camino corto se vuelve antes", "Ese rastro se refuerza primero", "Donde hay más rastro, pasan más"]}
+El truco está en el rastro químico, la feromona, que cada hormiga va dejando al andar. Al principio eligen al azar, mitad y mitad. Pero las que han tomado el ramal corto vuelven antes, así que en ese ramal el rastro se refuerza antes. Las siguientes, que tienden a ir por donde huele más, lo eligen un poco más a menudo, y al pasar dejan más olor todavía. La ventaja se alimenta a sí misma hasta que el camino largo queda desierto. La colonia ha encontrado el atajo sin que ninguna hormiga sepa que había un atajo.
+
+@@ s29 | rotulo | {"t": "Estigmergia", "s": "Coordinarse a través de las huellas que uno deja en el mundo"}
+A esa manera de entenderse le puso nombre el zoólogo francés Pierre-Paul Grassé, que estudiaba termitas, en los años cincuenta. La llamó estigmergia, a partir de dos palabras griegas que significan marca y trabajo. Las termitas no se dan instrucciones, sino que responden a lo que ya está hecho. Un trozo de pared a medio levantar invita a la siguiente a añadir su bolita de barro, y la obra va dirigiendo a los obreros. Nosotros también lo hacemos, por ejemplo, cuando cruzamos un jardín por el sendero que otros han marcado en la hierba.
+
+@@ s30 | rotulo | {"t": "Los termiteros y un edificio famoso", "s": "Una inspiración real, basada en una idea equivocada"}
+A propósito de las termitas circula una historia muy repetida, la del centro comercial Eastgate de Harare, en Zimbabue, que se refresca sin apenas aire acondicionado copiando los termiteros. El edificio existe y funciona, pero la copia no es tal. El biólogo Scott Turner, que ha pasado años estudiando esos montículos, explica que el diseño partía de una idea equivocada sobre cómo regulan la temperatura. Muchos termiteros se parecen más a un pulmón que a una chimenea. El error, eso sí, dio lugar a un buen edificio.
+
+@@ s31 | ilus | {"fig": "o_colonias", "pie": "Simulación propia del puente: 200 colonias virtuales, con hormigas que solo siguen el olor"}
+El método de las hormigas, de todos modos, no es infalible, y nuestra segunda simulación casera lo enseña bien. Hicimos pasar por el puente a doscientas colonias virtuales, con hormigas muy simples que únicamente siguen el olor. En ciento quince se impuso con claridad el camino corto. En cuarenta y tres no hubo un ganador claro. Y en las otras cuarenta y dos, por pura mala suerte en los primeros viajes, la colonia entera acabó yendo por el camino largo.
+
+@@ s32 | dato | {"v": "16 de 18", "t": "colonias siguieron por el camino largo cuando el atajo se abrió tarde", "s": "Experimentos de Goss y otros, 1989, citados en un artículo posterior"}
+Las hormigas de verdad lo hacen mucho mejor que las nuestras, pero tienen el mismo punto débil. En una variante del experimento, el puente empezaba con un único camino, el largo, y el atajo se abría media hora después. Según los datos que recoge un artículo reciente, dieciséis de las dieciocho colonias siguieron por donde siempre. El rastro ya era demasiado fuerte y ninguna hormiga estaba en condiciones de señalar que se podía ir por otro lado. A más de una organización humana le sonará la situación.
+
+@@ s33 | persona | {"n": "Deborah Gordon", "r": "Bióloga de la Universidad de Stanford. Estudia las hormigas granívoras del desierto", "a": "Décadas siguiendo las mismas colonias en Arizona"}
+Quien más ha hecho por desmontar la imagen del hormiguero como ejército es la bióloga Deborah Gordon, de la Universidad de Stanford. Sus hormigas favoritas son las granívoras rojas, que viven en el desierto del suroeste de Estados Unidos. Allí salir a buscar semillas tiene un precio, porque las hormigas pierden agua bajo el sol, y el agua la obtienen precisamente de las semillas. La colonia tiene que gastar para ganar, y le conviene no gastar cuando hay poco que recoger.
+
+@@ s34 | ilus | {"fig": "o_contactos", "pie": "Cuanto más a menudo vuelven las hormigas cargadas, más a menudo salen otras"}
+La solución es de una sencillez desarmante. Las hormigas que esperan en la entrada notan cómo llegan las que vuelven con semillas, a través de un roce breve de las antenas. Si los roces son frecuentes, es que ahí fuera hay comida abundante y se tarda poco en encontrarla, así que salen más. Si se espacian, se quedan en casa. Ninguna sabe cuántas semillas hay en el desierto. Solo conocen el ritmo al que las tocan, y con eso la colonia abre y cierra el grifo.
+
+@@ s35 | rotulo | {"t": "La «anternet»", "s": "Las hormigas y los datos de internet comparten un truco"}
+Cuando Gordon le contó el problema a Balaji Prabhakar, un colega de Stanford experto en redes informáticas, él reconoció algo familiar. Internet regula el envío de datos de un modo casi idéntico. Un ordenador manda paquetes y espera los avisos de que han llegado. Si vuelven deprisa, hay sitio y acelera; si tardan, la red está cargada y frena. Publicaron juntos el modelo en dos mil doce y lo bautizaron, en broma, como la anternet, por la palabra inglesa para hormiga. Las hormigas llevaban millones de años de ventaja.
+
+@@ s36 | persona | {"n": "Marco Dorigo", "r": "Informático italiano. Convirtió el rastro de las hormigas en un método de cálculo", "a": "Tesis doctoral en Milán, 1992"}
+La influencia también ha ido en la otra dirección. A comienzos de los noventa, Marco Dorigo presentó en Milán una tesis en la que hormigas virtuales resolvían el problema del viajante, que consiste en encontrar la ruta más corta para visitar una lista de ciudades y volver a casa. Es un problema fácil de enunciar y endiablado de resolver, porque con unas pocas decenas de ciudades el número de rutas posibles es astronómico. Las hormigas de Dorigo no garantizan la ruta perfecta, pero encuentran rutas muy buenas en poco tiempo, y el método se usa hoy en rutas de vehículos y redes de comunicaciones.
+
+@@ s37 | comparar | {"izq": ["Hormigas", "Una sola: se atasca", "Un grupo grande: mucho mejor"], "der": ["Personas", "Una sola: lo hace bien", "Un grupo grande: apenas mejora"]}
+Hace dos años, un equipo del Instituto Weizmann de Israel enfrentó directamente a hormigas y personas. Ambas tenían que pasar un objeto en forma de te por unas aberturas estrechas, como quien intenta sacar un piano de un piso antiguo. Las personas, de una en una, lo hacían mejor que las hormigas. Pero las hormigas mejoraban mucho en grupos grandes, mientras que los grupos humanos apenas ganaban nada. Y cuando a las personas se les prohibía hablar y hacerse gestos, el grupo rendía peor que un individuo solo.
+
+@@ s38 | rotulo | {"t": "La memoria estaba en el grupo", "s": "Ninguna hormiga entendía el rompecabezas"}
+La explicación de los autores es muy sugerente. Una hormiga no puede entender el rompecabezas, pero cuando ochenta tiran a la vez, el conjunto conserva el rumbo durante un rato, y esa inercia funciona como una pequeña memoria que ninguna de ellas tiene. Las personas, en cambio, sí entendían el problema, y al no poder hablar elegían la maniobra más evidente con tal de ponerse de acuerdo. El grupo se simplificaba a sí mismo.
+
+@@ s39 | capitulo | {"n": "Cuarta parte", "t": "El atasco que no empieza en ningún sitio"}
+Hasta aquí, el orden sin jefe ha dado resultados admirables. Pero hay un orden del mismo tipo que casi todos hemos sufrido en primera persona, sentados y con las dos manos en el volante.
+
+@@ s40 | rotulo | {"t": "Media hora parado, y al final no había nada", "s": "Ni obras, ni accidente, ni un carril cortado"}
+Ocurre en muchas autopistas con tráfico denso. Los coches de delante frenan, el nuestro se para, avanzamos a tirones durante un buen rato y nos preparamos para ver el accidente. Y de pronto la carretera se despeja, aceleramos y descubrimos que no había nada, ni obras, ni grúa, ni un carril cortado. Los especialistas los llaman atascos fantasma, y durante mucho tiempo se discutió si de verdad podían nacer solos o siempre había una causa escondida.
+
+@@ s41 | fecha | {"a": "2008", "t": "Veintidós coches dan vueltas en un círculo", "s": "Sugiyama y otros, Japón. Un anillo de 230 metros"}
+En dos mil ocho, un grupo de físicos japoneses encabezado por Yuki Sugiyama publicó un experimento tan simple que parece un juego. Trazaron un circuito circular de doscientos treinta metros, sin cruces, sin semáforos y sin cuestas, y pusieron en él veintidós coches. A los conductores les pidieron una sola cosa, que circularan a unos treinta kilómetros por hora, siguiendo al de delante con prudencia. En un anillo así no hay ningún sitio especial donde pueda empezar un problema.
+
+@@ s42 | ilus | {"fig": "o_anillo", "pie": "Simulación propia del anillo: los mismos 22 coches al principio y cuatro minutos después"}
+Durante un rato, todo fue bien. Luego, sin que nadie hiciera nada raro, las distancias empezaron a desigualarse, unos coches se acercaron más de la cuenta y otros tuvieron que frenar. Al poco tiempo, varios estaban completamente parados mientras los del otro lado del círculo circulaban sin problemas. En nuestra tercera simulación ocurre exactamente lo mismo. A la izquierda, los veintidós coches bien repartidos; a la derecha, cuatro minutos más tarde, el atasco ya formado.
+
+@@ s43 | ilus | {"fig": "o_trayectorias", "pie": "Cada línea es un coche. El atasco es la franja que retrocede mientras los coches avanzan (simulación propia)"}
+Este dibujo lo muestra mejor. El tiempo corre de izquierda a derecha, y cada línea es un coche que sube a medida que avanza por el anillo. Donde las líneas se vuelven horizontales, los coches están quietos. Si se siguen con la vista esas zonas planas, se ve que forman una banda que baja, es decir, que va hacia atrás. Los coches avanzan y el atasco retrocede. En el experimento japonés lo hacía a unos veinte kilómetros por hora, una velocidad parecida a la que se observa en las autopistas de verdad.
+
+@@ s44 | rotulo | {"t": "El atasco es una ola", "s": "Los coches entran por detrás y salen por delante; la ola sigue ahí"}
+Merece la pena detenerse en esto, porque cambia la manera de mirar la carretera. Un atasco fantasma no está hecho de unos coches concretos, igual que una ola no está hecha de un agua concreta. Los coches entran por la cola, esperan su turno y salen por la cabeza, y al rato todos los que lo formaban ya no están, pero el atasco continúa unos cientos de metros más atrás. Cuando llegamos nosotros, quien frenó primero puede llevar un buen rato en su casa.
+
+@@ s45 | ilus | {"fig": "o_frenazo", "pie": "Cada conductor reacciona un poco tarde y frena un poco más que el de delante"}
+La causa es nuestra demora al reaccionar. El primer conductor levanta el pie un momento, quizá porque se ha distraído. El de detrás lo ve con retraso y tiene que frenar un poco más, y el siguiente algo más todavía, hasta que unos cuantos coches después alguien se detiene del todo. Con poca densidad hay hueco de sobra y la perturbación se apaga. A partir de cierta densidad crece, y basta un toque de freno insignificante. En esto se parece mucho a la bandada, solo que lo que se propaga es un frenazo.
+
+@@ s46 | dato | {"v": "10 a 40", "t": "coches en el anillo del estadio, para buscar el punto en que se atasca", "s": "Tadaki y otros, Nagoya Dome. Publicado en 2013"}
+El mismo grupo repitió la prueba a lo grande dentro del estadio cubierto de béisbol de Nagoya, en un círculo de trescientos catorce metros. Hicieron diecinueve sesiones cambiando el número de coches, desde diez hasta cuarenta. Con pocos, el tráfico fluía, y con muchos, el atasco aparecía sin remedio. Para los físicos, el paso de un estado al otro se parece al del agua cuando se congela. No hay un coche culpable, igual que no hay una molécula que decida que el agua se ha vuelto hielo.
+
+@@ s47 | fecha | {"a": "2017", "t": "Un solo coche deshace la ola", "s": "Stern, Work, Seibold, Sprinkle, Piccoli y otros. Tucson, Arizona"}
+Y ahora la buena noticia. Si el orden, o el desorden, nace de lo que hace cada pieza, quizá baste con cambiar unas pocas piezas. En Tucson, en Arizona, un equipo de varias universidades estadounidenses repitió el experimento del anillo con unos veinte coches y dejó que se formara el atasco. Después, uno solo de los vehículos pasó a conducirse de forma automática, a una velocidad lo más constante posible y sin pegarse al de delante. La ola se fue apagando hasta casi desaparecer.
+
+@@ s48 | dato | {"v": "Hasta un 40 %", "t": "menos de combustible, contando todos los coches del anillo", "s": "Los frenazos bajaron de unos 9 por kilómetro a 2,5 como mucho"}
+Los números fueron llamativos. El consumo total de combustible bajó hasta un cuarenta por ciento, y los frenazos bruscos pasaron de unos nueve por coche y kilómetro a dos y medio como mucho, a veces casi ninguno. Hay que recordar que era un circuito cerrado, donde el coche tranquilo se encuentra con la misma ola en cada vuelta. En una autopista real nadie espera que uno entre veinte haga semejante milagro.
+
+@@ s49 | ilus | {"fig": "o_calma", "pie": "Velocidad del coche más lento y del más rápido. A los cinco minutos, un solo coche empieza a conducir con calma"}
+Nosotros también lo hemos probado en el anillo virtual. A los cinco minutos, con el atasco bien instalado, a un solo coche de los veintidós le prohibimos pasar de diez kilómetros y medio por hora. Poco después, la diferencia entre el más rápido y el más lento se estrecha y ya no se para nadie. Y lo más curioso es que la velocidad media del conjunto no baja, sino que sube, de unos nueve a unos diez kilómetros por hora. Yendo más despacio, ese coche consigue que todos lleguen antes.
+
+@@ s50 | rotulo | {"t": "La velocidad del coche tranquilo importa", "s": "Si va demasiado deprisa, la ola vuelve"}
+Tampoco vale cualquier calma. Cuando repetimos la prueba permitiendo a ese coche un kilómetro por hora más, la ola no llegó a deshacerse. El margen es estrecho, y por eso los investigadores confían más en un control automático que en la buena voluntad. Aun así, la recomendación para quien conduce es sensata y gratuita: dejar algo más de hueco, no correr hacia el siguiente frenazo y procurar rodar despacio en lugar de alternar acelerones y paradas.
+
+@@ s51 | dato | {"v": "100", "t": "coches con control de crucero especial en una autopista de Nashville", "s": "Consorcio CIRCLES, noviembre de 2022"}
+En noviembre de dos mil veintidós la idea salió a la calle. El consorcio Circles, formado por varias universidades, metió cien coches con un control de velocidad especial entre el tráfico normal de una autopista de Nashville, en Tennessee, en plena hora punta de la mañana. Es, según sus autores, el mayor experimento de este tipo hecho hasta ahora. El equipo de Berkeley contó después que en torno a los coches controlados se apreciaba una tendencia a gastar entre un quince y un veinte por ciento menos de energía, aunque avisaba de que medirlo con cámaras es complicado y hay que tomarlo con prudencia.
+
+@@ s52 | capitulo | {"n": "Quinta parte", "t": "Cuando el orden se vuelve trampa"}
+El atasco ya nos ha avisado de que el orden espontáneo no siempre es bueno. Hay ejemplos más duros.
+
+@@ s53 | ilus | {"fig": "o_molino", "pie": "Un molino de hormigas: cada una sigue a la de delante, y la primera sigue a la última"}
+Las hormigas guerreras son casi ciegas y avanzan siguiendo el rastro de las que van delante. Si un grupo se separa y pierde el camino, puede ocurrir que la primera tropiece con el rastro de la última. Entonces la columna se cierra en un círculo y empieza a girar sobre sí misma. Cada hormiga cumple a la perfección la regla que le ha funcionado siempre, y el resultado puede ser que muchas giren hasta morir de agotamiento.
+
+@@ s54 | dato | {"v": "2 horas y media", "t": "tardaba cada hormiga en dar una vuelta al círculo", "s": "Unos 365 metros. William Beebe, Guayana, 1921"}
+El naturalista William Beebe describió en mil novecientos veintiuno el caso más célebre, en la selva de la Guayana. El círculo medía unos trescientos sesenta y cinco metros, y calculó que cada hormiga necesitaba dos horas y media para completar una vuelta. A la mañana siguiente seguían allí, muchas ya sin fuerzas y sin la carga que llevaban. Más tarde, en mil novecientos cuarenta y cuatro, Theodore Schneirla estudió el fenómeno con detalle. Desde dentro, ninguna hormiga puede saber que está dando vueltas.
+
+@@ s55 | ilus | {"fig": "o_multitud", "pie": "En el Chupinazo, por encima de unas cuatro personas por metro cuadrado, la multitud empieza a girar"}
+Con las personas ocurre algo que solo hemos entendido hace poco, y en un lugar muy cercano. El físico Denis Bartolo, de Lyon, y sus colaboradores, entre ellos Iker Zuriguel, de la Universidad de Navarra, filmaron durante varios años la plaza del Ayuntamiento de Pamplona en el Chupinazo de San Fermín. Vieron que, cuando se superan unas cuatro personas por metro cuadrado, la multitud empieza a oscilar en grandes círculos. Cientos de personas se desplazan juntas y vuelven casi al mismo sitio, sin que nadie lo decida y sin que nadie pueda resistirse.
+
+@@ s56 | dato | {"v": "18 segundos", "t": "dura cada vaivén de la multitud en Pamplona", "s": "Gu, Bartolo y otros, Nature, febrero de 2025"}
+Cada vaivén dura unos dieciocho segundos, con una regularidad asombrosa. Luego compararon sus imágenes con las del desastre de la Love Parade de Duisburgo, en Alemania, donde murieron veintiuna personas en dos mil diez, y hallaron el mismo tipo de oscilación al alcanzarse una densidad parecida. Eso abre una posibilidad muy práctica. Si unas cámaras detectan el comienzo del balanceo, los responsables podrían aliviar la presión antes de que sea peligroso. El orden que nadie dirige, bien leído, puede servir de alarma.
+
+@@ s57 | capitulo | {"n": "Sexta parte", "t": "Inteligencias sin centro"}
+Volvamos para terminar al lado luminoso, con tres ejemplos más de lo lejos que se puede llegar sin un centro.
+
+@@ s58 | ilus | {"fig": "o_moho", "pie": "Un moho sin cerebro conectó copos de avena colocados como las ciudades que rodean Tokio (esquema)"}
+El primero no tiene ni una sola neurona. Es un moho mucilaginoso, un organismo amarillento de una única célula gigante. En dos mil diez, un grupo de científicos japoneses y británicos lo puso en una placa con copos de avena colocados como las ciudades que rodean Tokio. El moho se extendió por todas partes y después fue engrosando los conductos más útiles y retirando los demás. En poco más de un día había creado una red comparable en eficacia, coste y resistencia a las averías a la red ferroviaria real, la que diseñaron generaciones de ingenieros.
+
+@@ s59 | ilus | {"fig": "o_abejas", "pie": "Las exploradoras no esperan la unanimidad: basta con que unas quince coincidan en el mismo sitio"}
+El segundo es un enjambre de abejas que busca casa. Solo un cinco por ciento, más o menos, sale a explorar. Cada exploradora vuelve y baila para anunciar lo que ha encontrado, con más vueltas cuanto mejor es el sitio. Las demás van a comprobarlo por su cuenta. El biólogo Thomas Seeley descubrió que no esperan a estar todas de acuerdo, sino que, en cuanto coinciden unas quince en el mismo lugar, dan la señal de partida. Y si dos sitios empatan, unas a otras se interrumpen el baile con pequeños cabezazos, hasta romper el empate.
+
+@@ s60 | persona | {"n": "Lynn Faust", "r": "Conocía desde niña las luciérnagas que destellan a la vez en las montañas de Tennessee", "a": "La ciencia lo confirmó en 1995"}
+El tercero son las luciérnagas que se encienden a la vez. En mil novecientos diecisiete, un lector escribió a la revista Science que aquello era imposible, y que el efecto se debía a que a él le temblaban los párpados. En los años noventa, Lynn Faust leyó que en América no había luciérnagas sincronizadas, y le extrañó, porque llevaba toda la vida viéndolas en las montañas de Tennessee. Escribió al matemático Steven Strogatz, los científicos fueron a mirar y en mil novecientos noventa y cinco lo confirmaron. Cuantos más machos se juntan, mejor se sincronizan.
+
+@@ s61 | lista | {"t": "Lo que tienen en común", "items": ["Cada pieza sabe muy poco", "Solo atiende a lo que tiene cerca", "Lo que hace uno cambia lo que hace el otro", "El conjunto hace algo que nadie decidió"]}
+En todos estos casos se repite el mismo esquema. Cada pieza sabe muy poco y solo atiende a lo que tiene cerca, un vecino, un olor, un roce, unas luces de freno. Lo que hace cambia lo que harán las demás, y de ese ir y venir surge un comportamiento que no está escrito en ninguna parte. Por eso no sirve buscar al estornino que manda ni al conductor culpable. La explicación no está en las piezas, sino en cómo se responden unas a otras.
+
+@@ s62 | rotulo | {"t": "Cambiar la regla, no buscar al culpable", "s": "A veces basta con una pieza de cada veinte"}
+Y de ahí sale una lección útil. Cuando un grupo funciona mal, lo primero que se nos ocurre es poner a alguien al mando o buscar un responsable, y en ocasiones hará falta. Pero muchas veces lo eficaz es más modesto, como cambiar una regla pequeña, dejar un poco más de hueco o detectar a tiempo el primer balanceo. Los estorninos no son más listos que nosotros. Han dado con unas reglas que funcionan, y las siguen mirando solo a siete vecinos. Quizá la próxima vez que un atasco se deshaga sin motivo, nos acordemos de ellos.
+
+@@ s63 | fin | {"t": "Próximamente en esta serie", "items": ["Invasores", "Burbujas", "Contagios"]}
+En el próximo episodio de Sistemas complejos y efectos inesperados hablaremos de los invasores: el sapo de caña, los conejos de Australia y otras especies que alguien llevó de un lugar a otro para resolver un problema, y que acabaron siendo un problema mucho mayor. Gracias por escuchar, y hasta la próxima.
